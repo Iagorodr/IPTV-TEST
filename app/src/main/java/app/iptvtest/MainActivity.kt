@@ -57,6 +57,7 @@ import androidx.core.content.ContextCompat
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewmodel.compose.viewModel
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 
 /**
  * "Sair" de verdade: grava o que falta, fecha a tela e encerra o processo do app, para a próxima abertura começar do zero
