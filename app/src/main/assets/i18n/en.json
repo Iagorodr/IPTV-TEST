@@ -742,5 +742,7 @@
 "Nenhuma legenda combina com a duração deste vídeo ({0} min). Escolha uma e use o ajuste de tempo.": "No subtitle matches this video's length ({0} min). Pick one and use the timing adjustment.",
 "Enviado. Obrigado!": "Sent. Thank you!",
 "Não deu. Tentar de novo": "Failed. Try again",
-"Enviar para o suporte": "Send to support"
+"Enviar para o suporte": "Send to support",
+"Legenda aplicada: {0}. Conferida com este episódio.": "Subtitle applied: {0}. Checked against this episode.",
+"As legendas em {0} deste episódio no OpenSubtitles são de outro episódio (erro de quem enviou). Tente outro idioma.": "The {0} subtitles for this episode on OpenSubtitles belong to another episode (uploader error). Try another language."
 }

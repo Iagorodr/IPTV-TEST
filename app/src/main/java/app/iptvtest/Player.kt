@@ -1361,31 +1361,50 @@ fun PlayerScreen(
                                         try {
                                             if (subHash == null) subHash = Subs.movieHash(req.url) ?: ""
                                             val main = Subs.search(q, l.first, subHash)
-                                            // a numeração da lista nem sempre é a do OpenSubtitles (ex.: Lupin "Parte 3" = temporada 2 lá);
-                                            // traz também a temporada anterior, com o episódio escrito em cada uma, para a pessoa escolher
+                                            // temporada vizinha só quando a certa não tem nada (numeração da lista diferente da do OpenSubtitles)
                                             val alt = ArrayList<SubResult>()
-                                            for (ds in intArrayOf(-1, 1)) {
-                                                if (q.season + ds < 1) continue
-                                                try {
-                                                    alt.addAll(Subs.search(SubQuery(q.name, q.year, q.season + ds, q.episode), l.first, null))
-                                                } catch (e: Exception) {
-                                                    // a temporada vizinha é só um extra
+                                            if (main.isEmpty() && q.season > 0) {
+                                                for (ds in intArrayOf(-1, 1)) {
+                                                    if (q.season + ds < 1) continue
+                                                    try {
+                                                        alt.addAll(Subs.search(SubQuery(q.name, q.year, q.season + ds, q.episode), l.first, null))
+                                                    } catch (e: Exception) {
+                                                    }
                                                 }
                                             }
                                             val seen = main.map { it.fileId }.toHashSet()
                                             val r = main + alt.filter { seen.add(it.fileId) }
                                             subResults = r
-                                            // confere qual combina com a duração deste vídeo (a numeração da lista nem sempre é a do OpenSubtitles)
                                             val dur = exo.duration
                                             var done = false
                                             var mismatch = false
-                                            if (q.season > 0 && dur > 0L && r.isNotEmpty()) {
+                                            if (r.isNotEmpty()) {
                                                 subMsg = tr("Conferindo qual legenda combina com este vídeo...")
+                                                // referência: a legenda mais usada deste mesmo episódio em outro idioma. Quem manda legenda às
+                                                // vezes coloca a de outro episódio; o ritmo das falas denuncia (vale entre idiomas)
+                                                var refRes: SubResult? = null
+                                                var ref: LongArray? = null
+                                                for (rl in listOf("pt-br", "en", "fr", "es").filter { it != l.first }.take(3)) {
+                                                    val cand = try {
+                                                        Subs.search(q, rl, subHash).firstOrNull()
+                                                    } catch (e: Exception) {
+                                                        null
+                                                    } ?: continue
+                                                    val cs = try {
+                                                        Subs.cueStarts(Subs.download(context, cand))
+                                                    } catch (e: Exception) {
+                                                        break
+                                                    }
+                                                    if (cs.size >= 200) {
+                                                        refRes = cand
+                                                        ref = cs
+                                                        break
+                                                    }
+                                                }
                                                 val order = r.sortedBy { if (it.exact) -1 else Math.abs(it.season - q.season) }
-                                                val seenSeason = HashSet<Int>()
                                                 var tries = 0
+                                                var badOther = 0
                                                 for (c in order) {
-                                                    if (!c.exact && !seenSeason.add(c.season)) continue
                                                     if (tries >= 4) break
                                                     tries++
                                                     val f = try {
@@ -1394,19 +1413,34 @@ fun PlayerScreen(
                                                         break
                                                     }
                                                     val last = Subs.lastCueMs(f)
-                                                    if (c.exact || (last > dur * 0.88 && last < dur * 1.04)) {
+                                                    val durOk = dur <= 0L || q.season == 0 || (last > dur * 0.88 && last < dur * 1.04)
+                                                    val m = if (ref != null && !c.exact) Subs.rhythmMatch(Subs.cueStarts(f), ref) else Pair(-1.0, 0L)
+                                                    val rhythmOk = m.first < 0 || m.first >= 0.45
+                                                    if (c.exact || (durOk && rhythmOk)) {
+                                                        // a referência sincronizada com este arquivo corrige o atraso sozinha
+                                                        val shift = if (refRes?.exact == true && m.first >= 0.45 && Math.abs(m.second) >= 300L) m.second else 0L
                                                         subOrig = f
-                                                        subShift = 0L
-                                                        applySub(f, c.lang.ifEmpty { subLang ?: "und" })
+                                                        subShift = shift
+                                                        applySub(Subs.shifted(f, shift), c.lang.ifEmpty { subLang ?: "und" })
                                                         subMsg = null
                                                         panel = null
-                                                        note = tr("Legenda aplicada: {0}. A duração combina com o vídeo.", c.what.ifEmpty { Subs.langName(subLang ?: "") })
+                                                        note = tr("Legenda aplicada: {0}. Conferida com este episódio.", c.what.ifEmpty { Subs.langName(subLang ?: "") })
                                                         done = true
                                                         break
                                                     }
+                                                    if (!rhythmOk) badOther++
                                                 }
-                                                if (!done) mismatch = true
-                                                if (!done) subMsg = tr("Nenhuma legenda combina com a duração deste vídeo ({0} min). Escolha uma e use o ajuste de tempo.", dur / 60_000L)
+                                                if (!done) {
+                                                    mismatch = true
+                                                    subMsg = if (badOther > 0) {
+                                                        tr("As legendas em {0} deste episódio no OpenSubtitles são de outro episódio (erro de quem enviou). Tente outro idioma.", Subs.langName(l.first))
+                                                    } else if (dur > 0L) {
+                                                        tr("Nenhuma legenda combina com a duração deste vídeo ({0} min). Escolha uma e use o ajuste de tempo.", dur / 60_000L)
+                                                    } else {
+                                                        null
+                                                    }
+                                                    if (subMsg == null) mismatch = false
+                                                }
                                             }
                                             if (!done && r.isEmpty()) subMsg = tr("Nenhuma legenda encontrada nesse idioma.")
                                             else if (!done && !mismatch) subMsg = null

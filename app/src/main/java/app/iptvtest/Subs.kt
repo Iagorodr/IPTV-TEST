@@ -237,6 +237,64 @@ object Subs {
         0L
     }
 
+
+    /** Começo de cada fala da legenda, em ms, em ordem. */
+    fun cueStarts(f: File): LongArray = try {
+        val out = ArrayList<Long>()
+        f.useLines(Charsets.UTF_8) { lines ->
+            for (ln in lines) {
+                val i = ln.indexOf("-->")
+                if (i > 0) {
+                    val t = parseTs(ln.substring(0, i))
+                    if (t >= 0) out.add(t)
+                }
+            }
+        }
+        out.sorted().toLongArray()
+    } catch (e: Exception) {
+        LongArray(0)
+    }
+
+    /**
+     * Compara duas legendas pelo ritmo das falas (vale entre idiomas diferentes): devolve (nota de 0 a 1, atraso em ms
+     * que melhor encaixa [a] em [b]). Legenda do mesmo episódio passa de ~0,5; de outro episódio fica bem abaixo.
+     */
+    fun rhythmMatch(a: LongArray, b: LongArray): Pair<Double, Long> {
+        // legenda só das partes em língua estrangeira ("forced") tem poucas falas: não serve de comparação
+        if (a.size < 20 || b.size < 20 || b.size < a.size * 0.4 || a.size < b.size * 0.4) return Pair(-1.0, 0L)
+        // atraso mais votado entre pares de falas próximas (até 20 s), em degraus de 250 ms
+        val votes = HashMap<Long, Int>()
+        var j0 = 0
+        for (t in a) {
+            while (j0 < b.size && b[j0] < t - 20_000L) j0++
+            var j = j0
+            while (j < b.size && b[j] <= t + 20_000L) {
+                val k = Math.round((b[j] - t) / 250.0)
+                votes[k] = (votes[k] ?: 0) + 1
+                j++
+            }
+        }
+        var best = 0.0
+        var bestOff = 0L
+        val tops = votes.entries.sortedByDescending { it.value }.take(6)
+        for (e in tops) {
+            val off = e.key * 250L
+            var hit = 0
+            var j = 0
+            for (t in a) {
+                val x = t + off
+                while (j < b.size && b[j] < x - 450L) j++
+                if (j < b.size && Math.abs(b[j] - x) <= 450L) hit++
+            }
+            val sc = hit.toDouble() / a.size
+            if (sc > best) {
+                best = sc
+                bestOff = off
+            }
+        }
+        return Pair(best, bestOff)
+    }
+
     /** Cópia da legenda com todos os tempos movidos [deltaMs] (positivo = aparece mais tarde). */
     fun shifted(orig: File, deltaMs: Long): File {
         if (deltaMs == 0L) return orig

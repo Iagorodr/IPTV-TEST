@@ -742,3 +742,5 @@
 741	Verzonden. Bedankt!
 742	Mislukt. Opnieuw
 743	Naar support sturen
+744	Ondertitel toegepast: {0}. Gecontroleerd met deze aflevering.
+745	De {0}-ondertitels van deze aflevering op OpenSubtitles horen bij een andere aflevering (fout van de uploader). Probeer een andere taal.
