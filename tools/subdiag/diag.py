@@ -28,5 +28,5 @@ def match(a,b):
         off=k*250;hit=sum(1 for t in a if any(abs(x-(t+off))<=450 for x in b))
         best=max(best,(hit/len(a),off))
     return best
-fr31=starts(12731114); pt31=starts(8340450); en31=starts(first("en",3,1)); en11=starts(first("en",1,1)); en32=starts(first("en",3,2))
-print("fr31 vs en31",match(fr31,en31)); print("fr31 vs en11",match(fr31,en11)); print("pt31 vs en31",match(pt31,en31)); print("pt31 vs en11",match(pt31,en11)); print("pt31 vs en32",match(pt31,en32)); print("en11 vs en32",match(en11,en32))
+fr31=starts(12731114); pt31=starts(8340450); pt11=starts(first("pt-br",1,1)); fr11=starts(first("fr",1,1)); pt32=starts(first("pt-br",3,2))
+print("fr31 vs pt31",match(fr31,pt31)); print("fr31 vs pt11",match(fr31,pt11)); print("fr11 vs pt11",match(fr11,pt11)); print("fr11 vs pt31",match(fr11,pt31)); print("pt32 vs pt31",match(pt32,pt31)); print("pt31 vs fr11",match(pt31,fr11))
