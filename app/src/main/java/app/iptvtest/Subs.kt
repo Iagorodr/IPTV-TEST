@@ -295,6 +295,34 @@ object Subs {
         return Pair(best, bestOff)
     }
 
+
+    /** Falas da legenda: (início em ms, texto numa linha só, sem marcas de formatação). */
+    fun cues(f: File): List<Pair<Long, String>> = try {
+        val out = ArrayList<Pair<Long, String>>()
+        var start = -1L
+        val txt = StringBuilder()
+        fun flush() {
+            if (start >= 0 && txt.isNotBlank()) out.add(Pair(start, txt.toString().replace(Regex("<[^>]*>|\\{[^}]*}"), "").trim()))
+            start = -1L
+            txt.setLength(0)
+        }
+        f.forEachLine(Charsets.UTF_8) { ln ->
+            val i = ln.indexOf("-->")
+            when {
+                i > 0 -> {
+                    flush()
+                    start = parseTs(ln.substring(0, i))
+                }
+                ln.isBlank() -> flush()
+                start >= 0 -> txt.append(if (txt.isEmpty()) "" else " ").append(ln.trim())
+            }
+        }
+        flush()
+        out.sortedBy { it.first }
+    } catch (e: Exception) {
+        emptyList()
+    }
+
     /** Cópia da legenda com todos os tempos movidos [deltaMs] (positivo = aparece mais tarde). */
     fun shifted(orig: File, deltaMs: Long): File {
         if (deltaMs == 0L) return orig

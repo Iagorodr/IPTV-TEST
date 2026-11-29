@@ -744,3 +744,8 @@
 743	An den Support senden
 744	Untertitel angewendet: {0}. Mit dieser Folge abgeglichen.
 745	Die {0}-Untertitel dieser Folge auf OpenSubtitles gehören zu einer anderen Folge (Fehler beim Hochladen). Versuch eine andere Sprache.
+746	Wähle den letzten Satz, den du vor der Pause gehört hast. Der Untertitel folgt dem Video ab dort.
+747	‹ Abbrechen
+748	Untertitel synchronisiert ({0} s).
+749	Dieses Video ist eine andere Schnittfassung (andere Länge). Der Untertitel der richtigen Folge wurde angewendet: Wenn er zu früh oder zu spät ist, nutze unten "Über einen Satz synchronisieren".
+750	Über einen Satz synchronisieren (pausiert, du wählst den zuletzt gehörten Satz)

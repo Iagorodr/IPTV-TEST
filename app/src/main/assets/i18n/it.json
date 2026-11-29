@@ -744,5 +744,10 @@
 "Não deu. Tentar de novo": "Non riuscito. Riprova",
 "Enviar para o suporte": "Invia al supporto",
 "Legenda aplicada: {0}. Conferida com este episódio.": "Sottotitolo applicato: {0}. Verificato con questo episodio.",
-"As legendas em {0} deste episódio no OpenSubtitles são de outro episódio (erro de quem enviou). Tente outro idioma.": "I sottotitoli in {0} di questo episodio su OpenSubtitles sono di un altro episodio (errore di chi li ha caricati). Prova un’altra lingua."
+"As legendas em {0} deste episódio no OpenSubtitles são de outro episódio (erro de quem enviou). Tente outro idioma.": "I sottotitoli in {0} di questo episodio su OpenSubtitles sono di un altro episodio (errore di chi li ha caricati). Prova un’altra lingua.",
+"Escolha a última fala que você ouviu antes de pausar. A legenda passa a seguir o vídeo a partir dela.": "Scegli l’ultima battuta che hai sentito prima della pausa. Il sottotitolo seguirà il video da lì.",
+"‹ Cancelar": "‹ Annulla",
+"Legenda sincronizada ({0} s).": "Sottotitolo sincronizzato ({0} s).",
+"Este vídeo tem outra edição (duração diferente). Aplicada a legenda do episódio certo: se ficar adiantada ou atrasada, use \"Sincronizar por uma fala\" abaixo.": "Questo video è un altro montaggio (durata diversa). È stato applicato il sottotitolo dell’episodio giusto: se è in anticipo o in ritardo, usa \"Sincronizza con una battuta\" qui sotto.",
+"Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Sincronizza con una battuta (mette in pausa e scegli l’ultima battuta sentita)"
 }
