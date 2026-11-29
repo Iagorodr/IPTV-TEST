@@ -736,3 +736,6 @@
 735	aktuelle Verschiebung: {0} s
 736	Dieser Untertitel gehört wohl zu einer anderen Version des Videos (endet bei {0} Min.; das Video dauert {1} Min.). Wenn er nicht passt, wähle einen anderen.
 737	✓ Mit diesem Video synchron
+738	Prüfe, welcher Untertitel zu diesem Video passt...
+739	Untertitel angewendet: {0}. Die Länge passt zum Video.
+740	Kein Untertitel passt zur Länge dieses Videos ({0} Min.). Wähle einen und nutze die Zeitkorrektur.

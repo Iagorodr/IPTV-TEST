@@ -736,3 +736,6 @@
 735	huidige verschuiving: {0} s
 736	Deze ondertitel lijkt van een andere versie van de video (eindigt op {0} min; de video duurt {1} min). Loopt hij niet synchroon, kies een andere.
 737	✓ Gesynchroniseerd met deze video
+738	Controleren welke ondertitel bij deze video past...
+739	Ondertitel toegepast: {0}. De lengte komt overeen met de video.
+740	Geen ondertitel past bij de lengte van deze video ({0} min). Kies er een en gebruik de tijdcorrectie.

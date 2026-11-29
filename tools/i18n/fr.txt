@@ -736,3 +736,6 @@
 735	décalage actuel : {0} s
 736	Ce sous-titre semble être d’une autre version de la vidéo (il se termine à {0} min ; la vidéo dure {1} min). S’il est décalé, choisissez-en un autre.
 737	✓ Synchronisé avec cette vidéo
+738	Vérification du sous-titre qui correspond à cette vidéo...
+739	Sous-titre appliqué : {0}. La durée correspond à la vidéo.
+740	Aucun sous-titre ne correspond à la durée de cette vidéo ({0} min). Choisissez-en un et utilisez le réglage du temps.

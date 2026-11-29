@@ -736,3 +736,6 @@
 735	regolazione attuale: {0} s
 736	Questo sottotitolo sembra di un’altra versione del video (finisce a {0} min; il video dura {1} min). Se è sfasato, scegline un altro.
 737	✓ Sincronizzato con questo video
+738	Controllo quale sottotitolo corrisponde a questo video...
+739	Sottotitolo applicato: {0}. La durata corrisponde al video.
+740	Nessun sottotitolo corrisponde alla durata di questo video ({0} min). Scegline uno e usa la regolazione del tempo.

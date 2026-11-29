@@ -736,5 +736,8 @@
 "Legenda 0,5 s mais tarde": "Subtitles 0.5 s later",
 "ajuste atual: {0} s": "current offset: {0} s",
 "Essa legenda parece ser de outra versão deste vídeo (termina em {0} min; o vídeo tem {1} min). Se ficar fora de tempo, escolha outra.": "This subtitle seems to be for another version of this video (it ends at {0} min; the video is {1} min). If it is out of sync, choose another one.",
-"✓ Sincronizada com este vídeo": "✓ Synced with this video"
+"✓ Sincronizada com este vídeo": "✓ Synced with this video",
+"Conferindo qual legenda combina com este vídeo...": "Checking which subtitle matches this video...",
+"Legenda aplicada: {0}. A duração combina com o vídeo.": "Subtitle applied: {0}. The length matches the video.",
+"Nenhuma legenda combina com a duração deste vídeo ({0} min). Escolha uma e use o ajuste de tempo.": "No subtitle matches this video's length ({0} min). Pick one and use the timing adjustment."
 }

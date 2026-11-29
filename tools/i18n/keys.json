@@ -736,5 +736,8 @@
 "Legenda 0,5 s mais tarde",
 "ajuste atual: {0} s",
 "Essa legenda parece ser de outra versão deste vídeo (termina em {0} min; o vídeo tem {1} min). Se ficar fora de tempo, escolha outra.",
-"✓ Sincronizada com este vídeo"
+"✓ Sincronizada com este vídeo",
+"Conferindo qual legenda combina com este vídeo...",
+"Legenda aplicada: {0}. A duração combina com o vídeo.",
+"Nenhuma legenda combina com a duração deste vídeo ({0} min). Escolha uma e use o ajuste de tempo."
 ]
