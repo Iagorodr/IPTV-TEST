@@ -736,3 +736,6 @@
 735	current offset: {0} s
 736	This subtitle seems to be for another version of this video (it ends at {0} min; the video is {1} min). If it is out of sync, choose another one.
 737	✓ Synced with this video
+738	Checking which subtitle matches this video...
+739	Subtitle applied: {0}. The length matches the video.
+740	No subtitle matches this video's length ({0} min). Pick one and use the timing adjustment.

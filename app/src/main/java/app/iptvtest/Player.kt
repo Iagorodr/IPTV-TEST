@@ -820,13 +820,31 @@ fun PlayerScreen(
     fun applySub(file: java.io.File, lang: String) {
         val pos = exo.currentPosition
         extraSubs.add(Pair(file, lang))
-        val confs = extraSubs.map {
+        val lastId = "ossub" + (extraSubs.size - 1)
+        val confs = extraSubs.mapIndexed { i, it ->
             MediaItem.SubtitleConfiguration.Builder(android.net.Uri.fromFile(it.first))
                 .setMimeType(androidx.media3.common.MimeTypes.APPLICATION_SUBRIP)
                 .setLanguage(it.second)
-                .setSelectionFlags(C.SELECTION_FLAG_DEFAULT)
+                .setId("ossub$i")
+                .setSelectionFlags(if (i == extraSubs.size - 1) C.SELECTION_FLAG_DEFAULT else 0)
                 .build()
         }
+        // escolhe a faixa baixada pelo nome, não pelo idioma (a "Português" embutida no vídeo não pode ganhar dela)
+        val pick = object : Player.Listener {
+            override fun onTracksChanged(tracks: Tracks) {
+                val g = tracks.groups.firstOrNull { g ->
+                    g.type == C.TRACK_TYPE_TEXT && (0 until g.length).any { g.getTrackFormat(it).id == lastId }
+                } ?: return
+                exo.removeListener(this)
+                val idx = (0 until g.length).first { g.getTrackFormat(it).id == lastId }
+                exo.trackSelectionParameters = exo.trackSelectionParameters.buildUpon()
+                    .setTrackTypeDisabled(C.TRACK_TYPE_TEXT, false)
+                    .clearOverridesOfType(C.TRACK_TYPE_TEXT)
+                    .setOverrideForType(TrackSelectionOverride(g.mediaTrackGroup, idx))
+                    .build()
+            }
+        }
+        exo.addListener(pick)
         exo.setMediaItem(MediaItem.Builder().setUri(req.url).setSubtitleConfigurations(confs).build(), pos)
         exo.prepare()
         exo.playWhenReady = true
@@ -1345,19 +1363,53 @@ fun PlayerScreen(
                                             val main = Subs.search(q, l.first, subHash)
                                             // a numeração da lista nem sempre é a do OpenSubtitles (ex.: Lupin "Parte 3" = temporada 2 lá);
                                             // traz também a temporada anterior, com o episódio escrito em cada uma, para a pessoa escolher
-                                            val alt = if (q.season > 1) {
+                                            val alt = ArrayList<SubResult>()
+                                            for (ds in intArrayOf(-1, 1)) {
+                                                if (q.season + ds < 1) continue
                                                 try {
-                                                    Subs.search(SubQuery(q.name, q.year, q.season - 1, q.episode), l.first, null)
+                                                    alt.addAll(Subs.search(SubQuery(q.name, q.year, q.season + ds, q.episode), l.first, null))
                                                 } catch (e: Exception) {
-                                                    emptyList()
+                                                    // a temporada vizinha é só um extra
                                                 }
-                                            } else {
-                                                emptyList()
                                             }
                                             val seen = main.map { it.fileId }.toHashSet()
                                             val r = main + alt.filter { seen.add(it.fileId) }
                                             subResults = r
-                                            subMsg = if (r.isEmpty()) tr("Nenhuma legenda encontrada nesse idioma.") else null
+                                            // confere qual combina com a duração deste vídeo (a numeração da lista nem sempre é a do OpenSubtitles)
+                                            val dur = exo.duration
+                                            var done = false
+                                            var mismatch = false
+                                            if (q.season > 0 && dur > 0L && r.isNotEmpty()) {
+                                                subMsg = tr("Conferindo qual legenda combina com este vídeo...")
+                                                val order = r.sortedBy { if (it.exact) -1 else Math.abs(it.season - q.season) }
+                                                val seenSeason = HashSet<Int>()
+                                                var tries = 0
+                                                for (c in order) {
+                                                    if (!c.exact && !seenSeason.add(c.season)) continue
+                                                    if (tries >= 4) break
+                                                    tries++
+                                                    val f = try {
+                                                        Subs.download(context, c)
+                                                    } catch (e: Exception) {
+                                                        break
+                                                    }
+                                                    val last = Subs.lastCueMs(f)
+                                                    if (c.exact || (last > dur * 0.88 && last < dur * 1.04)) {
+                                                        subOrig = f
+                                                        subShift = 0L
+                                                        applySub(f, c.lang.ifEmpty { subLang ?: "und" })
+                                                        subMsg = null
+                                                        panel = null
+                                                        note = tr("Legenda aplicada: {0}. A duração combina com o vídeo.", c.what.ifEmpty { Subs.langName(subLang ?: "") })
+                                                        done = true
+                                                        break
+                                                    }
+                                                }
+                                                if (!done) mismatch = true
+                                                if (!done) subMsg = tr("Nenhuma legenda combina com a duração deste vídeo ({0} min). Escolha uma e use o ajuste de tempo.", dur / 60_000L)
+                                            }
+                                            if (!done && r.isEmpty()) subMsg = tr("Nenhuma legenda encontrada nesse idioma.")
+                                            else if (!done && !mismatch) subMsg = null
                                         } catch (e: Exception) {
                                             subMsg = e.message ?: tr("Não consegui buscar agora.")
                                             subResults = emptyList()

@@ -22,6 +22,8 @@ class SubResult(
     val what: String = "",
     /** O hash do arquivo bate com o da legenda: ela foi feita para exatamente este vídeo (sincronia garantida). */
     val exact: Boolean = false,
+    /** Temporada que o OpenSubtitles guarda para esta legenda (0 = filme/desconhecida). */
+    val season: Int = 0,
 )
 
 /**
@@ -132,7 +134,7 @@ object Subs {
             if (a.optBoolean("ai_translated") || a.optBoolean("machine_translated")) score -= 1_000_000
             if (a.optBoolean("hearing_impaired")) score -= 100
             val what = (if (title.isNotEmpty()) title else "") + (if (series && fs > 0) " · T$fs E$fe" else if (fy > 0) " · $fy" else "")
-            cands.add(Cand(SubResult(f.optLong("file_id"), a.optString("language"), a.optString("release"), a.optInt("download_count"), a.optBoolean("hearing_impaired"), what, hm), exact, loose, score))
+            cands.add(Cand(SubResult(f.optLong("file_id"), a.optString("language"), a.optString("release"), a.optInt("download_count"), a.optBoolean("hearing_impaired"), what, hm, fs), exact, loose, score))
         }
         // primeiro o título idêntico, depois os parecidos; só se nenhum bater (título traduzido na lista) mostra o resto
         val byHash = cands.filter { it.res.exact }

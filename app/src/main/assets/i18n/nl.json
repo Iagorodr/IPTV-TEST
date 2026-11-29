@@ -736,5 +736,8 @@
 "Legenda 0,5 s mais tarde": "Ondertitels 0,5 s later",
 "ajuste atual: {0} s": "huidige verschuiving: {0} s",
 "Essa legenda parece ser de outra versão deste vídeo (termina em {0} min; o vídeo tem {1} min). Se ficar fora de tempo, escolha outra.": "Deze ondertitel lijkt van een andere versie van de video (eindigt op {0} min; de video duurt {1} min). Loopt hij niet synchroon, kies een andere.",
-"✓ Sincronizada com este vídeo": "✓ Gesynchroniseerd met deze video"
+"✓ Sincronizada com este vídeo": "✓ Gesynchroniseerd met deze video",
+"Conferindo qual legenda combina com este vídeo...": "Controleren welke ondertitel bij deze video past...",
+"Legenda aplicada: {0}. A duração combina com o vídeo.": "Ondertitel toegepast: {0}. De lengte komt overeen met de video.",
+"Nenhuma legenda combina com a duração deste vídeo ({0} min). Escolha uma e use o ajuste de tempo.": "Geen ondertitel past bij de lengte van deze video ({0} min). Kies er een en gebruik de tijdcorrectie."
 }

@@ -736,5 +736,8 @@
 "Legenda 0,5 s mais tarde": "Untertitel 0,5 s später",
 "ajuste atual: {0} s": "aktuelle Verschiebung: {0} s",
 "Essa legenda parece ser de outra versão deste vídeo (termina em {0} min; o vídeo tem {1} min). Se ficar fora de tempo, escolha outra.": "Dieser Untertitel gehört wohl zu einer anderen Version des Videos (endet bei {0} Min.; das Video dauert {1} Min.). Wenn er nicht passt, wähle einen anderen.",
-"✓ Sincronizada com este vídeo": "✓ Mit diesem Video synchron"
+"✓ Sincronizada com este vídeo": "✓ Mit diesem Video synchron",
+"Conferindo qual legenda combina com este vídeo...": "Prüfe, welcher Untertitel zu diesem Video passt...",
+"Legenda aplicada: {0}. A duração combina com o vídeo.": "Untertitel angewendet: {0}. Die Länge passt zum Video.",
+"Nenhuma legenda combina com a duração deste vídeo ({0} min). Escolha uma e use o ajuste de tempo.": "Kein Untertitel passt zur Länge dieses Videos ({0} Min.). Wähle einen und nutze die Zeitkorrektur."
 }
