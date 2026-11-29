@@ -618,6 +618,8 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     private fun wipeCatalogState() {
         loadJob?.cancel()
+        healJob?.cancel()
+        healTries = 0
         catalog = null
         homeShelves = emptyList()
         movieShelves = emptyList()
@@ -664,7 +666,10 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 if (cached != null) {
                     applyCatalog(cached)
                     val ageHours = (System.currentTimeMillis() - cached.builtAt) / 3_600_000L
-                    if (ageHours < 12L) return@launch
+                    val n = effectiveLists().size
+                    // cópia guardada em que alguma lista juntada não tem canal nenhum: não confia, baixa de novo
+                    val missing = n > 1 && perListChannels(cached, n).any { it == 0 }
+                    if (ageHours < 12L && !missing) return@launch
                 }
             }
             if (catalog == null) {
@@ -699,6 +704,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                             delay(12_000L)
                             listNotice = null
                         }
+                        scheduleHeal()
                         return@launch
                     }
                     if (catalogSize(fresh) == 0) throw java.io.IOException(tr("A lista veio vazia. Tente de novo em instantes."))
@@ -721,7 +727,13 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                         listNotice = null
                     }
                 }
-                if (!incomplete && usedCopy == null) withContext(Dispatchers.IO) { CatalogCache.save(appCtx, key, fresh) }
+                if (!incomplete && usedCopy == null) {
+                    withContext(Dispatchers.IO) { CatalogCache.save(appCtx, key, fresh) }
+                    healTries = 0
+                    healJob?.cancel()
+                } else {
+                    scheduleHeal()
+                }
                 if (catalog == null) loadMsg = tr("Montando as telas")
                 val wasShowing = catalog != null
                 applyCatalog(fresh)
@@ -743,6 +755,57 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 refreshing = false
             }
         }
+    }
+
+    // ---- cura sozinha: lista que falhou é tentada de novo, com pausas crescentes ----
+
+    private var healJob: Job? = null
+    private var healTries = 0
+
+    private fun scheduleHeal() {
+        if (healTries >= 4) return
+        val wait = longArrayOf(45_000L, 180_000L, 600_000L, 1_800_000L)[healTries]
+        healTries++
+        healJob?.cancel()
+        healJob = viewModelScope.launch {
+            delay(wait)
+            if (healTries >= 4) (api as? MergedApi)?.allowEmpty = true
+            loadCatalog(force = true)
+        }
+    }
+
+    /** Em quantos canais (cartões) cada lista aparece neste catálogo. */
+    private fun perListChannels(c: Catalog, n: Int): IntArray {
+        val out = IntArray(n)
+        fun idx(id: String): Int {
+            if (id.startsWith("~")) {
+                val e = id.indexOf('~', 1)
+                val k = if (e > 1) id.substring(1, e).toIntOrNull() else null
+                if (k != null && k in 0 until n) return k
+            }
+            return 0
+        }
+        for (ch in c.channels) {
+            val seen = HashSet<Int>()
+            for (s in ch.sources) seen.add(idx(s.id))
+            for (v in ch.variants) for (s in v.channel.sources) seen.add(idx(s.id))
+            for (k in seen) out[k]++
+        }
+        return out
+    }
+
+    private var lcFor: Catalog? = null
+    private var lcCache: List<Int>? = null
+
+    /** Canais de cada lista (só com as listas juntas); serve para ver na hora se alguma lista não entrou. */
+    fun listChannelCounts(): List<Int>? {
+        if (!mergeLists) return null
+        val c = catalog ?: return null
+        if (lcFor !== c) {
+            lcCache = perListChannels(c, effectiveLists().size).toList()
+            lcFor = c
+        }
+        return lcCache
     }
 
     private fun catalogSize(c: Catalog): Int = c.movies.size + c.series.size + c.channels.size

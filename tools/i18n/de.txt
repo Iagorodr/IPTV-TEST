@@ -730,3 +730,4 @@
 729	Liste {0} hat nicht geantwortet ({1}); es werden nur die anderen angezeigt.
 730	kam leer zurück
 731	Liste {0} hat nicht geantwortet ({1}); ich habe die zuletzt gespeicherte Kopie verwendet.
+732	Liste {0}: {1} Sender

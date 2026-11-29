@@ -730,5 +730,6 @@
 "A lista {0} não respondeu ({1}); mantive a versão anterior.": "Lijst {0} reageerde niet ({1}); ik heb de vorige versie behouden.",
 "A lista {0} não respondeu ({1}); mostrando só as outras.": "Lijst {0} reageerde niet ({1}); alleen de andere worden getoond.",
 "veio vazia": "kwam leeg terug",
-"A lista {0} não respondeu ({1}); usei a última cópia dela.": "Lijst {0} reageerde niet ({1}); ik heb de laatst opgeslagen kopie gebruikt."
+"A lista {0} não respondeu ({1}); usei a última cópia dela.": "Lijst {0} reageerde niet ({1}); ik heb de laatst opgeslagen kopie gebruikt.",
+"Lista {0}: {1} canais": "Lijst {0}: {1} zenders"
 }

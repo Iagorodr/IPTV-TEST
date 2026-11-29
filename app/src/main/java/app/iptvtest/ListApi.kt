@@ -53,6 +53,10 @@ class MergedApi(
     /** Listas (posição → motivo) cujo download falhou ou veio vazio e que foram completadas com a última cópia boa dela. */
     val stale = java.util.concurrent.ConcurrentHashMap<Int, String>()
 
+    /** Depois de várias tentativas, uma lista sem canais é aceita como é (uma lista só de filmes, por exemplo). */
+    @Volatile
+    var allowEmpty = false
+
 
     private fun tag(i: Int, id: String): String = if (i == 0) id else "~$i~$id"
 
@@ -160,7 +164,8 @@ class MergedApi(
             }
             val before = lastCount(i, kind.name.lowercase())
             // vazio ou muito menor que da última vez (o provedor às vezes responde "[]" quando está sobrecarregado)
-            val suspicious = err == null && l != null && (l.isEmpty() && before > 0 || before >= 20 && l.size * 2 < before)
+            val emptyBad = l != null && l.isEmpty() && (before > 0 || kind == Kind.LIVE && !allowEmpty && apis.size > 1)
+            val suspicious = err == null && l != null && (emptyBad || before >= 20 && l.size * 2 < before)
             if (err != null || suspicious) {
                 val saved = loadSaved(i, kind.name.lowercase())
                 if (saved.isNotEmpty()) {

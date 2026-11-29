@@ -730,5 +730,6 @@
 "A lista {0} não respondeu ({1}); mantive a versão anterior.": "List {0} did not respond ({1}); I kept the previous version.",
 "A lista {0} não respondeu ({1}); mostrando só as outras.": "List {0} did not respond ({1}); showing only the others.",
 "veio vazia": "it came back empty",
-"A lista {0} não respondeu ({1}); usei a última cópia dela.": "List {0} did not respond ({1}); I used its last saved copy."
+"A lista {0} não respondeu ({1}); usei a última cópia dela.": "List {0} did not respond ({1}); I used its last saved copy.",
+"Lista {0}: {1} canais": "List {0}: {1} channels"
 }
