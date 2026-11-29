@@ -813,6 +813,9 @@ fun PlayerScreen(
     var subResults by remember(req) { mutableStateOf<List<SubResult>?>(null) }
     var subMsg by remember(req) { mutableStateOf<String?>(null) }
     val subScope = rememberCoroutineScope()
+    var subHash by remember(req) { mutableStateOf<String?>(null) }
+    var subOrig by remember(req) { mutableStateOf<java.io.File?>(null) }
+    var subShift by remember(req) { mutableStateOf(0L) }
 
     fun applySub(file: java.io.File, lang: String) {
         val pos = exo.currentPosition
@@ -1338,7 +1341,8 @@ fun PlayerScreen(
                                     subMsg = tr("Procurando...")
                                     subScope.launch {
                                         try {
-                                            val r = Subs.search(q, l.first)
+                                            if (subHash == null) subHash = Subs.movieHash(req.url) ?: ""
+                                            val r = Subs.search(q, l.first, subHash)
                                             subResults = r
                                             subMsg = if (r.isEmpty()) tr("Nenhuma legenda encontrada nesse idioma.") else null
                                         } catch (e: Exception) {
@@ -1370,6 +1374,34 @@ fun PlayerScreen(
                                 }
                             }
                         }
+                        if (extraSubs.isNotEmpty() && subOrig != null) {
+                            for (d in longArrayOf(-500L, 500L)) {
+                                item {
+                                    FocusBox(
+                                        modifier = Modifier.fillMaxWidth(),
+                                        onClick = {
+                                            subScope.launch {
+                                                val o = subOrig ?: return@launch
+                                                subShift += d
+                                                val nf = Subs.shifted(o, subShift)
+                                                val lang = extraSubs.lastOrNull()?.second ?: "und"
+                                                if (extraSubs.isNotEmpty()) extraSubs.removeAt(extraSubs.size - 1)
+                                                applySub(nf, lang)
+                                            }
+                                        },
+                                    ) { focused ->
+                                        Box(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 10.dp)) {
+                                            Text(
+                                                (if (d < 0) tr("Legenda 0,5 s mais cedo") else tr("Legenda 0,5 s mais tarde")) + "  ·  " +
+                                                    tr("ajuste atual: {0} s", String.format(java.util.Locale.US, "%+.1f", subShift / 1000.0)),
+                                                color = TextMain,
+                                                fontSize = 14.sp,
+                                            )
+                                        }
+                                    }
+                                }
+                            }
+                        }
                         itemsIndexed(res ?: emptyList()) { idx, r ->
                             FocusBox(
                                 modifier = Modifier.fillMaxWidth(),
@@ -1379,10 +1411,18 @@ fun PlayerScreen(
                                     subScope.launch {
                                         try {
                                             val f = Subs.download(context, r)
+                                            subOrig = f
+                                            subShift = 0L
                                             applySub(f, r.lang.ifEmpty { subLang ?: "und" })
                                             subMsg = null
                                             panel = null
-                                            note = tr("Legenda em ") + Subs.langName(subLang ?: "") + tr(" ativada.")
+                                            val dur = exo.duration
+                                            val last = Subs.lastCueMs(f)
+                                            note = if (!r.exact && dur > 0L && last > 0L && (last > dur * 1.03 || last < dur * 0.7)) {
+                                                tr("Essa legenda parece ser de outra versão deste vídeo (termina em {0} min; o vídeo tem {1} min). Se ficar fora de tempo, escolha outra.", last / 60_000L, dur / 60_000L)
+                                            } else {
+                                                tr("Legenda em ") + Subs.langName(subLang ?: "") + tr(" ativada.")
+                                            }
                                         } catch (e: Exception) {
                                             subMsg = e.message ?: tr("Não consegui baixar.")
                                         }
@@ -1391,7 +1431,7 @@ fun PlayerScreen(
                             ) { focused ->
                                 Column(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 8.dp)) {
                                     Text(r.release.ifEmpty { tr("Legenda ") + (idx + 1) }, color = TextMain, fontSize = 13.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                                    Text((if (r.what.isNotEmpty()) r.what + " · " else "") + tr("{0} downloads", r.downloads) + (if (r.hearing) tr(" · para surdos") else ""), color = Muted, fontSize = 11.sp)
+                                    Text((if (r.exact) tr("✓ Sincronizada com este vídeo") + " · " else "") + (if (r.what.isNotEmpty()) r.what + " · " else "") + tr("{0} downloads", r.downloads) + (if (r.hearing) tr(" · para surdos") else ""), color = Muted, fontSize = 11.sp)
                                 }
                             }
                         }

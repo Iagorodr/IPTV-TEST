@@ -731,3 +731,8 @@
 730	vino vacía
 731	La lista {0} no respondió ({1}); usé su última copia guardada.
 732	Lista {0}: {1} canales
+733	Subtítulos 0,5 s antes
+734	Subtítulos 0,5 s después
+735	ajuste actual: {0} s
+736	Este subtítulo parece ser de otra versión del vídeo (termina en el min {0}; el vídeo dura {1} min). Si queda desfasado, elige otro.
+737	✓ Sincronizado con este vídeo

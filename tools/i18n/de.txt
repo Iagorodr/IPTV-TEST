@@ -731,3 +731,8 @@
 730	kam leer zurück
 731	Liste {0} hat nicht geantwortet ({1}); ich habe die zuletzt gespeicherte Kopie verwendet.
 732	Liste {0}: {1} Sender
+733	Untertitel 0,5 s früher
+734	Untertitel 0,5 s später
+735	aktuelle Verschiebung: {0} s
+736	Dieser Untertitel gehört wohl zu einer anderen Version des Videos (endet bei {0} Min.; das Video dauert {1} Min.). Wenn er nicht passt, wähle einen anderen.
+737	✓ Mit diesem Video synchron

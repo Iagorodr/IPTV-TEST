@@ -20,6 +20,8 @@ class SubResult(
     val hearing: Boolean,
     /** O que o OpenSubtitles diz que a legenda é (ex.: "Lupin · T3 E1"), para a pessoa conferir. */
     val what: String = "",
+    /** O hash do arquivo bate com o da legenda: ela foi feita para exatamente este vídeo (sincronia garantida). */
+    val exact: Boolean = false,
 )
 
 /**
@@ -96,10 +98,11 @@ object Subs {
     private fun cleanName(n: String): String =
         n.replace(Regex("\\(.*?\\)|\\[.*?]"), " ").replace(Regex("\\s+(19|20)\\d{2}$"), "").trim()
 
-    suspend fun search(q: SubQuery, lang: String): List<SubResult> = withContext(Dispatchers.IO) {
+    suspend fun search(q: SubQuery, lang: String, hash: String? = null): List<SubResult> = withContext(Dispatchers.IO) {
         val name = cleanName(q.name).ifEmpty { q.name }
         val series = q.season > 0
         var p = "/subtitles?languages=" + enc(lang) + "&query=" + enc(name.lowercase()) + "&type=" + (if (series) "episode" else "movie")
+        if (!hash.isNullOrEmpty()) p += "&moviehash=" + hash
         if (series) p += "&season_number=" + q.season + "&episode_number=" + q.episode
         else if (q.year.length == 4) p += "&year=" + q.year
         val r = read(conn(p, "GET", null, false))
@@ -111,26 +114,30 @@ object Subs {
             val a = arr.optJSONObject(i)?.optJSONObject("attributes") ?: continue
             val files = a.optJSONArray("files") ?: continue
             val f = files.optJSONObject(0) ?: continue
+            val hm = a.optBoolean("moviehash_match")
             val fd = a.optJSONObject("feature_details")
             val title = fd?.optString("parent_title")?.ifEmpty { null } ?: fd?.optString("title")?.ifEmpty { null } ?: fd?.optString("movie_name") ?: ""
             val fs = fd?.optInt("season_number") ?: 0
             val fe = fd?.optInt("episode_number") ?: 0
             val fy = fd?.optInt("year") ?: 0
             // episódio errado = legenda de outra cena
-            if (series && ((fs > 0 && fs != q.season) || (fe > 0 && fe != q.episode))) continue
-            if (!series && q.year.length == 4 && fy > 0 && Math.abs(fy - q.year.toInt()) > 1) continue
+            if (!hm && series && ((fs > 0 && fs != q.season) || (fe > 0 && fe != q.episode))) continue
+            if (!hm && !series && q.year.length == 4 && fy > 0 && Math.abs(fy - q.year.toInt()) > 1) continue
             val got = Organizer.fold(title)
             val exact = got.isNotEmpty() && got == want
             val loose = got.isNotEmpty() && !exact && (" $got ".contains(" $want ") || " $want ".contains(" $got "))
             var score = a.optInt("download_count")
+            if (hm) score += 10_000_000
             if (a.optBoolean("from_trusted")) score += 5_000
             if (a.optBoolean("ai_translated") || a.optBoolean("machine_translated")) score -= 1_000_000
             if (a.optBoolean("hearing_impaired")) score -= 100
             val what = (if (title.isNotEmpty()) title else "") + (if (series && fs > 0) " · T$fs E$fe" else if (fy > 0) " · $fy" else "")
-            cands.add(Cand(SubResult(f.optLong("file_id"), a.optString("language"), a.optString("release"), a.optInt("download_count"), a.optBoolean("hearing_impaired"), what), exact, loose, score))
+            cands.add(Cand(SubResult(f.optLong("file_id"), a.optString("language"), a.optString("release"), a.optInt("download_count"), a.optBoolean("hearing_impaired"), what, hm), exact, loose, score))
         }
         // primeiro o título idêntico, depois os parecidos; só se nenhum bater (título traduzido na lista) mostra o resto
-        val pick = cands.filter { it.exact }.ifEmpty { cands.filter { it.loose } }.ifEmpty { cands }
+        val byHash = cands.filter { it.res.exact }
+        val rest = cands.filter { !it.res.exact }
+        val pick = byHash + rest.filter { it.exact }.ifEmpty { rest.filter { it.loose } }.ifEmpty { rest }
         pick.sortedByDescending { it.score }.map { it.res }.take(10)
     }
 
@@ -155,5 +162,95 @@ object Subs {
         c.inputStream.use { inp -> f.outputStream().use { inp.copyTo(it) } }
         c.disconnect()
         f
+    }
+
+    // ---- sincronia ----
+
+    /** Hash do OpenSubtitles (tamanho + primeiros e últimos 64 KB): acha legenda feita para exatamente este arquivo. */
+    suspend fun movieHash(url: String): String? = withContext(Dispatchers.IO) {
+        if (url.contains(".m3u8", ignoreCase = true)) return@withContext null
+        try {
+            fun open(range: String): HttpURLConnection {
+                val c = URL(url).openConnection() as HttpURLConnection
+                c.connectTimeout = 10_000
+                c.readTimeout = 12_000
+                c.setRequestProperty("User-Agent", USER_AGENT)
+                c.setRequestProperty("Range", range)
+                return c
+            }
+            val probe = open("bytes=0-0")
+            val size = try {
+                val cr = probe.getHeaderField("Content-Range")
+                if (cr != null && cr.contains("/")) cr.substringAfter("/").trim().toLongOrNull() else null
+            } finally {
+                probe.disconnect()
+            } ?: return@withContext null
+            if (size < 131_072L) return@withContext null
+            fun chunk(start: Long): ByteArray {
+                val c = open("bytes=$start-${start + 65_535}")
+                try {
+                    if (c.responseCode != 206) throw java.io.IOException("sem Range")
+                    val b = ByteArray(65_536)
+                    java.io.DataInputStream(c.inputStream).use { it.readFully(b) }
+                    return b
+                } finally {
+                    c.disconnect()
+                }
+            }
+            var h = size
+            for (b in listOf(chunk(0), chunk(size - 65_536L))) {
+                val bb = java.nio.ByteBuffer.wrap(b).order(java.nio.ByteOrder.LITTLE_ENDIAN)
+                repeat(8192) { h += bb.long }
+            }
+            String.format(java.util.Locale.US, "%016x", h)
+        } catch (e: Exception) {
+            null
+        }
+    }
+
+    private val TS = Regex("(\\d+):(\\d+):(\\d+)[,.](\\d+)")
+
+    private fun parseTs(s: String): Long {
+        val m = TS.find(s) ?: return -1L
+        val (h, mi, se, fr) = m.destructured
+        return h.toLong() * 3_600_000L + mi.toLong() * 60_000L + se.toLong() * 1000L + fr.padEnd(3, '0').take(3).toLong()
+    }
+
+    private fun fmtTs(ms: Long): String {
+        val t = ms.coerceAtLeast(0L)
+        return String.format(java.util.Locale.US, "%02d:%02d:%02d,%03d", t / 3_600_000L, t / 60_000L % 60L, t / 1000L % 60L, t % 1000L)
+    }
+
+    /** Em que instante termina a última fala da legenda (0 se não der para ler). */
+    fun lastCueMs(f: File): Long = try {
+        var last = 0L
+        f.useLines(Charsets.UTF_8) { lines ->
+            for (ln in lines) {
+                val i = ln.indexOf("-->")
+                if (i > 0) last = maxOf(last, parseTs(ln.substring(i + 3)))
+            }
+        }
+        last
+    } catch (e: Exception) {
+        0L
+    }
+
+    /** Cópia da legenda com todos os tempos movidos [deltaMs] (positivo = aparece mais tarde). */
+    fun shifted(orig: File, deltaMs: Long): File {
+        if (deltaMs == 0L) return orig
+        val out = File(orig.parentFile, orig.nameWithoutExtension + "_s" + deltaMs + ".srt")
+        val sb = StringBuilder()
+        orig.forEachLine(Charsets.UTF_8) { ln ->
+            val i = ln.indexOf("-->")
+            if (i > 0) {
+                val a = parseTs(ln.substring(0, i))
+                val b = parseTs(ln.substring(i + 3))
+                if (a >= 0 && b >= 0) sb.append(fmtTs(a + deltaMs)).append(" --> ").append(fmtTs(b + deltaMs)).append('\n') else sb.append(ln).append('\n')
+            } else {
+                sb.append(ln).append('\n')
+            }
+        }
+        out.writeText(sb.toString(), Charsets.UTF_8)
+        return out
     }
 }

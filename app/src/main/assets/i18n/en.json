@@ -731,5 +731,10 @@
 "A lista {0} não respondeu ({1}); mostrando só as outras.": "List {0} did not respond ({1}); showing only the others.",
 "veio vazia": "it came back empty",
 "A lista {0} não respondeu ({1}); usei a última cópia dela.": "List {0} did not respond ({1}); I used its last saved copy.",
-"Lista {0}: {1} canais": "List {0}: {1} channels"
+"Lista {0}: {1} canais": "List {0}: {1} channels",
+"Legenda 0,5 s mais cedo": "Subtitles 0.5 s earlier",
+"Legenda 0,5 s mais tarde": "Subtitles 0.5 s later",
+"ajuste atual: {0} s": "current offset: {0} s",
+"Essa legenda parece ser de outra versão deste vídeo (termina em {0} min; o vídeo tem {1} min). Se ficar fora de tempo, escolha outra.": "This subtitle seems to be for another version of this video (it ends at {0} min; the video is {1} min). If it is out of sync, choose another one.",
+"✓ Sincronizada com este vídeo": "✓ Synced with this video"
 }

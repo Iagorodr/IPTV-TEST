@@ -731,5 +731,10 @@
 "A lista {0} não respondeu ({1}); mostrando só as outras.": "La lista {0} non ha risposto ({1}); mostro solo le altre.",
 "veio vazia": "è arrivata vuota",
 "A lista {0} não respondeu ({1}); usei a última cópia dela.": "La lista {0} non ha risposto ({1}); ho usato la sua ultima copia salvata.",
-"Lista {0}: {1} canais": "Lista {0}: {1} canali"
+"Lista {0}: {1} canais": "Lista {0}: {1} canali",
+"Legenda 0,5 s mais cedo": "Sottotitoli 0,5 s prima",
+"Legenda 0,5 s mais tarde": "Sottotitoli 0,5 s dopo",
+"ajuste atual: {0} s": "regolazione attuale: {0} s",
+"Essa legenda parece ser de outra versão deste vídeo (termina em {0} min; o vídeo tem {1} min). Se ficar fora de tempo, escolha outra.": "Questo sottotitolo sembra di un’altra versione del video (finisce a {0} min; il video dura {1} min). Se è sfasato, scegline un altro.",
+"✓ Sincronizada com este vídeo": "✓ Sincronizzato con questo video"
 }

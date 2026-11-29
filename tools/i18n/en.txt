@@ -731,3 +731,8 @@
 730	it came back empty
 731	List {0} did not respond ({1}); I used its last saved copy.
 732	List {0}: {1} channels
+733	Subtitles 0.5 s earlier
+734	Subtitles 0.5 s later
+735	current offset: {0} s
+736	This subtitle seems to be for another version of this video (it ends at {0} min; the video is {1} min). If it is out of sync, choose another one.
+737	✓ Synced with this video
