@@ -742,3 +742,5 @@
 741	Enviado. ¡Gracias!
 742	No se pudo. Reintentar
 743	Enviar al soporte
+744	Subtítulo aplicado: {0}. Comprobado con este episodio.
+745	Los subtítulos en {0} de este episodio en OpenSubtitles son de otro episodio (error de quien los subió). Prueba otro idioma.

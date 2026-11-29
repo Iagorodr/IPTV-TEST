@@ -742,5 +742,7 @@
 "Nenhuma legenda combina com a duração deste vídeo ({0} min). Escolha uma e use o ajuste de tempo.": "Aucun sous-titre ne correspond à la durée de cette vidéo ({0} min). Choisissez-en un et utilisez le réglage du temps.",
 "Enviado. Obrigado!": "Envoyé. Merci !",
 "Não deu. Tentar de novo": "Échec. Réessayer",
-"Enviar para o suporte": "Envoyer au support"
+"Enviar para o suporte": "Envoyer au support",
+"Legenda aplicada: {0}. Conferida com este episódio.": "Sous-titre appliqué : {0}. Vérifié avec cet épisode.",
+"As legendas em {0} deste episódio no OpenSubtitles são de outro episódio (erro de quem enviou). Tente outro idioma.": "Les sous-titres en {0} de cet épisode sur OpenSubtitles sont ceux d’un autre épisode (erreur de l’auteur). Essayez une autre langue."
 }

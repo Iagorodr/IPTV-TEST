@@ -742,5 +742,7 @@
 "Nenhuma legenda combina com a duração deste vídeo ({0} min). Escolha uma e use o ajuste de tempo.": "Nessun sottotitolo corrisponde alla durata di questo video ({0} min). Scegline uno e usa la regolazione del tempo.",
 "Enviado. Obrigado!": "Inviato. Grazie!",
 "Não deu. Tentar de novo": "Non riuscito. Riprova",
-"Enviar para o suporte": "Invia al supporto"
+"Enviar para o suporte": "Invia al supporto",
+"Legenda aplicada: {0}. Conferida com este episódio.": "Sottotitolo applicato: {0}. Verificato con questo episodio.",
+"As legendas em {0} deste episódio no OpenSubtitles são de outro episódio (erro de quem enviou). Tente outro idioma.": "I sottotitoli in {0} di questo episodio su OpenSubtitles sono di un altro episodio (errore di chi li ha caricati). Prova un’altra lingua."
 }

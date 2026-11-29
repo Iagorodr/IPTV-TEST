@@ -742,3 +742,5 @@
 741	Gesendet. Danke!
 742	Fehlgeschlagen. Nochmal
 743	An den Support senden
+744	Untertitel angewendet: {0}. Mit dieser Folge abgeglichen.
+745	Die {0}-Untertitel dieser Folge auf OpenSubtitles gehören zu einer anderen Folge (Fehler beim Hochladen). Versuch eine andere Sprache.

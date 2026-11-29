@@ -260,7 +260,8 @@ object Subs {
      * que melhor encaixa [a] em [b]). Legenda do mesmo episódio passa de ~0,5; de outro episódio fica bem abaixo.
      */
     fun rhythmMatch(a: LongArray, b: LongArray): Pair<Double, Long> {
-        if (a.size < 20 || b.size < 20) return Pair(-1.0, 0L)
+        // legenda só das partes em língua estrangeira ("forced") tem poucas falas: não serve de comparação
+        if (a.size < 20 || b.size < 20 || b.size < a.size * 0.4 || a.size < b.size * 0.4) return Pair(-1.0, 0L)
         // atraso mais votado entre pares de falas próximas (até 20 s), em degraus de 250 ms
         val votes = HashMap<Long, Int>()
         var j0 = 0

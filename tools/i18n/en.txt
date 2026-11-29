@@ -742,3 +742,5 @@
 741	Sent. Thank you!
 742	Failed. Try again
 743	Send to support
+744	Subtitle applied: {0}. Checked against this episode.
+745	The {0} subtitles for this episode on OpenSubtitles belong to another episode (uploader error). Try another language.

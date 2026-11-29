@@ -1382,17 +1382,23 @@ fun PlayerScreen(
                                                 subMsg = tr("Conferindo qual legenda combina com este vídeo...")
                                                 // referência: a legenda mais usada deste mesmo episódio em outro idioma. Quem manda legenda às
                                                 // vezes coloca a de outro episódio; o ritmo das falas denuncia (vale entre idiomas)
-                                                val refLang = if (l.first == "en") "pt-br" else "en"
-                                                val refRes = try {
-                                                    Subs.search(q, refLang, subHash).firstOrNull()
-                                                } catch (e: Exception) {
-                                                    null
-                                                }
-                                                val ref = refRes?.let {
-                                                    try {
-                                                        Subs.cueStarts(Subs.download(context, it))
+                                                var refRes: SubResult? = null
+                                                var ref: LongArray? = null
+                                                for (rl in listOf("pt-br", "en", "fr", "es").filter { it != l.first }.take(3)) {
+                                                    val cand = try {
+                                                        Subs.search(q, rl, subHash).firstOrNull()
                                                     } catch (e: Exception) {
                                                         null
+                                                    } ?: continue
+                                                    val cs = try {
+                                                        Subs.cueStarts(Subs.download(context, cand))
+                                                    } catch (e: Exception) {
+                                                        break
+                                                    }
+                                                    if (cs.size >= 200) {
+                                                        refRes = cand
+                                                        ref = cs
+                                                        break
                                                     }
                                                 }
                                                 val order = r.sortedBy { if (it.exact) -1 else Math.abs(it.season - q.season) }

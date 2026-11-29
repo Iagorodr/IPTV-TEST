@@ -742,3 +742,5 @@
 741	Envoyé. Merci !
 742	Échec. Réessayer
 743	Envoyer au support
+744	Sous-titre appliqué : {0}. Vérifié avec cet épisode.
+745	Les sous-titres en {0} de cet épisode sur OpenSubtitles sont ceux d’un autre épisode (erreur de l’auteur). Essayez une autre langue.
