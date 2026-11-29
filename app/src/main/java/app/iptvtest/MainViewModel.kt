@@ -682,13 +682,9 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 var fresh = downloadAndBuild(a)
                 val merged = a as? MergedApi
                 var incomplete = merged?.partial == true
-                // resposta vazia ou muito menor que a anterior = provedor sobrecarregado: espera um pouco e tenta de novo
-                if (!incomplete && looksBroken(fresh, catalog)) {
-                    delay(4_000L)
-                    val again = downloadAndBuild(a)
-                    if (catalogSize(again) >= catalogSize(fresh)) fresh = again
-                    incomplete = merged?.partial == true
-                }
+                // resposta vazia ou muito menor que a anterior = provedor sobrecarregado: não baixa tudo de novo agora
+                // (dois catálogos grandes ao mesmo tempo estouram a memória da TV); a nova tentativa vem sozinha, mais tarde
+                if (!incomplete && looksBroken(fresh, catalog)) incomplete = true
                 val prev = catalog
                 val usedCopy = merged?.stale?.entries?.minByOrNull { it.key }
                 if (incomplete || looksBroken(fresh, prev)) {
