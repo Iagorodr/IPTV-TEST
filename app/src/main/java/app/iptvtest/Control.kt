@@ -92,6 +92,20 @@ object Control {
         }
     }
 
+
+    /** Manda um relatório de erro para o "Fale com a gente" (aparece no painel como problema). Devolve true se o servidor recebeu. */
+    suspend fun sendReport(ctx: Context, text: String): Boolean = withContext(Dispatchers.IO) {
+        val msg = "[RELATÓRIO DE ERRO] v" + versionText(ctx) + " · " + (Build.MANUFACTURER + " " + Build.MODEL).trim() +
+            " · Android " + Build.VERSION.RELEASE + "\n" + text
+        val body = JSONObject()
+            .put("p_id", installId(ctx))
+            .put("p_kind", "problema")
+            .put("p_message", msg.take(1900))
+            .put("p_contact", "")
+        val txt = call("send_feedback", body) ?: return@withContext false
+        try { JSONObject(txt).optBoolean("ok", false) } catch (e: Exception) { false }
+    }
+
     fun clearRequest(ctx: Context) {
         if (requestedAt(ctx) > 0L) prefs(ctx).edit().remove("req_at").apply()
     }

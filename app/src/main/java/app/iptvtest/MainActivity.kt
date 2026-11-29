@@ -357,7 +357,26 @@ fun App(vm: MainViewModel = viewModel()) {
                     Spacer(Modifier.height(8.dp))
                     Text(crash.take(1400), color = TextMain, fontSize = 11.sp, lineHeight = 14.sp)
                     Spacer(Modifier.height(10.dp))
-                    TvButton(text = tr("Fechar"), primary = true) { vm.lastCrash = null }
+                    var sent by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(0) } // 0 = não enviou, 1 = enviando, 2 = enviado, 3 = falhou
+                    val scope = androidx.compose.runtime.rememberCoroutineScope()
+                    val ctxC = androidx.compose.ui.platform.LocalContext.current
+                    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        TvButton(
+                            text = when (sent) {
+                                1 -> tr("Enviando...")
+                                2 -> tr("Enviado. Obrigado!")
+                                3 -> tr("Não deu. Tentar de novo")
+                                else -> tr("Enviar para o suporte")
+                            },
+                            primary = true,
+                        ) {
+                            if (sent == 0 || sent == 3) {
+                                sent = 1
+                                scope.launch { sent = if (Control.sendReport(ctxC, crash)) 2 else 3 }
+                            }
+                        }
+                        TvButton(text = tr("Fechar")) { vm.lastCrash = null }
+                    }
                 }
             }
         }

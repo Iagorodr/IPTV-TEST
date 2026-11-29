@@ -739,3 +739,6 @@
 738	Checking which subtitle matches this video...
 739	Subtitle applied: {0}. The length matches the video.
 740	No subtitle matches this video's length ({0} min). Pick one and use the timing adjustment.
+741	Sent. Thank you!
+742	Failed. Try again
+743	Send to support

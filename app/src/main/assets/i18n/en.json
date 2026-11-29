@@ -739,5 +739,8 @@
 "✓ Sincronizada com este vídeo": "✓ Synced with this video",
 "Conferindo qual legenda combina com este vídeo...": "Checking which subtitle matches this video...",
 "Legenda aplicada: {0}. A duração combina com o vídeo.": "Subtitle applied: {0}. The length matches the video.",
-"Nenhuma legenda combina com a duração deste vídeo ({0} min). Escolha uma e use o ajuste de tempo.": "No subtitle matches this video's length ({0} min). Pick one and use the timing adjustment."
+"Nenhuma legenda combina com a duração deste vídeo ({0} min). Escolha uma e use o ajuste de tempo.": "No subtitle matches this video's length ({0} min). Pick one and use the timing adjustment.",
+"Enviado. Obrigado!": "Sent. Thank you!",
+"Não deu. Tentar de novo": "Failed. Try again",
+"Enviar para o suporte": "Send to support"
 }
