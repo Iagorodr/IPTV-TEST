@@ -19,5 +19,5 @@ fid=d["data"][0]["attributes"]["files"][0]["file_id"]
 h={**H,"Content-Type":"application/json"}
 if tok: h["Authorization"]="Bearer "+tok
 link=json.load(urllib.request.urlopen(urllib.request.Request("https://api.opensubtitles.com/api/v1/download",data=json.dumps({"file_id":fid,"sub_format":"srt"}).encode(),headers=h,method="POST")))["link"]
-txt=urllib.request.urlopen(link).read().decode("utf-8","replace")
-print("== file",fid); print(txt[:1500]); print("...", txt[-400:])
+txt=urllib.request.urlopen(urllib.request.Request(link,headers={"User-Agent":"IPTVROD v1.0"})).read().decode("utf-8","replace")
+print("== file",fid); print(txt[:2500]); print("...", txt[-600:])
