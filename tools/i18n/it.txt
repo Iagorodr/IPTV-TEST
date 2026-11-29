@@ -739,3 +739,6 @@
 738	Controllo quale sottotitolo corrisponde a questo video...
 739	Sottotitolo applicato: {0}. La durata corrisponde al video.
 740	Nessun sottotitolo corrisponde alla durata di questo video ({0} min). Scegline uno e usa la regolazione del tempo.
+741	Inviato. Grazie!
+742	Non riuscito. Riprova
+743	Invia al supporto

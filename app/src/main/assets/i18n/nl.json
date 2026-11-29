@@ -739,5 +739,8 @@
 "✓ Sincronizada com este vídeo": "✓ Gesynchroniseerd met deze video",
 "Conferindo qual legenda combina com este vídeo...": "Controleren welke ondertitel bij deze video past...",
 "Legenda aplicada: {0}. A duração combina com o vídeo.": "Ondertitel toegepast: {0}. De lengte komt overeen met de video.",
-"Nenhuma legenda combina com a duração deste vídeo ({0} min). Escolha uma e use o ajuste de tempo.": "Geen ondertitel past bij de lengte van deze video ({0} min). Kies er een en gebruik de tijdcorrectie."
+"Nenhuma legenda combina com a duração deste vídeo ({0} min). Escolha uma e use o ajuste de tempo.": "Geen ondertitel past bij de lengte van deze video ({0} min). Kies er een en gebruik de tijdcorrectie.",
+"Enviado. Obrigado!": "Verzonden. Bedankt!",
+"Não deu. Tentar de novo": "Mislukt. Opnieuw",
+"Enviar para o suporte": "Naar support sturen"
 }

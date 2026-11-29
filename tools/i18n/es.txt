@@ -739,3 +739,6 @@
 738	Comprobando qué subtítulo coincide con este vídeo...
 739	Subtítulo aplicado: {0}. La duración coincide con el vídeo.
 740	Ningún subtítulo coincide con la duración de este vídeo ({0} min). Elige uno y usa el ajuste de tiempo.
+741	Enviado. ¡Gracias!
+742	No se pudo. Reintentar
+743	Enviar al soporte

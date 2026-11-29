@@ -739,3 +739,6 @@
 738	Prüfe, welcher Untertitel zu diesem Video passt...
 739	Untertitel angewendet: {0}. Die Länge passt zum Video.
 740	Kein Untertitel passt zur Länge dieses Videos ({0} Min.). Wähle einen und nutze die Zeitkorrektur.
+741	Gesendet. Danke!
+742	Fehlgeschlagen. Nochmal
+743	An den Support senden

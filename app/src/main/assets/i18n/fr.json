@@ -739,5 +739,8 @@
 "✓ Sincronizada com este vídeo": "✓ Synchronisé avec cette vidéo",
 "Conferindo qual legenda combina com este vídeo...": "Vérification du sous-titre qui correspond à cette vidéo...",
 "Legenda aplicada: {0}. A duração combina com o vídeo.": "Sous-titre appliqué : {0}. La durée correspond à la vidéo.",
-"Nenhuma legenda combina com a duração deste vídeo ({0} min). Escolha uma e use o ajuste de tempo.": "Aucun sous-titre ne correspond à la durée de cette vidéo ({0} min). Choisissez-en un et utilisez le réglage du temps."
+"Nenhuma legenda combina com a duração deste vídeo ({0} min). Escolha uma e use o ajuste de tempo.": "Aucun sous-titre ne correspond à la durée de cette vidéo ({0} min). Choisissez-en un et utilisez le réglage du temps.",
+"Enviado. Obrigado!": "Envoyé. Merci !",
+"Não deu. Tentar de novo": "Échec. Réessayer",
+"Enviar para o suporte": "Envoyer au support"
 }

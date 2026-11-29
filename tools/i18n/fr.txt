@@ -739,3 +739,6 @@
 738	Vérification du sous-titre qui correspond à cette vidéo...
 739	Sous-titre appliqué : {0}. La durée correspond à la vidéo.
 740	Aucun sous-titre ne correspond à la durée de cette vidéo ({0} min). Choisissez-en un et utilisez le réglage du temps.
+741	Envoyé. Merci !
+742	Échec. Réessayer
+743	Envoyer au support
