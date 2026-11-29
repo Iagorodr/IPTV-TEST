@@ -296,33 +296,51 @@ object Subs {
     }
 
 
-    private val TAGS = Regex("<[^>]*>|\\{[^\\}]*\\}")
-
-    /** Falas da legenda: (início em ms, texto numa linha só, sem marcas de formatação). */
-    fun cues(f: File): List<Pair<Long, String>> = try {
-        val out = ArrayList<Pair<Long, String>>()
-        var start = -1L
-        val txt = StringBuilder()
-        fun flush() {
-            if (start >= 0 && txt.isNotBlank()) out.add(Pair(start, txt.toString().replace(TAGS, "").trim()))
-            start = -1L
-            txt.setLength(0)
-        }
-        f.forEachLine(Charsets.UTF_8) { ln ->
-            val i = ln.indexOf("-->")
-            when {
-                i > 0 -> {
-                    flush()
-                    start = parseTs(ln.substring(0, i))
-                }
-                ln.isBlank() -> flush()
-                start >= 0 -> txt.append(if (txt.isEmpty()) "" else " ").append(ln.trim())
+    /** Tira <i>, </font>, {\an8} e afins do texto da fala, sem expressão regular. */
+    private fun stripTags(t: String): String {
+        val sb = StringBuilder()
+        var skip = 0.toChar()
+        for (ch in t) {
+            if (skip != 0.toChar()) {
+                if (ch == skip) skip = 0.toChar()
+                continue
+            }
+            when (ch) {
+                '<' -> skip = '>'
+                '{' -> skip = '}'
+                else -> sb.append(ch)
             }
         }
-        flush()
-        out.sortedBy { it.first }
-    } catch (e: Exception) {
-        emptyList()
+        return sb.toString().trim()
+    }
+
+    /** Falas da legenda: (início em ms, texto numa linha só). Se não der para ler o texto, devolve só os tempos. */
+    fun cues(f: File): List<Pair<Long, String>> {
+        val out = ArrayList<Pair<Long, String>>()
+        try {
+            var start = -1L
+            val txt = StringBuilder()
+            val lines = String(f.readBytes(), Charsets.UTF_8).removePrefix("\uFEFF").split('\n')
+            for (raw in lines + listOf("")) {
+                val ln = raw.trimEnd('\r')
+                val i = ln.indexOf("-->")
+                if (i > 0) {
+                    if (start >= 0) out.add(Pair(start, stripTags(txt.toString())))
+                    start = parseTs(ln.substring(0, i))
+                    txt.setLength(0)
+                } else if (ln.isBlank()) {
+                    if (start >= 0) out.add(Pair(start, stripTags(txt.toString())))
+                    start = -1L
+                    txt.setLength(0)
+                } else if (start >= 0) {
+                    if (txt.isNotEmpty()) txt.append(' ')
+                    txt.append(ln.trim())
+                }
+            }
+        } catch (e: Exception) {
+        }
+        if (out.isEmpty()) return cueStarts(f).map { Pair(it, "…") }
+        return out.filter { it.first >= 0 }.sortedBy { it.first }.map { if (it.second.isEmpty()) Pair(it.first, "…") else it }
     }
 
     /** Cópia da legenda com todos os tempos movidos [deltaMs] (positivo = aparece mais tarde). */

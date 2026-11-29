@@ -817,6 +817,7 @@ fun PlayerScreen(
     var subOrig by remember(req) { mutableStateOf<java.io.File?>(null) }
     var subShift by remember(req) { mutableStateOf(0L) }
     // sincronizar por uma fala: (posição do vídeo quando pausou, falas perto dela)
+    LaunchedEffect(panel) { if (panel != "subsearch") subSync = null }
     var subGood by remember(req) { mutableStateOf<Set<Long>>(emptySet()) }
     var subSync by remember(req) { mutableStateOf<Pair<Long, List<Pair<Long, String>>>?>(null) }
 
@@ -1357,7 +1358,7 @@ fun PlayerScreen(
                             Text(tr("Escolha a última fala que você ouviu antes de pausar. A legenda passa a seguir o vídeo a partir dela."), color = Muted, fontSize = 12.sp)
                         }
                         item {
-                            FocusBox(modifier = Modifier.fillMaxWidth(), onClick = { subSync = null; exo.play() }) { focused ->
+                            FocusBox(modifier = Modifier.fillMaxWidth(), focusRequester = if (sync.second.isEmpty()) panelFocus else null, onClick = { subSync = null; exo.play() }) { focused ->
                                 Box(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 10.dp)) {
                                     Text(tr("‹ Cancelar"), color = Muted, fontSize = 14.sp)
                                 }
