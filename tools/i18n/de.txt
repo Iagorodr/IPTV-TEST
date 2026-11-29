@@ -749,3 +749,5 @@
 748	Untertitel synchronisiert ({0} s).
 749	Dieses Video ist eine andere Schnittfassung (andere Länge). Der Untertitel der richtigen Folge wurde angewendet: Wenn er zu früh oder zu spät ist, nutze unten "Über einen Satz synchronisieren".
 750	Über einen Satz synchronisieren (pausiert, du wählst den zuletzt gehörten Satz)
+751	Die mit ✓ markierten wurden mit dieser Folge abgeglichen. Wähle einen.
+752	✓ Mit dieser Folge abgeglichen

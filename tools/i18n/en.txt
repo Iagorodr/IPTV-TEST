@@ -749,3 +749,5 @@
 748	Subtitle synced ({0} s).
 749	This video is a different cut (different length). The subtitle for the right episode was applied: if it runs early or late, use "Sync by a line" below.
 750	Sync by a line (pauses and you pick the last line heard)
+751	The ones marked ✓ were checked against this episode. Pick one.
+752	✓ Checked against this episode

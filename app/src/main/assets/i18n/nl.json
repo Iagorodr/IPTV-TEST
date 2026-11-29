@@ -749,5 +749,7 @@
 "‹ Cancelar": "‹ Annuleren",
 "Legenda sincronizada ({0} s).": "Ondertitel gesynchroniseerd ({0} s).",
 "Este vídeo tem outra edição (duração diferente). Aplicada a legenda do episódio certo: se ficar adiantada ou atrasada, use \"Sincronizar por uma fala\" abaixo.": "Deze video is een andere versie (andere lengte). De ondertitel van de juiste aflevering is toegepast: loopt hij voor of achter, gebruik dan hieronder \"Synchroniseren via een zin\".",
-"Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Synchroniseren via een zin (pauzeert en je kiest de laatst gehoorde zin)"
+"Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Synchroniseren via een zin (pauzeert en je kiest de laatst gehoorde zin)",
+"As marcadas com ✓ foram conferidas com este episódio. Escolha uma.": "De met ✓ gemarkeerde zijn gecontroleerd met deze aflevering. Kies er een.",
+"✓ Conferida com este episódio": "✓ Gecontroleerd met deze aflevering"
 }

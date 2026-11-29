@@ -749,3 +749,5 @@
 748	Sottotitolo sincronizzato ({0} s).
 749	Questo video è un altro montaggio (durata diversa). È stato applicato il sottotitolo dell’episodio giusto: se è in anticipo o in ritardo, usa "Sincronizza con una battuta" qui sotto.
 750	Sincronizza con una battuta (mette in pausa e scegli l’ultima battuta sentita)
+751	Quelli con ✓ sono stati verificati con questo episodio. Scegline uno.
+752	✓ Verificato con questo episodio

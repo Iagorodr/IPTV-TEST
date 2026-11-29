@@ -817,6 +817,7 @@ fun PlayerScreen(
     var subOrig by remember(req) { mutableStateOf<java.io.File?>(null) }
     var subShift by remember(req) { mutableStateOf(0L) }
     // sincronizar por uma fala: (posição do vídeo quando pausou, falas perto dela)
+    var subGood by remember(req) { mutableStateOf<Set<Long>>(emptySet()) }
     var subSync by remember(req) { mutableStateOf<Pair<Long, List<Pair<Long, String>>>?>(null) }
 
     fun applySub(file: java.io.File, lang: String) {
@@ -1445,8 +1446,9 @@ fun PlayerScreen(
                                                 val order = r.sortedBy { if (it.exact) -1 else Math.abs(it.season - q.season) }
                                                 var tries = 0
                                                 var badOther = 0
+                                                val good = HashSet<Long>()
                                                 for (c in order) {
-                                                    if (tries >= 4) break
+                                                    if (tries >= 3 || good.isNotEmpty()) break
                                                     tries++
                                                     val f = try {
                                                         Subs.download(context, c)
@@ -1457,33 +1459,17 @@ fun PlayerScreen(
                                                     val durOk = dur <= 0L || q.season == 0 || (last > dur * 0.88 && last < dur * 1.04)
                                                     val m = if (ref != null && !c.exact) Subs.rhythmMatch(Subs.cueStarts(f), ref) else Pair(-1.0, 0L)
                                                     val rhythmOk = m.first < 0 || m.first >= 0.45
-                                                    if (c.exact || (durOk && rhythmOk)) {
-                                                        // a referência sincronizada com este arquivo corrige o atraso sozinha
-                                                        val shift = if (refRes?.exact == true && m.first >= 0.45 && Math.abs(m.second) >= 300L) m.second else 0L
-                                                        subOrig = f
-                                                        subShift = shift
-                                                        applySub(Subs.shifted(f, shift), c.lang.ifEmpty { subLang ?: "und" })
-                                                        subMsg = null
-                                                        panel = null
-                                                        note = tr("Legenda aplicada: {0}. Conferida com este episódio.", c.what.ifEmpty { Subs.langName(subLang ?: "") })
+                                                    if (c.exact || (durOk && rhythmOk) || (m.first >= 0.45)) {
+                                                        good.add(c.fileId)
                                                         done = true
-                                                        break
                                                     }
                                                     if (!rhythmOk) badOther++
                                                 }
-                                                if (!done && badOther == 0 && order.isNotEmpty()) {
-                                                    // nenhuma bate com a duração: o vídeo da lista costuma ser editado (sem o "anteriormente", sem
-                                                    // abertura). Aplica a melhor e oferece sincronizar por uma fala
-                                                    val c = order.first()
-                                                    try {
-                                                        val f = Subs.download(context, c)
-                                                        subOrig = f
-                                                        subShift = 0L
-                                                        applySub(f, c.lang.ifEmpty { subLang ?: "und" })
-                                                        subMsg = tr("Este vídeo tem outra edição (duração diferente). Aplicada a legenda do episódio certo: se ficar adiantada ou atrasada, use \"Sincronizar por uma fala\" abaixo.")
-                                                        done = true
-                                                    } catch (e: Exception) {
-                                                    }
+                                                subGood = good
+                                                if (done) {
+                                                    subResults = r.sortedByDescending { it.fileId in good }
+                                                    subMsg = tr("As marcadas com ✓ foram conferidas com este episódio. Escolha uma.")
+                                                    mismatch = true
                                                 }
                                                 if (!done) {
                                                     mismatch = true
@@ -1605,7 +1591,7 @@ fun PlayerScreen(
                             ) { focused ->
                                 Column(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 8.dp)) {
                                     Text(r.release.ifEmpty { tr("Legenda ") + (idx + 1) }, color = TextMain, fontSize = 13.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                                    Text((if (r.exact) tr("✓ Sincronizada com este vídeo") + " · " else "") + (if (r.what.isNotEmpty()) r.what + " · " else "") + tr("{0} downloads", r.downloads) + (if (r.hearing) tr(" · para surdos") else ""), color = Muted, fontSize = 11.sp)
+                                    Text((if (r.exact) tr("✓ Sincronizada com este vídeo") + " · " else if (r.fileId in subGood) tr("✓ Conferida com este episódio") + " · " else "") + (if (r.what.isNotEmpty()) r.what + " · " else "") + tr("{0} downloads", r.downloads) + (if (r.hearing) tr(" · para surdos") else ""), color = Muted, fontSize = 11.sp)
                                 }
                             }
                         }

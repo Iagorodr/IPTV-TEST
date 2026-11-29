@@ -749,3 +749,5 @@
 748	Sous-titre synchronisé ({0} s).
 749	Cette vidéo est un autre montage (durée différente). Le sous-titre du bon épisode a été appliqué : s’il est en avance ou en retard, utilisez « Synchroniser par une réplique » ci-dessous.
 750	Synchroniser par une réplique (pause, puis choisissez la dernière réplique entendue)
+751	Ceux marqués ✓ ont été vérifiés avec cet épisode. Choisissez-en un.
+752	✓ Vérifié avec cet épisode
