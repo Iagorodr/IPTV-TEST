@@ -744,3 +744,8 @@
 743	Envoyer au support
 744	Sous-titre appliqué : {0}. Vérifié avec cet épisode.
 745	Les sous-titres en {0} de cet épisode sur OpenSubtitles sont ceux d’un autre épisode (erreur de l’auteur). Essayez une autre langue.
+746	Choisissez la dernière réplique entendue avant la pause. Le sous-titre suivra la vidéo à partir de là.
+747	‹ Annuler
+748	Sous-titre synchronisé ({0} s).
+749	Cette vidéo est un autre montage (durée différente). Le sous-titre du bon épisode a été appliqué : s’il est en avance ou en retard, utilisez « Synchroniser par une réplique » ci-dessous.
+750	Synchroniser par une réplique (pause, puis choisissez la dernière réplique entendue)

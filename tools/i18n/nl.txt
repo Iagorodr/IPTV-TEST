@@ -744,3 +744,8 @@
 743	Naar support sturen
 744	Ondertitel toegepast: {0}. Gecontroleerd met deze aflevering.
 745	De {0}-ondertitels van deze aflevering op OpenSubtitles horen bij een andere aflevering (fout van de uploader). Probeer een andere taal.
+746	Kies de laatste zin die je hoorde voor het pauzeren. De ondertitel volgt de video vanaf daar.
+747	‹ Annuleren
+748	Ondertitel gesynchroniseerd ({0} s).
+749	Deze video is een andere versie (andere lengte). De ondertitel van de juiste aflevering is toegepast: loopt hij voor of achter, gebruik dan hieronder "Synchroniseren via een zin".
+750	Synchroniseren via een zin (pauzeert en je kiest de laatst gehoorde zin)

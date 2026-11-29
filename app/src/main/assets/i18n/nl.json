@@ -744,5 +744,10 @@
 "Não deu. Tentar de novo": "Mislukt. Opnieuw",
 "Enviar para o suporte": "Naar support sturen",
 "Legenda aplicada: {0}. Conferida com este episódio.": "Ondertitel toegepast: {0}. Gecontroleerd met deze aflevering.",
-"As legendas em {0} deste episódio no OpenSubtitles são de outro episódio (erro de quem enviou). Tente outro idioma.": "De {0}-ondertitels van deze aflevering op OpenSubtitles horen bij een andere aflevering (fout van de uploader). Probeer een andere taal."
+"As legendas em {0} deste episódio no OpenSubtitles são de outro episódio (erro de quem enviou). Tente outro idioma.": "De {0}-ondertitels van deze aflevering op OpenSubtitles horen bij een andere aflevering (fout van de uploader). Probeer een andere taal.",
+"Escolha a última fala que você ouviu antes de pausar. A legenda passa a seguir o vídeo a partir dela.": "Kies de laatste zin die je hoorde voor het pauzeren. De ondertitel volgt de video vanaf daar.",
+"‹ Cancelar": "‹ Annuleren",
+"Legenda sincronizada ({0} s).": "Ondertitel gesynchroniseerd ({0} s).",
+"Este vídeo tem outra edição (duração diferente). Aplicada a legenda do episódio certo: se ficar adiantada ou atrasada, use \"Sincronizar por uma fala\" abaixo.": "Deze video is een andere versie (andere lengte). De ondertitel van de juiste aflevering is toegepast: loopt hij voor of achter, gebruik dan hieronder \"Synchroniseren via een zin\".",
+"Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Synchroniseren via een zin (pauzeert en je kiest de laatst gehoorde zin)"
 }

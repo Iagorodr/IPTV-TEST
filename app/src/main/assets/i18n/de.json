@@ -744,5 +744,10 @@
 "Não deu. Tentar de novo": "Fehlgeschlagen. Nochmal",
 "Enviar para o suporte": "An den Support senden",
 "Legenda aplicada: {0}. Conferida com este episódio.": "Untertitel angewendet: {0}. Mit dieser Folge abgeglichen.",
-"As legendas em {0} deste episódio no OpenSubtitles são de outro episódio (erro de quem enviou). Tente outro idioma.": "Die {0}-Untertitel dieser Folge auf OpenSubtitles gehören zu einer anderen Folge (Fehler beim Hochladen). Versuch eine andere Sprache."
+"As legendas em {0} deste episódio no OpenSubtitles são de outro episódio (erro de quem enviou). Tente outro idioma.": "Die {0}-Untertitel dieser Folge auf OpenSubtitles gehören zu einer anderen Folge (Fehler beim Hochladen). Versuch eine andere Sprache.",
+"Escolha a última fala que você ouviu antes de pausar. A legenda passa a seguir o vídeo a partir dela.": "Wähle den letzten Satz, den du vor der Pause gehört hast. Der Untertitel folgt dem Video ab dort.",
+"‹ Cancelar": "‹ Abbrechen",
+"Legenda sincronizada ({0} s).": "Untertitel synchronisiert ({0} s).",
+"Este vídeo tem outra edição (duração diferente). Aplicada a legenda do episódio certo: se ficar adiantada ou atrasada, use \"Sincronizar por uma fala\" abaixo.": "Dieses Video ist eine andere Schnittfassung (andere Länge). Der Untertitel der richtigen Folge wurde angewendet: Wenn er zu früh oder zu spät ist, nutze unten \"Über einen Satz synchronisieren\".",
+"Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Über einen Satz synchronisieren (pausiert, du wählst den zuletzt gehörten Satz)"
 }

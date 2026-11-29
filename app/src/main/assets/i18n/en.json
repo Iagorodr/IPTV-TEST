@@ -744,5 +744,10 @@
 "Não deu. Tentar de novo": "Failed. Try again",
 "Enviar para o suporte": "Send to support",
 "Legenda aplicada: {0}. Conferida com este episódio.": "Subtitle applied: {0}. Checked against this episode.",
-"As legendas em {0} deste episódio no OpenSubtitles são de outro episódio (erro de quem enviou). Tente outro idioma.": "The {0} subtitles for this episode on OpenSubtitles belong to another episode (uploader error). Try another language."
+"As legendas em {0} deste episódio no OpenSubtitles são de outro episódio (erro de quem enviou). Tente outro idioma.": "The {0} subtitles for this episode on OpenSubtitles belong to another episode (uploader error). Try another language.",
+"Escolha a última fala que você ouviu antes de pausar. A legenda passa a seguir o vídeo a partir dela.": "Pick the last line you heard before pausing. The subtitle will follow the video from there.",
+"‹ Cancelar": "‹ Cancel",
+"Legenda sincronizada ({0} s).": "Subtitle synced ({0} s).",
+"Este vídeo tem outra edição (duração diferente). Aplicada a legenda do episódio certo: se ficar adiantada ou atrasada, use \"Sincronizar por uma fala\" abaixo.": "This video is a different cut (different length). The subtitle for the right episode was applied: if it runs early or late, use \"Sync by a line\" below.",
+"Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Sync by a line (pauses and you pick the last line heard)"
 }

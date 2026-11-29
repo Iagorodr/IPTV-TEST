@@ -744,3 +744,8 @@
 743	Send to support
 744	Subtitle applied: {0}. Checked against this episode.
 745	The {0} subtitles for this episode on OpenSubtitles belong to another episode (uploader error). Try another language.
+746	Pick the last line you heard before pausing. The subtitle will follow the video from there.
+747	‹ Cancel
+748	Subtitle synced ({0} s).
+749	This video is a different cut (different length). The subtitle for the right episode was applied: if it runs early or late, use "Sync by a line" below.
+750	Sync by a line (pauses and you pick the last line heard)

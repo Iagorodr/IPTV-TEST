@@ -816,6 +816,8 @@ fun PlayerScreen(
     var subHash by remember(req) { mutableStateOf<String?>(null) }
     var subOrig by remember(req) { mutableStateOf<java.io.File?>(null) }
     var subShift by remember(req) { mutableStateOf(0L) }
+    // sincronizar por uma fala: (posição do vídeo quando pausou, falas perto dela)
+    var subSync by remember(req) { mutableStateOf<Pair<Long, List<Pair<Long, String>>>?>(null) }
 
     fun applySub(file: java.io.File, lang: String) {
         val pos = exo.currentPosition
@@ -1321,7 +1323,7 @@ fun PlayerScreen(
             }
         } else if (which == "subsearch" && req.subQuery != null) {
             val q = req.subQuery
-            LaunchedEffect(subLang, subResults) {
+            LaunchedEffect(subLang, subResults, subSync) {
                 delay(80)
                 try {
                     panelFocus.requestFocus()
@@ -1348,7 +1350,46 @@ fun PlayerScreen(
                 }
                 LazyColumn(modifier = Modifier.fillMaxHeight(0.7f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     val res = subResults
-                    if (subLang == null) {
+                    val sync = subSync
+                    if (sync != null) {
+                        item {
+                            Text(tr("Escolha a última fala que você ouviu antes de pausar. A legenda passa a seguir o vídeo a partir dela."), color = Muted, fontSize = 12.sp)
+                        }
+                        item {
+                            FocusBox(modifier = Modifier.fillMaxWidth(), onClick = { subSync = null; exo.play() }) { focused ->
+                                Box(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 10.dp)) {
+                                    Text(tr("‹ Cancelar"), color = Muted, fontSize = 14.sp)
+                                }
+                            }
+                        }
+                        val near = sync.second.indices.minByOrNull { Math.abs(sync.second[it].first + subShift - sync.first) } ?: 0
+                        itemsIndexed(sync.second) { idx, cue ->
+                            FocusBox(
+                                modifier = Modifier.fillMaxWidth(),
+                                focusRequester = if (idx == near) panelFocus else null,
+                                onClick = {
+                                    val o = subOrig
+                                    if (o != null) {
+                                        // a fala começou ~1 s antes de a pessoa pausar
+                                        subShift = sync.first - 1_000L - cue.first
+                                        val lang = extraSubs.lastOrNull()?.second ?: "und"
+                                        if (extraSubs.isNotEmpty()) extraSubs.removeAt(extraSubs.size - 1)
+                                        applySub(Subs.shifted(o, subShift), lang)
+                                        note = tr("Legenda sincronizada ({0} s).", String.format(java.util.Locale.US, "%+.1f", subShift / 1000.0))
+                                    }
+                                    subSync = null
+                                    subMsg = null
+                                    panel = null
+                                    exo.play()
+                                },
+                            ) { focused ->
+                                Row(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 8.dp)) {
+                                    Text(String.format(java.util.Locale.US, "%d:%02d", (cue.first + subShift) / 60_000L, (cue.first + subShift) / 1000L % 60L), color = Muted, fontSize = 11.sp, modifier = Modifier.width(44.dp))
+                                    Text(cue.second, color = TextMain, fontSize = 13.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                                }
+                            }
+                        }
+                    } else if (subLang == null) {
                         itemsIndexed(Subs.LANGS) { idx, l ->
                             FocusBox(
                                 modifier = Modifier.fillMaxWidth(),
@@ -1430,6 +1471,20 @@ fun PlayerScreen(
                                                     }
                                                     if (!rhythmOk) badOther++
                                                 }
+                                                if (!done && badOther == 0 && order.isNotEmpty()) {
+                                                    // nenhuma bate com a duração: o vídeo da lista costuma ser editado (sem o "anteriormente", sem
+                                                    // abertura). Aplica a melhor e oferece sincronizar por uma fala
+                                                    val c = order.first()
+                                                    try {
+                                                        val f = Subs.download(context, c)
+                                                        subOrig = f
+                                                        subShift = 0L
+                                                        applySub(f, c.lang.ifEmpty { subLang ?: "und" })
+                                                        subMsg = tr("Este vídeo tem outra edição (duração diferente). Aplicada a legenda do episódio certo: se ficar adiantada ou atrasada, use \"Sincronizar por uma fala\" abaixo.")
+                                                        done = true
+                                                    } catch (e: Exception) {
+                                                    }
+                                                }
                                                 if (!done) {
                                                     mismatch = true
                                                     subMsg = if (badOther > 0) {
@@ -1474,6 +1529,26 @@ fun PlayerScreen(
                             }
                         }
                         if (extraSubs.isNotEmpty() && subOrig != null) {
+                            item {
+                                FocusBox(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    onClick = {
+                                        val o = subOrig
+                                        exo.pause()
+                                        val pos = exo.currentPosition
+                                        if (o != null) subScope.launch {
+                                            val all = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { Subs.cues(o) }
+                                            // falas de 8 min antes a 8 min depois (vídeo editado pode estar minutos fora)
+                                            val win = all.filter { Math.abs(it.first + subShift - pos) <= 480_000L }
+                                            subSync = Pair(pos, win.ifEmpty { all })
+                                        }
+                                    },
+                                ) { focused ->
+                                    Box(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 10.dp)) {
+                                        Text(tr("Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)"), color = TextMain, fontSize = 14.sp)
+                                    }
+                                }
+                            }
                             for (d in longArrayOf(-500L, 500L)) {
                                 item {
                                     FocusBox(

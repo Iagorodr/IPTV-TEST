@@ -744,3 +744,8 @@
 743	Invia al supporto
 744	Sottotitolo applicato: {0}. Verificato con questo episodio.
 745	I sottotitoli in {0} di questo episodio su OpenSubtitles sono di un altro episodio (errore di chi li ha caricati). Prova un’altra lingua.
+746	Scegli l’ultima battuta che hai sentito prima della pausa. Il sottotitolo seguirà il video da lì.
+747	‹ Annulla
+748	Sottotitolo sincronizzato ({0} s).
+749	Questo video è un altro montaggio (durata diversa). È stato applicato il sottotitolo dell’episodio giusto: se è in anticipo o in ritardo, usa "Sincronizza con una battuta" qui sotto.
+750	Sincronizza con una battuta (mette in pausa e scegli l’ultima battuta sentita)
