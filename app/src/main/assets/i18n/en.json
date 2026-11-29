@@ -751,5 +751,14 @@
 "Este vídeo tem outra edição (duração diferente). Aplicada a legenda do episódio certo: se ficar adiantada ou atrasada, use \"Sincronizar por uma fala\" abaixo.": "This video is a different cut (different length). The subtitle for the right episode was applied: if it runs early or late, use \"Sync by a line\" below.",
 "Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Sync by a line (pauses and you pick the last line heard)",
 "As marcadas com ✓ foram conferidas com este episódio. Escolha uma.": "The ones marked ✓ were checked against this episode. Pick one.",
-"✓ Conferida com este episódio": "✓ Checked against this episode"
+"✓ Conferida com este episódio": "✓ Checked against this episode",
+"✓ Ficou certo": "✓ Looks right",
+"Desfeito. Deixe o vídeo rodar mais um pouco e tente de novo, ou sincronize por uma fala.": "Undone. Let the video play a bit longer and try again, or sync by a line.",
+"✗ Não ficou: desfazer": "✗ Not right: undo",
+"Comparando as falas com o som do vídeo...": "Comparing the lines with the video sound...",
+"Ouvindo o vídeo para encaixar a legenda... ({0} s de 90). Deixe tocar.": "Listening to the video to fit the subtitle... ({0} s of 90). Let it play.",
+"Não consigo ouvir o som deste vídeo (ele vai direto para a TV ou soundbar). Use \"Sincronizar por uma fala\".": "I can't hear this video's sound (it goes straight to the TV or soundbar). Use \"Sync by a line\".",
+"Não deu para ter certeza pelo som. Use \"Sincronizar por uma fala\".": "Couldn't be sure from the sound. Use \"Sync by a line\".",
+"Prévia: legenda movida {0} s. Veja se as falas batem e confirme.": "Preview: subtitle moved {0} s. Check that the lines match and confirm.",
+"Sincronizar automático (ouve o vídeo e encaixa)": "Auto sync (listens to the video and fits)"
 }

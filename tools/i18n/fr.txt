@@ -751,3 +751,12 @@
 750	Synchroniser par une réplique (pause, puis choisissez la dernière réplique entendue)
 751	Ceux marqués ✓ ont été vérifiés avec cet épisode. Choisissez-en un.
 752	✓ Vérifié avec cet épisode
+753	✓ C’est bon
+754	Annulé. Laissez la vidéo tourner encore un peu et réessayez, ou synchronisez par une réplique.
+755	✗ Pas bon : annuler
+756	Comparaison des répliques avec le son de la vidéo...
+757	Écoute de la vidéo pour caler le sous-titre... ({0} s sur 90). Laissez tourner.
+758	Je n’entends pas le son de cette vidéo (il part directement vers la TV ou la barre de son). Utilisez « Synchroniser par une réplique ».
+759	Impossible d’être sûr avec le son. Utilisez « Synchroniser par une réplique ».
+760	Aperçu : sous-titre décalé de {0} s. Vérifiez que les répliques correspondent et confirmez.
+761	Synchronisation auto (écoute la vidéo et cale)

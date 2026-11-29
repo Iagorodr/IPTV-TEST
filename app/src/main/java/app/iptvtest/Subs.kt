@@ -296,6 +296,22 @@ object Subs {
     }
 
 
+    /** (início, fim) de cada fala, em ms. */
+    fun cueSpans(f: File): List<Pair<Long, Long>> = try {
+        val out = ArrayList<Pair<Long, Long>>()
+        for (ln in String(f.readBytes(), Charsets.UTF_8).split('\n')) {
+            val i = ln.indexOf("-->")
+            if (i > 0) {
+                val a = parseTs(ln.substring(0, i))
+                val b = parseTs(ln.substring(i + 3))
+                if (a >= 0 && b > a) out.add(Pair(a, b))
+            }
+        }
+        out
+    } catch (e: Exception) {
+        emptyList()
+    }
+
     /** Tira <i>, </font>, {\an8} e afins do texto da fala, sem expressão regular. */
     private fun stripTags(t: String): String {
         val sb = StringBuilder()

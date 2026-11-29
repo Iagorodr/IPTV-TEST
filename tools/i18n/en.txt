@@ -751,3 +751,12 @@
 750	Sync by a line (pauses and you pick the last line heard)
 751	The ones marked ✓ were checked against this episode. Pick one.
 752	✓ Checked against this episode
+753	✓ Looks right
+754	Undone. Let the video play a bit longer and try again, or sync by a line.
+755	✗ Not right: undo
+756	Comparing the lines with the video sound...
+757	Listening to the video to fit the subtitle... ({0} s of 90). Let it play.
+758	I can't hear this video's sound (it goes straight to the TV or soundbar). Use "Sync by a line".
+759	Couldn't be sure from the sound. Use "Sync by a line".
+760	Preview: subtitle moved {0} s. Check that the lines match and confirm.
+761	Auto sync (listens to the video and fits)

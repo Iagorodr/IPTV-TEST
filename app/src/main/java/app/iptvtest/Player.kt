@@ -173,7 +173,7 @@ fun PlayerScreen(
                 .setBufferDurationsMs(30_000, 60_000, 2_500, 5_000)
                 .build()
         }
-        val player = ExoPlayer.Builder(context, DefaultRenderersFactory(context).setEnableDecoderFallback(true))
+        val player = ExoPlayer.Builder(context, AudioListen.factory(context).setEnableDecoderFallback(true))
             .setMediaSourceFactory(DefaultMediaSourceFactory(context).setDataSourceFactory(androidx.media3.datasource.DefaultDataSource.Factory(context, http)))
             .setLoadControl(load)
             .build()
@@ -820,6 +820,15 @@ fun PlayerScreen(
     var subGood by remember(req) { mutableStateOf<Set<Long>>(emptySet()) }
     var subSync by remember(req) { mutableStateOf<Pair<Long, List<Pair<Long, String>>>?>(null) }
     LaunchedEffect(panel) { if (panel != "subsearch") subSync = null }
+    // resultado da sincronia automática esperando a pessoa confirmar (atraso anterior, para desfazer)
+    var subAutoPrev by remember(req) { mutableStateOf<Long?>(null) }
+    LaunchedEffect(req) { AudioListen.reset() }
+    LaunchedEffect(exo) {
+        while (true) {
+            AudioListen.update(exo.currentPosition, exo.isPlaying)
+            delay(100)
+        }
+    }
 
     fun applySub(file: java.io.File, lang: String) {
         val pos = exo.currentPosition
@@ -1325,7 +1334,7 @@ fun PlayerScreen(
             }
         } else if (which == "subsearch" && req.subQuery != null) {
             val q = req.subQuery
-            LaunchedEffect(subLang, subResults, subSync) {
+            LaunchedEffect(subLang, subResults, subSync, subAutoPrev) {
                 delay(80)
                 try {
                     panelFocus.requestFocus()
@@ -1364,11 +1373,14 @@ fun PlayerScreen(
                                 }
                             }
                         }
+                        // a fala mais perto de onde pausou primeiro, depois as anteriores e as seguintes (o foco cai direto nela)
                         val near = sync.second.indices.minByOrNull { Math.abs(sync.second[it].first + subShift - sync.first) } ?: 0
-                        itemsIndexed(sync.second) { idx, cue ->
+                        val shown = sync.second.subList(maxOf(0, near - 12), minOf(sync.second.size, near + 13))
+                        val focusAt = near - maxOf(0, near - 12)
+                        itemsIndexed(shown) { idx, cue ->
                             FocusBox(
                                 modifier = Modifier.fillMaxWidth(),
-                                focusRequester = if (idx == near) panelFocus else null,
+                                focusRequester = if (idx == focusAt) panelFocus else null,
                                 onClick = {
                                     val o = subOrig
                                     if (o != null) {
@@ -1515,7 +1527,92 @@ fun PlayerScreen(
                                 }
                             }
                         }
-                        if (extraSubs.isNotEmpty() && subOrig != null) {
+                        val prev = subAutoPrev
+                        if (prev != null) {
+                            item {
+                                FocusBox(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    focusRequester = panelFocus,
+                                    onClick = {
+                                        subAutoPrev = null
+                                        subMsg = null
+                                        panel = null
+                                        note = tr("Legenda sincronizada ({0} s).", String.format(java.util.Locale.US, "%+.1f", subShift / 1000.0))
+                                    },
+                                ) { focused ->
+                                    Box(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 10.dp)) {
+                                        Text(tr("✓ Ficou certo"), color = TextMain, fontSize = 14.sp)
+                                    }
+                                }
+                            }
+                            item {
+                                FocusBox(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    onClick = {
+                                        val o = subOrig
+                                        if (o != null) {
+                                            subShift = prev
+                                            val lang = extraSubs.lastOrNull()?.second ?: "und"
+                                            if (extraSubs.isNotEmpty()) extraSubs.removeAt(extraSubs.size - 1)
+                                            applySub(Subs.shifted(o, subShift), lang)
+                                        }
+                                        subAutoPrev = null
+                                        subMsg = tr("Desfeito. Deixe o vídeo rodar mais um pouco e tente de novo, ou sincronize por uma fala.")
+                                    },
+                                ) { focused ->
+                                    Box(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 10.dp)) {
+                                        Text(tr("✗ Não ficou: desfazer"), color = TextMain, fontSize = 14.sp)
+                                    }
+                                }
+                            }
+                        }
+                        if (extraSubs.isNotEmpty() && subOrig != null && prev == null) {
+                            item {
+                                FocusBox(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    onClick = {
+                                        val o = subOrig
+                                        if (o != null) subScope.launch {
+                                            exo.play()
+                                            val spans = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { Subs.cueSpans(o) }
+                                            var off: Long? = null
+                                            // ouve até 3 min se ainda não ouviu o bastante
+                                            for (round in 0 until 60) {
+                                                val h = AudioListen.heardSecs()
+                                                if (h >= 90) {
+                                                    subMsg = tr("Comparando as falas com o som do vídeo...")
+                                                    off = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { AudioListen.bestOffset(spans) }
+                                                    if (off != null || h >= 240) break
+                                                }
+                                                if (round == 2 && AudioListen.heardSecs() == 0) break
+                                                subMsg = tr("Ouvindo o vídeo para encaixar a legenda... ({0} s de 90). Deixe tocar.", minOf(h, 90))
+                                                delay(3_000)
+                                            }
+                                            val res = off
+                                            if (res == null) {
+                                                subMsg = if (AudioListen.heardSecs() == 0) {
+                                                    tr("Não consigo ouvir o som deste vídeo (ele vai direto para a TV ou soundbar). Use \"Sincronizar por uma fala\".")
+                                                } else {
+                                                    tr("Não deu para ter certeza pelo som. Use \"Sincronizar por uma fala\".")
+                                                }
+                                            } else {
+                                                subAutoPrev = subShift
+                                                subShift = res
+                                                val lang = extraSubs.lastOrNull()?.second ?: "und"
+                                                if (extraSubs.isNotEmpty()) extraSubs.removeAt(extraSubs.size - 1)
+                                                applySub(Subs.shifted(o, subShift), lang)
+                                                subMsg = tr("Prévia: legenda movida {0} s. Veja se as falas batem e confirme.", String.format(java.util.Locale.US, "%+.1f", res / 1000.0))
+                                            }
+                                        }
+                                    },
+                                ) { focused ->
+                                    Box(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 10.dp)) {
+                                        Text(tr("Sincronizar automático (ouve o vídeo e encaixa)"), color = TextMain, fontSize = 14.sp)
+                                    }
+                                }
+                            }
+                        }
+                        if (extraSubs.isNotEmpty() && subOrig != null && prev == null) {
                             item {
                                 FocusBox(
                                     modifier = Modifier.fillMaxWidth(),

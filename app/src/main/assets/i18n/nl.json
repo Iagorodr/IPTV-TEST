@@ -751,5 +751,14 @@
 "Este vídeo tem outra edição (duração diferente). Aplicada a legenda do episódio certo: se ficar adiantada ou atrasada, use \"Sincronizar por uma fala\" abaixo.": "Deze video is een andere versie (andere lengte). De ondertitel van de juiste aflevering is toegepast: loopt hij voor of achter, gebruik dan hieronder \"Synchroniseren via een zin\".",
 "Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Synchroniseren via een zin (pauzeert en je kiest de laatst gehoorde zin)",
 "As marcadas com ✓ foram conferidas com este episódio. Escolha uma.": "De met ✓ gemarkeerde zijn gecontroleerd met deze aflevering. Kies er een.",
-"✓ Conferida com este episódio": "✓ Gecontroleerd met deze aflevering"
+"✓ Conferida com este episódio": "✓ Gecontroleerd met deze aflevering",
+"✓ Ficou certo": "✓ Klopt",
+"Desfeito. Deixe o vídeo rodar mais um pouco e tente de novo, ou sincronize por uma fala.": "Ongedaan. Laat de video nog wat lopen en probeer opnieuw, of synchroniseer via een zin.",
+"✗ Não ficou: desfazer": "✗ Klopt niet: ongedaan maken",
+"Comparando as falas com o som do vídeo...": "Zinnen vergelijken met het geluid van de video...",
+"Ouvindo o vídeo para encaixar a legenda... ({0} s de 90). Deixe tocar.": "Luisteren naar de video om de ondertitel te passen... ({0} s van 90). Laat hem lopen.",
+"Não consigo ouvir o som deste vídeo (ele vai direto para a TV ou soundbar). Use \"Sincronizar por uma fala\".": "Ik hoor het geluid van deze video niet (het gaat direct naar de tv of soundbar). Gebruik \"Synchroniseren via een zin\".",
+"Não deu para ter certeza pelo som. Use \"Sincronizar por uma fala\".": "Niet zeker op basis van het geluid. Gebruik \"Synchroniseren via een zin\".",
+"Prévia: legenda movida {0} s. Veja se as falas batem e confirme.": "Voorbeeld: ondertitel {0} s verschoven. Kijk of de zinnen kloppen en bevestig.",
+"Sincronizar automático (ouve o vídeo e encaixa)": "Automatisch synchroniseren (luistert naar de video en past)"
 }
