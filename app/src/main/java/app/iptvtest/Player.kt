@@ -1342,7 +1342,20 @@ fun PlayerScreen(
                                     subScope.launch {
                                         try {
                                             if (subHash == null) subHash = Subs.movieHash(req.url) ?: ""
-                                            val r = Subs.search(q, l.first, subHash)
+                                            val main = Subs.search(q, l.first, subHash)
+                                            // a numeração da lista nem sempre é a do OpenSubtitles (ex.: Lupin "Parte 3" = temporada 2 lá);
+                                            // traz também a temporada anterior, com o episódio escrito em cada uma, para a pessoa escolher
+                                            val alt = if (q.season > 1) {
+                                                try {
+                                                    Subs.search(SubQuery(q.name, q.year, q.season - 1, q.episode), l.first, null)
+                                                } catch (e: Exception) {
+                                                    emptyList()
+                                                }
+                                            } else {
+                                                emptyList()
+                                            }
+                                            val seen = main.map { it.fileId }.toHashSet()
+                                            val r = main + alt.filter { seen.add(it.fileId) }
                                             subResults = r
                                             subMsg = if (r.isEmpty()) tr("Nenhuma legenda encontrada nesse idioma.") else null
                                         } catch (e: Exception) {
