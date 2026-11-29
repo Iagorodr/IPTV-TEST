@@ -749,5 +749,7 @@
 "‹ Cancelar": "‹ Annulla",
 "Legenda sincronizada ({0} s).": "Sottotitolo sincronizzato ({0} s).",
 "Este vídeo tem outra edição (duração diferente). Aplicada a legenda do episódio certo: se ficar adiantada ou atrasada, use \"Sincronizar por uma fala\" abaixo.": "Questo video è un altro montaggio (durata diversa). È stato applicato il sottotitolo dell’episodio giusto: se è in anticipo o in ritardo, usa \"Sincronizza con una battuta\" qui sotto.",
-"Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Sincronizza con una battuta (mette in pausa e scegli l’ultima battuta sentita)"
+"Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Sincronizza con una battuta (mette in pausa e scegli l’ultima battuta sentita)",
+"As marcadas com ✓ foram conferidas com este episódio. Escolha uma.": "Quelli con ✓ sono stati verificati con questo episodio. Scegline uno.",
+"✓ Conferida com este episódio": "✓ Verificato con questo episodio"
 }

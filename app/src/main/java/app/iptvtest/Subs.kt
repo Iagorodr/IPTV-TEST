@@ -296,13 +296,15 @@ object Subs {
     }
 
 
+    private val TAGS = Regex("<[^>]*>|\\{[^\\}]*\\}")
+
     /** Falas da legenda: (início em ms, texto numa linha só, sem marcas de formatação). */
     fun cues(f: File): List<Pair<Long, String>> = try {
         val out = ArrayList<Pair<Long, String>>()
         var start = -1L
         val txt = StringBuilder()
         fun flush() {
-            if (start >= 0 && txt.isNotBlank()) out.add(Pair(start, txt.toString().replace(Regex("<[^>]*>|\\{[^}]*}"), "").trim()))
+            if (start >= 0 && txt.isNotBlank()) out.add(Pair(start, txt.toString().replace(TAGS, "").trim()))
             start = -1L
             txt.setLength(0)
         }

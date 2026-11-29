@@ -749,5 +749,7 @@
 "‹ Cancelar": "‹ Cancel",
 "Legenda sincronizada ({0} s).": "Subtitle synced ({0} s).",
 "Este vídeo tem outra edição (duração diferente). Aplicada a legenda do episódio certo: se ficar adiantada ou atrasada, use \"Sincronizar por uma fala\" abaixo.": "This video is a different cut (different length). The subtitle for the right episode was applied: if it runs early or late, use \"Sync by a line\" below.",
-"Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Sync by a line (pauses and you pick the last line heard)"
+"Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Sync by a line (pauses and you pick the last line heard)",
+"As marcadas com ✓ foram conferidas com este episódio. Escolha uma.": "The ones marked ✓ were checked against this episode. Pick one.",
+"✓ Conferida com este episódio": "✓ Checked against this episode"
 }

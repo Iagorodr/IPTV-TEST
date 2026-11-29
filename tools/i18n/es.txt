@@ -749,3 +749,5 @@
 748	Subtítulo sincronizado ({0} s).
 749	Este vídeo es otra edición (duración distinta). Se aplicó el subtítulo del episodio correcto: si va adelantado o atrasado, usa "Sincronizar por una frase" abajo.
 750	Sincronizar por una frase (pausa y eliges la última frase oída)
+751	Los marcados con ✓ se comprobaron con este episodio. Elige uno.
+752	✓ Comprobado con este episodio

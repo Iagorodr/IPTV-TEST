@@ -749,3 +749,5 @@
 748	Ondertitel gesynchroniseerd ({0} s).
 749	Deze video is een andere versie (andere lengte). De ondertitel van de juiste aflevering is toegepast: loopt hij voor of achter, gebruik dan hieronder "Synchroniseren via een zin".
 750	Synchroniseren via een zin (pauzeert en je kiest de laatst gehoorde zin)
+751	De met ✓ gemarkeerde zijn gecontroleerd met deze aflevering. Kies er een.
+752	✓ Gecontroleerd met deze aflevering

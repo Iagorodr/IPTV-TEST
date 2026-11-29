@@ -749,5 +749,7 @@
 "‹ Cancelar": "‹ Abbrechen",
 "Legenda sincronizada ({0} s).": "Untertitel synchronisiert ({0} s).",
 "Este vídeo tem outra edição (duração diferente). Aplicada a legenda do episódio certo: se ficar adiantada ou atrasada, use \"Sincronizar por uma fala\" abaixo.": "Dieses Video ist eine andere Schnittfassung (andere Länge). Der Untertitel der richtigen Folge wurde angewendet: Wenn er zu früh oder zu spät ist, nutze unten \"Über einen Satz synchronisieren\".",
-"Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Über einen Satz synchronisieren (pausiert, du wählst den zuletzt gehörten Satz)"
+"Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Über einen Satz synchronisieren (pausiert, du wählst den zuletzt gehörten Satz)",
+"As marcadas com ✓ foram conferidas com este episódio. Escolha uma.": "Die mit ✓ markierten wurden mit dieser Folge abgeglichen. Wähle einen.",
+"✓ Conferida com este episódio": "✓ Mit dieser Folge abgeglichen"
 }
