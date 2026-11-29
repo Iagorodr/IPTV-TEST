@@ -751,5 +751,14 @@
 "Este vídeo tem outra edição (duração diferente). Aplicada a legenda do episódio certo: se ficar adiantada ou atrasada, use \"Sincronizar por uma fala\" abaixo.": "Dieses Video ist eine andere Schnittfassung (andere Länge). Der Untertitel der richtigen Folge wurde angewendet: Wenn er zu früh oder zu spät ist, nutze unten \"Über einen Satz synchronisieren\".",
 "Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Über einen Satz synchronisieren (pausiert, du wählst den zuletzt gehörten Satz)",
 "As marcadas com ✓ foram conferidas com este episódio. Escolha uma.": "Die mit ✓ markierten wurden mit dieser Folge abgeglichen. Wähle einen.",
-"✓ Conferida com este episódio": "✓ Mit dieser Folge abgeglichen"
+"✓ Conferida com este episódio": "✓ Mit dieser Folge abgeglichen",
+"✓ Ficou certo": "✓ Passt",
+"Desfeito. Deixe o vídeo rodar mais um pouco e tente de novo, ou sincronize por uma fala.": "Rückgängig gemacht. Lass das Video noch etwas laufen und versuch es erneut, oder synchronisiere über einen Satz.",
+"✗ Não ficou: desfazer": "✗ Passt nicht: rückgängig",
+"Comparando as falas com o som do vídeo...": "Vergleiche die Sätze mit dem Ton des Videos...",
+"Ouvindo o vídeo para encaixar a legenda... ({0} s de 90). Deixe tocar.": "Höre das Video, um den Untertitel anzupassen... ({0} s von 90). Lass es laufen.",
+"Não consigo ouvir o som deste vídeo (ele vai direto para a TV ou soundbar). Use \"Sincronizar por uma fala\".": "Ich kann den Ton dieses Videos nicht hören (er geht direkt an TV oder Soundbar). Nutze \"Über einen Satz synchronisieren\".",
+"Não deu para ter certeza pelo som. Use \"Sincronizar por uma fala\".": "Über den Ton nicht sicher. Nutze \"Über einen Satz synchronisieren\".",
+"Prévia: legenda movida {0} s. Veja se as falas batem e confirme.": "Vorschau: Untertitel um {0} s verschoben. Prüfe, ob die Sätze passen, und bestätige.",
+"Sincronizar automático (ouve o vídeo e encaixa)": "Automatisch synchronisieren (hört das Video und passt an)"
 }

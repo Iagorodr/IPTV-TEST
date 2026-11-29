@@ -751,3 +751,12 @@
 750	Synchroniseren via een zin (pauzeert en je kiest de laatst gehoorde zin)
 751	De met ✓ gemarkeerde zijn gecontroleerd met deze aflevering. Kies er een.
 752	✓ Gecontroleerd met deze aflevering
+753	✓ Klopt
+754	Ongedaan. Laat de video nog wat lopen en probeer opnieuw, of synchroniseer via een zin.
+755	✗ Klopt niet: ongedaan maken
+756	Zinnen vergelijken met het geluid van de video...
+757	Luisteren naar de video om de ondertitel te passen... ({0} s van 90). Laat hem lopen.
+758	Ik hoor het geluid van deze video niet (het gaat direct naar de tv of soundbar). Gebruik "Synchroniseren via een zin".
+759	Niet zeker op basis van het geluid. Gebruik "Synchroniseren via een zin".
+760	Voorbeeld: ondertitel {0} s verschoven. Kijk of de zinnen kloppen en bevestig.
+761	Automatisch synchroniseren (luistert naar de video en past)

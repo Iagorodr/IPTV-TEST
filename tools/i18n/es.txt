@@ -751,3 +751,12 @@
 750	Sincronizar por una frase (pausa y eliges la última frase oída)
 751	Los marcados con ✓ se comprobaron con este episodio. Elige uno.
 752	✓ Comprobado con este episodio
+753	✓ Quedó bien
+754	Deshecho. Deja que el vídeo avance un poco más y vuelve a intentarlo, o sincroniza por una frase.
+755	✗ No quedó: deshacer
+756	Comparando las frases con el sonido del vídeo...
+757	Escuchando el vídeo para ajustar el subtítulo... ({0} s de 90). Déjalo sonar.
+758	No puedo oír el sonido de este vídeo (va directo a la TV o barra de sonido). Usa "Sincronizar por una frase".
+759	No se pudo asegurar por el sonido. Usa "Sincronizar por una frase".
+760	Vista previa: subtítulo movido {0} s. Comprueba que las frases coinciden y confirma.
+761	Sincronizar automático (escucha el vídeo y ajusta)

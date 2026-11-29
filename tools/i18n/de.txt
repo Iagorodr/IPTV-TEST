@@ -751,3 +751,12 @@
 750	Über einen Satz synchronisieren (pausiert, du wählst den zuletzt gehörten Satz)
 751	Die mit ✓ markierten wurden mit dieser Folge abgeglichen. Wähle einen.
 752	✓ Mit dieser Folge abgeglichen
+753	✓ Passt
+754	Rückgängig gemacht. Lass das Video noch etwas laufen und versuch es erneut, oder synchronisiere über einen Satz.
+755	✗ Passt nicht: rückgängig
+756	Vergleiche die Sätze mit dem Ton des Videos...
+757	Höre das Video, um den Untertitel anzupassen... ({0} s von 90). Lass es laufen.
+758	Ich kann den Ton dieses Videos nicht hören (er geht direkt an TV oder Soundbar). Nutze "Über einen Satz synchronisieren".
+759	Über den Ton nicht sicher. Nutze "Über einen Satz synchronisieren".
+760	Vorschau: Untertitel um {0} s verschoben. Prüfe, ob die Sätze passen, und bestätige.
+761	Automatisch synchronisieren (hört das Video und passt an)

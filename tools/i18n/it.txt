@@ -751,3 +751,12 @@
 750	Sincronizza con una battuta (mette in pausa e scegli l’ultima battuta sentita)
 751	Quelli con ✓ sono stati verificati con questo episodio. Scegline uno.
 752	✓ Verificato con questo episodio
+753	✓ Va bene
+754	Annullato. Lascia andare il video ancora un po’ e riprova, o sincronizza con una battuta.
+755	✗ Non va: annulla
+756	Confronto delle battute con l’audio del video...
+757	Ascolto il video per allineare il sottotitolo... ({0} s su 90). Lascialo andare.
+758	Non riesco a sentire l’audio di questo video (va diretto alla TV o soundbar). Usa "Sincronizza con una battuta".
+759	Non sono sicuro dall’audio. Usa "Sincronizza con una battuta".
+760	Anteprima: sottotitolo spostato di {0} s. Controlla che le battute coincidano e conferma.
+761	Sincronizzazione automatica (ascolta il video e allinea)

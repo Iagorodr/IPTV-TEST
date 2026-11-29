@@ -751,5 +751,14 @@
 "Este vídeo tem outra edição (duração diferente). Aplicada a legenda do episódio certo: se ficar adiantada ou atrasada, use \"Sincronizar por uma fala\" abaixo.": "Cette vidéo est un autre montage (durée différente). Le sous-titre du bon épisode a été appliqué : s’il est en avance ou en retard, utilisez « Synchroniser par une réplique » ci-dessous.",
 "Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Synchroniser par une réplique (pause, puis choisissez la dernière réplique entendue)",
 "As marcadas com ✓ foram conferidas com este episódio. Escolha uma.": "Ceux marqués ✓ ont été vérifiés avec cet épisode. Choisissez-en un.",
-"✓ Conferida com este episódio": "✓ Vérifié avec cet épisode"
+"✓ Conferida com este episódio": "✓ Vérifié avec cet épisode",
+"✓ Ficou certo": "✓ C’est bon",
+"Desfeito. Deixe o vídeo rodar mais um pouco e tente de novo, ou sincronize por uma fala.": "Annulé. Laissez la vidéo tourner encore un peu et réessayez, ou synchronisez par une réplique.",
+"✗ Não ficou: desfazer": "✗ Pas bon : annuler",
+"Comparando as falas com o som do vídeo...": "Comparaison des répliques avec le son de la vidéo...",
+"Ouvindo o vídeo para encaixar a legenda... ({0} s de 90). Deixe tocar.": "Écoute de la vidéo pour caler le sous-titre... ({0} s sur 90). Laissez tourner.",
+"Não consigo ouvir o som deste vídeo (ele vai direto para a TV ou soundbar). Use \"Sincronizar por uma fala\".": "Je n’entends pas le son de cette vidéo (il part directement vers la TV ou la barre de son). Utilisez « Synchroniser par une réplique ».",
+"Não deu para ter certeza pelo som. Use \"Sincronizar por uma fala\".": "Impossible d’être sûr avec le son. Utilisez « Synchroniser par une réplique ».",
+"Prévia: legenda movida {0} s. Veja se as falas batem e confirme.": "Aperçu : sous-titre décalé de {0} s. Vérifiez que les répliques correspondent et confirmez.",
+"Sincronizar automático (ouve o vídeo e encaixa)": "Synchronisation auto (écoute la vidéo et cale)"
 }

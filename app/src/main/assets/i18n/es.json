@@ -751,5 +751,14 @@
 "Este vídeo tem outra edição (duração diferente). Aplicada a legenda do episódio certo: se ficar adiantada ou atrasada, use \"Sincronizar por uma fala\" abaixo.": "Este vídeo es otra edición (duración distinta). Se aplicó el subtítulo del episodio correcto: si va adelantado o atrasado, usa \"Sincronizar por una frase\" abajo.",
 "Sincronizar por uma fala (pausa e você escolhe a última fala ouvida)": "Sincronizar por una frase (pausa y eliges la última frase oída)",
 "As marcadas com ✓ foram conferidas com este episódio. Escolha uma.": "Los marcados con ✓ se comprobaron con este episodio. Elige uno.",
-"✓ Conferida com este episódio": "✓ Comprobado con este episodio"
+"✓ Conferida com este episódio": "✓ Comprobado con este episodio",
+"✓ Ficou certo": "✓ Quedó bien",
+"Desfeito. Deixe o vídeo rodar mais um pouco e tente de novo, ou sincronize por uma fala.": "Deshecho. Deja que el vídeo avance un poco más y vuelve a intentarlo, o sincroniza por una frase.",
+"✗ Não ficou: desfazer": "✗ No quedó: deshacer",
+"Comparando as falas com o som do vídeo...": "Comparando las frases con el sonido del vídeo...",
+"Ouvindo o vídeo para encaixar a legenda... ({0} s de 90). Deixe tocar.": "Escuchando el vídeo para ajustar el subtítulo... ({0} s de 90). Déjalo sonar.",
+"Não consigo ouvir o som deste vídeo (ele vai direto para a TV ou soundbar). Use \"Sincronizar por uma fala\".": "No puedo oír el sonido de este vídeo (va directo a la TV o barra de sonido). Usa \"Sincronizar por una frase\".",
+"Não deu para ter certeza pelo som. Use \"Sincronizar por uma fala\".": "No se pudo asegurar por el sonido. Usa \"Sincronizar por una frase\".",
+"Prévia: legenda movida {0} s. Veja se as falas batem e confirme.": "Vista previa: subtítulo movido {0} s. Comprueba que las frases coinciden y confirma.",
+"Sincronizar automático (ouve o vídeo e encaixa)": "Sincronizar automático (escucha el vídeo y ajusta)"
 }
