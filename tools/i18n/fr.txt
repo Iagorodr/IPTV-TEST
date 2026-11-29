@@ -730,3 +730,4 @@
 729	La liste {0} n’a pas répondu ({1}) ; affichage des autres uniquement.
 730	elle est revenue vide
 731	La liste {0} n’a pas répondu ({1}) ; j’ai utilisé sa dernière copie enregistrée.
+732	Liste {0} : {1} chaînes

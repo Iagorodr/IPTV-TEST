@@ -730,5 +730,6 @@
 "A lista {0} não respondeu ({1}); mantive a versão anterior.": "La liste {0} n’a pas répondu ({1}) ; j’ai gardé la version précédente.",
 "A lista {0} não respondeu ({1}); mostrando só as outras.": "La liste {0} n’a pas répondu ({1}) ; affichage des autres uniquement.",
 "veio vazia": "elle est revenue vide",
-"A lista {0} não respondeu ({1}); usei a última cópia dela.": "La liste {0} n’a pas répondu ({1}) ; j’ai utilisé sa dernière copie enregistrée."
+"A lista {0} não respondeu ({1}); usei a última cópia dela.": "La liste {0} n’a pas répondu ({1}) ; j’ai utilisé sa dernière copie enregistrée.",
+"Lista {0}: {1} canais": "Liste {0} : {1} chaînes"
 }

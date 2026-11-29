@@ -730,5 +730,6 @@
 "A lista {0} não respondeu ({1}); mantive a versão anterior.",
 "A lista {0} não respondeu ({1}); mostrando só as outras.",
 "veio vazia",
-"A lista {0} não respondeu ({1}); usei a última cópia dela."
+"A lista {0} não respondeu ({1}); usei a última cópia dela.",
+"Lista {0}: {1} canais"
 ]

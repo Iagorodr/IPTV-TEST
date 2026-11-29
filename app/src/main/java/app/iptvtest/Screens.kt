@@ -1548,6 +1548,15 @@ private fun ListsSection(vm: MainViewModel) {
                         Spacer(Modifier.height(6.dp))
                         Text(vm.accountInfo, color = Muted, fontSize = 12.sp)
                     }
+                    val counts = if (vm.mergeLists) vm.listChannelCounts() else null
+                    if (counts != null) {
+                        Spacer(Modifier.height(6.dp))
+                        Text(
+                            counts.mapIndexed { i, n -> tr("Lista {0}: {1} canais", i + 1, n) + if (n == 0) " ⚠" else "" }.joinToString("  ·  "),
+                            color = Muted,
+                            fontSize = 12.sp,
+                        )
+                    }
                 }
             }
         }

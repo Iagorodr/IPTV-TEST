@@ -730,3 +730,4 @@
 729	List {0} did not respond ({1}); showing only the others.
 730	it came back empty
 731	List {0} did not respond ({1}); I used its last saved copy.
+732	List {0}: {1} channels

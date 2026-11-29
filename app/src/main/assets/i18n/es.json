@@ -730,5 +730,6 @@
 "A lista {0} não respondeu ({1}); mantive a versão anterior.": "La lista {0} no respondió ({1}); mantuve la versión anterior.",
 "A lista {0} não respondeu ({1}); mostrando só as outras.": "La lista {0} no respondió ({1}); mostrando solo las otras.",
 "veio vazia": "vino vacía",
-"A lista {0} não respondeu ({1}); usei a última cópia dela.": "La lista {0} no respondió ({1}); usé su última copia guardada."
+"A lista {0} não respondeu ({1}); usei a última cópia dela.": "La lista {0} no respondió ({1}); usé su última copia guardada.",
+"Lista {0}: {1} canais": "Lista {0}: {1} canales"
 }
