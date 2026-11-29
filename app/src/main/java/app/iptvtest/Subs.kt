@@ -12,7 +12,15 @@ import java.net.URLEncoder
 /** O que procurar: nome e ano do título; em séries, temporada e episódio. */
 class SubQuery(val name: String, val year: String, val season: Int = 0, val episode: Int = 0)
 
-class SubResult(val fileId: Long, val lang: String, val release: String, val downloads: Int, val hearing: Boolean)
+class SubResult(
+    val fileId: Long,
+    val lang: String,
+    val release: String,
+    val downloads: Int,
+    val hearing: Boolean,
+    /** O que o OpenSubtitles diz que a legenda é (ex.: "Lupin · T3 E1"), para a pessoa conferir. */
+    val what: String = "",
+)
 
 /**
  * Legendas baixadas do OpenSubtitles (chave e conta vêm do GitHub na compilação). Cada legenda fica guardada
@@ -84,20 +92,46 @@ object Subs {
 
     private fun enc(s: String) = URLEncoder.encode(s, "UTF-8")
 
+    /** Nome sem "(2021)", "[4K]" nem ano solto no fim, para comparar com o que o OpenSubtitles guarda. */
+    private fun cleanName(n: String): String =
+        n.replace(Regex("\\(.*?\\)|\\[.*?]"), " ").replace(Regex("\\s+(19|20)\\d{2}$"), "").trim()
+
     suspend fun search(q: SubQuery, lang: String): List<SubResult> = withContext(Dispatchers.IO) {
-        var p = "/subtitles?languages=" + enc(lang) + "&query=" + enc(q.name.lowercase())
-        if (q.season > 0) p += "&season_number=" + q.season + "&episode_number=" + q.episode
+        val name = cleanName(q.name).ifEmpty { q.name }
+        val series = q.season > 0
+        var p = "/subtitles?languages=" + enc(lang) + "&query=" + enc(name.lowercase()) + "&type=" + (if (series) "episode" else "movie")
+        if (series) p += "&season_number=" + q.season + "&episode_number=" + q.episode
         else if (q.year.length == 4) p += "&year=" + q.year
         val r = read(conn(p, "GET", null, false))
         val arr = r.optJSONArray("data") ?: return@withContext emptyList()
-        val out = ArrayList<SubResult>()
+        val want = Organizer.fold(name)
+        class Cand(val res: SubResult, val exact: Boolean, val loose: Boolean, val score: Int)
+        val cands = ArrayList<Cand>()
         for (i in 0 until arr.length()) {
             val a = arr.optJSONObject(i)?.optJSONObject("attributes") ?: continue
             val files = a.optJSONArray("files") ?: continue
             val f = files.optJSONObject(0) ?: continue
-            out.add(SubResult(f.optLong("file_id"), a.optString("language"), a.optString("release"), a.optInt("download_count"), a.optBoolean("hearing_impaired")))
+            val fd = a.optJSONObject("feature_details")
+            val title = fd?.optString("parent_title")?.ifEmpty { null } ?: fd?.optString("title")?.ifEmpty { null } ?: fd?.optString("movie_name") ?: ""
+            val fs = fd?.optInt("season_number") ?: 0
+            val fe = fd?.optInt("episode_number") ?: 0
+            val fy = fd?.optInt("year") ?: 0
+            // episódio errado = legenda de outra cena
+            if (series && ((fs > 0 && fs != q.season) || (fe > 0 && fe != q.episode))) continue
+            if (!series && q.year.length == 4 && fy > 0 && Math.abs(fy - q.year.toInt()) > 1) continue
+            val got = Organizer.fold(title)
+            val exact = got.isNotEmpty() && got == want
+            val loose = got.isNotEmpty() && !exact && (" $got ".contains(" $want ") || " $want ".contains(" $got "))
+            var score = a.optInt("download_count")
+            if (a.optBoolean("from_trusted")) score += 5_000
+            if (a.optBoolean("ai_translated") || a.optBoolean("machine_translated")) score -= 1_000_000
+            if (a.optBoolean("hearing_impaired")) score -= 100
+            val what = (if (title.isNotEmpty()) title else "") + (if (series && fs > 0) " · T$fs E$fe" else if (fy > 0) " · $fy" else "")
+            cands.add(Cand(SubResult(f.optLong("file_id"), a.optString("language"), a.optString("release"), a.optInt("download_count"), a.optBoolean("hearing_impaired"), what), exact, loose, score))
         }
-        out.sortedByDescending { it.downloads }.take(10)
+        // primeiro o título idêntico, depois os parecidos; só se nenhum bater (título traduzido na lista) mostra o resto
+        val pick = cands.filter { it.exact }.ifEmpty { cands.filter { it.loose } }.ifEmpty { cands }
+        pick.sortedByDescending { it.score }.map { it.res }.take(10)
     }
 
     private fun dir(ctx: Context): File = File(ctx.cacheDir, "subs").also { it.mkdirs() }
