@@ -731,3 +731,8 @@
 730	kwam leeg terug
 731	Lijst {0} reageerde niet ({1}); ik heb de laatst opgeslagen kopie gebruikt.
 732	Lijst {0}: {1} zenders
+733	Ondertitels 0,5 s eerder
+734	Ondertitels 0,5 s later
+735	huidige verschuiving: {0} s
+736	Deze ondertitel lijkt van een andere versie van de video (eindigt op {0} min; de video duurt {1} min). Loopt hij niet synchroon, kies een andere.
+737	✓ Gesynchroniseerd met deze video

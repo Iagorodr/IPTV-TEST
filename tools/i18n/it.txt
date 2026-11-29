@@ -731,3 +731,8 @@
 730	è arrivata vuota
 731	La lista {0} non ha risposto ({1}); ho usato la sua ultima copia salvata.
 732	Lista {0}: {1} canali
+733	Sottotitoli 0,5 s prima
+734	Sottotitoli 0,5 s dopo
+735	regolazione attuale: {0} s
+736	Questo sottotitolo sembra di un’altra versione del video (finisce a {0} min; il video dura {1} min). Se è sfasato, scegline un altro.
+737	✓ Sincronizzato con questo video

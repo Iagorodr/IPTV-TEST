@@ -731,5 +731,10 @@
 "A lista {0} não respondeu ({1}); mostrando só as outras.": "La liste {0} n’a pas répondu ({1}) ; affichage des autres uniquement.",
 "veio vazia": "elle est revenue vide",
 "A lista {0} não respondeu ({1}); usei a última cópia dela.": "La liste {0} n’a pas répondu ({1}) ; j’ai utilisé sa dernière copie enregistrée.",
-"Lista {0}: {1} canais": "Liste {0} : {1} chaînes"
+"Lista {0}: {1} canais": "Liste {0} : {1} chaînes",
+"Legenda 0,5 s mais cedo": "Sous-titres 0,5 s plus tôt",
+"Legenda 0,5 s mais tarde": "Sous-titres 0,5 s plus tard",
+"ajuste atual: {0} s": "décalage actuel : {0} s",
+"Essa legenda parece ser de outra versão deste vídeo (termina em {0} min; o vídeo tem {1} min). Se ficar fora de tempo, escolha outra.": "Ce sous-titre semble être d’une autre version de la vidéo (il se termine à {0} min ; la vidéo dure {1} min). S’il est décalé, choisissez-en un autre.",
+"✓ Sincronizada com este vídeo": "✓ Synchronisé avec cette vidéo"
 }

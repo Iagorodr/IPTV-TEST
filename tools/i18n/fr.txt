@@ -731,3 +731,8 @@
 730	elle est revenue vide
 731	La liste {0} n’a pas répondu ({1}) ; j’ai utilisé sa dernière copie enregistrée.
 732	Liste {0} : {1} chaînes
+733	Sous-titres 0,5 s plus tôt
+734	Sous-titres 0,5 s plus tard
+735	décalage actuel : {0} s
+736	Ce sous-titre semble être d’une autre version de la vidéo (il se termine à {0} min ; la vidéo dure {1} min). S’il est décalé, choisissez-en un autre.
+737	✓ Synchronisé avec cette vidéo

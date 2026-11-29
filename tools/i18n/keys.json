@@ -731,5 +731,10 @@
 "A lista {0} não respondeu ({1}); mostrando só as outras.",
 "veio vazia",
 "A lista {0} não respondeu ({1}); usei a última cópia dela.",
-"Lista {0}: {1} canais"
+"Lista {0}: {1} canais",
+"Legenda 0,5 s mais cedo",
+"Legenda 0,5 s mais tarde",
+"ajuste atual: {0} s",
+"Essa legenda parece ser de outra versão deste vídeo (termina em {0} min; o vídeo tem {1} min). Se ficar fora de tempo, escolha outra.",
+"✓ Sincronizada com este vídeo"
 ]

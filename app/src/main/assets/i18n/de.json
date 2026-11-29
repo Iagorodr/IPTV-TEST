@@ -731,5 +731,10 @@
 "A lista {0} não respondeu ({1}); mostrando só as outras.": "Liste {0} hat nicht geantwortet ({1}); es werden nur die anderen angezeigt.",
 "veio vazia": "kam leer zurück",
 "A lista {0} não respondeu ({1}); usei a última cópia dela.": "Liste {0} hat nicht geantwortet ({1}); ich habe die zuletzt gespeicherte Kopie verwendet.",
-"Lista {0}: {1} canais": "Liste {0}: {1} Sender"
+"Lista {0}: {1} canais": "Liste {0}: {1} Sender",
+"Legenda 0,5 s mais cedo": "Untertitel 0,5 s früher",
+"Legenda 0,5 s mais tarde": "Untertitel 0,5 s später",
+"ajuste atual: {0} s": "aktuelle Verschiebung: {0} s",
+"Essa legenda parece ser de outra versão deste vídeo (termina em {0} min; o vídeo tem {1} min). Se ficar fora de tempo, escolha outra.": "Dieser Untertitel gehört wohl zu einer anderen Version des Videos (endet bei {0} Min.; das Video dauert {1} Min.). Wenn er nicht passt, wähle einen anderen.",
+"✓ Sincronizada com este vídeo": "✓ Mit diesem Video synchron"
 }

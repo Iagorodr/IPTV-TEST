@@ -731,5 +731,10 @@
 "A lista {0} não respondeu ({1}); mostrando só as outras.": "Lijst {0} reageerde niet ({1}); alleen de andere worden getoond.",
 "veio vazia": "kwam leeg terug",
 "A lista {0} não respondeu ({1}); usei a última cópia dela.": "Lijst {0} reageerde niet ({1}); ik heb de laatst opgeslagen kopie gebruikt.",
-"Lista {0}: {1} canais": "Lijst {0}: {1} zenders"
+"Lista {0}: {1} canais": "Lijst {0}: {1} zenders",
+"Legenda 0,5 s mais cedo": "Ondertitels 0,5 s eerder",
+"Legenda 0,5 s mais tarde": "Ondertitels 0,5 s later",
+"ajuste atual: {0} s": "huidige verschuiving: {0} s",
+"Essa legenda parece ser de outra versão deste vídeo (termina em {0} min; o vídeo tem {1} min). Se ficar fora de tempo, escolha outra.": "Deze ondertitel lijkt van een andere versie van de video (eindigt op {0} min; de video duurt {1} min). Loopt hij niet synchroon, kies een andere.",
+"✓ Sincronizada com este vídeo": "✓ Gesynchroniseerd met deze video"
 }
