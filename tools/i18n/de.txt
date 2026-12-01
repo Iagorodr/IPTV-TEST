@@ -760,3 +760,11 @@
 759	Über den Ton nicht sicher. Nutze "Über einen Satz synchronisieren".
 760	Vorschau: Untertitel um {0} s verschoben. Prüfe, ob die Sätze passen, und bestätige.
 761	Automatisch synchronisieren (hört das Video und passt an)
+762	🎧 Untertitel wird mit dem Ton synchronisiert...
+763	✓ Untertitel mit dem Ton synchronisiert
+764	Synchronisieren nicht möglich: Der Ton dieses Videos geht direkt an TV oder Soundbar. Untertitel nicht angepasst.
+765	Konnte nicht sicher synchronisieren. Untertitel nicht angepasst.
+766	Untertitel mit den Dialogen des Videos synchronisieren? Die App hört beim Zuschauen mit und passt den Untertitel selbst an (dauert 1 bis 3 Minuten).
+767	Ja, synchronisieren
+768	Nein, so verwenden
+769	Heruntergeladen: 

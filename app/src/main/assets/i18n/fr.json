@@ -760,5 +760,13 @@
 "Não consigo ouvir o som deste vídeo (ele vai direto para a TV ou soundbar). Use \"Sincronizar por uma fala\".": "Je n’entends pas le son de cette vidéo (il part directement vers la TV ou la barre de son). Utilisez « Synchroniser par une réplique ».",
 "Não deu para ter certeza pelo som. Use \"Sincronizar por uma fala\".": "Impossible d’être sûr avec le son. Utilisez « Synchroniser par une réplique ».",
 "Prévia: legenda movida {0} s. Veja se as falas batem e confirme.": "Aperçu : sous-titre décalé de {0} s. Vérifiez que les répliques correspondent et confirmez.",
-"Sincronizar automático (ouve o vídeo e encaixa)": "Synchronisation auto (écoute la vidéo et cale)"
+"Sincronizar automático (ouve o vídeo e encaixa)": "Synchronisation auto (écoute la vidéo et cale)",
+"🎧 Sincronizando a legenda com o áudio do vídeo...": "🎧 Synchronisation du sous-titre avec le son de la vidéo...",
+"✓ Legenda sincronizada com o áudio": "✓ Sous-titre synchronisé avec le son",
+"Não dá para sincronizar: o som deste vídeo vai direto para a TV ou soundbar. Legenda sem ajuste.": "Synchronisation impossible : le son de cette vidéo part directement vers la TV ou la barre de son. Sous-titre non ajusté.",
+"Não consegui sincronizar com certeza. Legenda sem ajuste.": "Impossible de synchroniser avec certitude. Sous-titre non ajusté.",
+"Sincronizar a legenda com as falas do vídeo? O app ouve o som enquanto você assiste e encaixa a legenda sozinho (leva de 1 a 3 minutos).": "Synchroniser le sous-titre avec les dialogues de la vidéo ? L’app écoute le son pendant que vous regardez et cale le sous-titre toute seule (1 à 3 minutes).",
+"Sim, sincronizar": "Oui, synchroniser",
+"Não, usar como baixada": "Non, utiliser tel quel",
+"Baixada: ": "Téléchargé : "
 }
