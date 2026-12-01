@@ -40,3 +40,4 @@ for ep in (2,1,3):
             print("   --- 14:00 a 16:00 ---")
             for c in cues:
                 if 840000<=c[0]<=960000: print("   %s  %s"%(mmss(c[0]),c[2][:110]))
+# rerun
