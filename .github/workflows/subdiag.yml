@@ -9,11 +9,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/subdiag/diag.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: subtexts
-          path: sub_texts.txt
         env:
           OS_KEY: ${{ secrets.OPENSUBTITLES_KEY }}
           OS_USER: ${{ secrets.OPENSUBTITLES_USER }}
           OS_PASS: ${{ secrets.OPENSUBTITLES_PASS }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: subtexts
+          path: sub_texts.txt

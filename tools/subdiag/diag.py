@@ -39,3 +39,4 @@ for ep in (2,1,3):
             if KEY.search(c[2]): print("   ACHEI %s  %s"%(mmss(c[0]),c[2][:100]))
         for c in cues: OUT.write("E%d|%s|%s|%s\n"%(ep,lang,mmss(c[0]),c[2][:200]))
 # rerun2
+# r3
