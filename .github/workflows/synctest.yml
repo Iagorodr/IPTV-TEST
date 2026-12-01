@@ -35,4 +35,6 @@ jobs:
       - name: Rodar o teste
         env:
           SYNC_TEST_DIR: /tmp/st
-        run: set -o pipefail; gradle :app:testReleaseUnitTest --tests app.iptvtest.SyncTest --no-daemon -i 2>&1 | grep -E "ACERTOU|RECUSOU|ERROU|FALSO|ok-neg|RESUMO|falas:|FAILED|BUILD|e: " | head -400
+        run: |
+          set -o pipefail
+          gradle :app:testReleaseUnitTest --tests app.iptvtest.SyncTest --no-daemon -i 2>&1 | grep -E "ACERTOU|RECUSOU|ERROU|FALSO|ok-neg|RESUMO|falas:|FAILED|BUILD|^e: " | head -400
