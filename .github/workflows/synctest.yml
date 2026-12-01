@@ -22,6 +22,7 @@ jobs:
           curl -sSL -o mfx.aif "$B/TOS_MUSIC%2BFX_NO_DIALOGUE.aif"
           for f in s51.ac3 st.aif mfx.aif; do ffprobe -v error -show_entries stream=channels,sample_rate,duration -of csv=p=0 $f; done
           ffmpeg -v error -i s51.ac3 -ar 16000 -f f32le tos51.f32
+          ffmpeg -v error -i s51.ac3 -ar 16000 -ac 2 -f f32le tos51down.f32
           ffmpeg -v error -i st.aif -ar 16000 -ac 2 -f f32le tosst.f32
           ffmpeg -v error -i mfx.aif -ar 16000 -ac 2 -f f32le tosmfx.f32
           ls -la

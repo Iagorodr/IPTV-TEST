@@ -63,6 +63,54 @@ class SyncTest {
         return FloatArray(sums.size) { if (cnts[it] > 0) sums[it] / cnts[it] else Float.NaN }
     }
 
+    /** Por 0,1 s: energia do meio e do lado (pré-ênfase) e do meio filtrado 300-3400 Hz. */
+    private fun midSide(f: File): List<FloatArray> {
+        val rate = 16000
+        val perStep = rate / 10
+        val out = ArrayList<FloatArray>()
+        val bytes = ByteArray(perStep * 2 * 4)
+        var pm = 0f
+        var ps = 0f
+        // passa-faixa simples: dois filtros de 1ª ordem
+        var hpPrevIn = 0f
+        var hpPrevOut = 0f
+        var lp = 0f
+        val aHp = 0.89f // ~300 Hz
+        val aLp = 0.75f // ~3400 Hz
+        DataInputStream(BufferedInputStream(FileInputStream(f), 1 shl 20)).use { inp ->
+            while (true) {
+                try {
+                    inp.readFully(bytes)
+                } catch (e: EOFException) {
+                    break
+                }
+                val bb = ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN)
+                var em = 0.0
+                var es = 0.0
+                var eb = 0.0
+                for (k in 0 until perStep) {
+                    val l = bb.float
+                    val r = bb.float
+                    val m = (l + r) / 2
+                    val sd = (l - r) / 2
+                    val dm = m - 0.95f * pm
+                    val ds = sd - 0.95f * ps
+                    pm = m
+                    ps = sd
+                    em += dm * dm
+                    es += ds * ds
+                    val hp = aHp * (hpPrevOut + m - hpPrevIn)
+                    hpPrevIn = m
+                    hpPrevOut = hp
+                    lp += (1 - aLp) * (hp - lp)
+                    eb += lp * lp
+                }
+                out.add(floatArrayOf(Math.sqrt(em / perStep).toFloat(), Math.sqrt(es / perStep).toFloat(), Math.sqrt(eb / perStep).toFloat()))
+            }
+        }
+        return out
+    }
+
     /**
      * Monta o som de um "vídeo editado": [extra] s a mais no começo (negativo = faltando) e, se [cut], 30 s cortados
      * a partir dos 4 min do filme. Só os passos de [w0] a [w0]+[len] (tempo do vídeo) foram "ouvidos".
@@ -87,6 +135,12 @@ class SyncTest {
         )
         val noVoice = levels(File(d, "tosmfx.f32"), 16000, 2)
         for ((k, v) in films + mapOf("mfx" to noVoice)) File(d, "lv_$k.txt").writeText(v.joinToString("\n"))
+        // dados para estudar som estéreo: volume do meio (L+R) e do lado (L-R), com e sem filtro de voz
+        for (name in listOf("tosst", "tos51down", "tosmfx")) {
+            val f = File(d, "$name.f32")
+            if (!f.exists()) continue
+            File(d, "ms_$name.txt").writeText(midSide(f).joinToString("\n") { it.joinToString(",") })
+        }
         val subs = mapOf("en" to srt(File(d, "en.srt")), "pt-br" to srt(File(d, "ptbr.srt")))
         val dur = films.values.first().size * 100L
         val reversed = subs["en"]!!.map { Pair(dur - it.second, dur - it.first) }.sortedBy { it.first }
