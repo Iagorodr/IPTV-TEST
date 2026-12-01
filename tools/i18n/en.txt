@@ -769,3 +769,4 @@
 768	No, use as downloaded
 769	Downloaded: 
 770	Report sent to support.
+771	🎧 Syncing the subtitle with the video audio... {0} of 40 lines heard

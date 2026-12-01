@@ -769,3 +769,4 @@
 768	No, usa come scaricato
 769	Scaricato: 
 770	Segnalazione inviata al supporto.
+771	🎧 Sincronizzo il sottotitolo con l’audio del video... {0} di 40 battute ascoltate

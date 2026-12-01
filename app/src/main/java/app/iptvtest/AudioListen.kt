@@ -110,6 +110,17 @@ object AudioListen {
         return SyncMath.decide(level, spans, recentOnly, cache = cache, diag = diag)
     }
 
+    /** Trechos de voz ouvidos até agora (aproximado, para o contador na tela). */
+    fun bursts(): Int {
+        val level: FloatArray
+        synchronized(this) {
+            var last = MAX - 1
+            while (last > 0 && cnt[last] == 0) last--
+            level = FloatArray(last + 1) { if (cnt[it] > 0) sum[it] / cnt[it] else Float.NaN }
+        }
+        return SyncMath.bursts(level)
+    }
+
     /** Formato do som que chegou ao app (para o relatório de erro). */
     fun format(): String = "rate=$rate canais=$channels codificacao=$encoding"
 

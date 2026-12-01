@@ -769,3 +769,4 @@
 768	Non, utiliser tel quel
 769	Téléchargé : 
 770	Rapport envoyé au support.
+771	🎧 Synchronisation du sous-titre avec le son de la vidéo... {0} répliques entendues sur 40
