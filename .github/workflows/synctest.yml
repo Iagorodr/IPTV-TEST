@@ -38,3 +38,10 @@ jobs:
         run: |
           set -o pipefail
           gradle :app:testReleaseUnitTest --tests app.iptvtest.SyncTest --no-daemon -i 2>&1 | grep -E "ACERTOU|RECUSOU|ERROU|FALSO|ok-neg|RESUMO|falas:|FAILED|BUILD|^e: " | head -400
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sync-dados
+          path: |
+            /tmp/st/*.txt
+            /tmp/st/*.srt

@@ -86,6 +86,7 @@ class SyncTest {
             "estereo" to levels(File(d, "tosst.f32"), 16000, 2),
         )
         val noVoice = levels(File(d, "tosmfx.f32"), 16000, 2)
+        for ((k, v) in films + mapOf("mfx" to noVoice)) File(d, "lv_$k.txt").writeText(v.joinToString("\n"))
         val subs = mapOf("en" to srt(File(d, "en.srt")), "pt-br" to srt(File(d, "ptbr.srt")))
         val dur = films.values.first().size * 100L
         val reversed = subs["en"]!!.map { Pair(dur - it.second, dur - it.first) }.sortedBy { it.first }
