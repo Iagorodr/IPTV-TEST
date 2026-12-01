@@ -100,15 +100,18 @@ object AudioListen {
     }
 
     /** Atraso (ms) das falas [spans] pelo som ouvido, ou null se ainda não há certeza (veja [SyncMath.decide]). */
-    fun decide(spans: List<Pair<Long, Long>>, recentOnly: Boolean = false): Long? {
+    fun decide(spans: List<Pair<Long, Long>>, recentOnly: Boolean = false, diag: StringBuilder? = null): Long? {
         val level: FloatArray
         synchronized(this) {
             var last = MAX - 1
             while (last > 0 && cnt[last] == 0) last--
             level = FloatArray(last + 1) { if (cnt[it] > 0) sum[it] / cnt[it] else Float.NaN }
         }
-        return SyncMath.decide(level, spans, recentOnly, cache = cache)
+        return SyncMath.decide(level, spans, recentOnly, cache = cache, diag = diag)
     }
+
+    /** Formato do som que chegou ao app (para o relatório de erro). */
+    fun format(): String = "rate=$rate canais=$channels codificacao=$encoding"
 
     /** Recebeu algum som decodificado nos últimos segundos? (sem isso, o som está indo direto para a TV/soundbar) */
     fun lastHeardAt(): Long = lastAt
