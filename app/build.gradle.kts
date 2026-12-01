@@ -79,6 +79,7 @@ android {
 }
 
 dependencies {
+    testImplementation("junit:junit:4.13.2")
     // QR code do login pelo celular
     implementation("com.google.zxing:core:3.5.3")
 
@@ -101,4 +102,10 @@ dependencies {
     implementation("androidx.media3:media3-ui:$media3")
     // modo jogo: cor e contraste aplicados pela placa de vídeo, dentro do próprio player
     implementation("androidx.media3:media3-effect:$media3")
+}
+
+// teste da sincronia de legenda (app/src/test): mostra o resultado de cada caso no log do CI
+tasks.withType<Test> {
+    testLogging { showStandardStreams = true }
+    maxHeapSize = "2g"
 }

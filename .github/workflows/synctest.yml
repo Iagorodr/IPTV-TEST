@@ -1,0 +1,38 @@
+name: Teste da sincronia de legenda
+on:
+  push:
+    branches: [dev]
+    paths: ['app/src/main/java/app/iptvtest/SyncMath.kt', 'app/src/test/**', '.github/workflows/synctest.yml']
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar filme de teste (Tears of Steel, Blender, CC-BY)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          mkdir -p /tmp/st && cd /tmp/st
+          B=https://download.blender.org/demo/movies/ToS
+          curl -sSL -o en.srt $B/subtitles/TOS-en.srt
+          curl -sSL -o ptbr.srt $B/subtitles/TOS-PT-BR.srt
+          curl -sSL -o s51.ac3 "$B/Surround-TOS_DVDSURROUND-Dolby%205.1.ac3"
+          curl -sSL -o st.aif $B/TOS_DVDSTEREOMIX.aif
+          curl -sSL -o mfx.aif "$B/TOS_MUSIC%2BFX_NO_DIALOGUE.aif"
+          for f in s51.ac3 st.aif mfx.aif; do ffprobe -v error -show_entries stream=channels,sample_rate,duration -of csv=p=0 $f; done
+          ffmpeg -v error -i s51.ac3 -ar 16000 -f f32le tos51.f32
+          ffmpeg -v error -i st.aif -ar 16000 -ac 2 -f f32le tosst.f32
+          ffmpeg -v error -i mfx.aif -ar 16000 -ac 2 -f f32le tosmfx.f32
+          ls -la
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.10.2"
+      - name: Rodar o teste
+        env:
+          SYNC_TEST_DIR: /tmp/st
+        run: set -o pipefail; gradle :app:testReleaseUnitTest --tests app.iptvtest.SyncTest --no-daemon -i 2>&1 | grep -E "ACERTOU|RECUSOU|ERROU|FALSO|ok-neg|RESUMO|falas:|FAILED|BUILD|e: " | head -400
