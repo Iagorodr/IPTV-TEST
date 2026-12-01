@@ -36,6 +36,7 @@ object AudioListen {
         synchronized(this) {
             sum.fill(0f)
             cnt.fill(0)
+            cache.clear()
         }
     }
 
@@ -91,15 +92,22 @@ object AudioListen {
     /** Quantos segundos de som já foram ouvidos. */
     fun heardSecs(): Int = synchronized(this) { cnt.count { it > 0 } / 10 }
 
-    /** Encaixa as falas [spans] no som ouvido (a conta fica em [SyncMath]). */
-    fun fit(spans: List<Pair<Long, Long>>): SyncMath.Fit? {
+    private val cache = HashMap<Int, SyncMath.Piece>()
+
+    /** Legenda nova: os resultados guardados dos pedaços valiam para a anterior. */
+    fun newSubtitle() {
+        synchronized(this) { cache.clear() }
+    }
+
+    /** Atraso (ms) das falas [spans] pelo som ouvido, ou null se ainda não há certeza (veja [SyncMath.decide]). */
+    fun decide(spans: List<Pair<Long, Long>>, recentOnly: Boolean = false): Long? {
         val level: FloatArray
         synchronized(this) {
             var last = MAX - 1
             while (last > 0 && cnt[last] == 0) last--
             level = FloatArray(last + 1) { if (cnt[it] > 0) sum[it] / cnt[it] else Float.NaN }
         }
-        return SyncMath.fit(level, spans)
+        return SyncMath.decide(level, spans, recentOnly, cache = cache)
     }
 
     /** Recebeu algum som decodificado nos últimos segundos? (sem isso, o som está indo direto para a TV/soundbar) */

@@ -26,8 +26,9 @@ class SyncTest {
     }
 
     private fun srt(f: File): List<Pair<Long, Long>> = f.readLines(Charsets.ISO_8859_1).mapNotNull { l ->
-        val i = l.indexOf("-->")
-        if (i > 0) Pair(ts(l.substring(0, i)), ts(l.substring(i + 3))) else null
+        // a legenda em português deste filme usa "->" em vez de "-->"
+        val i = l.indexOf("->")
+        if (i > 0 && Regex("\\d+:\\d+:\\d+").containsMatchIn(l)) Pair(ts(l.substring(0, i)), ts(l.substring(i + 2))) else null
     }
 
     /** Volume da voz a cada 0,1 s do arquivo .f32 (float32 intercalado), em blocos de 1024 quadros como na TV. */
@@ -126,73 +127,86 @@ class SyncTest {
         return out
     }
 
+    /** Simula o app: ouve a partir de [w0] e, a cada 10 s, tenta decidir (até 6 min). Devolve (atraso, segundos) ou null. */
+    private fun listen(film: FloatArray, sp: List<Pair<Long, Long>>, extra: Double, cut: Boolean, w0: Int): Pair<Long, Int>? {
+        val cache = HashMap<Int, SyncMath.Piece>()
+        var t = 60
+        while (t <= 360) {
+            val off = SyncMath.decide(scenario(film, extra, cut, w0, t), sp, cache = cache)
+            if (off != null) return Pair(off, t)
+            t += 10
+        }
+        return null
+    }
+
     @Test
     fun filmeDeVerdade() {
         val d = dir ?: return
-        val films = mapOf(
+        val films = linkedMapOf(
             "5.1" to levels(File(d, "tos51.f32"), 16000, 6),
-            "estereo" to levels(File(d, "tosst.f32"), 16000, 2),
+            "5.1-em-estereo" to levels(File(d, "tos51down.f32"), 16000, 2),
+            "mix-estereo" to levels(File(d, "tosst.f32"), 16000, 2),
         )
         val noVoice = levels(File(d, "tosmfx.f32"), 16000, 2)
-        for ((k, v) in films + mapOf("mfx" to noVoice)) File(d, "lv_$k.txt").writeText(v.joinToString("\n"))
-        // dados para estudar som estéreo: volume do meio (L+R) e do lado (L-R), com e sem filtro de voz
-        for (name in listOf("tosst", "tos51down", "tosmfx")) {
-            val f = File(d, "$name.f32")
-            if (!f.exists()) continue
-            File(d, "ms_$name.txt").writeText(midSide(f).joinToString("\n") { it.joinToString(",") })
-        }
         val subs = mapOf("en" to srt(File(d, "en.srt")), "pt-br" to srt(File(d, "ptbr.srt")))
         val dur = films.values.first().size * 100L
         val reversed = subs["en"]!!.map { Pair(dur - it.second, dur - it.first) }.sortedBy { it.first }
         println("falas: en=${subs["en"]!!.size} pt-br=${subs["pt-br"]!!.size}; filme ${dur / 1000} s")
 
-        var ok = 0
-        var refused = 0
         var wrong = 0
-        var t = 0L
-        for ((fname, film) in films) for ((sname, sp) in subs) for (extra in doubleArrayOf(0.0, 4.3, -37.6, 125.2)) for (cut in booleanArrayOf(false, true)) {
-            for (w0 in intArrayOf(60, 200, 330, 450)) for (len in intArrayOf(90, 180)) {
-                val lv = scenario(film, extra, cut, w0, len)
-                // depois do corte, o vídeo está 30 s "adiantado" em relação ao filme
-                val filmAtEnd = (w0 + len) - extra
-                val expected = Math.round((extra - (if (cut && filmAtEnd > 240) 30.0 else 0.0)) * 1000)
-                val crosses = cut && (w0 - extra) < 270 && filmAtEnd > 240
-                val t0 = System.nanoTime()
-                val f = SyncMath.fit(lv, sp)
-                t += System.nanoTime() - t0
-                val tag = "$fname $sname extra=$extra corte=$cut ouvindo=${w0}s+${len}s"
-                if (f == null || !f.sure) {
+        for ((fname, film) in films) {
+            var ok = 0
+            var refused = 0
+            val times = ArrayList<Int>()
+            for ((sname, sp) in subs) for (extra in doubleArrayOf(0.0, 4.3, -37.6, 125.2)) for (w0 in intArrayOf(0, 100, 200, 300, 400)) {
+                val r = listen(film, sp, extra, false, w0)
+                val expected = Math.round(extra * 1000)
+                val tag = "$fname $sname diferença=${extra}s começou=${w0}s"
+                if (r == null) {
                     refused++
-                    println("RECUSOU  $tag  (melhor=${f?.offsetMs} r=${f?.ratio} metades=${f?.half1Ms}/${f?.half2Ms})")
-                } else if (Math.abs(f.offsetMs - expected) <= 500 || crosses) {
+                    println("RECUSOU  $tag")
+                } else if (Math.abs(r.first - expected) <= 500) {
                     ok++
-                    println("ACERTOU  $tag  achou=${f.offsetMs} certo=$expected r=${f.ratio}")
+                    times.add(r.second)
+                    println("ACERTOU  $tag  achou=${r.first} ms em ${r.second}s")
                 } else {
                     wrong++
-                    println("ERROU!!  $tag  achou=${f.offsetMs} certo=$expected r=${f.ratio}")
+                    println("ERROU!!  $tag  achou=${r.first} certo=$expected")
                 }
             }
+            times.sort()
+            println("RESUMO $fname: acertou $ok, recusou $refused; tempo típico ${times.getOrNull(times.size / 2)} s")
         }
-        // sem voz (só música e efeitos) e legenda de outro filme: nada pode ser aceito
+        // vídeo com 30 s cortados aos 4 min: ouvindo depois do corte, o atraso tem que ser o de depois do corte
+        for ((fname, film) in films) for (w0 in intArrayOf(300, 400)) {
+            val r = listen(film, subs["en"]!!, 0.0, true, w0)
+            val tag = "$fname corte começou=${w0}s"
+            if (r == null) println("RECUSOU  $tag")
+            else if (Math.abs(r.first + 30_000) <= 500) println("ACERTOU  $tag achou=${r.first}")
+            else {
+                wrong++
+                println("ERROU!!  $tag achou=${r.first} certo=-30000")
+            }
+        }
         var falsePos = 0
         var neg = 0
-        for (w0 in intArrayOf(60, 200, 330, 450)) for (len in intArrayOf(90, 180)) {
+        for (w0 in intArrayOf(0, 100, 200, 300, 400)) {
             for ((name, lv, sp) in listOf(
-                Triple("sem-voz", scenario(noVoice, 0.0, false, w0, len), subs["en"]!!),
-                Triple("legenda-errada", scenario(films["5.1"]!!, 0.0, false, w0, len), reversed),
+                Triple("sem-voz", noVoice, subs["en"]!!),
+                Triple("legenda-errada(5.1)", films["5.1"]!!, reversed),
+                Triple("legenda-errada(estereo)", films["mix-estereo"]!!, reversed),
             )) {
                 neg++
-                val f = SyncMath.fit(lv, sp)
-                if (f != null && f.sure && !(name == "sem-voz" && Math.abs(f.offsetMs) <= 500)) {
+                val r = listen(lv, sp, 0.0, false, w0)
+                if (r != null) {
                     falsePos++
-                    println("FALSO!!  $name ${w0}s+${len}s achou=${f.offsetMs} r=${f.ratio}")
+                    println("FALSO!!  $name ${w0}s achou=${r.first}")
                 } else {
-                    println("ok-neg   $name ${w0}s+${len}s (r=${f?.ratio} sure=${f?.sure})")
+                    println("ok-neg   $name ${w0}s")
                 }
             }
         }
-        val total = ok + refused + wrong
-        println("RESUMO: acertou $ok de $total, recusou $refused, ERROU $wrong; negativos aceitos $falsePos de $neg; tempo médio ${t / total / 1_000_000} ms")
+        println("RESUMO FINAL: erros $wrong; negativos aceitos $falsePos de $neg")
         assertEquals("aceitou atraso errado", 0, wrong)
         assertEquals("aceitou sem ter voz/legenda certa", 0, falsePos)
     }
