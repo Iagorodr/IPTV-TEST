@@ -155,6 +155,8 @@ fun PlayerScreen(
     // Modo jogo: os efeitos de vídeo só entram/saem de forma confiável num player NOVO (e numa tela de vídeo nova):
     // trocar com o player vivo deixava a saída de vídeo presa ao efeito e o decodificador parado em "carregando".
     var exoGen by remember { mutableIntStateOf(0) }
+    // som decodificado pelo aparelho (só enquanto sincroniza legenda e o som normal não passa pelo app)
+    var forcePcm by remember(req) { mutableStateOf(false) }
     var resume by remember { mutableStateOf<ResumePoint?>(null) }
 
     val exo = remember(exoGen) {
@@ -174,7 +176,7 @@ fun PlayerScreen(
                 .setBufferDurationsMs(30_000, 60_000, 2_500, 5_000)
                 .build()
         }
-        val player = ExoPlayer.Builder(context, AudioListen.factory(context).setEnableDecoderFallback(true))
+        val player = ExoPlayer.Builder(context, AudioListen.factory(context, forcePcm).setEnableDecoderFallback(true))
             .setMediaSourceFactory(DefaultMediaSourceFactory(context).setDataSourceFactory(androidx.media3.datasource.DefaultDataSource.Factory(context, http)))
             .setLoadControl(load)
             .build()
@@ -192,6 +194,8 @@ fun PlayerScreen(
         }
         player
     }
+    // o player atual (troca quando o vídeo é reaberto; quem roda em segundo plano lê sempre este)
+    val exoNow by androidx.compose.runtime.rememberUpdatedState(exo)
 
     val session = remember { LiveSession() }
 
@@ -845,66 +849,92 @@ fun PlayerScreen(
         }
     }
 
-    fun stopOverlay() {
+    fun stopOverlay(revertPcm: Boolean = true) {
         syncJob?.cancel()
         syncJob = null
         syncState = null
         ovCues = null
         ovShift = 0L
+        if (revertPcm && forcePcm) {
+            forcePcm = false
+            swapPlayer()
+        }
     }
 
     /** Liga a legenda baixada (desenhada pelo app) e desliga as do vídeo. */
     fun startOverlay(file: java.io.File) {
-        stopOverlay()
+        stopOverlay(revertPcm = false)
         ovCues = Subs.parse(file)
-        exo.trackSelectionParameters = exo.trackSelectionParameters.buildUpon()
+        exoNow.trackSelectionParameters = exoNow.trackSelectionParameters.buildUpon()
             .setTrackTypeDisabled(C.TRACK_TYPE_TEXT, true)
             .build()
     }
 
-    /** Ouve o som do vídeo e encaixa a legenda nas falas; depois segue conferindo (vídeo com cortes muda o atraso). */
+    /**
+     * Ouve o som do vídeo e encaixa a legenda nas falas; depois segue conferindo (vídeo com cortes muda o atraso).
+     * Se o som não passa pelo app (Dolby indo direto para a TV/soundbar), reabre o vídeo no mesmo ponto com o som
+     * decodificado pelo aparelho; se o aparelho não souber decodificar esse som, volta ao normal e avisa.
+     */
     fun startSync() {
         val cues = ovCues ?: return
         val spans = cues.map { Pair(it.start, it.end) }
+        AudioListen.newSubtitle()
         syncState = "ouvindo"
-        exo.play()
+        exoNow.play()
         syncJob = subScope.launch {
-            val t0 = System.currentTimeMillis()
+            var t0 = System.currentTimeMillis()
             var locked = false
-            var lastAgree: Long? = null
+            var triedPcm = forcePcm
             while (true) {
-                delay(if (locked) 30_000L else 10_000L)
+                delay(if (locked) 30_000L else 5_000L)
+                val p = exoNow
+                if (!p.isPlaying) {
+                    t0 += if (locked) 30_000L else 5_000L // pausado não conta tempo
+                    continue
+                }
                 val elapsed = System.currentTimeMillis() - t0
-                if (!locked && elapsed > 20_000L && AudioListen.heardSecs() == 0) {
+                val silentFor = android.os.SystemClock.elapsedRealtime() - AudioListen.lastHeardAt()
+                if (!locked && elapsed > 12_000L && silentFor > 10_000L) {
+                    if (!triedPcm) {
+                        triedPcm = true
+                        forcePcm = true
+                        swapPlayer()
+                        t0 = System.currentTimeMillis()
+                        continue
+                    }
+                    // nem decodificando no aparelho o som chega: desfaz e avisa
+                    if (forcePcm) {
+                        forcePcm = false
+                        swapPlayer()
+                    }
                     syncState = "semsom"
                     return@launch
                 }
-                if (AudioListen.heardSecs() < 60) {
-                    if (!locked && elapsed > 360_000L) {
-                        syncState = "falhou"
+                // som decodificado à força: se o aparelho não tocar esse áudio, volta ao normal
+                if (forcePcm && elapsed > 6_000L) {
+                    val audioOk = p.currentTracks.groups.any { it.type == C.TRACK_TYPE_AUDIO && it.isSelected }
+                    if (!audioOk) {
+                        forcePcm = false
+                        swapPlayer()
+                        syncState = "semsom"
                         return@launch
                     }
-                    continue
                 }
-                val fit = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { AudioListen.fit(spans) }
-                if (fit != null && fit.sure) {
+                val off = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { AudioListen.decide(spans, recentOnly = locked) }
+                if (off != null) {
                     if (!locked) {
-                        ovShift = fit.offsetMs
+                        ovShift = off
                         locked = true
                         syncState = "ok"
-                    } else if (Math.abs(fit.offsetMs - ovShift) > 700L) {
-                        // mudou (corte no vídeo): só troca se der o mesmo resultado duas vezes seguidas
-                        if (lastAgree != null && Math.abs(lastAgree - fit.offsetMs) <= 500L) {
-                            ovShift = fit.offsetMs
-                            lastAgree = null
-                        } else {
-                            lastAgree = fit.offsetMs
-                        }
-                    } else {
-                        lastAgree = null
+                    } else if (Math.abs(off - ovShift) > 700L) {
+                        ovShift = off // corte no vídeo: os dois pedaços mais recentes concordam num atraso novo
                     }
-                } else if (!locked && elapsed > 360_000L) {
+                } else if (!locked && elapsed > 480_000L) {
                     syncState = "falhou"
+                    if (forcePcm) {
+                        forcePcm = false
+                        swapPlayer()
+                    }
                     return@launch
                 }
             }

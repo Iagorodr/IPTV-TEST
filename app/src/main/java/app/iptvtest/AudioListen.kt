@@ -36,6 +36,7 @@ object AudioListen {
         synchronized(this) {
             sum.fill(0f)
             cnt.fill(0)
+            cache.clear()
         }
     }
 
@@ -62,28 +63,11 @@ object AudioListen {
             }
             val frames = b.remaining() / (bytesPer * channels)
             if (frames <= 0) return
-            // as vozes ficam no canal central (5.1/7.1: o 3º canal); em estéreo usa a média dos dois.
-            // A diferença entre amostras vizinhas tira os graves (música, explosões) e deixa a faixa da voz
-            val center = channels >= 3
-            var acc = 0.0
-            var prev = 0f
-            for (fr in 0 until frames) {
-                var v = 0f
-                for (ch in 0 until channels) {
-                    val x = if (bytesPer == 2) b.short.toFloat() / 32768f else b.float
-                    if (center) {
-                        if (ch == 2) v = x
-                    } else {
-                        v += x / channels
-                    }
-                }
-                val d = v - 0.95f * prev
-                prev = v
-                acc += d * d
-            }
-            val rmsVal = Math.sqrt(acc / frames).toFloat()
+            val x = FloatArray(frames * channels) { if (bytesPer == 2) b.short.toFloat() / 32768f else b.float }
+            val rmsVal = SyncMath.blockLevel(x, frames, channels)
             val t = posMs + (SystemClock.elapsedRealtime() - posAt) + LATENCY
             val i = (t / STEP).toInt()
+            lastAt = SystemClock.elapsedRealtime()
             if (i in 0 until MAX) synchronized(this@AudioListen) {
                 sum[i] += rmsVal
                 cnt[i]++
@@ -91,9 +75,14 @@ object AudioListen {
         }
     }
 
-    fun factory(ctx: Context): DefaultRenderersFactory = object : DefaultRenderersFactory(ctx) {
+    /**
+     * [forcePcm]: o som é sempre decodificado pelo aparelho (sem mandar Dolby direto para a TV/soundbar), para o app
+     * poder ouvir. Só é usado durante a sincronia, quando o som normal não passa pelo app.
+     */
+    @Suppress("DEPRECATION")
+    fun factory(ctx: Context, forcePcm: Boolean = false): DefaultRenderersFactory = object : DefaultRenderersFactory(ctx) {
         override fun buildAudioSink(context: Context, enableFloatOutput: Boolean, enableAudioTrackPlaybackParams: Boolean): AudioSink =
-            DefaultAudioSink.Builder(context)
+            (if (forcePcm) DefaultAudioSink.Builder().setAudioCapabilities(androidx.media3.exoplayer.audio.AudioCapabilities.DEFAULT_AUDIO_CAPABILITIES) else DefaultAudioSink.Builder(context))
                 .setEnableFloatOutput(enableFloatOutput)
                 .setEnableAudioTrackPlaybackParams(enableAudioTrackPlaybackParams)
                 .setAudioProcessors(arrayOf(TeeAudioProcessor(sink)))
@@ -103,71 +92,26 @@ object AudioListen {
     /** Quantos segundos de som já foram ouvidos. */
     fun heardSecs(): Int = synchronized(this) { cnt.count { it > 0 } / 10 }
 
-    class Fit(val offsetMs: Long, val sure: Boolean)
+    private val cache = HashMap<Int, SyncMath.Piece>()
 
-    /**
-     * Procura o atraso (ms) que encaixa as legendas [spans] (início, fim em ms) no som dos últimos ~3 min ouvidos.
-     * Só diz [Fit.sure] quando o encaixe é claro E as duas metades do trecho ouvido, cada uma sozinha, dão o mesmo
-     * resultado (em teste com 32 casos simulados: nenhuma resposta errada aceita; com 3 min ouvidos acerta 14 de 16).
-     */
-    fun fit(spans: List<Pair<Long, Long>>, rangeMs: Long = 600_000L): Fit? {
-        val a: FloatArray
-        val idx: IntArray
+    /** Legenda nova: os resultados guardados dos pedaços valiam para a anterior. */
+    fun newSubtitle() {
+        synchronized(this) { cache.clear() }
+    }
+
+    /** Atraso (ms) das falas [spans] pelo som ouvido, ou null se ainda não há certeza (veja [SyncMath.decide]). */
+    fun decide(spans: List<Pair<Long, Long>>, recentOnly: Boolean = false): Long? {
+        val level: FloatArray
         synchronized(this) {
             var last = MAX - 1
             while (last > 0 && cnt[last] == 0) last--
-            val n = last + 1
-            a = FloatArray(n) { if (cnt[it] > 0) Math.log(1e-4 + sum[it] / cnt[it]).toFloat() else 0f }
-            idx = (0 until n).filter { cnt[it] > 0 }.takeLast(1800).toIntArray()
+            level = FloatArray(last + 1) { if (cnt[it] > 0) sum[it] / cnt[it] else Float.NaN }
         }
-        if (idx.size < 600 || spans.size < 20) return null
-        val heard = HashSet<Int>(idx.size * 2).also { h -> idx.forEach { h.add(it) } }
-        // tira o "fundo" (média dos 30 s em volta): sobra o sobe-e-desce das falas
-        val hp = HashMap<Int, Float>(idx.size * 2)
-        for (i in idx) {
-            var sm = 0f
-            var c = 0
-            var j = maxOf(0, i - 150)
-            while (j < minOf(a.size, i + 150)) {
-                if (j in heard) {
-                    sm += a[j]
-                    c++
-                }
-                j++
-            }
-            hp[i] = a[i] - sm / c
-        }
-        var sd = 0.0
-        for (i in idx) sd += (hp[i]!! * hp[i]!!).toDouble()
-        val lim = (3 * Math.sqrt(sd / idx.size)).toFloat()
-        val v = FloatArray(idx.size) { hp[idx[it]]!!.coerceIn(-lim, lim) }
-        val end = (spans.maxOf { it.second } / STEP).toInt() + 1
-        val sub = FloatArray(end + 1)
-        for ((s0, e0) in spans) for (k in (s0 / STEP).toInt()..minOf((e0 / STEP).toInt(), end)) sub[k] = 1f
-        val mean = sub.average().toFloat()
-        for (k in sub.indices) sub[k] -= mean
-        val r = (rangeMs / STEP).toInt()
-        fun best(from: Int, to: Int): Pair<Int, Float> {
-            val sc = FloatArray(2 * r + 1)
-            for (d in -r..r) {
-                var t = 0f
-                for (q in from until to) {
-                    val k = idx[q] - d
-                    if (k in 0..end) t += v[q] * sub[k]
-                }
-                sc[d + r] = t
-            }
-            var bi = 0
-            for (k in sc.indices) if (sc[k] > sc[bi]) bi = k
-            var second = Float.NEGATIVE_INFINITY
-            for (k in sc.indices) if (Math.abs(k - bi) > 30 && sc[k] > second) second = sc[k]
-            val ratio = if (second > 0f) sc[bi] / second else 9f
-            return Pair(bi - r, if (sc[bi] > 0f) ratio else 0f)
-        }
-        val full = best(0, idx.size)
-        val h1 = best(0, idx.size / 2)
-        val h2 = best(idx.size / 2, idx.size)
-        val sure = full.second >= 1.3f && Math.abs(h1.first - full.first) <= 5 && Math.abs(h2.first - full.first) <= 5
-        return Fit(full.first.toLong() * STEP, sure)
+        return SyncMath.decide(level, spans, recentOnly, cache = cache)
     }
+
+    /** Recebeu algum som decodificado nos últimos segundos? (sem isso, o som está indo direto para a TV/soundbar) */
+    fun lastHeardAt(): Long = lastAt
+
+    @Volatile private var lastAt = 0L
 }
