@@ -828,6 +828,8 @@ fun PlayerScreen(
     var subPicked by remember(req) { mutableStateOf<SubResult?>(null) }
     var syncReported by remember(req) { mutableStateOf(false) }
     var syncFalas by remember(req) { mutableStateOf(0) }
+    var identified by remember(req) { mutableStateOf(0) }
+    var identifiedSeason by remember(req) { mutableStateOf(0) }
     // sincronia pelo som: null = parada; "ouvindo", "ok", "falhou", "semsom"
     var syncState by remember(req) { mutableStateOf<String?>(null) }
     var syncJob by remember(req) { mutableStateOf<Job?>(null) }
@@ -835,9 +837,10 @@ fun PlayerScreen(
     LaunchedEffect(panel) { if (panel != "subsearch") subAsk = null }
     // avisos da sincronia somem sozinhos (o "ouvindo" fica até terminar)
     LaunchedEffect(syncState) {
-        if (syncState == "ok") {
-            delay(6_000)
-            if (syncState == "ok") syncState = "ativo"
+        if (syncState == "ok" || syncState == "achou") {
+            val st = syncState
+            delay(if (st == "achou") 15_000 else 6_000)
+            if (syncState == st) syncState = "ativo"
         } else if (syncState == "falhou" || syncState == "semsom") {
             delay(10_000)
             if (syncState == "falhou" || syncState == "semsom") syncState = null
@@ -880,20 +883,21 @@ fun PlayerScreen(
      * decodificado pelo aparelho; se o aparelho não souber decodificar esse som, volta ao normal e avisa.
      */
     /** Manda ao suporte um relatório técnico de por que a sincronia não deu (só dados técnicos, uma vez por tentativa). */
-    fun reportSync(reason: String, cues: List<Subs.Cue>, elapsedMs: Long) {
+    fun reportSync(reason: String, cues: List<Subs.Cue>, elapsedMs: Long, extra: String = "") {
         if (syncReported) return
         syncReported = true
         val q = req.subQuery
         val pk = subPicked
         val tx = StringBuilder()
         tx.append("SINCRONIA DE LEGENDA FALHOU: ").append(reason).append('\n')
-        tx.append("titulo=").append(q?.name ?: "?").append(" T").append(q?.season ?: 0).append("E").append(q?.episode ?: 0).append('\n')
+        tx.append("titulo=").append(q?.name ?: "?").append(" T").append(q?.season ?: 0).append("E").append(q?.episode ?: 0).append(" | nome-do-episodio-na-lista='").append((q?.epTitle ?: "").take(80)).append("'\n")
         tx.append("legenda: id=").append(pk?.fileId ?: 0).append(" lang=").append(pk?.lang ?: "?").append(" '").append((pk?.release ?: "").take(60)).append("' feita-para=").append(pk?.what ?: "?").append(" exata=").append(pk?.exact ?: false).append('\n')
         tx.append("legenda: falas=").append(cues.size).append(" ultima=").append((cues.lastOrNull()?.end ?: 0L) / 1000).append("s\n")
         tx.append("video: duracao=").append(exoNow.duration / 1000).append("s pos=").append(exoNow.currentPosition / 1000).append("s\n")
         tx.append("som: ").append(AudioListen.format()).append(" ouvido=").append(AudioListen.heardSecs()).append("s pcm-forcado=").append(forcePcm).append(" tentou=").append(elapsedMs / 1000).append("s\n")
         subScope.launch {
             val diag = StringBuilder()
+            AudioListen.newSubtitle()
             try {
                 kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
                     AudioListen.decide(cues.map { Pair(it.start, it.end) }, false, diag)
@@ -902,9 +906,66 @@ fun PlayerScreen(
                 diag.append("erro:").append(e.javaClass.simpleName)
             }
             tx.append("analise: ").append(diag)
+            if (extra.isNotEmpty()) tx.append('\n').append(extra)
             val ok = Control.sendReport(context, tx.toString())
             if (ok) note = tr("Relatório enviado ao suporte.")
         }
+    }
+
+    /**
+     * O som ouvido não bateu com a legenda deste episódio: confere se o vídeo é outro episódio (mesma temporada ou temporadas vizinhas)
+     * (rótulo errado na lista). Usa o som já ouvido contra as legendas dos outros episódios (no máximo 6 downloads).
+     * Se um deles encaixa com certeza, troca a legenda e devolve o texto para o relatório; senão devolve o que testou.
+     */
+    suspend fun identifyOther(): String {
+        val q = req.subQuery ?: return "sem titulo"
+        if (q.season <= 0) return "nao e serie"
+        val lang = subLang ?: "en"
+        // mais provável primeiro: mesmo episódio na temporada seguinte/anterior (lista que troca de temporada), depois vizinhos
+        val order = ArrayList<Pair<Int, Int>>()
+        fun cand(s: Int, e: Int) {
+            if (s >= 1 && e >= 1 && !(s == q.season && e == q.episode) && !order.contains(Pair(s, e))) order.add(Pair(s, e))
+        }
+        cand(q.season + 1, q.episode)
+        cand(q.season - 1, q.episode)
+        cand(q.season, q.episode + 1)
+        cand(q.season, q.episode - 1)
+        cand(q.season + 1, q.episode + 1)
+        cand(q.season + 1, q.episode - 1)
+        cand(q.season, q.episode + 2)
+        cand(q.season, q.episode - 2)
+        val tested = ArrayList<String>()
+        var downloads = 0
+        for ((sn, ep) in order) {
+            if (downloads >= 6) break
+            val sq = SubQuery(q.name, q.year, sn, ep)
+            val r = try {
+                Subs.search(sq, lang, null).firstOrNull { !it.release.contains("forced", true) }
+                    ?: (if (lang != "en") Subs.search(sq, "en", null).firstOrNull { !it.release.contains("forced", true) } else null)
+            } catch (e: Exception) {
+                null
+            } ?: continue
+            val f = try {
+                Subs.download(context, r)
+            } catch (e: Exception) {
+                tested.add("T${sn}E$ep:erro-download")
+                break
+            }
+            downloads++
+            val cs = Subs.parse(f)
+            AudioListen.newSubtitle()
+            val off = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { AudioListen.decide(cs.map { Pair(it.start, it.end) }) }
+            if (off != null) {
+                subPicked = r
+                ovCues = cs
+                ovShift = off
+                identified = ep
+                identifiedSeason = sn
+                return "IDENTIFICOU: o video parece ser T" + sn + "E" + ep + " (atraso " + off + " ms, legenda id=" + r.fileId + ")"
+            }
+            tested.add("T${sn}E$ep:nao")
+        }
+        return "testou outros episodios sem encaixe: " + tested.joinToString(" ")
     }
 
     fun startSync() {
@@ -955,7 +1016,8 @@ fun PlayerScreen(
                     }
                 }
                 if (!locked) syncFalas = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { AudioListen.bursts() }
-                val off = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { AudioListen.decide(spans, recentOnly = locked) }
+                val curSpans = if (locked) (ovCues ?: cues).map { Pair(it.start, it.end) } else spans
+                val off = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { AudioListen.decide(curSpans, recentOnly = locked) }
                 if (off != null) {
                     if (!locked) {
                         ovShift = off
@@ -965,8 +1027,17 @@ fun PlayerScreen(
                         ovShift = off // corte no vídeo: os dois pedaços mais recentes concordam num atraso novo
                     }
                 } else if (!locked && (elapsed > 480_000L || (AudioListen.heardSecs() >= 150 && syncFalas >= 40) || AudioListen.heardSecs() >= 270)) {
+                    val why = "sem encaixe claro (ouvido " + AudioListen.heardSecs() + " s, " + syncFalas + " falas)"
+                    syncState = "conferindo"
+                    val res = identifyOther()
+                    if (identified > 0) {
+                        syncState = "achou"
+                        locked = true
+                        reportSync(why, cues, elapsed, res)
+                        continue
+                    }
                     syncState = "falhou"
-                    reportSync("sem encaixe claro (ouvido " + AudioListen.heardSecs() + " s, " + syncFalas + " falas)", cues, elapsed)
+                    reportSync(why, cues, elapsed, res)
                     if (forcePcm) {
                         forcePcm = false
                         swapPlayer()
@@ -1110,6 +1181,8 @@ fun PlayerScreen(
                 text = when (ss) {
                     "ouvindo" -> tr("🎧 Sincronizando a legenda com o áudio do vídeo... {0} de 40 falas ouvidas", minOf(syncFalas, 40))
                     "ok" -> tr("✓ Legenda sincronizada com o áudio")
+                    "conferindo" -> tr("Não bateu com este episódio. Conferindo se o vídeo é de outro episódio ou temporada...")
+                    "achou" -> tr("Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.", identifiedSeason, identified, req.subQuery?.season ?: 0, req.subQuery?.episode ?: 0)
                     "semsom" -> tr("Não dá para sincronizar: o som deste vídeo vai direto para a TV ou soundbar. Legenda sem ajuste.")
                     else -> tr("Não consegui sincronizar com certeza. Legenda sem ajuste.")
                 },
@@ -1120,7 +1193,7 @@ fun PlayerScreen(
                     .padding(24.dp)
                     .widthIn(max = 460.dp)
                     .clip(RoundedCornerShape(20.dp))
-                    .background(if (ss == "ouvindo" || ss == "ok") Color(0xE0303F9F) else Color(0xE0602020))
+                    .background(if (ss == "ouvindo" || ss == "ok" || ss == "conferindo" || ss == "achou") Color(0xE0303F9F) else Color(0xE0602020))
                     .padding(horizontal = 16.dp, vertical = 8.dp),
             )
         }
