@@ -825,6 +825,8 @@ fun PlayerScreen(
     var ovPos by remember(req) { mutableStateOf(0L) }
     // legenda baixada esperando a pergunta "sincronizar com as falas?"
     var subAsk by remember(req) { mutableStateOf<java.io.File?>(null) }
+    var subPicked by remember(req) { mutableStateOf<SubResult?>(null) }
+    var syncReported by remember(req) { mutableStateOf(false) }
     // sincronia pelo som: null = parada; "ouvindo", "ok", "falhou", "semsom"
     var syncState by remember(req) { mutableStateOf<String?>(null) }
     var syncJob by remember(req) { mutableStateOf<Job?>(null) }
@@ -864,6 +866,7 @@ fun PlayerScreen(
     /** Liga a legenda baixada (desenhada pelo app) e desliga as do vídeo. */
     fun startOverlay(file: java.io.File) {
         stopOverlay(revertPcm = false)
+        syncReported = false
         ovCues = Subs.parse(file)
         exoNow.trackSelectionParameters = exoNow.trackSelectionParameters.buildUpon()
             .setTrackTypeDisabled(C.TRACK_TYPE_TEXT, true)
@@ -875,6 +878,34 @@ fun PlayerScreen(
      * Se o som não passa pelo app (Dolby indo direto para a TV/soundbar), reabre o vídeo no mesmo ponto com o som
      * decodificado pelo aparelho; se o aparelho não souber decodificar esse som, volta ao normal e avisa.
      */
+    /** Manda ao suporte um relatório técnico de por que a sincronia não deu (só dados técnicos, uma vez por tentativa). */
+    fun reportSync(reason: String, cues: List<Subs.Cue>, elapsedMs: Long) {
+        if (syncReported) return
+        syncReported = true
+        val q = req.subQuery
+        val pk = subPicked
+        val tx = StringBuilder()
+        tx.append("SINCRONIA DE LEGENDA FALHOU: ").append(reason).append('\n')
+        tx.append("titulo=").append(q?.name ?: "?").append(" T").append(q?.season ?: 0).append("E").append(q?.episode ?: 0).append('\n')
+        tx.append("legenda: id=").append(pk?.fileId ?: 0).append(" lang=").append(pk?.lang ?: "?").append(" '").append((pk?.release ?: "").take(60)).append("' feita-para=").append(pk?.what ?: "?").append(" exata=").append(pk?.exact ?: false).append('\n')
+        tx.append("legenda: falas=").append(cues.size).append(" ultima=").append((cues.lastOrNull()?.end ?: 0L) / 1000).append("s\n")
+        tx.append("video: duracao=").append(exoNow.duration / 1000).append("s pos=").append(exoNow.currentPosition / 1000).append("s\n")
+        tx.append("som: ").append(AudioListen.format()).append(" ouvido=").append(AudioListen.heardSecs()).append("s pcm-forcado=").append(forcePcm).append(" tentou=").append(elapsedMs / 1000).append("s\n")
+        subScope.launch {
+            val diag = StringBuilder()
+            try {
+                kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
+                    AudioListen.decide(cues.map { Pair(it.start, it.end) }, false, diag)
+                }
+            } catch (e: Exception) {
+                diag.append("erro:").append(e.javaClass.simpleName)
+            }
+            tx.append("analise: ").append(diag)
+            val ok = Control.sendReport(context, tx.toString())
+            if (ok) note = tr("Relatório enviado ao suporte.")
+        }
+    }
+
     fun startSync() {
         val cues = ovCues ?: return
         val spans = cues.map { Pair(it.start, it.end) }
@@ -908,6 +939,7 @@ fun PlayerScreen(
                         swapPlayer()
                     }
                     syncState = "semsom"
+                    reportSync("sem som chegando ao app", cues, elapsed)
                     return@launch
                 }
                 // som decodificado à força: se o aparelho não tocar esse áudio, volta ao normal
@@ -917,6 +949,7 @@ fun PlayerScreen(
                         forcePcm = false
                         swapPlayer()
                         syncState = "semsom"
+                        reportSync("aparelho nao toca o som decodificado", cues, elapsed)
                         return@launch
                     }
                 }
@@ -931,6 +964,7 @@ fun PlayerScreen(
                     }
                 } else if (!locked && elapsed > 480_000L) {
                     syncState = "falhou"
+                    reportSync("sem encaixe claro em 8 min", cues, elapsed)
                     if (forcePcm) {
                         forcePcm = false
                         swapPlayer()
@@ -1647,6 +1681,7 @@ fun PlayerScreen(
                                         try {
                                             val f = Subs.download(context, r)
                                             subMsg = null
+                                            subPicked = r
                                             subAsk = f
                                         } catch (e: Exception) {
                                             subMsg = e.message ?: tr("Não consegui baixar.")

@@ -100,7 +100,7 @@ object SyncMath {
      * 0,1 s do vídeo (NaN = não ouvido). [spans]: falas (início, fim em ms). Devolve null enquanto não houver dois
      * pedaços concordando. Com [recentOnly], só os pedaços mais recentes contam (para notar um corte no vídeo).
      */
-    fun decide(level: FloatArray, spans: List<Pair<Long, Long>>, recentOnly: Boolean = false, rangeMs: Long = 600_000L, cache: HashMap<Int, Piece>? = null): Long? {
+    fun decide(level: FloatArray, spans: List<Pair<Long, Long>>, recentOnly: Boolean = false, rangeMs: Long = 600_000L, cache: HashMap<Int, Piece>? = null, diag: StringBuilder? = null): Long? {
         if (spans.size < 15) return null
         val heard = ArrayList<Int>()
         for (i in level.indices) if (!level[i].isNaN()) heard.add(i)
@@ -137,6 +137,11 @@ object SyncMath {
             val key = idx[0] * 31 + idx[CHUNK - 1]
             val p = cache?.get(key) ?: piece(idx, v, sub, r).also { cache?.put(key, it) }
             pieces.add(p)
+        }
+        if (diag != null) {
+            diag.append("pedacos=").append(pieces.size).append(" [")
+            for (p in pieces) diag.append(String.format(java.util.Locale.US, "%.1f@%.1fs ", p.z, p.offsetSteps / 10.0))
+            diag.append("]")
         }
         // o par concordante mais recente
         for (j in pieces.indices.reversed()) {
