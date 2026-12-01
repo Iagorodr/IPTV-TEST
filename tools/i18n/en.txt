@@ -760,3 +760,11 @@
 759	Couldn't be sure from the sound. Use "Sync by a line".
 760	Preview: subtitle moved {0} s. Check that the lines match and confirm.
 761	Auto sync (listens to the video and fits)
+762	🎧 Syncing the subtitle with the video audio...
+763	✓ Subtitle synced with the audio
+764	Can't sync: this video's sound goes straight to the TV or soundbar. Subtitle not adjusted.
+765	Couldn't sync with certainty. Subtitle not adjusted.
+766	Sync the subtitle with the video's dialogue? The app listens to the sound while you watch and fits the subtitle by itself (takes 1 to 3 minutes).
+767	Yes, sync
+768	No, use as downloaded
+769	Downloaded: 

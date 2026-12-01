@@ -760,3 +760,11 @@
 759	Impossible d’être sûr avec le son. Utilisez « Synchroniser par une réplique ».
 760	Aperçu : sous-titre décalé de {0} s. Vérifiez que les répliques correspondent et confirmez.
 761	Synchronisation auto (écoute la vidéo et cale)
+762	🎧 Synchronisation du sous-titre avec le son de la vidéo...
+763	✓ Sous-titre synchronisé avec le son
+764	Synchronisation impossible : le son de cette vidéo part directement vers la TV ou la barre de son. Sous-titre non ajusté.
+765	Impossible de synchroniser avec certitude. Sous-titre non ajusté.
+766	Synchroniser le sous-titre avec les dialogues de la vidéo ? L’app écoute le son pendant que vous regardez et cale le sous-titre toute seule (1 à 3 minutes).
+767	Oui, synchroniser
+768	Non, utiliser tel quel
+769	Téléchargé : 

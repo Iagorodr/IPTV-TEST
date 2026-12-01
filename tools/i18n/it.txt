@@ -760,3 +760,11 @@
 759	Non sono sicuro dall’audio. Usa "Sincronizza con una battuta".
 760	Anteprima: sottotitolo spostato di {0} s. Controlla che le battute coincidano e conferma.
 761	Sincronizzazione automatica (ascolta il video e allinea)
+762	🎧 Sincronizzo il sottotitolo con l’audio del video...
+763	✓ Sottotitolo sincronizzato con l’audio
+764	Impossibile sincronizzare: l’audio di questo video va diretto alla TV o soundbar. Sottotitolo non regolato.
+765	Non sono riuscito a sincronizzare con certezza. Sottotitolo non regolato.
+766	Sincronizzare il sottotitolo con i dialoghi del video? L’app ascolta l’audio mentre guardi e allinea il sottotitolo da sola (da 1 a 3 minuti).
+767	Sì, sincronizza
+768	No, usa come scaricato
+769	Scaricato: 

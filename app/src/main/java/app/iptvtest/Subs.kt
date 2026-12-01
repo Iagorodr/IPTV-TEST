@@ -296,6 +296,65 @@ object Subs {
     }
 
 
+    class Cue(val start: Long, val end: Long, val text: String)
+
+    /** Todas as falas (início, fim, texto) em ordem, lidas sempre do arquivo original baixado. */
+    fun parse(f: File): List<Cue> {
+        val out = ArrayList<Cue>()
+        try {
+            var st = -1L
+            var en = -1L
+            val txt = StringBuilder()
+            fun flush() {
+                if (st >= 0 && en > st && txt.isNotBlank()) out.add(Cue(st, en, stripTags(txt.toString())))
+                st = -1L
+                txt.setLength(0)
+            }
+            val lines = String(f.readBytes(), Charsets.UTF_8).removePrefix("\uFEFF").split('\n')
+            for (raw in lines) {
+                val ln = raw.trimEnd('\r')
+                val i = ln.indexOf("-->")
+                if (i > 0) {
+                    flush()
+                    st = parseTs(ln.substring(0, i))
+                    en = parseTs(ln.substring(i + 3))
+                } else if (ln.isBlank()) {
+                    flush()
+                } else if (st >= 0) {
+                    if (txt.isNotEmpty()) txt.append('\n')
+                    txt.append(ln.trim())
+                }
+            }
+            flush()
+        } catch (e: Exception) {
+        }
+        return out.sortedBy { it.start }
+    }
+
+    /** Texto da fala no instante [t] (ms), ou null. */
+    fun lineAt(cues: List<Cue>, t: Long): String? {
+        var lo = 0
+        var hi = cues.size - 1
+        var hit = -1
+        while (lo <= hi) {
+            val mid = (lo + hi) ushr 1
+            if (cues[mid].start <= t) {
+                hit = mid
+                lo = mid + 1
+            } else {
+                hi = mid - 1
+            }
+        }
+        // falas podem se sobrepor: olha as anteriores próximas também
+        var i = hit
+        val parts = ArrayList<String>()
+        while (i >= 0 && i > hit - 4) {
+            if (cues[i].end > t && cues[i].start <= t) parts.add(0, cues[i].text)
+            i--
+        }
+        return if (parts.isEmpty()) null else parts.joinToString("\n")
+    }
+
     /** (início, fim) de cada fala, em ms. */
     fun cueSpans(f: File): List<Pair<Long, Long>> = try {
         val out = ArrayList<Pair<Long, Long>>()

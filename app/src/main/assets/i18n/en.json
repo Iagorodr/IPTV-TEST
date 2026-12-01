@@ -760,5 +760,13 @@
 "Não consigo ouvir o som deste vídeo (ele vai direto para a TV ou soundbar). Use \"Sincronizar por uma fala\".": "I can't hear this video's sound (it goes straight to the TV or soundbar). Use \"Sync by a line\".",
 "Não deu para ter certeza pelo som. Use \"Sincronizar por uma fala\".": "Couldn't be sure from the sound. Use \"Sync by a line\".",
 "Prévia: legenda movida {0} s. Veja se as falas batem e confirme.": "Preview: subtitle moved {0} s. Check that the lines match and confirm.",
-"Sincronizar automático (ouve o vídeo e encaixa)": "Auto sync (listens to the video and fits)"
+"Sincronizar automático (ouve o vídeo e encaixa)": "Auto sync (listens to the video and fits)",
+"🎧 Sincronizando a legenda com o áudio do vídeo...": "🎧 Syncing the subtitle with the video audio...",
+"✓ Legenda sincronizada com o áudio": "✓ Subtitle synced with the audio",
+"Não dá para sincronizar: o som deste vídeo vai direto para a TV ou soundbar. Legenda sem ajuste.": "Can't sync: this video's sound goes straight to the TV or soundbar. Subtitle not adjusted.",
+"Não consegui sincronizar com certeza. Legenda sem ajuste.": "Couldn't sync with certainty. Subtitle not adjusted.",
+"Sincronizar a legenda com as falas do vídeo? O app ouve o som enquanto você assiste e encaixa a legenda sozinho (leva de 1 a 3 minutos).": "Sync the subtitle with the video's dialogue? The app listens to the sound while you watch and fits the subtitle by itself (takes 1 to 3 minutes).",
+"Sim, sincronizar": "Yes, sync",
+"Não, usar como baixada": "No, use as downloaded",
+"Baixada: ": "Downloaded: "
 }

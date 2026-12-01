@@ -760,3 +760,11 @@
 759	Niet zeker op basis van het geluid. Gebruik "Synchroniseren via een zin".
 760	Voorbeeld: ondertitel {0} s verschoven. Kijk of de zinnen kloppen en bevestig.
 761	Automatisch synchroniseren (luistert naar de video en past)
+762	🎧 Ondertitel synchroniseren met het geluid van de video...
+763	✓ Ondertitel gesynchroniseerd met het geluid
+764	Synchroniseren kan niet: het geluid van deze video gaat direct naar de tv of soundbar. Ondertitel niet aangepast.
+765	Kon niet met zekerheid synchroniseren. Ondertitel niet aangepast.
+766	Ondertitel synchroniseren met de dialogen van de video? De app luistert mee terwijl je kijkt en past de ondertitel zelf aan (duurt 1 tot 3 minuten).
+767	Ja, synchroniseren
+768	Nee, gebruiken zoals gedownload
+769	Gedownload: 
