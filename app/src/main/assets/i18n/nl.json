@@ -772,5 +772,7 @@
 "Relatório enviado ao suporte.": "Rapport naar support gestuurd.",
 "🎧 Sincronizando a legenda com o áudio do vídeo... {0} de 40 falas ouvidas": "🎧 Ondertitel synchroniseren met het geluid van de video... {0} van 40 zinnen gehoord",
 "Não bateu com este episódio. Conferindo se o vídeo é de outro episódio da temporada...": "Past niet bij deze aflevering. Controleren of de video een andere aflevering van het seizoen is...",
-"Este vídeo parece ser o T{0} E{1}, não o E{2}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "Deze video lijkt S{0} E{1} te zijn, niet E{2}. Ondertitel vervangen en gesynchroniseerd. Klopt het niet, kies een andere."
+"Este vídeo parece ser o T{0} E{1}, não o E{2}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "Deze video lijkt S{0} E{1} te zijn, niet E{2}. Ondertitel vervangen en gesynchroniseerd. Klopt het niet, kies een andere.",
+"Não bateu com este episódio. Conferindo se o vídeo é de outro episódio ou temporada...": "Past niet bij deze aflevering. Controleren of de video een andere aflevering of seizoen is...",
+"Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "Deze video lijkt S{0} E{1} te zijn, niet S{2} E{3}. Ondertitel vervangen en gesynchroniseerd. Klopt het niet, kies een andere."
 }

@@ -772,5 +772,7 @@
 "Relatório enviado ao suporte.": "Report sent to support.",
 "🎧 Sincronizando a legenda com o áudio do vídeo... {0} de 40 falas ouvidas": "🎧 Syncing the subtitle with the video audio... {0} of 40 lines heard",
 "Não bateu com este episódio. Conferindo se o vídeo é de outro episódio da temporada...": "Didn't match this episode. Checking whether the video is another episode of the season...",
-"Este vídeo parece ser o T{0} E{1}, não o E{2}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "This video seems to be S{0} E{1}, not E{2}. Subtitle swapped and synced. If it's wrong, pick another."
+"Este vídeo parece ser o T{0} E{1}, não o E{2}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "This video seems to be S{0} E{1}, not E{2}. Subtitle swapped and synced. If it's wrong, pick another.",
+"Não bateu com este episódio. Conferindo se o vídeo é de outro episódio ou temporada...": "Didn't match this episode. Checking whether the video is another episode or season...",
+"Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "This video seems to be S{0} E{1}, not S{2} E{3}. Subtitle swapped and synced. If it's wrong, pick another."
 }

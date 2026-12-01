@@ -829,6 +829,7 @@ fun PlayerScreen(
     var syncReported by remember(req) { mutableStateOf(false) }
     var syncFalas by remember(req) { mutableStateOf(0) }
     var identified by remember(req) { mutableStateOf(0) }
+    var identifiedSeason by remember(req) { mutableStateOf(0) }
     // sincronia pelo som: null = parada; "ouvindo", "ok", "falhou", "semsom"
     var syncState by remember(req) { mutableStateOf<String?>(null) }
     var syncJob by remember(req) { mutableStateOf<Job?>(null) }
@@ -889,7 +890,7 @@ fun PlayerScreen(
         val pk = subPicked
         val tx = StringBuilder()
         tx.append("SINCRONIA DE LEGENDA FALHOU: ").append(reason).append('\n')
-        tx.append("titulo=").append(q?.name ?: "?").append(" T").append(q?.season ?: 0).append("E").append(q?.episode ?: 0).append('\n')
+        tx.append("titulo=").append(q?.name ?: "?").append(" T").append(q?.season ?: 0).append("E").append(q?.episode ?: 0).append(" | nome-do-episodio-na-lista='").append((q?.epTitle ?: "").take(80)).append("'\n")
         tx.append("legenda: id=").append(pk?.fileId ?: 0).append(" lang=").append(pk?.lang ?: "?").append(" '").append((pk?.release ?: "").take(60)).append("' feita-para=").append(pk?.what ?: "?").append(" exata=").append(pk?.exact ?: false).append('\n')
         tx.append("legenda: falas=").append(cues.size).append(" ultima=").append((cues.lastOrNull()?.end ?: 0L) / 1000).append("s\n")
         tx.append("video: duracao=").append(exoNow.duration / 1000).append("s pos=").append(exoNow.currentPosition / 1000).append("s\n")
@@ -912,7 +913,7 @@ fun PlayerScreen(
     }
 
     /**
-     * O som ouvido não bateu com a legenda deste episódio: confere se o vídeo é outro episódio da mesma temporada
+     * O som ouvido não bateu com a legenda deste episódio: confere se o vídeo é outro episódio (mesma temporada ou temporadas vizinhas)
      * (rótulo errado na lista). Usa o som já ouvido contra as legendas dos outros episódios (no máximo 6 downloads).
      * Se um deles encaixa com certeza, troca a legenda e devolve o texto para o relatório; senão devolve o que testou.
      */
@@ -920,12 +921,24 @@ fun PlayerScreen(
         val q = req.subQuery ?: return "sem titulo"
         if (q.season <= 0) return "nao e serie"
         val lang = subLang ?: "en"
-        val order = (1..10).filter { it != q.episode }.sortedBy { Math.abs(it - q.episode) }
+        // mais provável primeiro: mesmo episódio na temporada seguinte/anterior (lista que troca de temporada), depois vizinhos
+        val order = ArrayList<Pair<Int, Int>>()
+        fun cand(s: Int, e: Int) {
+            if (s >= 1 && e >= 1 && !(s == q.season && e == q.episode) && !order.contains(Pair(s, e))) order.add(Pair(s, e))
+        }
+        cand(q.season + 1, q.episode)
+        cand(q.season - 1, q.episode)
+        cand(q.season, q.episode + 1)
+        cand(q.season, q.episode - 1)
+        cand(q.season + 1, q.episode + 1)
+        cand(q.season + 1, q.episode - 1)
+        cand(q.season, q.episode + 2)
+        cand(q.season, q.episode - 2)
         val tested = ArrayList<String>()
         var downloads = 0
-        for (ep in order) {
+        for ((sn, ep) in order) {
             if (downloads >= 6) break
-            val sq = SubQuery(q.name, q.year, q.season, ep)
+            val sq = SubQuery(q.name, q.year, sn, ep)
             val r = try {
                 Subs.search(sq, lang, null).firstOrNull { !it.release.contains("forced", true) }
                     ?: (if (lang != "en") Subs.search(sq, "en", null).firstOrNull { !it.release.contains("forced", true) } else null)
@@ -935,7 +948,7 @@ fun PlayerScreen(
             val f = try {
                 Subs.download(context, r)
             } catch (e: Exception) {
-                tested.add("E$ep:erro-download")
+                tested.add("T${sn}E$ep:erro-download")
                 break
             }
             downloads++
@@ -947,9 +960,10 @@ fun PlayerScreen(
                 ovCues = cs
                 ovShift = off
                 identified = ep
-                return "IDENTIFICOU: o video parece ser T" + q.season + "E" + ep + " (atraso " + off + " ms, legenda id=" + r.fileId + ")"
+                identifiedSeason = sn
+                return "IDENTIFICOU: o video parece ser T" + sn + "E" + ep + " (atraso " + off + " ms, legenda id=" + r.fileId + ")"
             }
-            tested.add("E$ep:nao")
+            tested.add("T${sn}E$ep:nao")
         }
         return "testou outros episodios sem encaixe: " + tested.joinToString(" ")
     }
@@ -1167,8 +1181,8 @@ fun PlayerScreen(
                 text = when (ss) {
                     "ouvindo" -> tr("🎧 Sincronizando a legenda com o áudio do vídeo... {0} de 40 falas ouvidas", minOf(syncFalas, 40))
                     "ok" -> tr("✓ Legenda sincronizada com o áudio")
-                    "conferindo" -> tr("Não bateu com este episódio. Conferindo se o vídeo é de outro episódio da temporada...")
-                    "achou" -> tr("Este vídeo parece ser o T{0} E{1}, não o E{2}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.", req.subQuery?.season ?: 0, identified, req.subQuery?.episode ?: 0)
+                    "conferindo" -> tr("Não bateu com este episódio. Conferindo se o vídeo é de outro episódio ou temporada...")
+                    "achou" -> tr("Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.", identifiedSeason, identified, req.subQuery?.season ?: 0, req.subQuery?.episode ?: 0)
                     "semsom" -> tr("Não dá para sincronizar: o som deste vídeo vai direto para a TV ou soundbar. Legenda sem ajuste.")
                     else -> tr("Não consegui sincronizar com certeza. Legenda sem ajuste.")
                 },

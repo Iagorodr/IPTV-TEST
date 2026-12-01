@@ -1202,7 +1202,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             next = if (title.series) ({ nextEpisodeOf(title, v, epId, zoom) }) else null,
             subQuery = run {
                 val m = Regex("T(\\d+) E(\\d+)").find(label)
-                SubQuery(title.name, title.year, m?.groupValues?.get(1)?.toIntOrNull() ?: 0, m?.groupValues?.get(2)?.toIntOrNull() ?: 0)
+                SubQuery(title.name, title.year, m?.groupValues?.get(1)?.toIntOrNull() ?: 0, m?.groupValues?.get(2)?.toIntOrNull() ?: 0, episodes[v.id]?.episodes?.firstOrNull { it.id == epId }?.title ?: "")
             },
             versions = if (title.versions.size > 1) {
                 {

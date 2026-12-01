@@ -772,5 +772,7 @@
 "Relatório enviado ao suporte.": "Rapport envoyé au support.",
 "🎧 Sincronizando a legenda com o áudio do vídeo... {0} de 40 falas ouvidas": "🎧 Synchronisation du sous-titre avec le son de la vidéo... {0} répliques entendues sur 40",
 "Não bateu com este episódio. Conferindo se o vídeo é de outro episódio da temporada...": "Ne correspond pas à cet épisode. Vérification : la vidéo est-elle un autre épisode de la saison ?...",
-"Este vídeo parece ser o T{0} E{1}, não o E{2}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "Cette vidéo semble être S{0} E{1}, pas E{2}. Sous-titre remplacé et synchronisé. Sinon, choisissez-en un autre."
+"Este vídeo parece ser o T{0} E{1}, não o E{2}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "Cette vidéo semble être S{0} E{1}, pas E{2}. Sous-titre remplacé et synchronisé. Sinon, choisissez-en un autre.",
+"Não bateu com este episódio. Conferindo se o vídeo é de outro episódio ou temporada...": "Ne correspond pas à cet épisode. Vérification : la vidéo est-elle un autre épisode ou une autre saison ?...",
+"Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "Cette vidéo semble être S{0} E{1}, pas S{2} E{3}. Sous-titre remplacé et synchronisé. Sinon, choisissez-en un autre."
 }

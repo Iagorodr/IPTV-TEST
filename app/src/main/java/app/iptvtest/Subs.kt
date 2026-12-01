@@ -10,7 +10,7 @@ import java.net.URL
 import java.net.URLEncoder
 
 /** O que procurar: nome e ano do título; em séries, temporada e episódio. */
-class SubQuery(val name: String, val year: String, val season: Int = 0, val episode: Int = 0)
+class SubQuery(val name: String, val year: String, val season: Int = 0, val episode: Int = 0, val epTitle: String = "")
 
 class SubResult(
     val fileId: Long,
