@@ -770,5 +770,7 @@
 "Não, usar como baixada": "No, usa come scaricato",
 "Baixada: ": "Scaricato: ",
 "Relatório enviado ao suporte.": "Segnalazione inviata al supporto.",
-"🎧 Sincronizando a legenda com o áudio do vídeo... {0} de 40 falas ouvidas": "🎧 Sincronizzo il sottotitolo con l’audio del video... {0} di 40 battute ascoltate"
+"🎧 Sincronizando a legenda com o áudio do vídeo... {0} de 40 falas ouvidas": "🎧 Sincronizzo il sottotitolo con l’audio del video... {0} di 40 battute ascoltate",
+"Não bateu com este episódio. Conferindo se o vídeo é de outro episódio da temporada...": "Non corrisponde a questo episodio. Controllo se il video è un altro episodio della stagione...",
+"Este vídeo parece ser o T{0} E{1}, não o E{2}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "Questo video sembra essere S{0} E{1}, non E{2}. Sottotitolo sostituito e sincronizzato. Se è sbagliato, scegline un altro."
 }

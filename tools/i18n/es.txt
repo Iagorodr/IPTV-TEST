@@ -770,3 +770,5 @@
 769	Descargado: 
 770	Informe enviado al soporte.
 771	🎧 Sincronizando el subtítulo con el audio del vídeo... {0} de 40 frases oídas
+772	No coincidió con este episodio. Comprobando si el vídeo es de otro episodio de la temporada...
+773	Este vídeo parece ser T{0} E{1}, no E{2}. Subtítulo cambiado y sincronizado. Si no es correcto, elige otro.

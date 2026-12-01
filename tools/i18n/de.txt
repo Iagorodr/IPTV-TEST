@@ -770,3 +770,5 @@
 769	Heruntergeladen: 
 770	Bericht an den Support gesendet.
 771	🎧 Untertitel wird mit dem Ton synchronisiert... {0} von 40 Sätzen gehört
+772	Passt nicht zu dieser Folge. Prüfe, ob das Video eine andere Folge der Staffel ist...
+773	Dieses Video scheint S{0} E{1} zu sein, nicht E{2}. Untertitel getauscht und synchronisiert. Wenn es falsch ist, wähle einen anderen.
