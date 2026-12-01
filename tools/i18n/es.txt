@@ -769,3 +769,4 @@
 768	No, usar como se descargó
 769	Descargado: 
 770	Informe enviado al soporte.
+771	🎧 Sincronizando el subtítulo con el audio del vídeo... {0} de 40 frases oídas

@@ -154,4 +154,47 @@ object SyncMath {
         }
         return null
     }
+
+    /**
+     * Conta quantos trechos de voz (aproximado: música e efeitos também podem contar) já foram ouvidos. Serve só para
+     * mostrar o progresso à pessoa; quem decide o ajuste é [decide].
+     */
+    fun bursts(level: FloatArray): Int {
+        val heard = ArrayList<Int>()
+        for (i in level.indices) if (!level[i].isNaN()) heard.add(i)
+        if (heard.size < 100) return 0
+        val a = FloatArray(level.size) { if (level[it].isNaN()) 0f else Math.log(1e-4 + level[it]).toFloat() }
+        val cs = DoubleArray(a.size + 1)
+        val cc = IntArray(a.size + 1)
+        for (i in a.indices) {
+            val h = !level[i].isNaN()
+            cs[i + 1] = cs[i] + (if (h) a[i] else 0f)
+            cc[i + 1] = cc[i] + (if (h) 1 else 0)
+        }
+        val v = FloatArray(heard.size)
+        var sd = 0.0
+        for (q in heard.indices) {
+            val i = heard[q]
+            val lo = maxOf(0, i - 150)
+            val hi = minOf(a.size, i + 150)
+            v[q] = (a[i] - (cs[hi] - cs[lo]) / maxOf(1, cc[hi] - cc[lo])).toFloat()
+            sd += (v[q] * v[q]).toDouble()
+        }
+        val th = (0.6 * Math.sqrt(sd / v.size)).toFloat()
+        var count = 0
+        var q = 0
+        var lastEnd = -1000
+        while (q < v.size) {
+            if (v[q] > th) {
+                var e = q
+                while (e < v.size && v[e] > th) e++
+                // trecho de pelo menos 0,4 s e separado do anterior por mais de 0,8 s
+                if (e - q >= 4 && q - lastEnd >= 8) count++
+                else if (e - q >= 4 && q - lastEnd < 8) { /* mesma fala */ }
+                if (e - q >= 4) lastEnd = e
+                q = e
+            } else q++
+        }
+        return count
+    }
 }

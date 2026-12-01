@@ -103,7 +103,9 @@ object Subs {
     suspend fun search(q: SubQuery, lang: String, hash: String? = null): List<SubResult> = withContext(Dispatchers.IO) {
         val name = cleanName(q.name).ifEmpty { q.name }
         val series = q.season > 0
-        var p = "/subtitles?languages=" + enc(lang) + "&query=" + enc(name.lowercase()) + "&type=" + (if (series) "episode" else "movie")
+        // português do Brasil: junta também as de Portugal (outra versão do mesmo episódio), com as do Brasil primeiro
+        val langs = if (lang.equals("pt-br", true)) "pt-br,pt-pt" else lang
+        var p = "/subtitles?languages=" + enc(langs) + "&query=" + enc(name.lowercase()) + "&type=" + (if (series) "episode" else "movie")
         if (!hash.isNullOrEmpty()) p += "&moviehash=" + hash
         if (series) p += "&season_number=" + q.season + "&episode_number=" + q.episode
         else if (q.year.length == 4) p += "&year=" + q.year
@@ -133,14 +135,20 @@ object Subs {
             if (a.optBoolean("from_trusted")) score += 5_000
             if (a.optBoolean("ai_translated") || a.optBoolean("machine_translated")) score -= 1_000_000
             if (a.optBoolean("hearing_impaired")) score -= 100
-            val what = (if (title.isNotEmpty()) title else "") + (if (series && fs > 0) " · T$fs E$fe" else if (fy > 0) " · $fy" else "")
+            // só as falas em língua estrangeira (poucas linhas): só serve como último recurso
+            if (a.optString("release").contains("forced", true)) score -= 2_000_000
+            // pedida em outro dialeto (ex.: Portugal quando pediu Brasil): vem depois das do idioma pedido
+            val got2 = a.optString("language")
+            val other = !got2.equals(lang, true) && !lang.equals(got2.substringBefore('-'), true)
+            if (other) score -= 500_000
+            val what = (if (other && got2.isNotEmpty()) "[" + got2 + "] " else "") + (if (title.isNotEmpty()) title else "") + (if (series && fs > 0) " · T$fs E$fe" else if (fy > 0) " · $fy" else "")
             cands.add(Cand(SubResult(f.optLong("file_id"), a.optString("language"), a.optString("release"), a.optInt("download_count"), a.optBoolean("hearing_impaired"), what, hm, fs), exact, loose, score))
         }
         // primeiro o título idêntico, depois os parecidos; só se nenhum bater (título traduzido na lista) mostra o resto
         val byHash = cands.filter { it.res.exact }
         val rest = cands.filter { !it.res.exact }
         val pick = byHash + rest.filter { it.exact }.ifEmpty { rest.filter { it.loose } }.ifEmpty { rest }
-        pick.sortedByDescending { it.score }.map { it.res }.take(10)
+        pick.sortedByDescending { it.score }.map { it.res }.take(15)
     }
 
     private fun dir(ctx: Context): File = File(ctx.cacheDir, "subs").also { it.mkdirs() }

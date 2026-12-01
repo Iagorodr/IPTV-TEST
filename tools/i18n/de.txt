@@ -769,3 +769,4 @@
 768	Nein, so verwenden
 769	Heruntergeladen: 
 770	Bericht an den Support gesendet.
+771	🎧 Untertitel wird mit dem Ton synchronisiert... {0} von 40 Sätzen gehört

@@ -827,6 +827,7 @@ fun PlayerScreen(
     var subAsk by remember(req) { mutableStateOf<java.io.File?>(null) }
     var subPicked by remember(req) { mutableStateOf<SubResult?>(null) }
     var syncReported by remember(req) { mutableStateOf(false) }
+    var syncFalas by remember(req) { mutableStateOf(0) }
     // sincronia pelo som: null = parada; "ouvindo", "ok", "falhou", "semsom"
     var syncState by remember(req) { mutableStateOf<String?>(null) }
     var syncJob by remember(req) { mutableStateOf<Job?>(null) }
@@ -953,6 +954,7 @@ fun PlayerScreen(
                         return@launch
                     }
                 }
+                if (!locked) syncFalas = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { AudioListen.bursts() }
                 val off = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { AudioListen.decide(spans, recentOnly = locked) }
                 if (off != null) {
                     if (!locked) {
@@ -962,9 +964,9 @@ fun PlayerScreen(
                     } else if (Math.abs(off - ovShift) > 700L) {
                         ovShift = off // corte no vídeo: os dois pedaços mais recentes concordam num atraso novo
                     }
-                } else if (!locked && elapsed > 480_000L) {
+                } else if (!locked && (elapsed > 480_000L || (AudioListen.heardSecs() >= 150 && syncFalas >= 40) || AudioListen.heardSecs() >= 270)) {
                     syncState = "falhou"
-                    reportSync("sem encaixe claro em 8 min", cues, elapsed)
+                    reportSync("sem encaixe claro (ouvido " + AudioListen.heardSecs() + " s, " + syncFalas + " falas)", cues, elapsed)
                     if (forcePcm) {
                         forcePcm = false
                         swapPlayer()
@@ -1106,7 +1108,7 @@ fun PlayerScreen(
         if (ss != null && ss != "ativo") {
             Text(
                 text = when (ss) {
-                    "ouvindo" -> tr("🎧 Sincronizando a legenda com o áudio do vídeo...")
+                    "ouvindo" -> tr("🎧 Sincronizando a legenda com o áudio do vídeo... {0} de 40 falas ouvidas", minOf(syncFalas, 40))
                     "ok" -> tr("✓ Legenda sincronizada com o áudio")
                     "semsom" -> tr("Não dá para sincronizar: o som deste vídeo vai direto para a TV ou soundbar. Legenda sem ajuste.")
                     else -> tr("Não consegui sincronizar com certeza. Legenda sem ajuste.")

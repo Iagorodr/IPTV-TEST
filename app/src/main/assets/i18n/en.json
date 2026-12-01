@@ -769,5 +769,6 @@
 "Sim, sincronizar": "Yes, sync",
 "Não, usar como baixada": "No, use as downloaded",
 "Baixada: ": "Downloaded: ",
-"Relatório enviado ao suporte.": "Report sent to support."
+"Relatório enviado ao suporte.": "Report sent to support.",
+"🎧 Sincronizando a legenda com o áudio do vídeo... {0} de 40 falas ouvidas": "🎧 Syncing the subtitle with the video audio... {0} of 40 lines heard"
 }

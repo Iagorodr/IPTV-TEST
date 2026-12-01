@@ -769,3 +769,4 @@
 768	Nee, gebruiken zoals gedownload
 769	Gedownload: 
 770	Rapport naar support gestuurd.
+771	🎧 Ondertitel synchroniseren met het geluid van de video... {0} van 40 zinnen gehoord
