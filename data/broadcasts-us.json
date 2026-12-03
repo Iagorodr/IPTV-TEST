@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-03",
   "country": "US",
   "tz": "America/New_York",
-  "note": "MLS na Apple TV; Premier League na NBC/Peacock/USA Network; torneios da UEFA na CBS/Paramount+. Há nomes fora da lista padrão (ex.: USA Network, TUDN, Fandango, beIN Sports). Comps de seleções não foram revisadas nesta semana.",
+  "note": "MLS na Apple TV; Premier League na NBC/Peacock/USA Network; torneios da UEFA, Serie A e copas inglesa e italiana na Paramount+. Há nomes fora da lista padrão (ex.: USA Network, TUDN, ViX, Fandango, beIN Sports).",
   "comps": {
     "usa.1": {
       "label": "MLS",
@@ -11,7 +11,7 @@
         "FS1",
         "Fox"
       ],
-      "note": "Apple TV passa todos os jogos dos playoffs; alguns também na FS1/Fox Deportes. 1ª fase (melhor de 3) até 2/12, semifinais de conferência 5-6/12, finais de conferência 11-12/12; MLS Cup em 18/12 na Fox e Apple TV."
+      "note": "Apple TV passa todos os jogos dos playoffs; alguns também na FS1/Fox Deportes. Semifinais de conferência 5-6/12, finais de conferência 11-12/12; MLS Cup em 18/12 na Fox e Apple TV."
     },
     "usa.nwsl": {
       "label": "NWSL",
@@ -21,7 +21,7 @@
         "Prime Video",
         "Paramount+"
       ],
-      "note": "Temporada 2026 encerrada (final em 21/11 na CBS). Pacote 2026: CBS/Paramount+, ESPN/ABC, Prime Video; ION e Victory+ também citados."
+      "note": "Temporada 2026 encerrada; sem jogos na janela. Pacote 2026: CBS/Paramount+, ESPN/ABC, Prime Video; ION e Victory+ também citados."
     },
     "usa.open": {
       "label": "US Open Cup",
@@ -29,7 +29,7 @@
         "Paramount+",
         "CBS"
       ],
-      "note": "Acordo com a CBS Sports anunciado até a temporada 2026; direitos de 2027 não verificados."
+      "note": "Sem jogos na janela. Acordo com a CBS Sports anunciado até a temporada 2026; direitos de 2027 não verificados."
     },
     "uefa.champions": {
       "label": "Champions League",
@@ -37,17 +37,21 @@
         "Paramount+",
         "CBS",
         "Univision",
-        "TUDN"
+        "TUDN",
+        "ViX",
+        "DAZN"
       ],
-      "note": "2026/27: CBS Sports/Paramount+ em inglês (alguns jogos na CBS/CBS Sports Network); TUDN/Univision/UniMás e ViX em espanhol."
+      "note": "2026/27: CBS Sports/Paramount+ em inglês (alguns jogos na CBS/CBS Sports Network); TUDN/Univision/UniMás e ViX em espanhol; guias citam DAZN em alguns jogos."
     },
     "uefa.europa": {
       "label": "Europa League",
       "options": [
         "Paramount+",
+        "CBS Sports Network",
         "CBS",
+        "TUDN",
         "Univision",
-        "TUDN"
+        "ViX"
       ],
       "note": "CBS Sports tem os direitos em inglês até 2029/30 e a Paramount+ passa todos os jogos; TUDN/UniMás/ViX em espanhol até 2026/27."
     },
@@ -55,7 +59,8 @@
       "label": "Conference League",
       "options": [
         "Paramount+",
-        "CBS"
+        "ViX",
+        "CBS Sports Network"
       ],
       "note": "Jogos na Paramount+; ViX em espanhol."
     },
@@ -116,14 +121,14 @@
         "Peacock",
         "Fox"
       ],
-      "note": "Varia pelo mandante: TUDN/Univision/UniMás/ViX para a maioria; Chivas, Tigres e Juárez na Telemundo/Universo/Peacock; Necaxa na Fox Deportes. Liguilla: quartas 25-29/11; semifinais sem confrontos na pesquisa."
+      "note": "Varia pelo mandante: TUDN/Univision/UniMás/ViX para a maioria; Chivas, Tigres e Juárez na Telemundo/Universo/Peacock; Necaxa na Fox Deportes. Semifinais do Apertura até 6/12; final em 10 e 13/12 se o Cruz Azul avançar, ou 24 e 27/12 se for o Toluca."
     },
     "f1": {
       "label": "Fórmula 1",
       "options": [
         "Apple TV"
       ],
-      "note": "Apple TV tem os direitos exclusivos nos EUA. Fim da temporada: Catar (29/11) e Abu Dhabi (6/12)."
+      "note": "Apple TV tem os direitos exclusivos nos EUA. A temporada termina em Abu Dhabi (4-6/12)."
     },
     "ufc": {
       "label": "UFC",
@@ -131,7 +136,7 @@
         "Paramount+",
         "CBS"
       ],
-      "note": "Eventos na Paramount+; alguns numerados podem ter simultâneo na CBS. Próximos: 5/12 (Riad) e UFC 335 em 12/12."
+      "note": "Eventos na Paramount+; alguns numerados podem ter simultâneo na CBS. Na janela: 5/12 (Riad) e UFC 335 em 12/12."
     },
     "tennis": {
       "label": "Tênis",
@@ -140,7 +145,7 @@
         "Tennis Channel",
         "Prime Video"
       ],
-      "note": "Copa Davis Final 8 (até 29/11) na Tennis Channel. Direitos de outros torneios não verificados nesta semana."
+      "note": "Entressafra: Next Gen ATP Finals de 9 a 13/12 (Reggio Calabria), emissora nos EUA não verificada."
     },
     "fifa.friendly": {
       "label": "Amistosos de seleções",
@@ -150,1301 +155,106 @@
         "Fox",
         "Peacock"
       ],
-      "note": "EUA em inglês: TBS/Max (TNT Sports); em espanhol: Telemundo/Universo. Outras seleções: Fox, Peacock, Paramount+ conforme o jogo; varia."
+      "note": "Seleções dos EUA em inglês: TNT/TBS/truTV/HBO Max (TNT Sports, acordo 2023-2030); em espanhol: Telemundo/Universo/Peacock (até 2030). Outras seleções variam."
     },
     "fifa.world": {
       "label": "Copa do Mundo",
       "options": [
-        "TNT Sports",
-        "Telemundo",
         "Fox",
+        "Telemundo",
+        "FS1",
         "Peacock"
       ],
-      "note": "EUA em inglês: TBS/Max (TNT Sports); em espanhol: Telemundo/Universo. Outras seleções: Fox, Peacock, Paramount+ conforme o jogo; varia."
+      "note": "Direitos de 2030 nos EUA ainda não definidos (Fox, Netflix e Amazon na disputa). Em 2026: Fox/FS1 em inglês e Telemundo/Peacock em espanhol."
     },
     "uefa.nations": {
       "label": "Liga das Nações",
       "options": [
-        "TNT Sports",
-        "Telemundo",
         "Fox",
-        "Peacock"
+        "FS1",
+        "Univision",
+        "TUDN",
+        "ViX"
       ],
-      "note": "EUA em inglês: TBS/Max (TNT Sports); em espanhol: Telemundo/Universo. Outras seleções: Fox, Peacock, Paramount+ conforme o jogo; varia."
+      "note": "Fox Sports em inglês (acordo até 2028); TelevisaUnivision em espanhol (TUDN/Univision/UniMás/ViX)."
     },
     "uefa.euro": {
       "label": "Eurocopa",
       "options": [
-        "TNT Sports",
-        "Telemundo",
         "Fox",
-        "Peacock"
+        "FS1",
+        "Univision",
+        "TUDN",
+        "ViX"
       ],
-      "note": "EUA em inglês: TBS/Max (TNT Sports); em espanhol: Telemundo/Universo. Outras seleções: Fox, Peacock, Paramount+ conforme o jogo; varia."
+      "note": "Fox Sports em inglês (acordo até 2028); TelevisaUnivision em espanhol (TUDN/Univision/UniMás/ViX)."
     },
     "uefa.euroq": {
       "label": "Eliminatórias da Euro",
       "options": [
-        "TNT Sports",
-        "Telemundo",
         "Fox",
-        "Peacock"
+        "FS1",
+        "Univision",
+        "TUDN",
+        "ViX"
       ],
-      "note": "EUA em inglês: TBS/Max (TNT Sports); em espanhol: Telemundo/Universo. Outras seleções: Fox, Peacock, Paramount+ conforme o jogo; varia."
+      "note": "Fox Sports em inglês (acordo até 2028); TelevisaUnivision em espanhol (TUDN/Univision/UniMás/ViX)."
     },
     "conmebol.america": {
       "label": "Copa América",
       "options": [
-        "TNT Sports",
-        "Telemundo",
         "Fox",
-        "Peacock"
+        "FS1",
+        "Univision",
+        "TUDN"
       ],
-      "note": "EUA em inglês: TBS/Max (TNT Sports); em espanhol: Telemundo/Universo. Outras seleções: Fox, Peacock, Paramount+ conforme o jogo; varia."
+      "note": "Copa América 2028 será nos EUA; direitos não verificados (o acordo anterior da Fox ia até 2026). Opções baseadas em 2024."
     },
     "concacaf.gold": {
       "label": "Copa Ouro",
       "options": [
-        "TNT Sports",
-        "Telemundo",
         "Fox",
-        "Peacock"
+        "FS1",
+        "Univision",
+        "TUDN",
+        "ViX"
       ],
-      "note": "EUA em inglês: TBS/Max (TNT Sports); em espanhol: Telemundo/Universo. Outras seleções: Fox, Peacock, Paramount+ conforme o jogo; varia."
+      "note": "Fox Sports em inglês e TelevisaUnivision em espanhol até 2029 (Copa Ouro 2027 e 2029)."
+    },
+    "eng.league_cup": {
+      "label": "Carabao Cup",
+      "options": [
+        "Paramount+",
+        "CBS Sports Network"
+      ],
+      "note": "Quartas de 15 a 17/12 na Paramount+."
+    },
+    "esp.copa_del_rey": {
+      "label": "Copa del Rey",
+      "options": [
+        "ESPN+",
+        "ESPN"
+      ],
+      "note": "Jogos na ESPN+ (2ª fase em 3/12)."
+    },
+    "ita.coppa_italia": {
+      "label": "Coppa Italia",
+      "options": [
+        "Paramount+",
+        "CBS Sports Network"
+      ],
+      "note": "Oitavas em dezembro na Paramount+."
+    },
+    "fifa.intercontinental_cup": {
+      "label": "Copa Intercontinental",
+      "options": [
+        "beIN Sports",
+        "Fubo"
+      ],
+      "note": "beIN Sports (Fubo carrega o canal). Em Doha: 9/12 Palmeiras x Toluca; 12/12 vencedor x Mamelodi Sundowns (12h ET); final 16/12 contra o PSG (11h ET)."
     }
   },
   "games": [
-    {
-      "d": "2026-11-26",
-      "comp": "mex.1",
-      "h": "Pachuca",
-      "a": "Guadalajara",
-      "tv": [
-        "TUDN"
-      ],
-      "ok": 1,
-      "obs": "Quartas, ida, 20h ET; um guia também cita Telemundo",
-      "src": "corporate.televisaunivision.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "mex.1",
-      "h": "León",
-      "a": "Cruz Azul",
-      "tv": [
-        "TUDN",
-        "ViX"
-      ],
-      "ok": 1,
-      "obs": "Quartas, ida, 22h10 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "Celta Vigo",
-      "a": "AFC Bournemouth",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "12h45 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "Viktoria Plzeň",
-      "a": "Benfica",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "12h45 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "Dinamo Zagreb",
-      "a": "Bayer Leverkusen",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "12h45 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "Union Saint-Gilloise",
-      "a": "Lech Poznań",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "12h45 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "Marseille",
-      "a": "Levski Sofia",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "12h45 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "Olympiacos",
-      "a": "AC Milan",
-      "tv": [
-        "Paramount+",
-        "TUDN",
-        "UniMás"
-      ],
-      "ok": 1,
-      "obs": "12h45 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "RB Salzburg",
-      "a": "Ararat-Armenia",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "12h45 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "Beşiktaş",
-      "a": "Hapoel Be'er Sheva",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "12h45 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "TSG Hoffenheim",
-      "a": "Sturm Graz",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "Lyon",
-      "a": "Lillestrøm",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "Ferencváros",
-      "a": "Celje",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "Juventus",
-      "a": "Omonia Nicosia",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "OFI Crete",
-      "a": "Anderlecht",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "Sparta Prague",
-      "a": "AZ Alkmaar",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "Torreense",
-      "a": "Celtic",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "Sunderland",
-      "a": "Jagiellonia Białystok",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "NEC Nijmegen",
-      "a": "Rennes",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa",
-      "h": "Crystal Palace",
-      "a": "Real Sociedad",
-      "tv": [
-        "Paramount+",
-        "TUDN",
-        "UniMás"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa.conf",
-      "h": "Ajax",
-      "a": "Thun",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "12h45 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa.conf",
-      "h": "Brann",
-      "a": "AGF Aarhus",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "12h45 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa.conf",
-      "h": "Brighton & Hove Albion",
-      "a": "Universitatea Craiova",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "12h45 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa.conf",
-      "h": "Hearts",
-      "a": "AS Monaco",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "12h45 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa.conf",
-      "h": "Iberia 1999",
-      "a": "Getafe",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "12h45 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa.conf",
-      "h": "Pafos",
-      "a": "FC Midtjylland",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "12h45 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa.conf",
-      "h": "CSKA Sofia",
-      "a": "Trabzonspor",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa.conf",
-      "h": "FC Nordsjælland",
-      "a": "Panathinaikos",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa.conf",
-      "h": "Braga",
-      "a": "KuPS",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa.conf",
-      "h": "Borac Banja Luka",
-      "a": "Atalanta",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa.conf",
-      "h": "Hajduk Split",
-      "a": "Sint-Truiden",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa.conf",
-      "h": "Gent",
-      "a": "Red Star Belgrade",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "uefa.europa.conf",
-      "h": "SC Freiburg",
-      "a": "FC Twente",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "tennis",
-      "h": "Great Britain",
-      "a": "Germany",
-      "tv": [
-        "Tennis Channel"
-      ],
-      "ok": 0,
-      "obs": "Copa Davis, quartas, 6h ET; a fonte lista o duelo em duas datas",
-      "src": "sports.yahoo.com"
-    },
-    {
-      "d": "2026-11-26",
-      "comp": "tennis",
-      "h": "Austria",
-      "a": "Spain",
-      "tv": [
-        "Tennis Channel"
-      ],
-      "ok": 1,
-      "obs": "Copa Davis, quartas, 11h ET",
-      "src": "sports.yahoo.com"
-    },
-    {
-      "d": "2026-11-27",
-      "comp": "usa.1",
-      "h": "Columbus Crew",
-      "a": "Inter Miami",
-      "tv": [
-        "Apple TV",
-        "FS1",
-        "Fox Deportes"
-      ],
-      "ok": 1,
-      "obs": "1ª fase jogo 2, 20h ET",
-      "src": "mlssoccer.com"
-    },
-    {
-      "d": "2026-11-27",
-      "comp": "usa.1",
-      "h": "Real Salt Lake",
-      "a": "Vancouver Whitecaps",
-      "tv": [
-        "Apple TV",
-        "FS1",
-        "Fox Deportes"
-      ],
-      "ok": 1,
-      "obs": "1ª fase jogo 2, 22h ET",
-      "src": "mlssoccer.com"
-    },
-    {
-      "d": "2026-11-27",
-      "comp": "eng.1",
-      "h": "Nottingham Forest",
-      "a": "Chelsea",
-      "tv": [
-        "USA Network",
-        "Universo"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "nbcsports.com"
-    },
-    {
-      "d": "2026-11-27",
-      "comp": "esp.1",
-      "h": "Levante",
-      "a": "Racing de Santander",
-      "tv": [
-        "ESPN+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-27",
-      "comp": "ita.1",
-      "h": "Venezia",
-      "a": "Bologna",
-      "tv": [
-        "Paramount+",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "14h45 ET; Peacock em espanhol",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-27",
-      "comp": "ger.1",
-      "h": "Werder Bremen",
-      "a": "Borussia Mönchengladbach",
-      "tv": [
-        "Fandango",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "14h30 ET; Peacock em espanhol",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-27",
-      "comp": "fra.1",
-      "h": "Brest",
-      "a": "Paris FC",
-      "tv": [
-        "beIN Sports"
-      ],
-      "ok": 1,
-      "obs": "14h45 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "usa.1",
-      "h": "Charlotte FC",
-      "a": "Chicago Fire",
-      "tv": [
-        "Apple TV"
-      ],
-      "ok": 1,
-      "obs": "1ª fase jogo 2, 12h30 ET",
-      "src": "mlssoccer.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "usa.1",
-      "h": "Houston Dynamo",
-      "a": "San Jose Earthquakes",
-      "tv": [
-        "Apple TV"
-      ],
-      "ok": 1,
-      "obs": "1ª fase jogo 2, 14h30 ET",
-      "src": "mlssoccer.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "usa.1",
-      "h": "Philadelphia Union",
-      "a": "New England Revolution",
-      "tv": [
-        "Apple TV"
-      ],
-      "ok": 1,
-      "obs": "1ª fase jogo 2, 16h30 ET",
-      "src": "mlssoccer.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "usa.1",
-      "h": "FC Cincinnati",
-      "a": "Nashville SC",
-      "tv": [
-        "Apple TV"
-      ],
-      "ok": 1,
-      "obs": "1ª fase jogo 2, 18h30 ET",
-      "src": "mlssoccer.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "usa.1",
-      "h": "Los Angeles FC",
-      "a": "St. Louis City",
-      "tv": [
-        "Apple TV"
-      ],
-      "ok": 1,
-      "obs": "1ª fase jogo 2, 20h30 ET",
-      "src": "mlssoccer.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "usa.1",
-      "h": "Portland Timbers",
-      "a": "FC Dallas",
-      "tv": [
-        "Apple TV",
-        "FS1",
-        "Fox Deportes"
-      ],
-      "ok": 1,
-      "obs": "1ª fase jogo 2, 22h30 ET",
-      "src": "mlssoccer.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "mex.1",
-      "h": "Atlas",
-      "a": "Toluca",
-      "tv": [
-        "Univision",
-        "TUDN",
-        "ViX"
-      ],
-      "ok": 1,
-      "obs": "Quartas, volta, noite (19h30-20h ET)",
-      "src": "corporate.televisaunivision.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "mex.1",
-      "h": "América",
-      "a": "Monterrey",
-      "tv": [
-        "Univision",
-        "TUDN",
-        "ViX"
-      ],
-      "ok": 1,
-      "obs": "Quartas, volta, noite (22h-22h10 ET)",
-      "src": "corporate.televisaunivision.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "eng.1",
-      "h": "Leeds United",
-      "a": "Coventry City",
-      "tv": [
-        "USA Network",
-        "Universo"
-      ],
-      "ok": 1,
-      "obs": "10h ET",
-      "src": "nbcsports.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "eng.1",
-      "h": "Manchester United",
-      "a": "Brentford",
-      "tv": [
-        "Peacock",
-        "NBCSN"
-      ],
-      "ok": 1,
-      "obs": "10h ET",
-      "src": "nbcsports.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "eng.1",
-      "h": "Ipswich Town",
-      "a": "Aston Villa",
-      "tv": [
-        "USA Network",
-        "Telemundo"
-      ],
-      "ok": 1,
-      "obs": "12h30 ET",
-      "src": "nbcsports.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "esp.1",
-      "h": "Real Betis",
-      "a": "Rayo Vallecano",
-      "tv": [
-        "ESPN+"
-      ],
-      "ok": 1,
-      "obs": "8h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "esp.1",
-      "h": "Málaga",
-      "a": "Athletic Club",
-      "tv": [
-        "ESPN+"
-      ],
-      "ok": 1,
-      "obs": "10h15 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "esp.1",
-      "h": "Elche",
-      "a": "Atlético Madrid",
-      "tv": [
-        "ESPN+"
-      ],
-      "ok": 1,
-      "obs": "12h30 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "esp.1",
-      "h": "Real Madrid",
-      "a": "Alavés",
-      "tv": [
-        "ESPN+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "ita.1",
-      "h": "Frosinone",
-      "a": "Parma",
-      "tv": [
-        "Paramount+",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "9h ET; Peacock em espanhol",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "ita.1",
-      "h": "Torino",
-      "a": "Lazio",
-      "tv": [
-        "Paramount+",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "12h ET; Peacock em espanhol",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "ita.1",
-      "h": "Inter Milan",
-      "a": "Genoa",
-      "tv": [
-        "Paramount+",
-        "Telemundo",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "14h45 ET; Peacock em espanhol",
-      "src": "sportsmediawatch.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "ger.1",
-      "h": "FC Köln",
-      "a": "SV Elversberg",
-      "tv": [
-        "Fandango",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "9h30 ET; Peacock em espanhol",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "ger.1",
-      "h": "Hamburger SV",
-      "a": "Bayern Munich",
-      "tv": [
-        "Fandango",
-        "Telemundo",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "9h30 ET; Peacock em espanhol",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "ger.1",
-      "h": "Mainz 05",
-      "a": "Union Berlin",
-      "tv": [
-        "Fandango",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "9h30 ET; Peacock em espanhol",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "ger.1",
-      "h": "SC Paderborn",
-      "a": "Schalke 04",
-      "tv": [
-        "Fandango",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "9h30 ET; Peacock em espanhol",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "ger.1",
-      "h": "VfB Stuttgart",
-      "a": "Eintracht Frankfurt",
-      "tv": [
-        "Fandango",
-        "Universo",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "12h30 ET; Peacock em espanhol",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "fra.1",
-      "h": "Angers",
-      "a": "Lens",
-      "tv": [
-        "beIN Sports"
-      ],
-      "ok": 1,
-      "obs": "11h15 ET",
-      "src": "livesoccertv.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "fra.1",
-      "h": "Le Havre",
-      "a": "Strasbourg",
-      "tv": [
-        "beIN Sports"
-      ],
-      "ok": 1,
-      "obs": "14h45 ET; só no streaming beIN Sports Connect",
-      "src": "livesoccertv.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "fra.1",
-      "h": "Le Mans",
-      "a": "Lille",
-      "tv": [
-        "beIN Sports"
-      ],
-      "ok": 1,
-      "obs": "14h45 ET; beIN Sports Connect/XTRA",
-      "src": "livesoccertv.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "fra.1",
-      "h": "Nice",
-      "a": "Troyes",
-      "tv": [
-        "beIN Sports"
-      ],
-      "ok": 1,
-      "obs": "14h45 ET; beIN Sports Connect/XTRA",
-      "src": "livesoccertv.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "fra.1",
-      "h": "Paris Saint-Germain",
-      "a": "Lorient",
-      "tv": [
-        "beIN Sports"
-      ],
-      "ok": 1,
-      "obs": "14h45 ET; beIN em espanhol e Connect",
-      "src": "livesoccertv.com"
-    },
-    {
-      "d": "2026-11-28",
-      "comp": "f1",
-      "h": "Qatar Grand Prix",
-      "a": "Classificação",
-      "tv": [
-        "Apple TV"
-      ],
-      "ok": 1,
-      "obs": "13h ET",
-      "src": "sports.yahoo.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "mex.1",
-      "h": "Guadalajara",
-      "a": "Pachuca",
-      "tv": [
-        "Telemundo",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "Quartas, volta, 20h07 ET, em espanhol",
-      "src": "telemundopr.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "mex.1",
-      "h": "Cruz Azul",
-      "a": "León",
-      "tv": [
-        "TUDN"
-      ],
-      "ok": 1,
-      "obs": "Quartas, volta, 22h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "eng.1",
-      "h": "Everton",
-      "a": "Liverpool",
-      "tv": [
-        "USA Network",
-        "Universo"
-      ],
-      "ok": 1,
-      "obs": "7h ET",
-      "src": "nbcsports.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "eng.1",
-      "h": "Brighton & Hove Albion",
-      "a": "Newcastle United",
-      "tv": [
-        "USA Network",
-        "Universo"
-      ],
-      "ok": 1,
-      "obs": "9h ET",
-      "src": "nbcsports.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "Hull City",
-      "tv": [
-        "Peacock",
-        "NBCSN"
-      ],
-      "ok": 1,
-      "obs": "9h ET",
-      "src": "nbcsports.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "AFC Bournemouth",
-      "tv": [
-        "Peacock",
-        "NBCSN"
-      ],
-      "ok": 1,
-      "obs": "9h ET (a tabela da NBC traz 21h por erro; o texto diz 9h)",
-      "src": "nbcsports.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "eng.1",
-      "h": "Sunderland",
-      "a": "Tottenham Hotspur",
-      "tv": [
-        "Peacock",
-        "NBCSN"
-      ],
-      "ok": 1,
-      "obs": "9h ET",
-      "src": "nbcsports.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "eng.1",
-      "h": "Arsenal",
-      "a": "Manchester City",
-      "tv": [
-        "USA Network",
-        "Telemundo"
-      ],
-      "ok": 1,
-      "obs": "11h30 ET",
-      "src": "nbcsports.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "esp.1",
-      "h": "Valencia",
-      "a": "Osasuna",
-      "tv": [
-        "ESPN+"
-      ],
-      "ok": 1,
-      "obs": "8h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "esp.1",
-      "h": "Deportivo La Coruña",
-      "a": "Barcelona",
-      "tv": [
-        "ESPN+"
-      ],
-      "ok": 1,
-      "obs": "10h15 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "esp.1",
-      "h": "Celta Vigo",
-      "a": "Villarreal",
-      "tv": [
-        "ESPN+"
-      ],
-      "ok": 1,
-      "obs": "12h30 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "esp.1",
-      "h": "Real Sociedad",
-      "a": "Sevilla",
-      "tv": [
-        "ESPN+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "ita.1",
-      "h": "Udinese",
-      "a": "Fiorentina",
-      "tv": [
-        "Paramount+",
-        "CBS Sports Network",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "6h30 ET; Peacock em espanhol",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "ita.1",
-      "h": "Sassuolo",
-      "a": "Napoli",
-      "tv": [
-        "Paramount+",
-        "CBS Sports Network",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "9h ET; Peacock em espanhol",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "ita.1",
-      "h": "AS Roma",
-      "a": "Monza",
-      "tv": [
-        "Paramount+",
-        "Universo",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "12h ET; Peacock em espanhol",
-      "src": "sportsmediawatch.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "ita.1",
-      "h": "Como",
-      "a": "Juventus",
-      "tv": [
-        "Paramount+",
-        "Telemundo",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "14h45 ET; Peacock em espanhol",
-      "src": "sportsmediawatch.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "ger.1",
-      "h": "SC Freiburg",
-      "a": "RB Leipzig",
-      "tv": [
-        "Fandango",
-        "Telemundo",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "9h30 ET; Peacock em espanhol",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "ger.1",
-      "h": "TSG Hoffenheim",
-      "a": "FC Augsburg",
-      "tv": [
-        "Fandango",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "11h30 ET; Peacock em espanhol",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "ger.1",
-      "h": "Borussia Dortmund",
-      "a": "Bayer Leverkusen",
-      "tv": [
-        "Fandango",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "13h30 ET; Peacock em espanhol",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "fra.1",
-      "h": "Auxerre",
-      "a": "Marseille",
-      "tv": [
-        "beIN Sports"
-      ],
-      "ok": 1,
-      "obs": "9h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "fra.1",
-      "h": "Toulouse",
-      "a": "Rennes",
-      "tv": [
-        "beIN Sports"
-      ],
-      "ok": 1,
-      "obs": "11h15 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "fra.1",
-      "h": "Lyon",
-      "a": "AS Monaco",
-      "tv": [
-        "beIN Sports"
-      ],
-      "ok": 1,
-      "obs": "14h45 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-29",
-      "comp": "f1",
-      "h": "Qatar Grand Prix",
-      "a": "Corrida",
-      "tv": [
-        "Apple TV"
-      ],
-      "ok": 1,
-      "obs": "11h ET",
-      "src": "sports.yahoo.com"
-    },
-    {
-      "d": "2026-11-30",
-      "comp": "esp.1",
-      "h": "Espanyol",
-      "a": "Getafe",
-      "tv": [
-        "ESPN+"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-11-30",
-      "comp": "ita.1",
-      "h": "Lecce",
-      "a": "Atalanta",
-      "tv": [
-        "Paramount+",
-        "Universo",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "12h30 ET; Peacock em espanhol",
-      "src": "sportsmediawatch.com"
-    },
-    {
-      "d": "2026-11-30",
-      "comp": "ita.1",
-      "h": "Cagliari",
-      "a": "AC Milan",
-      "tv": [
-        "Paramount+",
-        "Universo",
-        "Peacock"
-      ],
-      "ok": 1,
-      "obs": "14h45 ET; Peacock em espanhol",
-      "src": "sportsmediawatch.com"
-    },
-    {
-      "d": "2026-12-01",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Ipswich Town",
-      "tv": [
-        "USA Network"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "nbcsports.com"
-    },
     {
       "d": "2026-12-02",
       "comp": "usa.1",
@@ -1454,55 +264,7 @@
         "Apple TV"
       ],
       "ok": 1,
-      "obs": "Jogo 3 só se necessário; 19h ET no anúncio oficial, sujeito a mudança",
-      "src": "mlssoccer.com"
-    },
-    {
-      "d": "2026-12-02",
-      "comp": "usa.1",
-      "h": "Inter Miami",
-      "a": "Columbus Crew",
-      "tv": [
-        "Apple TV"
-      ],
-      "ok": 1,
-      "obs": "Jogo 3 só se necessário; 19h30 ET no anúncio oficial, sujeito a mudança",
-      "src": "mlssoccer.com"
-    },
-    {
-      "d": "2026-12-02",
-      "comp": "usa.1",
-      "h": "Nashville SC",
-      "a": "FC Cincinnati",
-      "tv": [
-        "Apple TV"
-      ],
-      "ok": 1,
-      "obs": "Jogo 3 só se necessário; 20h ET no anúncio oficial, sujeito a mudança",
-      "src": "mlssoccer.com"
-    },
-    {
-      "d": "2026-12-02",
-      "comp": "usa.1",
-      "h": "Chicago Fire",
-      "a": "Charlotte FC",
-      "tv": [
-        "Apple TV"
-      ],
-      "ok": 1,
-      "obs": "Jogo 3 só se necessário; 20h ET no anúncio oficial, sujeito a mudança",
-      "src": "mlssoccer.com"
-    },
-    {
-      "d": "2026-12-02",
-      "comp": "usa.1",
-      "h": "FC Dallas",
-      "a": "Portland Timbers",
-      "tv": [
-        "Apple TV"
-      ],
-      "ok": 1,
-      "obs": "Jogo 3 só se necessário; 20h ET no anúncio oficial, sujeito a mudança",
+      "obs": "1ª fase, jogo 3, 19h ET",
       "src": "mlssoccer.com"
     },
     {
@@ -1514,19 +276,7 @@
         "Apple TV"
       ],
       "ok": 1,
-      "obs": "Jogo 3 só se necessário; 20h ET no anúncio oficial, sujeito a mudança",
-      "src": "mlssoccer.com"
-    },
-    {
-      "d": "2026-12-02",
-      "comp": "usa.1",
-      "h": "Vancouver Whitecaps",
-      "a": "Real Salt Lake",
-      "tv": [
-        "Apple TV"
-      ],
-      "ok": 1,
-      "obs": "Jogo 3 só se necessário; 21h ET no anúncio oficial, sujeito a mudança",
+      "obs": "1ª fase, jogo 3, 20h30 ET",
       "src": "mlssoccer.com"
     },
     {
@@ -1538,7 +288,7 @@
         "Apple TV"
       ],
       "ok": 1,
-      "obs": "Jogo 3 só se necessário; 22h ET no anúncio oficial, sujeito a mudança",
+      "obs": "1ª fase, jogo 3, 22h ET",
       "src": "mlssoccer.com"
     },
     {
@@ -1671,11 +421,110 @@
       "h": "Tottenham Hotspur",
       "a": "Fulham",
       "tv": [
-        "USA Network"
+        "USA Network",
+        "Universo"
       ],
       "ok": 1,
       "obs": "15h ET",
       "src": "nbcsports.com"
+    },
+    {
+      "d": "2026-12-03",
+      "comp": "mex.1",
+      "h": "Monterrey",
+      "a": "Guadalajara",
+      "tv": [
+        "TUDN",
+        "Univision",
+        "ViX"
+      ],
+      "ok": 1,
+      "obs": "Semifinal, ida, 22h ET",
+      "src": "clarosports.com"
+    },
+    {
+      "d": "2026-12-03",
+      "comp": "esp.copa_del_rey",
+      "h": "Atlético Paso",
+      "a": "Sevilla",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "2ª fase, 13h ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2026-12-03",
+      "comp": "esp.copa_del_rey",
+      "h": "Real Ávila",
+      "a": "Getafe",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "2ª fase, 13h ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2026-12-03",
+      "comp": "esp.copa_del_rey",
+      "h": "Amorebieta",
+      "a": "Osasuna",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "2ª fase, 15h ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2026-12-03",
+      "comp": "esp.copa_del_rey",
+      "h": "Coria",
+      "a": "Málaga",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "2ª fase, 15h ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2026-12-03",
+      "comp": "esp.copa_del_rey",
+      "h": "Real Jaén",
+      "a": "Valencia",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "2ª fase, 15h ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2026-12-03",
+      "comp": "esp.copa_del_rey",
+      "h": "Real Zaragoza",
+      "a": "Burgos",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "2ª fase, 15h ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2026-12-03",
+      "comp": "ita.coppa_italia",
+      "h": "Juventus",
+      "a": "Sassuolo",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "Oitavas, 15h ET",
+      "src": "paramountplus.com"
     },
     {
       "d": "2026-12-04",
@@ -1709,11 +558,12 @@
       "a": "SC Paderborn",
       "tv": [
         "Fandango",
+        "Universo",
         "Peacock"
       ],
-      "ok": 0,
-      "obs": "14h30 ET; na grade do Fandango, mas escolhas da USA Network não confirmadas",
-      "src": "livesoccertv.com"
+      "ok": 1,
+      "obs": "14h30 ET; Universo/Peacock em espanhol",
+      "src": "sportsmediawatch.com"
     },
     {
       "d": "2026-12-04",
@@ -1723,9 +573,9 @@
       "tv": [
         "beIN Sports"
       ],
-      "ok": 0,
-      "obs": "14h45 ET; horário na fonte, canal inferido pelos direitos da beIN",
-      "src": "psg.fr"
+      "ok": 1,
+      "obs": "14h45 ET",
+      "src": "livesoccertv.com"
     },
     {
       "d": "2026-12-05",
@@ -1733,7 +583,8 @@
       "h": "Chelsea",
       "a": "Liverpool",
       "tv": [
-        "NBCSN"
+        "NBCSN",
+        "Peacock"
       ],
       "ok": 1,
       "obs": "7h30 ET",
@@ -1745,7 +596,8 @@
       "h": "Aston Villa",
       "a": "Crystal Palace",
       "tv": [
-        "Peacock"
+        "Peacock",
+        "NBCSN"
       ],
       "ok": 1,
       "obs": "10h ET",
@@ -1757,7 +609,8 @@
       "h": "AFC Bournemouth",
       "a": "Hull City",
       "tv": [
-        "USA Network"
+        "USA Network",
+        "Universo"
       ],
       "ok": 1,
       "obs": "10h ET",
@@ -1769,7 +622,8 @@
       "h": "Leeds United",
       "a": "Ipswich Town",
       "tv": [
-        "Peacock"
+        "Peacock",
+        "NBCSN"
       ],
       "ok": 1,
       "obs": "10h ET",
@@ -1781,7 +635,8 @@
       "h": "Manchester United",
       "a": "Coventry City",
       "tv": [
-        "NBCSN"
+        "NBCSN",
+        "Peacock"
       ],
       "ok": 1,
       "obs": "10h ET",
@@ -1793,7 +648,9 @@
       "h": "Nottingham Forest",
       "a": "Brighton & Hove Albion",
       "tv": [
-        "NBC"
+        "NBC",
+        "Peacock",
+        "Universo"
       ],
       "ok": 1,
       "obs": "12h30 ET",
@@ -1805,7 +662,8 @@
       "h": "Brentford",
       "a": "Manchester City",
       "tv": [
-        "NBCSN"
+        "NBCSN",
+        "Peacock"
       ],
       "ok": 1,
       "obs": "15h ET",
@@ -1879,6 +737,7 @@
       "a": "Inter Milan",
       "tv": [
         "Paramount+",
+        "CBS",
         "Peacock"
       ],
       "ok": 1,
@@ -1907,9 +766,9 @@
         "Fandango",
         "Peacock"
       ],
-      "ok": 0,
-      "obs": "9h30 ET; na grade do Fandango, mas escolhas da USA Network não confirmadas",
-      "src": "livesoccertv.com"
+      "ok": 1,
+      "obs": "9h30 ET; Peacock em espanhol",
+      "src": "sportsmediawatch.com"
     },
     {
       "d": "2026-12-05",
@@ -1920,9 +779,9 @@
         "Fandango",
         "Peacock"
       ],
-      "ok": 0,
-      "obs": "9h30 ET; na grade do Fandango, mas escolhas da USA Network não confirmadas",
-      "src": "livesoccertv.com"
+      "ok": 1,
+      "obs": "9h30 ET; Peacock em espanhol",
+      "src": "sportsmediawatch.com"
     },
     {
       "d": "2026-12-05",
@@ -1933,9 +792,9 @@
         "Fandango",
         "Peacock"
       ],
-      "ok": 0,
-      "obs": "9h30 ET; na grade do Fandango, mas escolhas da USA Network não confirmadas",
-      "src": "livesoccertv.com"
+      "ok": 1,
+      "obs": "9h30 ET; Peacock em espanhol",
+      "src": "sportsmediawatch.com"
     },
     {
       "d": "2026-12-05",
@@ -1944,11 +803,12 @@
       "a": "Mainz 05",
       "tv": [
         "Fandango",
+        "Telemundo",
         "Peacock"
       ],
-      "ok": 0,
-      "obs": "9h30 ET; na grade do Fandango, mas escolhas da USA Network não confirmadas",
-      "src": "livesoccertv.com"
+      "ok": 1,
+      "obs": "9h30 ET; Peacock em espanhol",
+      "src": "sportsmediawatch.com"
     },
     {
       "d": "2026-12-05",
@@ -1959,9 +819,9 @@
         "Fandango",
         "Peacock"
       ],
-      "ok": 0,
-      "obs": "9h30 ET; na grade do Fandango, mas escolhas da USA Network não confirmadas",
-      "src": "livesoccertv.com"
+      "ok": 1,
+      "obs": "9h30 ET; Peacock em espanhol",
+      "src": "sportsmediawatch.com"
     },
     {
       "d": "2026-12-05",
@@ -1972,9 +832,9 @@
         "Fandango",
         "Peacock"
       ],
-      "ok": 0,
-      "obs": "12h30 ET; na grade do Fandango, mas escolhas da USA Network não confirmadas",
-      "src": "livesoccertv.com"
+      "ok": 1,
+      "obs": "12h30 ET; Peacock em espanhol",
+      "src": "sportsmediawatch.com"
     },
     {
       "d": "2026-12-05",
@@ -1984,9 +844,9 @@
       "tv": [
         "beIN Sports"
       ],
-      "ok": 0,
-      "obs": "11h15 ET; horário na fonte, canal inferido pelos direitos da beIN",
-      "src": "football-ecology.org"
+      "ok": 1,
+      "obs": "11h15 ET",
+      "src": "livesoccertv.com"
     },
     {
       "d": "2026-12-05",
@@ -1996,9 +856,9 @@
       "tv": [
         "beIN Sports"
       ],
-      "ok": 0,
-      "obs": "14h45 ET; horário na fonte, canal inferido pelos direitos da beIN",
-      "src": "football-ecology.org"
+      "ok": 1,
+      "obs": "14h45 ET; beIN Sports Connect/XTRA",
+      "src": "livesoccertv.com"
     },
     {
       "d": "2026-12-05",
@@ -2008,9 +868,9 @@
       "tv": [
         "Apple TV"
       ],
-      "ok": 0,
-      "obs": "9h ET; canal pelos direitos exclusivos da Apple",
-      "src": "f1timezone.com"
+      "ok": 1,
+      "obs": "9h ET",
+      "src": "sportsmediawatch.com"
     },
     {
       "d": "2026-12-05",
@@ -2025,12 +885,63 @@
       "src": "ufc.com"
     },
     {
+      "d": "2026-12-05",
+      "comp": "usa.1",
+      "h": "New England Revolution",
+      "a": "Columbus Crew",
+      "tv": [
+        "Apple TV"
+      ],
+      "ok": 1,
+      "obs": "Semifinal de conferência, 19h30 ET",
+      "src": "mlssoccer.com"
+    },
+    {
+      "d": "2026-12-05",
+      "comp": "mex.1",
+      "h": "Cruz Azul",
+      "a": "Toluca",
+      "tv": [
+        "TUDN",
+        "Univision",
+        "ViX"
+      ],
+      "ok": 1,
+      "obs": "Semifinal, volta, 22h ET",
+      "src": "clarosports.com"
+    },
+    {
+      "d": "2026-12-05",
+      "comp": "fra.1",
+      "h": "AS Monaco",
+      "a": "Angers",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "14h45 ET",
+      "src": "livesoccertv.com"
+    },
+    {
+      "d": "2026-12-05",
+      "comp": "fra.1",
+      "h": "Paris FC",
+      "a": "Le Mans",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "14h45 ET; beIN Sports Connect",
+      "src": "livesoccertv.com"
+    },
+    {
       "d": "2026-12-06",
       "comp": "eng.1",
       "h": "Everton",
       "a": "Fulham",
       "tv": [
-        "NBCSN"
+        "NBCSN",
+        "Peacock"
       ],
       "ok": 1,
       "obs": "9h ET",
@@ -2042,7 +953,8 @@
       "h": "Newcastle United",
       "a": "Sunderland",
       "tv": [
-        "Peacock"
+        "Peacock",
+        "Universo"
       ],
       "ok": 1,
       "obs": "9h ET",
@@ -2054,7 +966,8 @@
       "h": "Tottenham Hotspur",
       "a": "Arsenal",
       "tv": [
-        "USA Network"
+        "USA Network",
+        "Telemundo"
       ],
       "ok": 1,
       "obs": "11h30 ET",
@@ -2115,10 +1028,11 @@
       "a": "Torino",
       "tv": [
         "Paramount+",
+        "CBS Sports Network",
         "Peacock"
       ],
       "ok": 1,
-      "obs": "6h30 ET; Peacock em espanhol; outro guia ainda cita DAZN e sem horário",
+      "obs": "6h30 ET; Peacock em espanhol",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2128,10 +1042,11 @@
       "a": "Atalanta",
       "tv": [
         "Paramount+",
+        "CBS Sports Network",
         "Peacock"
       ],
       "ok": 1,
-      "obs": "9h ET; Peacock em espanhol; outro guia ainda cita DAZN e sem horário",
+      "obs": "9h ET; Peacock em espanhol",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2144,7 +1059,7 @@
         "Peacock"
       ],
       "ok": 1,
-      "obs": "12h ET; Peacock em espanhol; outro guia ainda cita DAZN e sem horário",
+      "obs": "12h ET; Peacock em espanhol",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2157,7 +1072,7 @@
         "Peacock"
       ],
       "ok": 1,
-      "obs": "14h45 ET; Peacock em espanhol; outro guia ainda cita DAZN e sem horário",
+      "obs": "14h45 ET; Peacock em espanhol",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2166,12 +1081,13 @@
       "h": "Schalke 04",
       "a": "Borussia Dortmund",
       "tv": [
-        "Fandango",
+        "USA Network",
+        "Telemundo",
         "Peacock"
       ],
       "ok": 1,
-      "obs": "9h30 ET; Peacock em espanhol",
-      "src": "livesoccertv.com"
+      "obs": "9h30 ET; Telemundo/Peacock em espanhol",
+      "src": "worldsoccertalk.com"
     },
     {
       "d": "2026-12-06",
@@ -2236,6 +1152,58 @@
       "src": "cabletv.com"
     },
     {
+      "d": "2026-12-06",
+      "comp": "usa.1",
+      "h": "Charlotte FC",
+      "a": "FC Cincinnati",
+      "tv": [
+        "Apple TV"
+      ],
+      "ok": 1,
+      "obs": "Semifinal de conferência, 12h ET",
+      "src": "mlssoccer.com"
+    },
+    {
+      "d": "2026-12-06",
+      "comp": "usa.1",
+      "h": "FC Dallas",
+      "a": "St. Louis City",
+      "tv": [
+        "Apple TV",
+        "FS1",
+        "Fox Deportes"
+      ],
+      "ok": 1,
+      "obs": "Semifinal de conferência, 15h30 ET",
+      "src": "mlssoccer.com"
+    },
+    {
+      "d": "2026-12-06",
+      "comp": "usa.1",
+      "h": "Vancouver Whitecaps",
+      "a": "San Jose Earthquakes",
+      "tv": [
+        "Apple TV"
+      ],
+      "ok": 1,
+      "obs": "Semifinal de conferência, 18h30 ET",
+      "src": "mlssoccer.com"
+    },
+    {
+      "d": "2026-12-06",
+      "comp": "mex.1",
+      "h": "Guadalajara",
+      "a": "Monterrey",
+      "tv": [
+        "Telemundo",
+        "Universo",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "Semifinal, volta, 21h07 ET, em espanhol",
+      "src": "clarosports.com"
+    },
+    {
       "d": "2026-12-07",
       "comp": "esp.1",
       "h": "Sevilla",
@@ -2279,10 +1247,11 @@
       "h": "Villarreal",
       "a": "Sabah",
       "tv": [
-        "Paramount+"
+        "Paramount+",
+        "TUDN"
       ],
       "ok": 1,
-      "obs": "12h45 ET; canais de TV em espanhol ainda não definidos",
+      "obs": "12h45 ET",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2294,7 +1263,7 @@
         "Paramount+"
       ],
       "ok": 1,
-      "obs": "12h45 ET; canais de TV em espanhol ainda não definidos",
+      "obs": "12h45 ET",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2306,7 +1275,7 @@
         "Paramount+"
       ],
       "ok": 1,
-      "obs": "15h ET; canais de TV em espanhol ainda não definidos",
+      "obs": "15h ET",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2318,7 +1287,7 @@
         "Paramount+"
       ],
       "ok": 1,
-      "obs": "15h ET; canais de TV em espanhol ainda não definidos",
+      "obs": "15h ET",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2327,10 +1296,12 @@
       "h": "Barcelona",
       "a": "Manchester City",
       "tv": [
-        "Paramount+"
+        "Paramount+",
+        "TUDN",
+        "UniMás"
       ],
       "ok": 1,
-      "obs": "15h ET; canais de TV em espanhol ainda não definidos",
+      "obs": "15h ET",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2342,7 +1313,7 @@
         "Paramount+"
       ],
       "ok": 1,
-      "obs": "15h ET; canais de TV em espanhol ainda não definidos",
+      "obs": "15h ET",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2354,7 +1325,7 @@
         "Paramount+"
       ],
       "ok": 1,
-      "obs": "15h ET; canais de TV em espanhol ainda não definidos",
+      "obs": "15h ET",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2366,7 +1337,7 @@
         "Paramount+"
       ],
       "ok": 1,
-      "obs": "15h ET; canais de TV em espanhol ainda não definidos",
+      "obs": "15h ET",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2378,7 +1349,7 @@
         "Paramount+"
       ],
       "ok": 1,
-      "obs": "15h ET; canais de TV em espanhol ainda não definidos",
+      "obs": "15h ET",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2388,10 +1359,10 @@
       "a": "Shakhtar Donetsk",
       "tv": [
         "Paramount+",
-        "Prime Video"
+        "ViX"
       ],
-      "ok": 0,
-      "obs": "12h45 ET; guias divergem entre Paramount+ e Prime Video",
+      "ok": 1,
+      "obs": "12h45 ET; um guia cita Prime Video no lugar de Paramount+",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2403,7 +1374,7 @@
         "Paramount+"
       ],
       "ok": 1,
-      "obs": "12h45 ET; canais de TV em espanhol ainda não definidos",
+      "obs": "12h45 ET",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2415,7 +1386,7 @@
         "Paramount+"
       ],
       "ok": 1,
-      "obs": "15h ET; canais de TV em espanhol ainda não definidos",
+      "obs": "15h ET",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2427,7 +1398,7 @@
         "Paramount+"
       ],
       "ok": 1,
-      "obs": "15h ET; canais de TV em espanhol ainda não definidos",
+      "obs": "15h ET",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2439,7 +1410,7 @@
         "Paramount+"
       ],
       "ok": 1,
-      "obs": "15h ET; canais de TV em espanhol ainda não definidos",
+      "obs": "15h ET",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2451,7 +1422,7 @@
         "Paramount+"
       ],
       "ok": 1,
-      "obs": "15h ET; canais de TV em espanhol ainda não definidos",
+      "obs": "15h ET",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2463,7 +1434,7 @@
         "Paramount+"
       ],
       "ok": 1,
-      "obs": "15h ET; canais de TV em espanhol ainda não definidos",
+      "obs": "15h ET",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2475,7 +1446,7 @@
         "Paramount+"
       ],
       "ok": 1,
-      "obs": "15h ET; canais de TV em espanhol ainda não definidos",
+      "obs": "15h ET",
       "src": "worldsoccertalk.com"
     },
     {
@@ -2487,8 +1458,32 @@
         "Paramount+"
       ],
       "ok": 1,
-      "obs": "15h ET; canais de TV em espanhol ainda não definidos",
+      "obs": "15h ET",
       "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-09",
+      "comp": "esp.1",
+      "h": "Rayo Vallecano",
+      "a": "Athletic Club",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "14h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-09",
+      "comp": "fifa.intercontinental_cup",
+      "h": "Palmeiras",
+      "a": "Toluca",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "Dérbi das Américas, em Doha, 12h ET",
+      "src": "beinsports.com"
     },
     {
       "d": "2026-12-10",
@@ -2568,7 +1563,9 @@
       "h": "Marseille",
       "a": "Celta Vigo",
       "tv": [
-        "Paramount+"
+        "Paramount+",
+        "CBS Sports Network",
+        "TUDN"
       ],
       "ok": 1,
       "obs": "12h45 ET",
@@ -2628,7 +1625,8 @@
       "h": "Lyon",
       "a": "Union Saint-Gilloise",
       "tv": [
-        "Paramount+"
+        "Paramount+",
+        "CBS Sports Network"
       ],
       "ok": 1,
       "obs": "15h ET",
@@ -2676,7 +1674,9 @@
       "h": "AC Milan",
       "a": "Sunderland",
       "tv": [
-        "Paramount+"
+        "Paramount+",
+        "TUDN",
+        "UniMás"
       ],
       "ok": 1,
       "obs": "15h ET",
@@ -2759,6 +1759,891 @@
       "comp": "uefa.europa.conf",
       "h": "Sint-Truiden",
       "a": "Ajax",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-10",
+      "comp": "uefa.europa.conf",
+      "h": "Kairat",
+      "a": "Universitatea Craiova",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "10h30 ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-10",
+      "comp": "uefa.europa.conf",
+      "h": "Lincoln Red Imps",
+      "a": "FC Midtjylland",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "12h45 ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-10",
+      "comp": "uefa.europa.conf",
+      "h": "Iberia 1999",
+      "a": "Red Star Belgrade",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "12h45 ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-10",
+      "comp": "uefa.europa.conf",
+      "h": "Trabzonspor",
+      "a": "Jablonec",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "12h45 ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-10",
+      "comp": "uefa.europa.conf",
+      "h": "Brann",
+      "a": "Braga",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "12h45 ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-10",
+      "comp": "uefa.europa.conf",
+      "h": "FC Copenhagen",
+      "a": "Lugano",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "12h45 ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-10",
+      "comp": "uefa.europa.conf",
+      "h": "KuPS",
+      "a": "CSKA Sofia",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "12h45 ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-10",
+      "comp": "uefa.europa.conf",
+      "h": "Hajduk Split",
+      "a": "FC Nordsjælland",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-10",
+      "comp": "uefa.europa.conf",
+      "h": "Thun",
+      "a": "Gent",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-10",
+      "comp": "uefa.europa.conf",
+      "h": "Mjällby",
+      "a": "Pafos",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-10",
+      "comp": "uefa.europa.conf",
+      "h": "Hearts",
+      "a": "Borac Banja Luka",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-10",
+      "comp": "uefa.europa.conf",
+      "h": "AGF Aarhus",
+      "a": "FC Twente",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-10",
+      "comp": "uefa.europa.conf",
+      "h": "Egnatia",
+      "a": "Kauno Žalgiris",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-11",
+      "comp": "esp.1",
+      "h": "Elche",
+      "a": "Sevilla",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "15h ET (horário da grade espanhola, sujeito a mudança)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2026-12-11",
+      "comp": "ita.1",
+      "h": "Udinese",
+      "a": "Frosinone",
+      "tv": [
+        "Paramount+",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "14h45 ET; Peacock em espanhol",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-11",
+      "comp": "ger.1",
+      "h": "Hamburger SV",
+      "a": "Schalke 04",
+      "tv": [
+        "Fandango",
+        "Peacock"
+      ],
+      "ok": 0,
+      "obs": "14h30 ET; na grade do Fandango, escolha da USA Network ainda não confirmada",
+      "src": "livesoccertv.com"
+    },
+    {
+      "d": "2026-12-11",
+      "comp": "fra.1",
+      "h": "Auxerre",
+      "a": "Toulouse",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "14h45 ET",
+      "src": "livesoccertv.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "eng.1",
+      "h": "Manchester City",
+      "a": "Chelsea",
+      "tv": [
+        "Peacock",
+        "NBC",
+        "USA Network"
+      ],
+      "ok": 0,
+      "obs": "12h30 ET; canal ainda incerto, guias divergem (um cita Peacock, outro USA Network/Telemundo)",
+      "src": "livesoccertv.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "esp.1",
+      "h": "Levante",
+      "a": "Alavés",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "8h ET (horário da grade espanhola, sujeito a mudança)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "esp.1",
+      "h": "Villarreal",
+      "a": "Rayo Vallecano",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "10h15 ET (horário da grade espanhola, sujeito a mudança)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "esp.1",
+      "h": "Málaga",
+      "a": "Barcelona",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "12h30 ET (horário da grade espanhola, sujeito a mudança)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "esp.1",
+      "h": "Real Betis",
+      "a": "Racing de Santander",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "15h ET (horário da grade espanhola, sujeito a mudança)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "ita.1",
+      "h": "Cagliari",
+      "a": "Venezia",
+      "tv": [
+        "Paramount+",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "9h ET; Peacock em espanhol",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "ita.1",
+      "h": "Lecce",
+      "a": "Sassuolo",
+      "tv": [
+        "Paramount+",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "12h ET; Peacock em espanhol",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "ita.1",
+      "h": "Como",
+      "a": "Bologna",
+      "tv": [
+        "Paramount+",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "14h45 ET; Peacock em espanhol",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "ger.1",
+      "h": "Borussia Dortmund",
+      "a": "FC Augsburg",
+      "tv": [
+        "Fandango",
+        "Peacock"
+      ],
+      "ok": 0,
+      "obs": "9h30 ET; na grade do Fandango, escolha da USA Network ainda não confirmada",
+      "src": "livesoccertv.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "ger.1",
+      "h": "FC Köln",
+      "a": "RB Leipzig",
+      "tv": [
+        "Fandango",
+        "Peacock"
+      ],
+      "ok": 0,
+      "obs": "9h30 ET; na grade do Fandango, escolha da USA Network ainda não confirmada",
+      "src": "livesoccertv.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "ger.1",
+      "h": "SC Paderborn",
+      "a": "SV Elversberg",
+      "tv": [
+        "Fandango",
+        "Peacock"
+      ],
+      "ok": 0,
+      "obs": "9h30 ET; na grade do Fandango, escolha da USA Network ainda não confirmada",
+      "src": "livesoccertv.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "ger.1",
+      "h": "VfB Stuttgart",
+      "a": "Union Berlin",
+      "tv": [
+        "Fandango",
+        "Peacock"
+      ],
+      "ok": 0,
+      "obs": "9h30 ET; na grade do Fandango, escolha da USA Network ainda não confirmada",
+      "src": "livesoccertv.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "ger.1",
+      "h": "Borussia Mönchengladbach",
+      "a": "Eintracht Frankfurt",
+      "tv": [
+        "Fandango",
+        "Peacock"
+      ],
+      "ok": 0,
+      "obs": "12h30 ET; na grade do Fandango, escolha da USA Network ainda não confirmada",
+      "src": "livesoccertv.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "fra.1",
+      "h": "Paris Saint-Germain",
+      "a": "Paris FC",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "11h15 ET",
+      "src": "livesoccertv.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "fra.1",
+      "h": "Nice",
+      "a": "Lens",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "14h45 ET",
+      "src": "livesoccertv.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "ufc",
+      "h": "Charles Oliveira",
+      "a": "Diego Lopes",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "UFC 335: early prelims 17h, prelims 19h, card principal 21h ET",
+      "src": "ufc.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "esp.1",
+      "h": "Atlético Madrid",
+      "a": "Valencia",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "8h ET (horário da grade espanhola, sujeito a mudança)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "esp.1",
+      "h": "Deportivo La Coruña",
+      "a": "Athletic Club",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "10h15 ET (horário da grade espanhola, sujeito a mudança)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "esp.1",
+      "h": "Real Sociedad",
+      "a": "Getafe",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "12h30 ET (horário da grade espanhola, sujeito a mudança)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "esp.1",
+      "h": "Real Madrid",
+      "a": "Osasuna",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "15h ET (horário da grade espanhola, sujeito a mudança)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "ita.1",
+      "h": "Lazio",
+      "a": "AS Roma",
+      "tv": [
+        "Paramount+",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "6h30 ET; Peacock em espanhol",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "ita.1",
+      "h": "Inter Milan",
+      "a": "Torino",
+      "tv": [
+        "Paramount+",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "9h ET; Peacock em espanhol",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "ita.1",
+      "h": "Parma",
+      "a": "Fiorentina",
+      "tv": [
+        "Paramount+",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "12h ET; Peacock em espanhol",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "ita.1",
+      "h": "Napoli",
+      "a": "AC Milan",
+      "tv": [
+        "Paramount+",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "14h45 ET; Peacock em espanhol",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "ger.1",
+      "h": "Mainz 05",
+      "a": "SC Freiburg",
+      "tv": [
+        "Fandango",
+        "Peacock"
+      ],
+      "ok": 0,
+      "obs": "9h30 ET; na grade do Fandango, escolha da USA Network ainda não confirmada",
+      "src": "livesoccertv.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "ger.1",
+      "h": "TSG Hoffenheim",
+      "a": "Bayern Munich",
+      "tv": [
+        "Fandango",
+        "Peacock"
+      ],
+      "ok": 0,
+      "obs": "11h30 ET; na grade do Fandango, escolha da USA Network ainda não confirmada",
+      "src": "livesoccertv.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "ger.1",
+      "h": "Werder Bremen",
+      "a": "Bayer Leverkusen",
+      "tv": [
+        "Fandango",
+        "Peacock"
+      ],
+      "ok": 0,
+      "obs": "13h30 ET; na grade do Fandango, escolha da USA Network ainda não confirmada",
+      "src": "livesoccertv.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "fra.1",
+      "h": "Lorient",
+      "a": "Lille",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "9h ET",
+      "src": "livesoccertv.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "fra.1",
+      "h": "Lyon",
+      "a": "Marseille",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "14h45 ET",
+      "src": "livesoccertv.com"
+    },
+    {
+      "d": "2026-12-14",
+      "comp": "esp.1",
+      "h": "Espanyol",
+      "a": "Celta Vigo",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "15h ET (horário da grade espanhola, sujeito a mudança)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2026-12-14",
+      "comp": "ita.1",
+      "h": "Atalanta",
+      "a": "Genoa",
+      "tv": [
+        "Paramount+",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "12h30 ET; Peacock em espanhol",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-14",
+      "comp": "ita.1",
+      "h": "Juventus",
+      "a": "Monza",
+      "tv": [
+        "Paramount+",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "14h45 ET; Peacock em espanhol",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-15",
+      "comp": "eng.league_cup",
+      "h": "Manchester City",
+      "a": "Bradford City",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "Quartas, 15h ET",
+      "src": "paramountplus.com"
+    },
+    {
+      "d": "2026-12-16",
+      "comp": "ita.coppa_italia",
+      "h": "Napoli",
+      "a": "Fiorentina",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "Oitavas, 15h ET",
+      "src": "paramountplus.com"
+    },
+    {
+      "d": "2026-12-16",
+      "comp": "eng.league_cup",
+      "h": "Crystal Palace",
+      "a": "Sunderland",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "Quartas, 14h30 ET",
+      "src": "paramountplus.com"
+    },
+    {
+      "d": "2026-12-16",
+      "comp": "eng.league_cup",
+      "h": "Liverpool",
+      "a": "AFC Bournemouth",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "Quartas, 15h ET",
+      "src": "paramountplus.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "eng.league_cup",
+      "h": "Fleetwood Town",
+      "a": "Everton",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "Quartas, 15h ET",
+      "src": "paramountplus.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Universitatea Craiova",
+      "a": "FC Copenhagen",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Ajax",
+      "a": "Getafe",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Atalanta",
+      "a": "Mjällby",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Borac Banja Luka",
+      "a": "Riga FC",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Braga",
+      "a": "Egnatia",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Red Star Belgrade",
+      "a": "Trabzonspor",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "CSKA Sofia",
+      "a": "Thun",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Gent",
+      "a": "Brann",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Inter Club d'Escaldes",
+      "a": "AGF Aarhus",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Jablonec",
+      "a": "Iberia 1999",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Kauno Žalgiris",
+      "a": "SC Freiburg",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Lugano",
+      "a": "Sint-Truiden",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "FC Midtjylland",
+      "a": "Hajduk Split",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "AS Monaco",
+      "a": "Lincoln Red Imps",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "FC Nordsjælland",
+      "a": "KuPS",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Pafos",
+      "a": "Hearts",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Panathinaikos",
+      "a": "Brighton & Hove Albion",
+      "tv": [
+        "Paramount+"
+      ],
+      "ok": 1,
+      "obs": "15h ET",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "FC Twente",
+      "a": "Kairat",
       "tv": [
         "Paramount+"
       ],
