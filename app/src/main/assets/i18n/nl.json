@@ -781,5 +781,13 @@
 "Legenda aparece cedo demais: atrasar {0} s": "Ondertitel verschijnt te vroeg: {0} s vertragen",
 "Legenda aparece tarde demais: adiantar {0} s": "Ondertitel verschijnt te laat: {0} s vervroegen",
 "Zerar o ajuste": "Aanpassing herstellen",
-"⏱ Ajustar o tempo da legenda": "⏱ Timing van ondertitel aanpassen"
+"⏱ Ajustar o tempo da legenda": "⏱ Timing van ondertitel aanpassen",
+"◀ Adiantar a legenda": "◀ Ondertitel eerder",
+"Atrasar a legenda ▶": "Ondertitel later ▶",
+"Fino · 0,1 s": "Fijn · 0,1 s",
+"Normal · 0,5 s": "Normaal · 0,5 s",
+"Grande · 5 s": "Groot · 5 s",
+"▲ ▼ troca o passo · ◀ ▶ move · OK marca a fala que está na legenda · Voltar fecha": "▲ ▼ stapgrootte wisselen · ◀ ▶ verschuiven · OK markeert de zin in de ondertitel · Terug sluit",
+"Fala marcada. Quando ouvir essa fala no vídeo, aperte OK. Se ela já passou, use ◀ ▶.": "Zin gemarkeerd. Druk op OK zodra je die zin in de video hoort. Is hij al voorbij, gebruik dan ◀ ▶.",
+"🎧 Sincronizando a legenda com o áudio do vídeo... {0} de {1} falas ouvidas": "🎧 Ondertitel wordt gesynchroniseerd met het geluid van de video... {0} van {1} zinnen gehoord"
 }

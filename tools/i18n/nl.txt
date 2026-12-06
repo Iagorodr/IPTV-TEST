@@ -781,3 +781,11 @@
 780	Ondertitel verschijnt te laat: {0} s vervroegen
 781	Aanpassing herstellen
 782	⏱ Timing van ondertitel aanpassen
+783	◀ Ondertitel eerder
+784	Ondertitel later ▶
+785	Fijn · 0,1 s
+786	Normaal · 0,5 s
+787	Groot · 5 s
+788	▲ ▼ stapgrootte wisselen · ◀ ▶ verschuiven · OK markeert de zin in de ondertitel · Terug sluit
+789	Zin gemarkeerd. Druk op OK zodra je die zin in de video hoort. Is hij al voorbij, gebruik dan ◀ ▶.
+790	🎧 Ondertitel wordt gesynchroniseerd met het geluid van de video... {0} van {1} zinnen gehoord

@@ -781,3 +781,11 @@
 780	El subtítulo aparece demasiado tarde: adelantar {0} s
 781	Restablecer el ajuste
 782	⏱ Ajustar el tiempo del subtítulo
+783	◀ Adelantar el subtítulo
+784	Retrasar el subtítulo ▶
+785	Fino · 0,1 s
+786	Normal · 0,5 s
+787	Grande · 5 s
+788	▲ ▼ cambia el paso · ◀ ▶ mueve · OK marca la frase del subtítulo · Atrás cierra
+789	Frase marcada. Cuando oigas esa frase en el vídeo, pulsa OK. Si ya pasó, usa ◀ ▶.
+790	🎧 Sincronizando el subtítulo con el audio del vídeo... {0} de {1} frases oídas

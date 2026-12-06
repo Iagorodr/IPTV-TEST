@@ -781,3 +781,11 @@
 780	Subtitle appears too late: advance by {0} s
 781	Reset adjustment
 782	⏱ Adjust subtitle timing
+783	◀ Make subtitle earlier
+784	Make subtitle later ▶
+785	Fine · 0.1 s
+786	Normal · 0.5 s
+787	Large · 5 s
+788	▲ ▼ change step · ◀ ▶ move · OK marks the line shown in the subtitle · Back closes
+789	Line marked. When you hear that line in the video, press OK. If it already passed, use ◀ ▶.
+790	🎧 Syncing the subtitle with the video's audio... {0} of {1} lines heard

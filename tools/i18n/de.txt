@@ -781,3 +781,11 @@
 780	Untertitel erscheint zu spät: um {0} s vorziehen
 781	Anpassung zurücksetzen
 782	⏱ Untertitelzeit anpassen
+783	◀ Untertitel früher
+784	Untertitel später ▶
+785	Fein · 0,1 s
+786	Normal · 0,5 s
+787	Groß · 5 s
+788	▲ ▼ Schrittweite ändern · ◀ ▶ verschieben · OK markiert den angezeigten Satz · Zurück schließt
+789	Satz markiert. Sobald du ihn im Video hörst, drücke OK. Falls er schon vorbei ist, nutze ◀ ▶.
+790	🎧 Untertitel wird mit dem Ton des Videos abgeglichen... {0} von {1} Sätzen gehört

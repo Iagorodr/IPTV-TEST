@@ -151,6 +151,9 @@ object AudioListen {
     fun decideText(spans: List<Pair<Long, Long>>, recentOnly: Boolean = false, diag: StringBuilder? = null): Long? =
         SyncMath.decide(textLevel(), spans, recentOnly, cache = tcache, diag = diag)
 
+    /** Versão rápida da legenda embutida: junta tudo o que foi visto numa conta só (veja [SyncMath.decideFast]). */
+    fun decideTextFast(spans: List<Pair<Long, Long>>, diag: StringBuilder? = null): Long? = SyncMath.decideFast(textLevel(), spans, diag = diag)
+
     /** Trechos de voz ouvidos até agora (aproximado, para o contador na tela). */
     fun bursts(): Int {
         val level: FloatArray

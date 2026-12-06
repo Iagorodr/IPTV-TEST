@@ -50,6 +50,7 @@ import androidx.compose.ui.input.key.KeyEventType
 import androidx.compose.ui.input.key.key
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.foundation.border
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.input.key.type
 import androidx.compose.ui.platform.LocalContext
@@ -785,9 +786,30 @@ fun PlayerScreen(
         }
     }
 
+    // a barra de ajuste some sozinha 7 s depois de parar de mexer (parada numa fala marcada, espera)
+    LaunchedEffect(adjust, touch, adjPin) {
+        if (adjust && adjPin == null) {
+            delay(7000)
+            adjust = false
+        }
+    }
+    LaunchedEffect(adjust) {
+        if (adjust) {
+            controls = false
+            panel = null
+            try {
+                delay(50)
+                rootFocus.requestFocus()
+            } catch (e: Exception) {
+            }
+        }
+    }
+
     BackHandler {
         when {
             testing -> cancelTest()
+            adjust && adjPin != null -> adjPin = null
+            adjust -> adjust = false
             panel != null -> panel = null
             else -> onExit()
         }
@@ -823,6 +845,10 @@ fun PlayerScreen(
     var ovCues by remember(req) { mutableStateOf<List<Subs.Cue>?>(null) }
     var ovShift by remember(req) { mutableStateOf(0L) }
     var ovPos by remember(req) { mutableStateOf(0L) }
+    // ajuste à mão do tempo da legenda: barra no topo, a parte de baixo da tela fica livre para ler a legenda
+    var adjust by remember(req) { mutableStateOf(false) }
+    var adjStep by remember(req) { mutableStateOf(500L) }
+    var adjPin by remember(req) { mutableStateOf<Subs.Cue?>(null) }
     // legenda baixada esperando a pergunta "sincronizar com as falas?"
     var subAsk by remember(req) { mutableStateOf<java.io.File?>(null) }
     var subPicked by remember(req) { mutableStateOf<SubResult?>(null) }
@@ -864,6 +890,8 @@ fun PlayerScreen(
         syncState = null
         ovCues = null
         ovShift = 0L
+        adjust = false
+        adjPin = null
         if (refText) {
             refText = false
             exoNow.trackSelectionParameters = exoNow.trackSelectionParameters.buildUpon()
@@ -1049,7 +1077,9 @@ fun PlayerScreen(
                 if (!locked) syncFalas = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { maxOf(AudioListen.bursts(), if (refText) AudioListen.textCues() else 0) }
                 val curSpans = if (locked) (ovCues ?: cues).map { Pair(it.start, it.end) } else spans
                 val off = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
-                    (if (refText) AudioListen.decideText(curSpans, recentOnly = locked) else null) ?: AudioListen.decide(curSpans, recentOnly = locked)
+                    (if (refText && !locked) AudioListen.decideTextFast(curSpans) else null)
+                        ?: (if (refText) AudioListen.decideText(curSpans, recentOnly = locked) else null)
+                        ?: AudioListen.decide(curSpans, recentOnly = locked)
                 }
                 if (off != null) {
                     if (!locked) {
@@ -1057,10 +1087,11 @@ fun PlayerScreen(
                         locked = true
                         gaveUp = false
                         syncState = "ok"
+                        if (adjPin == null) adjust = false
                     } else if (Math.abs(off - ovShift) > 700L) {
                         ovShift = off // corte no vídeo: os dois pedaços mais recentes concordam num atraso novo
                     }
-                } else if (!locked && !gaveUp && (elapsed > 600_000L || (seenSecs() >= 150 && syncFalas >= 40) || seenSecs() >= 480)) {
+                } else if (!locked && !gaveUp && (elapsed > 420_000L || (seenSecs() >= 150 && syncFalas >= 15) || seenSecs() >= 240)) {
                     // poucas falas ouvidas (abertura só com música/narração) não é prova: segue ouvindo até 8 min de som
                     val why = "sem encaixe claro (ouvido " + AudioListen.heardSecs() + " s, " + syncFalas + " falas, legenda-embutida=" + refText + " " + AudioListen.textSecs() + " s)"
                     syncState = "conferindo"
@@ -1079,6 +1110,8 @@ fun PlayerScreen(
                     }
                     // não larga: continua ouvindo em silêncio e, se mais adiante (cenas com mais fala) o som encaixar, ajusta sozinho
                     gaveUp = true
+                    // abre o ajuste à mão sem esperar mais (se mais adiante o som encaixar, ele fecha e ajusta sozinho)
+                    if (panel == null) adjust = true
                 }
             }
         }
@@ -1111,7 +1144,40 @@ fun PlayerScreen(
             .onPreviewKeyEvent { ev ->
                 if (ev.type != KeyEventType.KeyDown) return@onPreviewKeyEvent false
                 touch++
-                when (ev.key) {
+                val adjOn = adjust && ovCues != null && panel == null
+                when {
+                    adjOn && (ev.key == Key.DirectionLeft || ev.key == Key.DirectionRight) -> {
+                        // quem ajusta à mão assume o controle: a sincronia automática para
+                        syncJob?.cancel()
+                        syncJob = null
+                        syncState = null
+                        adjPin = null
+                        ovShift += if (ev.key == Key.DirectionRight) adjStep else -adjStep
+                        true
+                    }
+                    adjOn && (ev.key == Key.DirectionUp || ev.key == Key.DirectionDown) -> {
+                        val steps = longArrayOf(100L, 500L, 5_000L)
+                        val i = steps.indexOf(adjStep).coerceAtLeast(0)
+                        adjStep = steps[(if (ev.key == Key.DirectionUp) i + 1 else i - 1).coerceIn(0, steps.size - 1)]
+                        true
+                    }
+                    adjOn && (ev.key == Key.DirectionCenter || ev.key == Key.Enter || ev.key == Key.NumPadEnter) -> {
+                        val pin = adjPin
+                        val oc2 = ovCues
+                        if (pin == null) {
+                            // 1º OK: guarda a fala que está na legenda agora (ela fica parada na tela)
+                            adjPin = if (oc2 != null) Subs.cueNear(oc2, ovPos - ovShift) else null
+                        } else {
+                            // 2º OK: é o instante em que a fala foi dita (desconta ~0,4 s do reflexo)
+                            syncJob?.cancel()
+                            syncJob = null
+                            syncState = null
+                            ovShift = ovPos - 400L - pin.start
+                            adjPin = null
+                        }
+                        true
+                    }
+                    else -> when (ev.key) {
                     Key.MediaPlayPause -> {
                         togglePlay()
                         true
@@ -1166,6 +1232,7 @@ fun PlayerScreen(
                             }
                         }
                     }
+                    }
                 }
             }
             .focusRequester(rootFocus)
@@ -1195,7 +1262,8 @@ fun PlayerScreen(
         // legenda baixada, desenhada pelo app
         val oc = ovCues
         if (oc != null) {
-            val line = Subs.lineAt(oc, ovPos - ovShift)
+            val pinned = adjPin
+            val line = if (adjust && pinned != null) pinned.text else Subs.lineAt(oc, ovPos - ovShift)
             if (line != null) {
                 Text(
                     text = line,
@@ -1208,15 +1276,70 @@ fun PlayerScreen(
                         .padding(start = 80.dp, end = 80.dp, bottom = 56.dp)
                         .clip(RoundedCornerShape(6.dp))
                         .background(Color(0xA0000000))
+                        .then(if (adjust && pinned != null) Modifier.border(2.dp, Accent, RoundedCornerShape(6.dp)) else Modifier)
                         .padding(horizontal = 14.dp, vertical = 6.dp),
                 )
             }
         }
+        if (adjust && oc != null) {
+            val pinned = adjPin
+            Column(
+                horizontalAlignment = Alignment.CenterHorizontally,
+                modifier = Modifier
+                    .align(Alignment.TopCenter)
+                    .padding(top = 24.dp, start = 80.dp, end = 80.dp)
+                    .widthIn(max = 820.dp)
+                    .clip(RoundedCornerShape(20.dp))
+                    .background(Color(0xF2161E2F))
+                    .padding(horizontal = 28.dp, vertical = 14.dp),
+            ) {
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Bottom) {
+                    Text(tr("◀ Adiantar a legenda"), color = Color(0xFF9FB0D0), fontSize = 14.sp, modifier = Modifier.weight(1f))
+                    Text(
+                        String.format(Locale.getDefault(), "%+.1f s", ovShift / 1000.0),
+                        color = Color(0xFFFFB4A2), fontSize = 40.sp, fontWeight = FontWeight.ExtraBold,
+                    )
+                    Text(tr("Atrasar a legenda ▶"), color = Color(0xFF9FB0D0), fontSize = 14.sp, textAlign = TextAlign.End, modifier = Modifier.weight(1f))
+                }
+                androidx.compose.foundation.Canvas(Modifier.fillMaxWidth().height(34.dp)) {
+                    val w = size.width
+                    val mid = size.height * 0.62f
+                    drawLine(Color(0xFF41527A), Offset(0f, mid), Offset(w, mid), strokeWidth = 2f)
+                    for (i in 0..20) {
+                        val x = w * i / 20f
+                        val big = i % 5 == 0
+                        drawLine(if (big) Color(0xFFBCC9EC) else Color(0xFF7F93C4), Offset(x, mid - (if (big) 10f else 6f)), Offset(x, mid + (if (big) 10f else 6f)), strokeWidth = if (big) 3f else 2f)
+                    }
+                    // a régua mostra de -60 s a +60 s; fora disso o marcador fica na ponta
+                    val f = (ovShift / 60_000f).coerceIn(-1f, 1f)
+                    val x = w / 2f + f * w / 2f
+                    drawLine(Color(0xFFFFB4A2), Offset(x, 2f), Offset(x, size.height), strokeWidth = 4f)
+                }
+                Spacer(Modifier.height(6.dp))
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
+                    for ((st, label) in listOf(100L to tr("Fino · 0,1 s"), 500L to tr("Normal · 0,5 s"), 5_000L to tr("Grande · 5 s"))) {
+                        Text(
+                            label,
+                            color = if (adjStep == st) Color(0xFF16203A) else Color(0xFF9FB0D0),
+                            fontWeight = if (adjStep == st) FontWeight.SemiBold else FontWeight.Normal,
+                            fontSize = 13.sp,
+                            modifier = Modifier.clip(RoundedCornerShape(50)).background(if (adjStep == st) Color(0xFFE8EEFC) else Color(0xFF2A3558)).padding(horizontal = 12.dp, vertical = 5.dp),
+                        )
+                    }
+                }
+                Spacer(Modifier.height(6.dp))
+                Text(
+                    if (pinned == null) tr("▲ ▼ troca o passo · ◀ ▶ move · OK marca a fala que está na legenda · Voltar fecha")
+                    else tr("Fala marcada. Quando ouvir essa fala no vídeo, aperte OK. Se ela já passou, use ◀ ▶."),
+                    color = Color(0xFFD5DEF5), fontSize = 13.sp, textAlign = TextAlign.Center,
+                )
+            }
+        }
         val ss = syncState
-        if (ss != null && ss != "ativo") {
+        if (ss != null && ss != "ativo" && !adjust) {
             Text(
                 text = when (ss) {
-                    "ouvindo" -> tr("🎧 Sincronizando a legenda com o áudio do vídeo... {0} de 40 falas ouvidas", minOf(syncFalas, 40))
+                    "ouvindo" -> tr("🎧 Sincronizando a legenda com o áudio do vídeo... {0} de {1} falas ouvidas", minOf(syncFalas, 15), 15)
                     "ok" -> tr("✓ Legenda sincronizada com o áudio")
                     "conferindo" -> tr("Não bateu com este episódio. Conferindo se o vídeo é de outro episódio ou temporada...")
                     "achou" -> tr("Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.", identifiedSeason, identified, req.subQuery?.season ?: 0, req.subQuery?.episode ?: 0)
@@ -1811,50 +1934,6 @@ fun PlayerScreen(
                 }
                 Text(tr("Ficam guardadas por 7 dias e depois são apagadas."), color = Muted, fontSize = 11.sp)
             }
-        } else if (which == "subadjust" && ovCues != null) {
-            // ajuste à mão do tempo da legenda baixada (rede de segurança quando a sincronia automática não resolve)
-            Column(
-                modifier = Modifier
-                    .align(Alignment.CenterEnd)
-                    .padding(24.dp)
-                    .width(400.dp)
-                    .clip(RoundedCornerShape(14.dp))
-                    .background(Color(0xF0161E2F))
-                    .padding(14.dp),
-            ) {
-                Text(tr("Ajustar o tempo da legenda"), color = TextMain, fontSize = 18.sp, fontWeight = FontWeight.Bold)
-                Spacer(Modifier.height(4.dp))
-                Text(tr("Atraso atual: {0} s (mais = a legenda aparece mais tarde)", String.format(Locale.US, "%+.1f", ovShift / 1000.0)), color = Accent, fontSize = 13.sp)
-                Spacer(Modifier.height(10.dp))
-                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    val steps = listOf(
-                        Pair(500L, tr("Legenda aparece cedo demais: atrasar {0} s", "0,5")),
-                        Pair(-500L, tr("Legenda aparece tarde demais: adiantar {0} s", "0,5")),
-                        Pair(5_000L, tr("Legenda aparece cedo demais: atrasar {0} s", "5")),
-                        Pair(-5_000L, tr("Legenda aparece tarde demais: adiantar {0} s", "5")),
-                        Pair(30_000L, tr("Legenda aparece cedo demais: atrasar {0} s", "30")),
-                        Pair(-30_000L, tr("Legenda aparece tarde demais: adiantar {0} s", "30")),
-                        Pair(0L, tr("Zerar o ajuste")),
-                    )
-                    for ((i, st) in steps.withIndex()) {
-                        FocusBox(
-                            modifier = Modifier.fillMaxWidth(),
-                            focusRequester = if (i == 0) panelFocus else null,
-                            onClick = {
-                                // quem ajusta à mão assume o controle: a sincronia automática para
-                                syncJob?.cancel()
-                                syncJob = null
-                                syncState = null
-                                ovShift = if (st.first == 0L) 0L else ovShift + st.first
-                            },
-                        ) { focused ->
-                            Box(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 10.dp)) {
-                                Text(st.second, color = TextMain, fontSize = 14.sp)
-                            }
-                        }
-                    }
-                }
-            }
         } else if (which == "audio" || which == "text" || which == "versions") {
             val type = if (which == "audio") C.TRACK_TYPE_AUDIO else C.TRACK_TYPE_TEXT
             val options = if (which == "versions") {
@@ -1863,7 +1942,7 @@ fun PlayerScreen(
                 // legenda baixada ligada: aparece marcada; escolher qualquer outra desliga a baixada
                 val ov = ovCues != null
                 val base = buildOptions(exo, tracks, type).map { o -> TrackOption(o.label, o.selected && !ov, o.supported) { stopOverlay(); o.onSelect() } }
-                (if (ov) listOf(TrackOption(tr("Baixada: ") + Subs.langName(subLang ?: ""), true, true) {}, TrackOption(tr("⏱ Ajustar o tempo da legenda"), false, true) { panel = "subadjust" }) else emptyList()) +
+                (if (ov) listOf(TrackOption(tr("Baixada: ") + Subs.langName(subLang ?: ""), true, true) {}, TrackOption(tr("⏱ Ajustar o tempo da legenda"), false, true) { adjust = true }) else emptyList()) +
                     base + TrackOption(tr("🔎 Buscar legendas em outros idiomas..."), false, true) { panel = "subsearch" }
             } else {
                 buildOptions(exo, tracks, type)

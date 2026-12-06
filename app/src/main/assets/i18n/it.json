@@ -781,5 +781,13 @@
 "Legenda aparece cedo demais: atrasar {0} s": "Il sottotitolo appare troppo presto: ritarda di {0} s",
 "Legenda aparece tarde demais: adiantar {0} s": "Il sottotitolo appare troppo tardi: anticipa di {0} s",
 "Zerar o ajuste": "Azzera la regolazione",
-"⏱ Ajustar o tempo da legenda": "⏱ Regola i tempi del sottotitolo"
+"⏱ Ajustar o tempo da legenda": "⏱ Regola i tempi del sottotitolo",
+"◀ Adiantar a legenda": "◀ Anticipa il sottotitolo",
+"Atrasar a legenda ▶": "Ritarda il sottotitolo ▶",
+"Fino · 0,1 s": "Fine · 0,1 s",
+"Normal · 0,5 s": "Normale · 0,5 s",
+"Grande · 5 s": "Grande · 5 s",
+"▲ ▼ troca o passo · ◀ ▶ move · OK marca a fala que está na legenda · Voltar fecha": "▲ ▼ cambia il passo · ◀ ▶ sposta · OK segna la battuta del sottotitolo · Indietro chiude",
+"Fala marcada. Quando ouvir essa fala no vídeo, aperte OK. Se ela já passou, use ◀ ▶.": "Battuta segnata. Quando la senti nel video, premi OK. Se è già passata, usa ◀ ▶.",
+"🎧 Sincronizando a legenda com o áudio do vídeo... {0} de {1} falas ouvidas": "🎧 Sincronizzazione del sottotitolo con l'audio del video... {0} battute su {1} ascoltate"
 }

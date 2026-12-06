@@ -155,6 +155,48 @@ object SyncMath {
         return null
     }
 
+
+    /**
+     * Para a legenda embutida (régua limpa, só "tem texto / não tem"): em vez de exigir dois pedaços de 45 s que
+     * concordem, junta tudo o que foi visto (até os últimos 4 min) numa conta só e olha só atrasos de até [rangeMs].
+     * Aceita se o encaixe for bem acima do acaso ([minZ]) e não estiver na borda da faixa. Testado no CI.
+     */
+    fun decideFast(level: FloatArray, spans: List<Pair<Long, Long>>, rangeMs: Long = 150_000L, minZ: Float = 6.0f, minSteps: Int = 600, diag: StringBuilder? = null): Long? {
+        if (spans.size < 15) return null
+        val heardAll = ArrayList<Int>()
+        for (i in level.indices) if (!level[i].isNaN()) heardAll.add(i)
+        if (heardAll.size < minSteps) return null
+        val a = FloatArray(level.size) { if (level[it].isNaN()) 0f else Math.log(1e-4 + level[it]).toFloat() }
+        val cs = DoubleArray(a.size + 1)
+        val cc = IntArray(a.size + 1)
+        for (i in a.indices) {
+            val h = !level[i].isNaN()
+            cs[i + 1] = cs[i] + (if (h) a[i] else 0f)
+            cc[i + 1] = cc[i] + (if (h) 1 else 0)
+        }
+        val v = FloatArray(a.size)
+        for (i in heardAll) {
+            val lo = maxOf(0, i - 150)
+            val hi = minOf(a.size, i + 150)
+            v[i] = (a[i] - (cs[hi] - cs[lo]) / maxOf(1, cc[hi] - cc[lo])).toFloat()
+        }
+        val end = (spans.maxOf { it.second } / STEP).toInt() + 1
+        val sub = FloatArray(end + 1)
+        for ((s0, e0) in spans) {
+            if (s0 < 0) continue
+            for (k in (s0 / STEP).toInt()..minOf((e0 / STEP).toInt(), end)) sub[k] = 1f
+        }
+        val mean = sub.average().toFloat()
+        for (k in sub.indices) sub[k] -= mean
+        val r = (rangeMs / STEP).toInt()
+        val use = minOf(heardAll.size, 2400)
+        val idx = IntArray(use) { heardAll[heardAll.size - use + it] }
+        val p = piece(idx, v, sub, r)
+        diag?.append(String.format(java.util.Locale.US, "rapido=%.1f@%.1fs(%ds) ", p.z, p.offsetSteps / 10.0, use / 10))
+        if (p.z < minZ || Math.abs(p.offsetSteps) >= r - 5) return null
+        return p.offsetSteps.toLong() * STEP
+    }
+
     /**
      * Conta quantos trechos de voz (aproximado: música e efeitos também podem contar) já foram ouvidos. Serve só para
      * mostrar o progresso à pessoa; quem decide o ajuste é [decide].

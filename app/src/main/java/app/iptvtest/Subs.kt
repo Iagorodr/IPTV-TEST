@@ -340,6 +340,24 @@ object Subs {
     }
 
     /** Texto da fala no instante [t] (ms), ou null. */
+    /** A fala que está na tela em [t] ou, se não há nenhuma, a próxima. */
+    fun cueNear(cues: List<Cue>, t: Long): Cue? {
+        var lo = 0
+        var hi = cues.size - 1
+        var hit = -1
+        while (lo <= hi) {
+            val mid = (lo + hi) ushr 1
+            if (cues[mid].start <= t) {
+                hit = mid
+                lo = mid + 1
+            } else {
+                hi = mid - 1
+            }
+        }
+        if (hit >= 0 && cues[hit].end > t) return cues[hit]
+        return cues.getOrNull(hit + 1)
+    }
+
     fun lineAt(cues: List<Cue>, t: Long): String? {
         var lo = 0
         var hi = cues.size - 1

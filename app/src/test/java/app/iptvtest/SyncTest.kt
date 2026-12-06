@@ -263,6 +263,37 @@ class SyncTest {
             }
         }
         println("RESUMO TEXTO NEGATIVOS aceitos: $falsePos de 5")
+        // versão rápida (tudo numa conta só, atrasos até 150 s): os casos com diferença de até 150 s
+        var fastOk = 0
+        var fastRefused = 0
+        var fastWrong = 0
+        val ft = ArrayList<Int>()
+        for (extra in doubleArrayOf(0.0, 4.3, -37.6, 125.2, 25.5)) for (w0 in intArrayOf(0, 100, 200, 300, 400)) {
+            var got: Pair<Long, Int>? = null
+            var t = 30
+            while (t <= 240 && got == null) {
+                val off = SyncMath.decideFast(present(en, extra, w0, t), pt)
+                if (off != null) got = Pair(off, t)
+                t += 10
+            }
+            val expected = Math.round(extra * 1000)
+            if (got == null) { fastRefused++; println("RAPIDO RECUSOU diferença=${extra}s começou=${w0}s") }
+            else if (Math.abs(got.first - expected) <= 500) { fastOk++; ft.add(got.second); println("RAPIDO ACERTOU diferença=${extra}s começou=${w0}s em ${got.second}s") }
+            else { fastWrong++; println("RAPIDO ERROU!! diferença=${extra}s começou=${w0}s achou=${got.first} certo=$expected") }
+        }
+        ft.sort()
+        println("RESUMO RAPIDO: acertou $fastOk, recusou $fastRefused, errou $fastWrong; tempo típico ${ft.getOrNull(ft.size / 2)} s")
+        var fastFalse = 0
+        for (w0 in intArrayOf(0, 100, 200, 300, 400)) {
+            var t = 30
+            while (t <= 240) {
+                if (SyncMath.decideFast(present(reversed, 0.0, w0, t), pt) != null) { fastFalse++; println("RAPIDO FALSO!! legenda-errada ${w0}s em ${t}s"); break }
+                t += 10
+            }
+        }
+        println("RESUMO RAPIDO NEGATIVOS aceitos: $fastFalse de 5")
+        assertEquals("rápido aceitou atraso errado", 0, fastWrong)
+        assertEquals("rápido aceitou legenda errada", 0, fastFalse)
         assertEquals("aceitou atraso errado (texto)", 0, wrong)
         assertEquals("aceitou legenda errada (texto)", 0, falsePos)
     }
