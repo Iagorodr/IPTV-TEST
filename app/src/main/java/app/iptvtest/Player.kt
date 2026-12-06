@@ -1221,7 +1221,7 @@ fun PlayerScreen(
                     "conferindo" -> tr("Não bateu com este episódio. Conferindo se o vídeo é de outro episódio ou temporada...")
                     "achou" -> tr("Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.", identifiedSeason, identified, req.subQuery?.season ?: 0, req.subQuery?.episode ?: 0)
                     "semsom" -> tr("Não dá para sincronizar: o som deste vídeo vai direto para a TV ou soundbar. Legenda sem ajuste.")
-                    else -> tr("Não consegui sincronizar com certeza. Legenda sem ajuste.")
+                    else -> tr("Não consegui sincronizar com certeza. Legenda sem ajuste. Dá para ajustar à mão em Legendas > Ajustar o tempo.")
                 },
                 color = Color.White,
                 fontSize = 15.sp,
@@ -1811,6 +1811,50 @@ fun PlayerScreen(
                 }
                 Text(tr("Ficam guardadas por 7 dias e depois são apagadas."), color = Muted, fontSize = 11.sp)
             }
+        } else if (which == "subadjust" && ovCues != null) {
+            // ajuste à mão do tempo da legenda baixada (rede de segurança quando a sincronia automática não resolve)
+            Column(
+                modifier = Modifier
+                    .align(Alignment.CenterEnd)
+                    .padding(24.dp)
+                    .width(400.dp)
+                    .clip(RoundedCornerShape(14.dp))
+                    .background(Color(0xF0161E2F))
+                    .padding(14.dp),
+            ) {
+                Text(tr("Ajustar o tempo da legenda"), color = TextMain, fontSize = 18.sp, fontWeight = FontWeight.Bold)
+                Spacer(Modifier.height(4.dp))
+                Text(tr("Atraso atual: {0} s (mais = a legenda aparece mais tarde)", String.format(Locale.US, "%+.1f", ovShift / 1000.0)), color = Accent, fontSize = 13.sp)
+                Spacer(Modifier.height(10.dp))
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    val steps = listOf(
+                        Pair(500L, tr("Legenda aparece cedo demais: atrasar {0} s", "0,5")),
+                        Pair(-500L, tr("Legenda aparece tarde demais: adiantar {0} s", "0,5")),
+                        Pair(5_000L, tr("Legenda aparece cedo demais: atrasar {0} s", "5")),
+                        Pair(-5_000L, tr("Legenda aparece tarde demais: adiantar {0} s", "5")),
+                        Pair(30_000L, tr("Legenda aparece cedo demais: atrasar {0} s", "30")),
+                        Pair(-30_000L, tr("Legenda aparece tarde demais: adiantar {0} s", "30")),
+                        Pair(0L, tr("Zerar o ajuste")),
+                    )
+                    for ((i, st) in steps.withIndex()) {
+                        FocusBox(
+                            modifier = Modifier.fillMaxWidth(),
+                            focusRequester = if (i == 0) panelFocus else null,
+                            onClick = {
+                                // quem ajusta à mão assume o controle: a sincronia automática para
+                                syncJob?.cancel()
+                                syncJob = null
+                                syncState = null
+                                ovShift = if (st.first == 0L) 0L else ovShift + st.first
+                            },
+                        ) { focused ->
+                            Box(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 10.dp)) {
+                                Text(st.second, color = TextMain, fontSize = 14.sp)
+                            }
+                        }
+                    }
+                }
+            }
         } else if (which == "audio" || which == "text" || which == "versions") {
             val type = if (which == "audio") C.TRACK_TYPE_AUDIO else C.TRACK_TYPE_TEXT
             val options = if (which == "versions") {
@@ -1819,7 +1863,7 @@ fun PlayerScreen(
                 // legenda baixada ligada: aparece marcada; escolher qualquer outra desliga a baixada
                 val ov = ovCues != null
                 val base = buildOptions(exo, tracks, type).map { o -> TrackOption(o.label, o.selected && !ov, o.supported) { stopOverlay(); o.onSelect() } }
-                (if (ov) listOf(TrackOption(tr("Baixada: ") + Subs.langName(subLang ?: ""), true, true) {}) else emptyList()) +
+                (if (ov) listOf(TrackOption(tr("Baixada: ") + Subs.langName(subLang ?: ""), true, true) {}, TrackOption(tr("⏱ Ajustar o tempo da legenda"), false, true) { panel = "subadjust" }) else emptyList()) +
                     base + TrackOption(tr("🔎 Buscar legendas em outros idiomas..."), false, true) { panel = "subsearch" }
             } else {
                 buildOptions(exo, tracks, type)

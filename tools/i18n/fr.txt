@@ -774,3 +774,10 @@
 773	Cette vidéo semble être S{0} E{1}, pas E{2}. Sous-titre remplacé et synchronisé. Sinon, choisissez-en un autre.
 774	Ne correspond pas à cet épisode. Vérification : la vidéo est-elle un autre épisode ou une autre saison ?...
 775	Cette vidéo semble être S{0} E{1}, pas S{2} E{3}. Sous-titre remplacé et synchronisé. Sinon, choisissez-en un autre.
+776	Synchronisation incertaine. Sous-titre sans réglage. Vous pouvez le régler à la main dans Sous-titres > Régler le décalage.
+777	Régler le décalage du sous-titre
+778	Décalage actuel : {0} s (plus = le sous-titre apparaît plus tard)
+779	Le sous-titre apparaît trop tôt : retarder de {0} s
+780	Le sous-titre apparaît trop tard : avancer de {0} s
+781	Réinitialiser le réglage
+782	⏱ Régler le décalage du sous-titre

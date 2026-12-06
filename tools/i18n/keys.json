@@ -774,5 +774,12 @@
 "Não bateu com este episódio. Conferindo se o vídeo é de outro episódio da temporada...",
 "Este vídeo parece ser o T{0} E{1}, não o E{2}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.",
 "Não bateu com este episódio. Conferindo se o vídeo é de outro episódio ou temporada...",
-"Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra."
+"Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.",
+"Não consegui sincronizar com certeza. Legenda sem ajuste. Dá para ajustar à mão em Legendas > Ajustar o tempo.",
+"Ajustar o tempo da legenda",
+"Atraso atual: {0} s (mais = a legenda aparece mais tarde)",
+"Legenda aparece cedo demais: atrasar {0} s",
+"Legenda aparece tarde demais: adiantar {0} s",
+"Zerar o ajuste",
+"⏱ Ajustar o tempo da legenda"
 ]

@@ -774,3 +774,10 @@
 773	Dieses Video scheint S{0} E{1} zu sein, nicht E{2}. Untertitel getauscht und synchronisiert. Wenn es falsch ist, wähle einen anderen.
 774	Passt nicht zu dieser Folge. Prüfe, ob das Video eine andere Folge oder Staffel ist...
 775	Dieses Video scheint S{0} E{1} zu sein, nicht S{2} E{3}. Untertitel getauscht und synchronisiert. Wenn es falsch ist, wähle einen anderen.
+776	Synchronisation nicht sicher gelungen. Untertitel unverändert. Sie können ihn per Hand einstellen unter Untertitel > Zeit anpassen.
+777	Untertitelzeit anpassen
+778	Aktuelle Verzögerung: {0} s (mehr = Untertitel erscheint später)
+779	Untertitel erscheint zu früh: um {0} s verzögern
+780	Untertitel erscheint zu spät: um {0} s vorziehen
+781	Anpassung zurücksetzen
+782	⏱ Untertitelzeit anpassen

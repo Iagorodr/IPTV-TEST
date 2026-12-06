@@ -774,5 +774,12 @@
 "Não bateu com este episódio. Conferindo se o vídeo é de outro episódio da temporada...": "Non corrisponde a questo episodio. Controllo se il video è un altro episodio della stagione...",
 "Este vídeo parece ser o T{0} E{1}, não o E{2}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "Questo video sembra essere S{0} E{1}, non E{2}. Sottotitolo sostituito e sincronizzato. Se è sbagliato, scegline un altro.",
 "Não bateu com este episódio. Conferindo se o vídeo é de outro episódio ou temporada...": "Non corrisponde a questo episodio. Controllo se il video è un altro episodio o un'altra stagione...",
-"Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "Questo video sembra essere S{0} E{1}, non S{2} E{3}. Sottotitolo sostituito e sincronizzato. Se è sbagliato, scegline un altro."
+"Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "Questo video sembra essere S{0} E{1}, non S{2} E{3}. Sottotitolo sostituito e sincronizzato. Se è sbagliato, scegline un altro.",
+"Não consegui sincronizar com certeza. Legenda sem ajuste. Dá para ajustar à mão em Legendas > Ajustar o tempo.": "Non sono riuscito a sincronizzare con certezza. Sottotitolo senza regolazione. Puoi regolarlo a mano in Sottotitoli > Regola i tempi.",
+"Ajustar o tempo da legenda": "Regola i tempi del sottotitolo",
+"Atraso atual: {0} s (mais = a legenda aparece mais tarde)": "Ritardo attuale: {0} s (più = il sottotitolo appare più tardi)",
+"Legenda aparece cedo demais: atrasar {0} s": "Il sottotitolo appare troppo presto: ritarda di {0} s",
+"Legenda aparece tarde demais: adiantar {0} s": "Il sottotitolo appare troppo tardi: anticipa di {0} s",
+"Zerar o ajuste": "Azzera la regolazione",
+"⏱ Ajustar o tempo da legenda": "⏱ Regola i tempi del sottotitolo"
 }

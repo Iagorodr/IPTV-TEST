@@ -774,5 +774,12 @@
 "Não bateu com este episódio. Conferindo se o vídeo é de outro episódio da temporada...": "Didn't match this episode. Checking whether the video is another episode of the season...",
 "Este vídeo parece ser o T{0} E{1}, não o E{2}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "This video seems to be S{0} E{1}, not E{2}. Subtitle swapped and synced. If it's wrong, pick another.",
 "Não bateu com este episódio. Conferindo se o vídeo é de outro episódio ou temporada...": "Didn't match this episode. Checking whether the video is another episode or season...",
-"Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "This video seems to be S{0} E{1}, not S{2} E{3}. Subtitle swapped and synced. If it's wrong, pick another."
+"Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "This video seems to be S{0} E{1}, not S{2} E{3}. Subtitle swapped and synced. If it's wrong, pick another.",
+"Não consegui sincronizar com certeza. Legenda sem ajuste. Dá para ajustar à mão em Legendas > Ajustar o tempo.": "Couldn't sync with certainty. Subtitle left as is. You can adjust it by hand in Subtitles > Adjust subtitle timing.",
+"Ajustar o tempo da legenda": "Adjust subtitle timing",
+"Atraso atual: {0} s (mais = a legenda aparece mais tarde)": "Current delay: {0} s (higher = subtitle appears later)",
+"Legenda aparece cedo demais: atrasar {0} s": "Subtitle appears too early: delay by {0} s",
+"Legenda aparece tarde demais: adiantar {0} s": "Subtitle appears too late: advance by {0} s",
+"Zerar o ajuste": "Reset adjustment",
+"⏱ Ajustar o tempo da legenda": "⏱ Adjust subtitle timing"
 }

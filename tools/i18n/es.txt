@@ -774,3 +774,10 @@
 773	Este vídeo parece ser T{0} E{1}, no E{2}. Subtítulo cambiado y sincronizado. Si no es correcto, elige otro.
 774	No coincidió con este episodio. Comprobando si el vídeo es de otro episodio o temporada...
 775	Este vídeo parece ser T{0} E{1}, no T{2} E{3}. Subtítulo cambiado y sincronizado. Si no es correcto, elige otro.
+776	No pude sincronizar con certeza. Subtítulo sin ajuste. Puedes ajustarlo a mano en Subtítulos > Ajustar el tiempo.
+777	Ajustar el tiempo del subtítulo
+778	Retraso actual: {0} s (más = el subtítulo aparece más tarde)
+779	El subtítulo aparece demasiado pronto: retrasar {0} s
+780	El subtítulo aparece demasiado tarde: adelantar {0} s
+781	Restablecer el ajuste
+782	⏱ Ajustar el tiempo del subtítulo
