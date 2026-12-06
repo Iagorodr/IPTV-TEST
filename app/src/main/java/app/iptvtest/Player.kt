@@ -164,7 +164,7 @@ fun PlayerScreen(
 
     val exo = remember(exoGen) {
         val http = DefaultHttpDataSource.Factory()
-            .setUserAgent(USER_AGENT)
+            .setUserAgent(STREAM_UA ?: USER_AGENT)
             .setAllowCrossProtocolRedirects(true)
             .setConnectTimeoutMs(if (isLive) 10_000 else 15_000)
             .setReadTimeoutMs(if (isLive) 12_000 else 30_000)
@@ -363,6 +363,7 @@ fun PlayerScreen(
 
     // relatório detalhado de falha de reprodução, enviado sozinho ao suporte (sem usuário/senha: endereços saem só com o servidor)
     val playReported = remember { HashSet<String>() }
+    var gateTried by remember { mutableStateOf(false) }
     fun reportPlayback(e: PlaybackException?, stage: String, extra: String = "") {
         val http = if (e != null) httpCodeOf(e) else null
         val src = current
@@ -631,6 +632,28 @@ fun PlayerScreen(
                 }
                 if (isLive) {
                     val code = httpCodeOf(e)
+                    // recusa (403...) ou endereço de bloqueio do provedor: uma vez por abertura, refaz o pedido com as outras
+                    // identificações; se alguma abre o canal, o player passa a usá-la. A rota vai no relatório.
+                    val gated = (code != null && code in LIMIT_CODES) || e.errorCode == PlaybackException.ERROR_CODE_IO_NETWORK_CONNECTION_FAILED
+                    if (gated && !gateTried) {
+                        gateTried = true
+                        buffering = true
+                        error = null
+                        note = tr("O servidor recusou este canal. Testando outras identificações do app...")
+                        val u = exoNow.currentMediaItem?.localConfiguration?.uri?.toString() ?: req.url
+                        scope.launch {
+                            val (win, txt) = StreamGate.probe(u)
+                            reportPlayback(e, "teste-de-identificacao", "resultado=" + (win ?: "nenhuma abriu") + "\n" + txt)
+                            if (win != null && win != (STREAM_UA ?: USER_AGENT)) {
+                                STREAM_UA = win
+                                note = tr("Troquei a identificação do app e reabri o canal.")
+                                swapPlayer()
+                            } else {
+                                exo.prepare()
+                            }
+                        }
+                        return
+                    }
                     if (code != null && code in LIMIT_CODES) {
                         // recusa por limite de telas: o provedor demora a soltar a conexão anterior (troca de canal, outro
                         // aparelho). Tentar outra fonte da mesma conta não adianta, então espera e tenta de novo.
@@ -2581,7 +2604,18 @@ private fun httpCodeOf(e: PlaybackException): Int? {
 
 private fun describeError(e: PlaybackException): String {
     val http = httpCodeOf(e)
+    var blockHost: String? = null
+    var cz: Throwable? = e.cause
+    while (cz != null) {
+        val m = cz.message ?: ""
+        if (cz is java.net.UnknownHostException && m.contains(".invalid")) {
+            blockHost = Regex("\"([^\"]+\\.invalid)\"").find(m)?.groupValues?.get(1) ?: ".invalid"
+            break
+        }
+        cz = cz.cause
+    }
     val base = when {
+        blockHost != null -> tr("O servidor do provedor recusou este canal: ele manda para um endereço de bloqueio ({0}). Isso vem do provedor da lista, não do app; peça a ele para liberar a conta ou o canal.", blockHost)
         http != null && http in LIMIT_CODES ->
             tr("O servidor recusou (HTTP {0}). Pode ser o limite de telas da assinatura: feche o outro aparelho que estiver assistindo e tente de novo.", http)
         http != null -> tr("O servidor respondeu HTTP {0}.", http)

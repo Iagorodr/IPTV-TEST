@@ -791,5 +791,8 @@
 "Fala marcada. Quando ouvir essa fala no vídeo, aperte OK. Se ela já passou, use ◀ ▶.": "Battuta segnata. Quando la senti nel video, premi OK. Se è già passata, usa ◀ ▶.",
 "🎧 Sincronizando a legenda com o áudio do vídeo... {0} de {1} falas ouvidas": "🎧 Sincronizzazione del sottotitolo con l'audio del video... {0} battute su {1} ascoltate",
 "O servidor recusou (HTTP {0}), provavelmente limite de telas. Esperando liberar... tentativa {1} de 8": "Il server ha rifiutato (HTTP {0}), probabilmente il limite di schermi. Attendo che si liberi... tentativo {1} di 8",
-"Conta {0} • vence {1} • telas em uso: {2} de {3}": "Account {0} • scade il {1} • schermi in uso: {2} di {3}"
+"Conta {0} • vence {1} • telas em uso: {2} de {3}": "Account {0} • scade il {1} • schermi in uso: {2} di {3}",
+"O servidor recusou este canal. Testando outras identificações do app...": "Il server ha rifiutato questo canale. Provo altre identificazioni dell'app...",
+"Troquei a identificação do app e reabri o canal.": "Ho cambiato l'identificazione dell'app e riaperto il canale.",
+"O servidor do provedor recusou este canal: ele manda para um endereço de bloqueio ({0}). Isso vem do provedor da lista, não do app; peça a ele para liberar a conta ou o canal.": "Il server del fornitore ha rifiutato questo canale: rimanda a un indirizzo di blocco ({0}). Dipende dal fornitore della lista, non dall'app; chiedigli di sbloccare l'account o il canale."
 }

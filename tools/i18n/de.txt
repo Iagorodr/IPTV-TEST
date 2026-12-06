@@ -791,3 +791,6 @@
 790	🎧 Untertitel wird mit dem Ton des Videos abgeglichen... {0} von {1} Sätzen gehört
 791	Der Server hat abgelehnt (HTTP {0}), wahrscheinlich das Bildschirmlimit. Warte auf Freigabe... Versuch {1} von 8
 792	Konto {0} • läuft ab am {1} • Bildschirme in Nutzung: {2} von {3}
+793	Der Server hat diesen Sender abgelehnt. Teste andere Kennungen der App...
+794	Ich habe die Kennung der App geändert und den Sender neu geöffnet.
+795	Der Server des Anbieters hat diesen Sender abgelehnt: Er leitet auf eine Sperradresse um ({0}). Das kommt vom Anbieter der Liste, nicht von der App; bitte ihn, das Konto oder den Sender freizuschalten.
