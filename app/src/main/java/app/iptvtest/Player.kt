@@ -214,6 +214,10 @@ fun PlayerScreen(
     var vividAt by remember { mutableLongStateOf(0L) }
     var vividWatch by remember { mutableIntStateOf(0) }
     var panel by remember { mutableStateOf<String?>(null) }
+    // ajuste à mão do tempo da legenda: barra no topo, a parte de baixo da tela fica livre para ler a legenda
+    var adjust by remember { mutableStateOf(false) }
+    var adjStep by remember { mutableStateOf(500L) }
+    var adjPin by remember { mutableStateOf<Subs.Cue?>(null) }
 
     // ---- canal ao vivo
     var ranked by remember { mutableStateOf<List<Source>>(if (channel != null) user.rank(channel) else emptyList()) }
@@ -845,10 +849,6 @@ fun PlayerScreen(
     var ovCues by remember(req) { mutableStateOf<List<Subs.Cue>?>(null) }
     var ovShift by remember(req) { mutableStateOf(0L) }
     var ovPos by remember(req) { mutableStateOf(0L) }
-    // ajuste à mão do tempo da legenda: barra no topo, a parte de baixo da tela fica livre para ler a legenda
-    var adjust by remember(req) { mutableStateOf(false) }
-    var adjStep by remember(req) { mutableStateOf(500L) }
-    var adjPin by remember(req) { mutableStateOf<Subs.Cue?>(null) }
     // legenda baixada esperando a pergunta "sincronizar com as falas?"
     var subAsk by remember(req) { mutableStateOf<java.io.File?>(null) }
     var subPicked by remember(req) { mutableStateOf<SubResult?>(null) }
