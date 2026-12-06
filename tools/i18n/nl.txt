@@ -774,3 +774,10 @@
 773	Deze video lijkt S{0} E{1} te zijn, niet E{2}. Ondertitel vervangen en gesynchroniseerd. Klopt het niet, kies een andere.
 774	Past niet bij deze aflevering. Controleren of de video een andere aflevering of seizoen is...
 775	Deze video lijkt S{0} E{1} te zijn, niet S{2} E{3}. Ondertitel vervangen en gesynchroniseerd. Klopt het niet, kies een andere.
+776	Kon niet zeker synchroniseren. Ondertitel ongewijzigd. Je kunt hem met de hand bijstellen via Ondertitels > Timing aanpassen.
+777	Timing van ondertitel aanpassen
+778	Huidige vertraging: {0} s (meer = ondertitel verschijnt later)
+779	Ondertitel verschijnt te vroeg: {0} s vertragen
+780	Ondertitel verschijnt te laat: {0} s vervroegen
+781	Aanpassing herstellen
+782	⏱ Timing van ondertitel aanpassen

@@ -19,6 +19,9 @@ object AudioListen {
     private const val MAX = 4 * 36_000 // 4 h em passos de 0,1 s
     private val sum = FloatArray(MAX)
     private val cnt = IntArray(MAX)
+    // legenda embutida no vídeo (a que já está no tempo do áudio): 0 = não visto, 1 = sem texto na tela, 2 = com texto
+    private val txt = ByteArray(MAX)
+    private val tcache = HashMap<Int, SyncMath.Piece>()
 
     // posição do vídeo informada pela tela (a escuta roda em outra linha de execução)
     @Volatile var posMs = 0L
@@ -36,7 +39,9 @@ object AudioListen {
         synchronized(this) {
             sum.fill(0f)
             cnt.fill(0)
+            txt.fill(0)
             cache.clear()
+            tcache.clear()
         }
     }
 
@@ -96,7 +101,10 @@ object AudioListen {
 
     /** Legenda nova: os resultados guardados dos pedaços valiam para a anterior. */
     fun newSubtitle() {
-        synchronized(this) { cache.clear() }
+        synchronized(this) {
+            cache.clear()
+            tcache.clear()
+        }
     }
 
     /** Atraso (ms) das falas [spans] pelo som ouvido, ou null se ainda não há certeza (veja [SyncMath.decide]). */
@@ -109,6 +117,39 @@ object AudioListen {
         }
         return SyncMath.decide(level, spans, recentOnly, cache = cache, diag = diag)
     }
+
+    /** Anota se a legenda embutida está na tela agora (chamado a cada 0,1 s, só com o vídeo tocando). */
+    fun textTick(pos: Long, isPlaying: Boolean, hasText: Boolean) {
+        if (!isPlaying) return
+        val i = (pos / STEP).toInt()
+        if (i in 0 until MAX) synchronized(this) { txt[i] = if (hasText) 2 else 1 }
+    }
+
+    private fun textLevel(): FloatArray = synchronized(this) {
+        var last = MAX - 1
+        while (last > 0 && txt[last].toInt() == 0) last--
+        FloatArray(last + 1) { when (txt[it].toInt()) { 0 -> Float.NaN; 1 -> 0f; else -> 1f } }
+    }
+
+    /** Segundos de vídeo já vistos com a legenda embutida ligada. */
+    fun textSecs(): Int = synchronized(this) { txt.count { it.toInt() != 0 } / 10 }
+
+    /** Quantas falas da legenda embutida já apareceram. */
+    fun textCues(): Int = synchronized(this) {
+        var n = 0
+        var prev = 0
+        for (i in txt.indices) {
+            val v = txt[i].toInt()
+            if (v == 0) { prev = 0; continue }
+            if (v == 2 && prev != 2) n++
+            prev = v
+        }
+        n
+    }
+
+    /** Atraso (ms) das falas [spans] pela legenda embutida (mesma conta do som, com "tem texto / não tem"). */
+    fun decideText(spans: List<Pair<Long, Long>>, recentOnly: Boolean = false, diag: StringBuilder? = null): Long? =
+        SyncMath.decide(textLevel(), spans, recentOnly, cache = tcache, diag = diag)
 
     /** Trechos de voz ouvidos até agora (aproximado, para o contador na tela). */
     fun bursts(): Int {

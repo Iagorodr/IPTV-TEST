@@ -774,5 +774,12 @@
 "Não bateu com este episódio. Conferindo se o vídeo é de outro episódio da temporada...": "Passt nicht zu dieser Folge. Prüfe, ob das Video eine andere Folge der Staffel ist...",
 "Este vídeo parece ser o T{0} E{1}, não o E{2}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "Dieses Video scheint S{0} E{1} zu sein, nicht E{2}. Untertitel getauscht und synchronisiert. Wenn es falsch ist, wähle einen anderen.",
 "Não bateu com este episódio. Conferindo se o vídeo é de outro episódio ou temporada...": "Passt nicht zu dieser Folge. Prüfe, ob das Video eine andere Folge oder Staffel ist...",
-"Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "Dieses Video scheint S{0} E{1} zu sein, nicht S{2} E{3}. Untertitel getauscht und synchronisiert. Wenn es falsch ist, wähle einen anderen."
+"Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "Dieses Video scheint S{0} E{1} zu sein, nicht S{2} E{3}. Untertitel getauscht und synchronisiert. Wenn es falsch ist, wähle einen anderen.",
+"Não consegui sincronizar com certeza. Legenda sem ajuste. Dá para ajustar à mão em Legendas > Ajustar o tempo.": "Synchronisation nicht sicher gelungen. Untertitel unverändert. Sie können ihn per Hand einstellen unter Untertitel > Zeit anpassen.",
+"Ajustar o tempo da legenda": "Untertitelzeit anpassen",
+"Atraso atual: {0} s (mais = a legenda aparece mais tarde)": "Aktuelle Verzögerung: {0} s (mehr = Untertitel erscheint später)",
+"Legenda aparece cedo demais: atrasar {0} s": "Untertitel erscheint zu früh: um {0} s verzögern",
+"Legenda aparece tarde demais: adiantar {0} s": "Untertitel erscheint zu spät: um {0} s vorziehen",
+"Zerar o ajuste": "Anpassung zurücksetzen",
+"⏱ Ajustar o tempo da legenda": "⏱ Untertitelzeit anpassen"
 }

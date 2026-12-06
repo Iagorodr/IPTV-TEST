@@ -774,3 +774,10 @@
 773	Questo video sembra essere S{0} E{1}, non E{2}. Sottotitolo sostituito e sincronizzato. Se è sbagliato, scegline un altro.
 774	Non corrisponde a questo episodio. Controllo se il video è un altro episodio o un'altra stagione...
 775	Questo video sembra essere S{0} E{1}, non S{2} E{3}. Sottotitolo sostituito e sincronizzato. Se è sbagliato, scegline un altro.
+776	Non sono riuscito a sincronizzare con certezza. Sottotitolo senza regolazione. Puoi regolarlo a mano in Sottotitoli > Regola i tempi.
+777	Regola i tempi del sottotitolo
+778	Ritardo attuale: {0} s (più = il sottotitolo appare più tardi)
+779	Il sottotitolo appare troppo presto: ritarda di {0} s
+780	Il sottotitolo appare troppo tardi: anticipa di {0} s
+781	Azzera la regolazione
+782	⏱ Regola i tempi del sottotitolo

@@ -210,4 +210,60 @@ class SyncTest {
         assertEquals("aceitou atraso errado", 0, wrong)
         assertEquals("aceitou sem ter voz/legenda certa", 0, falsePos)
     }
+
+    /**
+     * Legenda embutida no vídeo como régua (aparece/some junto com a fala): usa as legendas oficiais do filme, a inglesa
+     * como se fosse a embutida do vídeo "editado" e a portuguesa como a baixada. Nunca pode aceitar atraso errado.
+     */
+    @Test
+    fun legendaEmbutida() {
+        val d = dir ?: return
+        val en = srt(File(d, "en.srt"))
+        val pt = srt(File(d, "ptbr.srt"))
+        val dur = en.maxOf { it.second }
+        val reversed = en.map { Pair(dur - it.second, dur - it.first) }.sortedBy { it.first }
+        fun present(sp: List<Pair<Long, Long>>, extra: Double, w0: Int, len: Int): FloatArray {
+            val n = (dur / 100).toInt() + 3000
+            val out = FloatArray(n) { Float.NaN }
+            val on = BooleanArray(n + 1)
+            for ((a, b) in sp) for (k in (a / 100).toInt()..minOf((b / 100).toInt(), n - 1)) on[k] = true
+            for (vi in w0 * 10 until minOf(n, (w0 + len) * 10)) {
+                val t = vi - Math.round(extra * 10).toInt()
+                out[vi] = if (t in 0 until n && on[t]) 1f else 0f
+            }
+            return out
+        }
+        var ok = 0
+        var refused = 0
+        var wrong = 0
+        val times = ArrayList<Int>()
+        for (extra in doubleArrayOf(0.0, 4.3, -37.6, 125.2)) for (w0 in intArrayOf(0, 100, 200, 300, 400)) {
+            val cache = HashMap<Int, SyncMath.Piece>()
+            var got: Pair<Long, Int>? = null
+            var t = 60
+            while (t <= 360 && got == null) {
+                val off = SyncMath.decide(present(en, extra, w0, t), pt, cache = cache)
+                if (off != null) got = Pair(off, t)
+                t += 10
+            }
+            val expected = Math.round(extra * 1000)
+            if (got == null) { refused++; println("TEXTO RECUSOU diferença=${extra}s começou=${w0}s") }
+            else if (Math.abs(got.first - expected) <= 500) { ok++; times.add(got.second); println("TEXTO ACERTOU diferença=${extra}s começou=${w0}s em ${got.second}s") }
+            else { wrong++; println("TEXTO ERROU!! diferença=${extra}s começou=${w0}s achou=${got.first} certo=$expected") }
+        }
+        times.sort()
+        println("RESUMO TEXTO: acertou $ok, recusou $refused, errou $wrong; tempo típico ${times.getOrNull(times.size / 2)} s")
+        var falsePos = 0
+        for (w0 in intArrayOf(0, 100, 200, 300, 400)) {
+            val cache = HashMap<Int, SyncMath.Piece>()
+            var t = 60
+            while (t <= 360) {
+                if (SyncMath.decide(present(reversed, 0.0, w0, t), pt, cache = cache) != null) { falsePos++; println("TEXTO FALSO!! legenda-errada ${w0}s em ${t}s"); break }
+                t += 10
+            }
+        }
+        println("RESUMO TEXTO NEGATIVOS aceitos: $falsePos de 5")
+        assertEquals("aceitou atraso errado (texto)", 0, wrong)
+        assertEquals("aceitou legenda errada (texto)", 0, falsePos)
+    }
 }

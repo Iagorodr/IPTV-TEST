@@ -774,3 +774,10 @@
 773	This video seems to be S{0} E{1}, not E{2}. Subtitle swapped and synced. If it's wrong, pick another.
 774	Didn't match this episode. Checking whether the video is another episode or season...
 775	This video seems to be S{0} E{1}, not S{2} E{3}. Subtitle swapped and synced. If it's wrong, pick another.
+776	Couldn't sync with certainty. Subtitle left as is. You can adjust it by hand in Subtitles > Adjust subtitle timing.
+777	Adjust subtitle timing
+778	Current delay: {0} s (higher = subtitle appears later)
+779	Subtitle appears too early: delay by {0} s
+780	Subtitle appears too late: advance by {0} s
+781	Reset adjustment
+782	⏱ Adjust subtitle timing

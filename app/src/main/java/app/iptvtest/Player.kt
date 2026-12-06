@@ -830,6 +830,8 @@ fun PlayerScreen(
     var syncFalas by remember(req) { mutableStateOf(0) }
     var identified by remember(req) { mutableStateOf(0) }
     var identifiedSeason by remember(req) { mutableStateOf(0) }
+    // legenda embutida do vídeo usada só como referência de tempo (fica escondida)
+    var refText by remember(req) { mutableStateOf(false) }
     // sincronia pelo som: null = parada; "ouvindo", "ok", "falhou", "semsom"
     var syncState by remember(req) { mutableStateOf<String?>(null) }
     var syncJob by remember(req) { mutableStateOf<Job?>(null) }
@@ -850,6 +852,7 @@ fun PlayerScreen(
         while (true) {
             val p = exo.currentPosition
             AudioListen.update(p, exo.isPlaying)
+            if (refText) AudioListen.textTick(p, exo.isPlaying, exo.currentCues.cues.isNotEmpty())
             ovPos = p
             delay(100)
         }
@@ -861,6 +864,12 @@ fun PlayerScreen(
         syncState = null
         ovCues = null
         ovShift = 0L
+        if (refText) {
+            refText = false
+            exoNow.trackSelectionParameters = exoNow.trackSelectionParameters.buildUpon()
+                .setTrackTypeDisabled(C.TRACK_TYPE_TEXT, true)
+                .build()
+        }
         if (revertPcm && forcePcm) {
             forcePcm = false
             swapPlayer()
@@ -872,9 +881,19 @@ fun PlayerScreen(
         stopOverlay(revertPcm = false)
         syncReported = false
         ovCues = Subs.parse(file)
-        exoNow.trackSelectionParameters = exoNow.trackSelectionParameters.buildUpon()
-            .setTrackTypeDisabled(C.TRACK_TYPE_TEXT, true)
-            .build()
+        // se o vídeo tem legenda embutida (já no tempo do áudio), ela fica ligada e escondida: serve de régua para a baixada
+        val ref = pickRefTrack(exoNow.currentTracks)
+        if (ref != null) {
+            exoNow.trackSelectionParameters = exoNow.trackSelectionParameters.buildUpon()
+                .setTrackTypeDisabled(C.TRACK_TYPE_TEXT, false)
+                .setOverrideForType(TrackSelectionOverride(ref.first.mediaTrackGroup, ref.second))
+                .build()
+            refText = true
+        } else {
+            exoNow.trackSelectionParameters = exoNow.trackSelectionParameters.buildUpon()
+                .setTrackTypeDisabled(C.TRACK_TYPE_TEXT, true)
+                .build()
+        }
     }
 
     /**
@@ -906,6 +925,15 @@ fun PlayerScreen(
                 diag.append("erro:").append(e.javaClass.simpleName)
             }
             tx.append("analise: ").append(diag)
+            if (refText) {
+                val d2 = StringBuilder()
+                try {
+                    kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { AudioListen.decideText(cues.map { Pair(it.start, it.end) }, false, d2) }
+                } catch (e: Exception) {
+                    d2.append("erro:").append(e.javaClass.simpleName)
+                }
+                tx.append("\nanalise-legenda-embutida: ").append(d2)
+            }
             if (extra.isNotEmpty()) tx.append('\n').append(extra)
             val ok = Control.sendReport(context, tx.toString())
             if (ok) note = tr("Relatório enviado ao suporte.")
@@ -954,7 +982,7 @@ fun PlayerScreen(
             downloads++
             val cs = Subs.parse(f)
             AudioListen.newSubtitle()
-            val off = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { AudioListen.decide(cs.map { Pair(it.start, it.end) }) }
+            val off = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { (if (refText) AudioListen.decideText(cs.map { Pair(it.start, it.end) }) else null) ?: AudioListen.decide(cs.map { Pair(it.start, it.end) }) }
             if (off != null) {
                 subPicked = r
                 ovCues = cs
@@ -967,6 +995,8 @@ fun PlayerScreen(
         }
         return "testou outros episodios sem encaixe: " + tested.joinToString(" ")
     }
+
+    fun seenSecs(): Int = maxOf(AudioListen.heardSecs(), if (refText) AudioListen.textSecs() else 0)
 
     fun startSync() {
         val cues = ovCues ?: return
@@ -988,7 +1018,7 @@ fun PlayerScreen(
                 }
                 val elapsed = System.currentTimeMillis() - t0
                 val silentFor = android.os.SystemClock.elapsedRealtime() - AudioListen.lastHeardAt()
-                if (!locked && !gaveUp && elapsed > 12_000L && silentFor > 10_000L) {
+                if (!locked && !gaveUp && !refText && elapsed > 12_000L && silentFor > 10_000L) {
                     if (!triedPcm) {
                         triedPcm = true
                         forcePcm = true
@@ -1016,9 +1046,11 @@ fun PlayerScreen(
                         return@launch
                     }
                 }
-                if (!locked) syncFalas = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { AudioListen.bursts() }
+                if (!locked) syncFalas = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { maxOf(AudioListen.bursts(), if (refText) AudioListen.textCues() else 0) }
                 val curSpans = if (locked) (ovCues ?: cues).map { Pair(it.start, it.end) } else spans
-                val off = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { AudioListen.decide(curSpans, recentOnly = locked) }
+                val off = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
+                    (if (refText) AudioListen.decideText(curSpans, recentOnly = locked) else null) ?: AudioListen.decide(curSpans, recentOnly = locked)
+                }
                 if (off != null) {
                     if (!locked) {
                         ovShift = off
@@ -1028,9 +1060,9 @@ fun PlayerScreen(
                     } else if (Math.abs(off - ovShift) > 700L) {
                         ovShift = off // corte no vídeo: os dois pedaços mais recentes concordam num atraso novo
                     }
-                } else if (!locked && !gaveUp && (elapsed > 600_000L || (AudioListen.heardSecs() >= 150 && syncFalas >= 40) || AudioListen.heardSecs() >= 480)) {
+                } else if (!locked && !gaveUp && (elapsed > 600_000L || (seenSecs() >= 150 && syncFalas >= 40) || seenSecs() >= 480)) {
                     // poucas falas ouvidas (abertura só com música/narração) não é prova: segue ouvindo até 8 min de som
-                    val why = "sem encaixe claro (ouvido " + AudioListen.heardSecs() + " s, " + syncFalas + " falas)"
+                    val why = "sem encaixe claro (ouvido " + AudioListen.heardSecs() + " s, " + syncFalas + " falas, legenda-embutida=" + refText + " " + AudioListen.textSecs() + " s)"
                     syncState = "conferindo"
                     val res = identifyOther()
                     if (identified > 0) {
@@ -1154,6 +1186,7 @@ fun PlayerScreen(
             },
             update = { view ->
                 view.resizeMode = if (zoom) AspectRatioFrameLayout.RESIZE_MODE_ZOOM else AspectRatioFrameLayout.RESIZE_MODE_FIT
+                view.subtitleView?.visibility = if (ovCues != null) android.view.View.GONE else android.view.View.VISIBLE
             },
             modifier = Modifier.fillMaxSize(),
         )
@@ -1188,7 +1221,7 @@ fun PlayerScreen(
                     "conferindo" -> tr("Não bateu com este episódio. Conferindo se o vídeo é de outro episódio ou temporada...")
                     "achou" -> tr("Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.", identifiedSeason, identified, req.subQuery?.season ?: 0, req.subQuery?.episode ?: 0)
                     "semsom" -> tr("Não dá para sincronizar: o som deste vídeo vai direto para a TV ou soundbar. Legenda sem ajuste.")
-                    else -> tr("Não consegui sincronizar com certeza. Legenda sem ajuste.")
+                    else -> tr("Não consegui sincronizar com certeza. Legenda sem ajuste. Dá para ajustar à mão em Legendas > Ajustar o tempo.")
                 },
                 color = Color.White,
                 fontSize = 15.sp,
@@ -1778,6 +1811,50 @@ fun PlayerScreen(
                 }
                 Text(tr("Ficam guardadas por 7 dias e depois são apagadas."), color = Muted, fontSize = 11.sp)
             }
+        } else if (which == "subadjust" && ovCues != null) {
+            // ajuste à mão do tempo da legenda baixada (rede de segurança quando a sincronia automática não resolve)
+            Column(
+                modifier = Modifier
+                    .align(Alignment.CenterEnd)
+                    .padding(24.dp)
+                    .width(400.dp)
+                    .clip(RoundedCornerShape(14.dp))
+                    .background(Color(0xF0161E2F))
+                    .padding(14.dp),
+            ) {
+                Text(tr("Ajustar o tempo da legenda"), color = TextMain, fontSize = 18.sp, fontWeight = FontWeight.Bold)
+                Spacer(Modifier.height(4.dp))
+                Text(tr("Atraso atual: {0} s (mais = a legenda aparece mais tarde)", String.format(Locale.US, "%+.1f", ovShift / 1000.0)), color = Accent, fontSize = 13.sp)
+                Spacer(Modifier.height(10.dp))
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    val steps = listOf(
+                        Pair(500L, tr("Legenda aparece cedo demais: atrasar {0} s", "0,5")),
+                        Pair(-500L, tr("Legenda aparece tarde demais: adiantar {0} s", "0,5")),
+                        Pair(5_000L, tr("Legenda aparece cedo demais: atrasar {0} s", "5")),
+                        Pair(-5_000L, tr("Legenda aparece tarde demais: adiantar {0} s", "5")),
+                        Pair(30_000L, tr("Legenda aparece cedo demais: atrasar {0} s", "30")),
+                        Pair(-30_000L, tr("Legenda aparece tarde demais: adiantar {0} s", "30")),
+                        Pair(0L, tr("Zerar o ajuste")),
+                    )
+                    for ((i, st) in steps.withIndex()) {
+                        FocusBox(
+                            modifier = Modifier.fillMaxWidth(),
+                            focusRequester = if (i == 0) panelFocus else null,
+                            onClick = {
+                                // quem ajusta à mão assume o controle: a sincronia automática para
+                                syncJob?.cancel()
+                                syncJob = null
+                                syncState = null
+                                ovShift = if (st.first == 0L) 0L else ovShift + st.first
+                            },
+                        ) { focused ->
+                            Box(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 10.dp)) {
+                                Text(st.second, color = TextMain, fontSize = 14.sp)
+                            }
+                        }
+                    }
+                }
+            }
         } else if (which == "audio" || which == "text" || which == "versions") {
             val type = if (which == "audio") C.TRACK_TYPE_AUDIO else C.TRACK_TYPE_TEXT
             val options = if (which == "versions") {
@@ -1786,7 +1863,7 @@ fun PlayerScreen(
                 // legenda baixada ligada: aparece marcada; escolher qualquer outra desliga a baixada
                 val ov = ovCues != null
                 val base = buildOptions(exo, tracks, type).map { o -> TrackOption(o.label, o.selected && !ov, o.supported) { stopOverlay(); o.onSelect() } }
-                (if (ov) listOf(TrackOption(tr("Baixada: ") + Subs.langName(subLang ?: ""), true, true) {}) else emptyList()) +
+                (if (ov) listOf(TrackOption(tr("Baixada: ") + Subs.langName(subLang ?: ""), true, true) {}, TrackOption(tr("⏱ Ajustar o tempo da legenda"), false, true) { panel = "subadjust" }) else emptyList()) +
                     base + TrackOption(tr("🔎 Buscar legendas em outros idiomas..."), false, true) { panel = "subsearch" }
             } else {
                 buildOptions(exo, tracks, type)
@@ -2178,6 +2255,34 @@ private fun trackLabel(f: Format, type: Int): String {
         parts.add(codecName(f.sampleMimeType) + ch)
     }
     return parts.joinToString(" • ")
+}
+
+/** Melhor legenda embutida para servir de régua de tempo: completa (não "forçada"), no idioma do áudio, de preferência sem "para surdos". */
+private fun pickRefTrack(tracks: Tracks): Pair<Tracks.Group, Int>? {
+    var audioLang = ""
+    for (g in tracks.groups) if (g.type == C.TRACK_TYPE_AUDIO && g.isSelected) audioLang = (g.getTrackFormat(0).language ?: "").lowercase(Locale.ROOT).take(2)
+    var best: Pair<Tracks.Group, Int>? = null
+    var bestScore = -1
+    for (g in tracks.groups) {
+        if (g.type != C.TRACK_TYPE_TEXT) continue
+        for (i in 0 until g.length) {
+            if (!g.isTrackSupported(i)) continue
+            val f = g.getTrackFormat(i)
+            val lab = (f.label ?: "").lowercase(Locale.ROOT)
+            val forced = (f.selectionFlags and C.SELECTION_FLAG_FORCED) != 0 || lab.contains("forced") || lab.contains("forçad")
+            if (forced) continue
+            val sdh = lab.contains("sdh") || (f.roleFlags and C.ROLE_FLAG_DESCRIBES_MUSIC_AND_SOUND) != 0
+            var sc = 1
+            if (audioLang.isNotEmpty() && (f.language ?: "").lowercase(Locale.ROOT).take(2) == audioLang) sc += 30
+            if (!sdh) sc += 10
+            if (g.isTrackSelected(i)) sc += 3
+            if (sc > bestScore) {
+                bestScore = sc
+                best = Pair(g, i)
+            }
+        }
+    }
+    return best
 }
 
 private fun buildOptions(exo: ExoPlayer, tracks: Tracks, type: Int): List<TrackOption> {

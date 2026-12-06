@@ -774,5 +774,12 @@
 "Não bateu com este episódio. Conferindo se o vídeo é de outro episódio da temporada...": "Past niet bij deze aflevering. Controleren of de video een andere aflevering van het seizoen is...",
 "Este vídeo parece ser o T{0} E{1}, não o E{2}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "Deze video lijkt S{0} E{1} te zijn, niet E{2}. Ondertitel vervangen en gesynchroniseerd. Klopt het niet, kies een andere.",
 "Não bateu com este episódio. Conferindo se o vídeo é de outro episódio ou temporada...": "Past niet bij deze aflevering. Controleren of de video een andere aflevering of seizoen is...",
-"Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "Deze video lijkt S{0} E{1} te zijn, niet S{2} E{3}. Ondertitel vervangen en gesynchroniseerd. Klopt het niet, kies een andere."
+"Este vídeo parece ser o T{0} E{1}, não o T{2} E{3}. Legenda trocada e sincronizada. Se não estiver certo, escolha outra.": "Deze video lijkt S{0} E{1} te zijn, niet S{2} E{3}. Ondertitel vervangen en gesynchroniseerd. Klopt het niet, kies een andere.",
+"Não consegui sincronizar com certeza. Legenda sem ajuste. Dá para ajustar à mão em Legendas > Ajustar o tempo.": "Kon niet zeker synchroniseren. Ondertitel ongewijzigd. Je kunt hem met de hand bijstellen via Ondertitels > Timing aanpassen.",
+"Ajustar o tempo da legenda": "Timing van ondertitel aanpassen",
+"Atraso atual: {0} s (mais = a legenda aparece mais tarde)": "Huidige vertraging: {0} s (meer = ondertitel verschijnt later)",
+"Legenda aparece cedo demais: atrasar {0} s": "Ondertitel verschijnt te vroeg: {0} s vertragen",
+"Legenda aparece tarde demais: adiantar {0} s": "Ondertitel verschijnt te laat: {0} s vervroegen",
+"Zerar o ajuste": "Aanpassing herstellen",
+"⏱ Ajustar o tempo da legenda": "⏱ Timing van ondertitel aanpassen"
 }
