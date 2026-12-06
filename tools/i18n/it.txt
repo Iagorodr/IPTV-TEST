@@ -781,3 +781,11 @@
 780	Il sottotitolo appare troppo tardi: anticipa di {0} s
 781	Azzera la regolazione
 782	⏱ Regola i tempi del sottotitolo
+783	◀ Anticipa il sottotitolo
+784	Ritarda il sottotitolo ▶
+785	Fine · 0,1 s
+786	Normale · 0,5 s
+787	Grande · 5 s
+788	▲ ▼ cambia il passo · ◀ ▶ sposta · OK segna la battuta del sottotitolo · Indietro chiude
+789	Battuta segnata. Quando la senti nel video, premi OK. Se è già passata, usa ◀ ▶.
+790	🎧 Sincronizzazione del sottotitolo con l'audio del video... {0} battute su {1} ascoltate

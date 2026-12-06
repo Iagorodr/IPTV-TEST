@@ -781,5 +781,13 @@
 "Legenda aparece cedo demais: atrasar {0} s",
 "Legenda aparece tarde demais: adiantar {0} s",
 "Zerar o ajuste",
-"⏱ Ajustar o tempo da legenda"
+"⏱ Ajustar o tempo da legenda",
+"◀ Adiantar a legenda",
+"Atrasar a legenda ▶",
+"Fino · 0,1 s",
+"Normal · 0,5 s",
+"Grande · 5 s",
+"▲ ▼ troca o passo · ◀ ▶ move · OK marca a fala que está na legenda · Voltar fecha",
+"Fala marcada. Quando ouvir essa fala no vídeo, aperte OK. Se ela já passou, use ◀ ▶.",
+"🎧 Sincronizando a legenda com o áudio do vídeo... {0} de {1} falas ouvidas"
 ]

@@ -781,3 +781,11 @@
 780	Le sous-titre apparaît trop tard : avancer de {0} s
 781	Réinitialiser le réglage
 782	⏱ Régler le décalage du sous-titre
+783	◀ Avancer le sous-titre
+784	Retarder le sous-titre ▶
+785	Fin · 0,1 s
+786	Normal · 0,5 s
+787	Grand · 5 s
+788	▲ ▼ change le pas · ◀ ▶ déplace · OK marque la réplique du sous-titre · Retour ferme
+789	Réplique marquée. Quand vous l'entendez dans la vidéo, appuyez sur OK. Si elle est déjà passée, utilisez ◀ ▶.
+790	🎧 Synchronisation du sous-titre avec le son de la vidéo... {0} répliques sur {1} entendues
