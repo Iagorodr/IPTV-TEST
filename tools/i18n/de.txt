@@ -789,3 +789,5 @@
 788	▲ ▼ Schrittweite ändern · ◀ ▶ verschieben · OK markiert den angezeigten Satz · Zurück schließt
 789	Satz markiert. Sobald du ihn im Video hörst, drücke OK. Falls er schon vorbei ist, nutze ◀ ▶.
 790	🎧 Untertitel wird mit dem Ton des Videos abgeglichen... {0} von {1} Sätzen gehört
+791	Der Server hat abgelehnt (HTTP {0}), wahrscheinlich das Bildschirmlimit. Warte auf Freigabe... Versuch {1} von 8
+792	Konto {0} • läuft ab am {1} • Bildschirme in Nutzung: {2} von {3}

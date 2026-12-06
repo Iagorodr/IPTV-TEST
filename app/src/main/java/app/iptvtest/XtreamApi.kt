@@ -271,6 +271,17 @@ class XtreamApi(private val account: Account) : ListApi {
         return tr("Conta {0} • vence {1} • telas: {2}", status, exp, max)
     }
 
+    override suspend fun liveStatus(): String? {
+        val ui = JSONObject(getText(apiUrl())).optJSONObject("user_info") ?: return null
+        val active = ui.str("status") ?: "?"
+        val exp = ui.str("exp_date")?.toLongOrNull()?.let {
+            SimpleDateFormat("dd/MM/yyyy", Locale.getDefault()).format(Date(it * 1000))
+        } ?: tr("sem data")
+        val max = ui.str("max_connections") ?: "?"
+        val used = ui.str("active_cons") ?: "?"
+        return tr("Conta {0} • vence {1} • telas em uso: {2} de {3}", active, exp, used, max)
+    }
+
     override suspend fun categories(kind: Kind): List<Category> {
         val action = when (kind) {
             Kind.MOVIES -> "get_vod_categories"

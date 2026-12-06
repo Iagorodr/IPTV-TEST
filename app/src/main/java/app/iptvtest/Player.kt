@@ -99,6 +99,7 @@ private class LiveSession {
     var inStall: Boolean = false
     var curStallMs: Long = 0L
     var retries: Int = 0
+    var limitTries: Int = 0
     var lastSwitchAt: Long = 0L
     val stallTimes = ArrayList<Long>()
     val tried = HashSet<String>()
@@ -114,6 +115,7 @@ private class LiveSession {
         inStall = false
         curStallMs = 0L
         retries = 0
+        limitTries = 0
         stallTimes.clear()
     }
 }
@@ -359,6 +361,48 @@ fun PlayerScreen(
         }
     }
 
+    // relatório detalhado de falha de reprodução, enviado sozinho ao suporte (sem usuário/senha: endereços saem só com o servidor)
+    val playReported = remember { HashSet<String>() }
+    fun reportPlayback(e: PlaybackException?, stage: String, extra: String = "") {
+        val http = if (e != null) httpCodeOf(e) else null
+        val src = current
+        val key = stage + "|" + (src?.id ?: "") + "|" + (e?.errorCodeName ?: "") + "|" + (http ?: 0)
+        if (!playReported.add(key) || playReported.size > 12) return
+        val tx = StringBuilder()
+        tx.append("FALHA DE REPRODUCAO (").append(stage).append(")\n")
+        tx.append(if (isLive) "ao-vivo" else "video").append(" titulo=").append(req.title.take(60))
+        tx.append(" canal-chave=").append(channel?.key ?: "-").append(" categoria=").append((channel?.category ?: "-").take(40)).append('\n')
+        tx.append("fonte: ").append(src?.label ?: "-").append(" qualidade=").append(src?.quality ?: "-").append(" id=").append(src?.id ?: "-")
+        tx.append(" tentadas=").append(session.tried.size).append(" auto-troca=").append(autoSwitch).append(" modo-jogo=").append(vivid).append('\n')
+        tx.append("endereco: ").append(scrubUrls(exoNow.currentMediaItem?.localConfiguration?.uri?.toString() ?: req.url).take(160)).append('\n')
+        if (e != null) {
+            tx.append("erro: ").append(e.errorCodeName).append(" (").append(e.errorCode).append(") http=").append(http ?: "-").append('\n')
+            var c: Throwable? = e
+            var depth = 0
+            while (c != null && depth < 5) {
+                tx.append("  causa: ").append(c.javaClass.simpleName).append(": ").append(scrubUrls((c.message ?: "").take(140))).append('\n')
+                if (c is HttpDataSource.InvalidResponseCodeException) {
+                    val h = c.headerFields.entries.joinToString("; ") { it.key + "=" + it.value.joinToString(",") }
+                    tx.append("  cabecalhos: ").append(scrubUrls(h).take(380)).append('\n')
+                    val body = try { String(c.responseBody, Charsets.UTF_8).replace(Regex("\\s+"), " ").take(200) } catch (x: Exception) { "" }
+                    if (body.isNotEmpty()) tx.append("  corpo: ").append(scrubUrls(body)).append('\n')
+                }
+                c = c.cause
+                depth++
+            }
+        }
+        tx.append("player: pos=").append(exoNow.currentPosition / 1000).append("s estado=").append(exoNow.playbackState)
+        tx.append(" ts=").append(tsStart > 0L).append(" tentativas-normais=").append(session.retries).append(" tentativas-limite=").append(session.limitTries)
+        tx.append(" esperando=").append((SystemClock.elapsedRealtime() - session.startedAt) / 1000).append("s\n")
+        tx.append("faixas: ").append(trackSummary(exoNow.currentTracks).take(200)).append('\n')
+        if (extra.isNotEmpty()) tx.append(extra).append('\n')
+        scope.launch {
+            val st = try { req.live?.account?.invoke() } catch (x: kotlinx.coroutines.CancellationException) { throw x } catch (x: Exception) { "falhou:" + x.javaClass.simpleName }
+            if (st != null) tx.append("conta: ").append(st).append('\n')
+            Control.sendReport(context, tx.toString())
+        }
+    }
+
     /** Troca para a próxima fonte ainda não tentada. Devolve false se não deu para trocar. */
     fun failover(reason: String, kind: Int): Boolean {
         val ch = channel ?: return false
@@ -556,6 +600,7 @@ fun PlayerScreen(
 
             override fun onIsPlayingChanged(playing: Boolean) {
                 isPlaying = playing
+                if (playing) session.limitTries = 0
             }
 
             override fun onPlayerError(e: PlaybackException) {
@@ -576,6 +621,7 @@ fun PlayerScreen(
                         if (playTimeshift(tsStart, other, 0)) return
                     }
                     error = tr("Não consegui abrir esse horário neste canal. Tente outro canal ou volte ao vivo.")
+                    reportPlayback(e, "reprise", "horario-pedido=" + tsStart)
                     return
                 }
                 if (e.errorCode == PlaybackException.ERROR_CODE_BEHIND_LIVE_WINDOW) {
@@ -584,6 +630,32 @@ fun PlayerScreen(
                     return
                 }
                 if (isLive) {
+                    val code = httpCodeOf(e)
+                    if (code != null && code in LIMIT_CODES) {
+                        // recusa por limite de telas: o provedor demora a soltar a conexão anterior (troca de canal, outro
+                        // aparelho). Tentar outra fonte da mesma conta não adianta, então espera e tenta de novo.
+                        if (session.limitTries < 8) {
+                            session.limitTries++
+                            val n = session.limitTries
+                            buffering = true
+                            error = null
+                            note = tr("O servidor recusou (HTTP {0}), provavelmente limite de telas. Esperando liberar... tentativa {1} de 8", code, n)
+                            if (n == 1) reportPlayback(e, "limite-de-telas-inicio")
+                            scope.launch {
+                                delay(8_000)
+                                if (session.limitTries == n && error == null && !exo.isPlaying) exo.prepare()
+                            }
+                            return
+                        }
+                        val base = describeError(e)
+                        error = base
+                        reportPlayback(e, "limite-de-telas-esgotou")
+                        scope.launch {
+                            val st = try { req.live?.account?.invoke() } catch (x: kotlinx.coroutines.CancellationException) { throw x } catch (x: Exception) { null }
+                            if (st != null && error == base) error = base + "\n" + st
+                        }
+                        return
+                    }
                     if (session.retries < 1) {
                         session.retries++
                         scope.launch {
@@ -592,9 +664,11 @@ fun PlayerScreen(
                         }
                         return
                     }
+                    reportPlayback(e, "fonte-falhou")
                     if (failover(tr("A fonte falhou."), 1)) return
                 }
                 error = describeError(e)
+                reportPlayback(e, "erro-final")
             }
         }
         exo.addListener(listener)
@@ -2485,18 +2559,30 @@ private fun trackSummary(t: Tracks): String {
     return "$video  |  áudio: $audioSel ($audioCount faixa(s))  |  legendas: $textSel ($textCount faixa(s))"
 }
 
-private fun describeError(e: PlaybackException): String {
+private val LIMIT_CODES = setOf(401, 403, 429, 458, 509, 884)
+
+/** Tira usuário/senha de qualquer endereço num texto: fica só o servidor e o último pedaço do caminho. */
+private fun scrubUrls(t: String): String = Regex("https?://[^\\s/\"']+(/[^\\s?\"']*)?(\\?[^\\s\"']*)?").replace(t) { m ->
+    val host = m.value.substringAfter("://").substringBefore('/').substringBefore('?')
+    val path = m.groupValues[1]
+    val last = path.substringAfterLast('/').substringBefore('?')
+    val kind = if (path.isEmpty()) "" else "/…/" + last.replace(Regex("^\\d+"), "#")
+    m.value.substringBefore("://") + "://" + host + kind
+}
+
+private fun httpCodeOf(e: PlaybackException): Int? {
     var cause: Throwable? = e.cause
-    var http: Int? = null
     while (cause != null) {
-        if (cause is HttpDataSource.InvalidResponseCodeException) {
-            http = cause.responseCode
-            break
-        }
+        if (cause is HttpDataSource.InvalidResponseCodeException) return cause.responseCode
         cause = cause.cause
     }
+    return null
+}
+
+private fun describeError(e: PlaybackException): String {
+    val http = httpCodeOf(e)
     val base = when {
-        http == 401 || http == 403 || http == 429 || http == 458 || http == 509 || http == 884 ->
+        http != null && http in LIMIT_CODES ->
             tr("O servidor recusou (HTTP {0}). Pode ser o limite de telas da assinatura: feche o outro aparelho que estiver assistindo e tente de novo.", http)
         http != null -> tr("O servidor respondeu HTTP {0}.", http)
         e.errorCode == PlaybackException.ERROR_CODE_IO_NETWORK_CONNECTION_FAILED -> tr("Falha de rede ao conectar.")

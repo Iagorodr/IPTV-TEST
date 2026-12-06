@@ -165,6 +165,8 @@ class LiveInfo(
     val timeshift: ((Source, Long, Int) -> List<String>)? = null,
     /** Se for uma praça de uma marca (Globo São Paulo...), o cartão da marca, para trocar de praça dentro do player. */
     val brand: Channel? = null,
+    /** Situação da conta no provedor (para explicar um erro 403). */
+    val account: (suspend () -> String?)? = null,
 )
 
 /** O episódio seguinte de uma série: o rótulo (ex.: "T1 E4") e o que fazer para tocá-lo. */

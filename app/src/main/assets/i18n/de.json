@@ -789,5 +789,7 @@
 "Grande · 5 s": "Groß · 5 s",
 "▲ ▼ troca o passo · ◀ ▶ move · OK marca a fala que está na legenda · Voltar fecha": "▲ ▼ Schrittweite ändern · ◀ ▶ verschieben · OK markiert den angezeigten Satz · Zurück schließt",
 "Fala marcada. Quando ouvir essa fala no vídeo, aperte OK. Se ela já passou, use ◀ ▶.": "Satz markiert. Sobald du ihn im Video hörst, drücke OK. Falls er schon vorbei ist, nutze ◀ ▶.",
-"🎧 Sincronizando a legenda com o áudio do vídeo... {0} de {1} falas ouvidas": "🎧 Untertitel wird mit dem Ton des Videos abgeglichen... {0} von {1} Sätzen gehört"
+"🎧 Sincronizando a legenda com o áudio do vídeo... {0} de {1} falas ouvidas": "🎧 Untertitel wird mit dem Ton des Videos abgeglichen... {0} von {1} Sätzen gehört",
+"O servidor recusou (HTTP {0}), provavelmente limite de telas. Esperando liberar... tentativa {1} de 8": "Der Server hat abgelehnt (HTTP {0}), wahrscheinlich das Bildschirmlimit. Warte auf Freigabe... Versuch {1} von 8",
+"Conta {0} • vence {1} • telas em uso: {2} de {3}": "Konto {0} • läuft ab am {1} • Bildschirme in Nutzung: {2} von {3}"
 }

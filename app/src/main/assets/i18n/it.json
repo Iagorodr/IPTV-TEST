@@ -789,5 +789,7 @@
 "Grande · 5 s": "Grande · 5 s",
 "▲ ▼ troca o passo · ◀ ▶ move · OK marca a fala que está na legenda · Voltar fecha": "▲ ▼ cambia il passo · ◀ ▶ sposta · OK segna la battuta del sottotitolo · Indietro chiude",
 "Fala marcada. Quando ouvir essa fala no vídeo, aperte OK. Se ela já passou, use ◀ ▶.": "Battuta segnata. Quando la senti nel video, premi OK. Se è già passata, usa ◀ ▶.",
-"🎧 Sincronizando a legenda com o áudio do vídeo... {0} de {1} falas ouvidas": "🎧 Sincronizzazione del sottotitolo con l'audio del video... {0} battute su {1} ascoltate"
+"🎧 Sincronizando a legenda com o áudio do vídeo... {0} de {1} falas ouvidas": "🎧 Sincronizzazione del sottotitolo con l'audio del video... {0} battute su {1} ascoltate",
+"O servidor recusou (HTTP {0}), provavelmente limite de telas. Esperando liberar... tentativa {1} de 8": "Il server ha rifiutato (HTTP {0}), probabilmente il limite di schermi. Attendo che si liberi... tentativo {1} di 8",
+"Conta {0} • vence {1} • telas em uso: {2} de {3}": "Account {0} • scade il {1} • schermi in uso: {2} di {3}"
 }

@@ -24,6 +24,9 @@ interface ListApi {
     /** O mesmo resumo, sem baixar nada de novo se possível. */
     suspend fun info(): String = login()
 
+    /** Situação da conta agora (ativa, validade, telas em uso/permitidas). Null se a lista não informa. */
+    suspend fun liveStatus(): String? = null
+
     suspend fun categories(kind: Kind): List<Category>
 
     suspend fun fetchItems(kind: Kind): List<RawItem>
@@ -99,6 +102,15 @@ class MergedApi(
     override suspend fun login(): String = collect { it.login() }
 
     override suspend fun info(): String = collect { it.info() }
+
+    override suspend fun liveStatus(): String? {
+        val out = ArrayList<String>()
+        for ((i, a) in apis.withIndex()) {
+            val st = try { a.liveStatus() } catch (e: kotlinx.coroutines.CancellationException) { throw e } catch (e: Exception) { null }
+            if (st != null) out.add(if (apis.size > 1) tr("Lista {0}: ", i + 1) + st else st)
+        }
+        return if (out.isEmpty()) null else out.joinToString("\n")
+    }
 
     private suspend fun collect(f: suspend (ListApi) -> String): String {
         val out = ArrayList<String>()
