@@ -791,3 +791,6 @@
 790	🎧 Synchronisation du sous-titre avec le son de la vidéo... {0} répliques sur {1} entendues
 791	Le serveur a refusé (HTTP {0}), probablement la limite d'écrans. Attente de libération... essai {1} sur 8
 792	Compte {0} • expire le {1} • écrans en cours : {2} sur {3}
+793	Le serveur a refusé cette chaîne. Essai d'autres identifiants de l'appli...
+794	J'ai changé l'identification de l'appli et rouvert la chaîne.
+795	Le serveur du fournisseur a refusé cette chaîne : il redirige vers une adresse de blocage ({0}). Cela vient du fournisseur de la liste, pas de l'appli ; demandez-lui de débloquer le compte ou la chaîne.

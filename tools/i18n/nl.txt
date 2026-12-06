@@ -791,3 +791,6 @@
 790	🎧 Ondertitel wordt gesynchroniseerd met het geluid van de video... {0} van {1} zinnen gehoord
 791	De server weigerde (HTTP {0}), waarschijnlijk de schermlimiet. Wachten tot er een vrijkomt... poging {1} van 8
 792	Account {0} • verloopt op {1} • schermen in gebruik: {2} van {3}
+793	De server weigerde dit kanaal. Andere identificaties van de app proberen...
+794	Ik heb de identificatie van de app gewijzigd en het kanaal heropend.
+795	De server van de aanbieder weigerde dit kanaal: hij verwijst door naar een blokkeeradres ({0}). Dit komt van de aanbieder van de lijst, niet van de app; vraag hem het account of het kanaal vrij te geven.

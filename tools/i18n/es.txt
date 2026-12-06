@@ -791,3 +791,6 @@
 790	🎧 Sincronizando el subtítulo con el audio del vídeo... {0} de {1} frases oídas
 791	El servidor rechazó (HTTP {0}), probablemente el límite de pantallas. Esperando que se libere... intento {1} de 8
 792	Cuenta {0} • vence {1} • pantallas en uso: {2} de {3}
+793	El servidor rechazó este canal. Probando otras identificaciones de la app...
+794	Cambié la identificación de la app y reabrí el canal.
+795	El servidor del proveedor rechazó este canal: redirige a una dirección de bloqueo ({0}). Esto viene del proveedor de la lista, no de la app; pídele que libere la cuenta o el canal.

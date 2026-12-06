@@ -791,5 +791,8 @@
 "Fala marcada. Quando ouvir essa fala no vídeo, aperte OK. Se ela já passou, use ◀ ▶.",
 "🎧 Sincronizando a legenda com o áudio do vídeo... {0} de {1} falas ouvidas",
 "O servidor recusou (HTTP {0}), provavelmente limite de telas. Esperando liberar... tentativa {1} de 8",
-"Conta {0} • vence {1} • telas em uso: {2} de {3}"
+"Conta {0} • vence {1} • telas em uso: {2} de {3}",
+"O servidor recusou este canal. Testando outras identificações do app...",
+"Troquei a identificação do app e reabri o canal.",
+"O servidor do provedor recusou este canal: ele manda para um endereço de bloqueio ({0}). Isso vem do provedor da lista, não do app; peça a ele para liberar a conta ou o canal."
 ]

@@ -791,5 +791,8 @@
 "Fala marcada. Quando ouvir essa fala no vídeo, aperte OK. Se ela já passou, use ◀ ▶.": "Zin gemarkeerd. Druk op OK zodra je die zin in de video hoort. Is hij al voorbij, gebruik dan ◀ ▶.",
 "🎧 Sincronizando a legenda com o áudio do vídeo... {0} de {1} falas ouvidas": "🎧 Ondertitel wordt gesynchroniseerd met het geluid van de video... {0} van {1} zinnen gehoord",
 "O servidor recusou (HTTP {0}), provavelmente limite de telas. Esperando liberar... tentativa {1} de 8": "De server weigerde (HTTP {0}), waarschijnlijk de schermlimiet. Wachten tot er een vrijkomt... poging {1} van 8",
-"Conta {0} • vence {1} • telas em uso: {2} de {3}": "Account {0} • verloopt op {1} • schermen in gebruik: {2} van {3}"
+"Conta {0} • vence {1} • telas em uso: {2} de {3}": "Account {0} • verloopt op {1} • schermen in gebruik: {2} van {3}",
+"O servidor recusou este canal. Testando outras identificações do app...": "De server weigerde dit kanaal. Andere identificaties van de app proberen...",
+"Troquei a identificação do app e reabri o canal.": "Ik heb de identificatie van de app gewijzigd en het kanaal heropend.",
+"O servidor do provedor recusou este canal: ele manda para um endereço de bloqueio ({0}). Isso vem do provedor da lista, não do app; peça a ele para liberar a conta ou o canal.": "De server van de aanbieder weigerde dit kanaal: hij verwijst door naar een blokkeeradres ({0}). Dit komt van de aanbieder van de lijst, niet van de app; vraag hem het account of het kanaal vrij te geven."
 }

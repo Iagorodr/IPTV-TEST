@@ -791,5 +791,8 @@
 "Fala marcada. Quando ouvir essa fala no vídeo, aperte OK. Se ela já passou, use ◀ ▶.": "Satz markiert. Sobald du ihn im Video hörst, drücke OK. Falls er schon vorbei ist, nutze ◀ ▶.",
 "🎧 Sincronizando a legenda com o áudio do vídeo... {0} de {1} falas ouvidas": "🎧 Untertitel wird mit dem Ton des Videos abgeglichen... {0} von {1} Sätzen gehört",
 "O servidor recusou (HTTP {0}), provavelmente limite de telas. Esperando liberar... tentativa {1} de 8": "Der Server hat abgelehnt (HTTP {0}), wahrscheinlich das Bildschirmlimit. Warte auf Freigabe... Versuch {1} von 8",
-"Conta {0} • vence {1} • telas em uso: {2} de {3}": "Konto {0} • läuft ab am {1} • Bildschirme in Nutzung: {2} von {3}"
+"Conta {0} • vence {1} • telas em uso: {2} de {3}": "Konto {0} • läuft ab am {1} • Bildschirme in Nutzung: {2} von {3}",
+"O servidor recusou este canal. Testando outras identificações do app...": "Der Server hat diesen Sender abgelehnt. Teste andere Kennungen der App...",
+"Troquei a identificação do app e reabri o canal.": "Ich habe die Kennung der App geändert und den Sender neu geöffnet.",
+"O servidor do provedor recusou este canal: ele manda para um endereço de bloqueio ({0}). Isso vem do provedor da lista, não do app; peça a ele para liberar a conta ou o canal.": "Der Server des Anbieters hat diesen Sender abgelehnt: Er leitet auf eine Sperradresse um ({0}). Das kommt vom Anbieter der Liste, nicht von der App; bitte ihn, das Konto oder den Sender freizuschalten."
 }
