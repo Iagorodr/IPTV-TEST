@@ -1291,7 +1291,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             title = ch.name,
             url = "",
             isLive = true,
-            live = LiveInfo(ch, { s -> a.streamUrl(Kind.LIVE, s.id, "m3u8") }, { s, st, m -> a.timeshiftUrls(s.id, st, m) }),
+            live = LiveInfo(ch, { s -> a.streamUrl(Kind.LIVE, s.id, "m3u8") }, { s, st, m -> a.timeshiftUrls(s.id, st, m) }, null, { a.liveStatus() }),
         )
     }
 
@@ -1327,7 +1327,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             title = g.home.short + " x " + g.away.short + " · " + real.name,
             url = "",
             isLive = true,
-            live = LiveInfo(real, { s -> a.streamUrl(Kind.LIVE, s.id, "m3u8") }, { s, st, m -> a.timeshiftUrls(s.id, st, m) }, brand),
+            live = LiveInfo(real, { s -> a.streamUrl(Kind.LIVE, s.id, "m3u8") }, { s, st, m -> a.timeshiftUrls(s.id, st, m) }, brand, { a.liveStatus() }),
             catchupStartMs = g.startMs - 5L * 60_000L,
         )
     }
@@ -1359,7 +1359,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             title = brand.name + " · " + v.label,
             url = "",
             isLive = true,
-            live = LiveInfo(v.channel, { s -> a.streamUrl(Kind.LIVE, s.id, "m3u8") }, { s, st, m -> a.timeshiftUrls(s.id, st, m) }, brand),
+            live = LiveInfo(v.channel, { s -> a.streamUrl(Kind.LIVE, s.id, "m3u8") }, { s, st, m -> a.timeshiftUrls(s.id, st, m) }, brand, { a.liveStatus() }),
         )
     }
 

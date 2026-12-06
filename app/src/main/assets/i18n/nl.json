@@ -789,5 +789,7 @@
 "Grande · 5 s": "Groot · 5 s",
 "▲ ▼ troca o passo · ◀ ▶ move · OK marca a fala que está na legenda · Voltar fecha": "▲ ▼ stapgrootte wisselen · ◀ ▶ verschuiven · OK markeert de zin in de ondertitel · Terug sluit",
 "Fala marcada. Quando ouvir essa fala no vídeo, aperte OK. Se ela já passou, use ◀ ▶.": "Zin gemarkeerd. Druk op OK zodra je die zin in de video hoort. Is hij al voorbij, gebruik dan ◀ ▶.",
-"🎧 Sincronizando a legenda com o áudio do vídeo... {0} de {1} falas ouvidas": "🎧 Ondertitel wordt gesynchroniseerd met het geluid van de video... {0} van {1} zinnen gehoord"
+"🎧 Sincronizando a legenda com o áudio do vídeo... {0} de {1} falas ouvidas": "🎧 Ondertitel wordt gesynchroniseerd met het geluid van de video... {0} van {1} zinnen gehoord",
+"O servidor recusou (HTTP {0}), provavelmente limite de telas. Esperando liberar... tentativa {1} de 8": "De server weigerde (HTTP {0}), waarschijnlijk de schermlimiet. Wachten tot er een vrijkomt... poging {1} van 8",
+"Conta {0} • vence {1} • telas em uso: {2} de {3}": "Account {0} • verloopt op {1} • schermen in gebruik: {2} van {3}"
 }

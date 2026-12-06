@@ -789,5 +789,7 @@
 "Grande · 5 s",
 "▲ ▼ troca o passo · ◀ ▶ move · OK marca a fala que está na legenda · Voltar fecha",
 "Fala marcada. Quando ouvir essa fala no vídeo, aperte OK. Se ela já passou, use ◀ ▶.",
-"🎧 Sincronizando a legenda com o áudio do vídeo... {0} de {1} falas ouvidas"
+"🎧 Sincronizando a legenda com o áudio do vídeo... {0} de {1} falas ouvidas",
+"O servidor recusou (HTTP {0}), provavelmente limite de telas. Esperando liberar... tentativa {1} de 8",
+"Conta {0} • vence {1} • telas em uso: {2} de {3}"
 ]

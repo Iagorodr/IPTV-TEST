@@ -99,6 +99,7 @@ private class LiveSession {
     var inStall: Boolean = false
     var curStallMs: Long = 0L
     var retries: Int = 0
+    var limitTries: Int = 0
     var lastSwitchAt: Long = 0L
     val stallTimes = ArrayList<Long>()
     val tried = HashSet<String>()
@@ -114,6 +115,7 @@ private class LiveSession {
         inStall = false
         curStallMs = 0L
         retries = 0
+        limitTries = 0
         stallTimes.clear()
     }
 }
@@ -556,6 +558,7 @@ fun PlayerScreen(
 
             override fun onIsPlayingChanged(playing: Boolean) {
                 isPlaying = playing
+                if (playing) session.limitTries = 0
             }
 
             override fun onPlayerError(e: PlaybackException) {
@@ -584,6 +587,30 @@ fun PlayerScreen(
                     return
                 }
                 if (isLive) {
+                    val code = httpCodeOf(e)
+                    if (code != null && code in LIMIT_CODES) {
+                        // recusa por limite de telas: o provedor demora a soltar a conexão anterior (troca de canal, outro
+                        // aparelho). Tentar outra fonte da mesma conta não adianta, então espera e tenta de novo.
+                        if (session.limitTries < 8) {
+                            session.limitTries++
+                            val n = session.limitTries
+                            buffering = true
+                            error = null
+                            note = tr("O servidor recusou (HTTP {0}), provavelmente limite de telas. Esperando liberar... tentativa {1} de 8", code, n)
+                            scope.launch {
+                                delay(8_000)
+                                if (session.limitTries == n && error == null && !exo.isPlaying) exo.prepare()
+                            }
+                            return
+                        }
+                        val base = describeError(e)
+                        error = base
+                        scope.launch {
+                            val st = try { req.live?.account?.invoke() } catch (x: kotlinx.coroutines.CancellationException) { throw x } catch (x: Exception) { null }
+                            if (st != null && error == base) error = base + "\n" + st
+                        }
+                        return
+                    }
                     if (session.retries < 1) {
                         session.retries++
                         scope.launch {
@@ -2485,18 +2512,21 @@ private fun trackSummary(t: Tracks): String {
     return "$video  |  áudio: $audioSel ($audioCount faixa(s))  |  legendas: $textSel ($textCount faixa(s))"
 }
 
-private fun describeError(e: PlaybackException): String {
+private val LIMIT_CODES = setOf(401, 403, 429, 458, 509, 884)
+
+private fun httpCodeOf(e: PlaybackException): Int? {
     var cause: Throwable? = e.cause
-    var http: Int? = null
     while (cause != null) {
-        if (cause is HttpDataSource.InvalidResponseCodeException) {
-            http = cause.responseCode
-            break
-        }
+        if (cause is HttpDataSource.InvalidResponseCodeException) return cause.responseCode
         cause = cause.cause
     }
+    return null
+}
+
+private fun describeError(e: PlaybackException): String {
+    val http = httpCodeOf(e)
     val base = when {
-        http == 401 || http == 403 || http == 429 || http == 458 || http == 509 || http == 884 ->
+        http != null && http in LIMIT_CODES ->
             tr("O servidor recusou (HTTP {0}). Pode ser o limite de telas da assinatura: feche o outro aparelho que estiver assistindo e tente de novo.", http)
         http != null -> tr("O servidor respondeu HTTP {0}.", http)
         e.errorCode == PlaybackException.ERROR_CODE_IO_NETWORK_CONNECTION_FAILED -> tr("Falha de rede ao conectar.")

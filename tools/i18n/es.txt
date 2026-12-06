@@ -789,3 +789,5 @@
 788	▲ ▼ cambia el paso · ◀ ▶ mueve · OK marca la frase del subtítulo · Atrás cierra
 789	Frase marcada. Cuando oigas esa frase en el vídeo, pulsa OK. Si ya pasó, usa ◀ ▶.
 790	🎧 Sincronizando el subtítulo con el audio del vídeo... {0} de {1} frases oídas
+791	El servidor rechazó (HTTP {0}), probablemente el límite de pantallas. Esperando que se libere... intento {1} de 8
+792	Cuenta {0} • vence {1} • pantallas en uso: {2} de {3}

@@ -789,3 +789,5 @@
 788	▲ ▼ cambia il passo · ◀ ▶ sposta · OK segna la battuta del sottotitolo · Indietro chiude
 789	Battuta segnata. Quando la senti nel video, premi OK. Se è già passata, usa ◀ ▶.
 790	🎧 Sincronizzazione del sottotitolo con l'audio del video... {0} battute su {1} ascoltate
+791	Il server ha rifiutato (HTTP {0}), probabilmente il limite di schermi. Attendo che si liberi... tentativo {1} di 8
+792	Account {0} • scade il {1} • schermi in uso: {2} di {3}

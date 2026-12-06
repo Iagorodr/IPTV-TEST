@@ -789,3 +789,5 @@
 788	▲ ▼ stapgrootte wisselen · ◀ ▶ verschuiven · OK markeert de zin in de ondertitel · Terug sluit
 789	Zin gemarkeerd. Druk op OK zodra je die zin in de video hoort. Is hij al voorbij, gebruik dan ◀ ▶.
 790	🎧 Ondertitel wordt gesynchroniseerd met het geluid van de video... {0} van {1} zinnen gehoord
+791	De server weigerde (HTTP {0}), waarschijnlijk de schermlimiet. Wachten tot er een vrijkomt... poging {1} van 8
+792	Account {0} • verloopt op {1} • schermen in gebruik: {2} van {3}

@@ -789,3 +789,5 @@
 788	▲ ▼ change step · ◀ ▶ move · OK marks the line shown in the subtitle · Back closes
 789	Line marked. When you hear that line in the video, press OK. If it already passed, use ◀ ▶.
 790	🎧 Syncing the subtitle with the video's audio... {0} of {1} lines heard
+791	The server refused (HTTP {0}), probably the screen limit. Waiting for it to free up... attempt {1} of 8
+792	Account {0} • expires {1} • screens in use: {2} of {3}
