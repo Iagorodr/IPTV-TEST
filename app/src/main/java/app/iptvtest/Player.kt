@@ -978,16 +978,17 @@ fun PlayerScreen(
             var t0 = System.currentTimeMillis()
             var locked = false
             var triedPcm = forcePcm
+            var gaveUp = false
             while (true) {
-                delay(if (locked) 30_000L else 5_000L)
+                delay(if (locked || gaveUp) 30_000L else 5_000L)
                 val p = exoNow
                 if (!p.isPlaying) {
-                    t0 += if (locked) 30_000L else 5_000L // pausado não conta tempo
+                    t0 += if (locked || gaveUp) 30_000L else 5_000L // pausado não conta tempo
                     continue
                 }
                 val elapsed = System.currentTimeMillis() - t0
                 val silentFor = android.os.SystemClock.elapsedRealtime() - AudioListen.lastHeardAt()
-                if (!locked && elapsed > 12_000L && silentFor > 10_000L) {
+                if (!locked && !gaveUp && elapsed > 12_000L && silentFor > 10_000L) {
                     if (!triedPcm) {
                         triedPcm = true
                         forcePcm = true
@@ -1022,11 +1023,13 @@ fun PlayerScreen(
                     if (!locked) {
                         ovShift = off
                         locked = true
+                        gaveUp = false
                         syncState = "ok"
                     } else if (Math.abs(off - ovShift) > 700L) {
                         ovShift = off // corte no vídeo: os dois pedaços mais recentes concordam num atraso novo
                     }
-                } else if (!locked && (elapsed > 480_000L || (AudioListen.heardSecs() >= 150 && syncFalas >= 40) || AudioListen.heardSecs() >= 270)) {
+                } else if (!locked && !gaveUp && (elapsed > 600_000L || (AudioListen.heardSecs() >= 150 && syncFalas >= 40) || AudioListen.heardSecs() >= 480)) {
+                    // poucas falas ouvidas (abertura só com música/narração) não é prova: segue ouvindo até 8 min de som
                     val why = "sem encaixe claro (ouvido " + AudioListen.heardSecs() + " s, " + syncFalas + " falas)"
                     syncState = "conferindo"
                     val res = identifyOther()
@@ -1042,7 +1045,8 @@ fun PlayerScreen(
                         forcePcm = false
                         swapPlayer()
                     }
-                    return@launch
+                    // não larga: continua ouvindo em silêncio e, se mais adiante (cenas com mais fala) o som encaixar, ajusta sozinho
+                    gaveUp = true
                 }
             }
         }
