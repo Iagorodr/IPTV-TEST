@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-10",
   "country": "UK",
   "tz": "Europe/London",
-  "note": "Agenda de 3/12 a 17/12 (horário do Reino Unido). Sábado às 15h há blackout.",
+  "note": "Agenda de 10/12 a 24/12 (horário do Reino Unido). Sábado às 15h há blackout.",
   "comps": {
     "eng.1": {
       "label": "Premier League",
@@ -11,14 +11,15 @@
         "TNT Sports UK",
         "Amazon Prime"
       ],
-      "note": "Sky Sports passa a maioria; TNT Sports em sábados 12:30 e em 13/12 (Crystal Palace x Man United, 19:00). Sábado 15h sem TV (blackout)."
+      "note": "Sky Sports passa a maioria; TNT Sports nos sábados 12:30 e em alguns outros (13/12, Crystal Palace x Man United, 19:00). Sábado 15h sem TV (blackout)."
     },
     "eng.2": {
       "label": "Championship",
       "options": [
-        "Sky Sports"
+        "Sky Sports",
+        "ITV"
       ],
-      "note": "Sky Sports (muitos jogos no Sky Sports+). Sábado 15h sem TV."
+      "note": "Sky Sports (muitos jogos no Sky Sports+); alguns também na ITV (19/12). Sábado 15h sem TV."
     },
     "eng.fa": {
       "label": "FA Cup",
@@ -34,7 +35,7 @@
         "Sky Sports",
         "ITV"
       ],
-      "note": "Quartas (15-17/12): Sky Sports; Liverpool x Bournemouth (16/12) também na ITV1/STV."
+      "note": "Quartas (15-17/12): Sky Sports; Liverpool x Bournemouth (16/12) e Fleetwood x Everton (17/12) também na ITV1/STV."
     },
     "sco.1": {
       "label": "Scottish Premiership",
@@ -76,7 +77,7 @@
         "LALIGA TV",
         "Disney+"
       ],
-      "note": "Maioria na Premier Sports; alguns no LALIGATV ou no Disney+."
+      "note": "Dividida entre Premier Sports e LALIGATV; um jogo ou outro no Disney+."
     },
     "ita.1": {
       "label": "Serie A",
@@ -102,21 +103,21 @@
         "Ligue 1+",
         "Amazon Prime"
       ],
-      "note": "Ligue 1+; alguns jogos também em PPV no Prime Video."
+      "note": "Ligue 1+; alguns jogos também em PPV no Prime Video. Pausa de inverno até 2/1."
     },
     "f1": {
       "label": "Fórmula 1",
       "options": [
         "Sky Sports"
       ],
-      "note": "Sky Sports F1 ao vivo; Channel 4 só melhores momentos no GP de Abu Dhabi (5-6/12), fim da temporada."
+      "note": "Sky Sports F1 ao vivo. Temporada 2026 encerrada em Abu Dhabi (6/12)."
     },
     "ufc": {
       "label": "UFC",
       "options": [
         "TNT Sports UK"
       ],
-      "note": "TNT Sports segundo agendas não oficiais; o acordo com a Paramount citado vale para os EUA. UFC 335 em 13/12 (madrugada)."
+      "note": "TNT Sports no Reino Unido segundo agendas não oficiais (o acordo com a Paramount vale para os EUA)."
     },
     "tennis": {
       "label": "Tênis",
@@ -124,7 +125,7 @@
         "Sky Sports",
         "Amazon Prime"
       ],
-      "note": "Fora de temporada; Next Gen ATP Finals (9-13/12) sem canal britânico confirmado."
+      "note": "Next Gen ATP Finals (9-13/12) na Sky Sports Tennis; depois, pausa de fim de ano."
     },
     "uefa.nations": {
       "label": "UEFA Nations League",
@@ -193,7 +194,7 @@
       "options": [
         "Premier Sports"
       ],
-      "note": "Oitavas na Premier Sports (3, 15 e 16/12)."
+      "note": "Oitavas na Premier Sports (canal 2 ou streaming Premier Player)."
     },
     "sco.cis": {
       "label": "Scottish League Cup",
@@ -208,1042 +209,17 @@
         "DAZN",
         "FIFA+"
       ],
-      "note": "Catar, 9, 12 e 16/12. Transmissão no Reino Unido não confirmada para 2026."
+      "note": "Grátis no DAZN (FIFA+), inclusive no Reino Unido; precisa de cadastro."
+    },
+    "esp.copa_del_rey": {
+      "label": "Copa del Rey",
+      "options": [
+        "Premier Sports"
+      ],
+      "note": "Premier Sports 1/2; vários jogos só no streaming Premier Player."
     }
   },
   "games": [
-    {
-      "d": "2026-12-02",
-      "comp": "eng.1",
-      "h": "Chelsea",
-      "a": "Crystal Palace",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "19:30; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-02",
-      "comp": "eng.1",
-      "h": "Hull City",
-      "a": "Nottingham Forest",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "19:30; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-02",
-      "comp": "eng.1",
-      "h": "Liverpool",
-      "a": "Sunderland",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "19:30; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-02",
-      "comp": "eng.1",
-      "h": "Manchester City",
-      "a": "Leeds United",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "19:30; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-02",
-      "comp": "eng.1",
-      "h": "Bournemouth",
-      "a": "Brighton & Hove Albion",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "20:15; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-02",
-      "comp": "eng.1",
-      "h": "Aston Villa",
-      "a": "Everton",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "20:15; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-02",
-      "comp": "eng.1",
-      "h": "Brentford",
-      "a": "Arsenal",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "20:15; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-02",
-      "comp": "eng.1",
-      "h": "Newcastle United",
-      "a": "Manchester United",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "20:15; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-02",
-      "comp": "sco.1",
-      "h": "Dundee",
-      "a": "Celtic",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "19:45; Premier Sports 1",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-02",
-      "comp": "esp.1",
-      "h": "Real Sociedad",
-      "a": "Real Madrid",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "18:00; Premier Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-02",
-      "comp": "esp.1",
-      "h": "Barcelona",
-      "a": "Atlético Madrid",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "20:30; Premier Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-03",
-      "comp": "eng.1",
-      "h": "Tottenham Hotspur",
-      "a": "Fulham",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "20:00; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-03",
-      "comp": "ita.coppa_italia",
-      "h": "Juventus",
-      "a": "Sassuolo",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "20:00; oitavas; Premier Sports 1",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-04",
-      "comp": "eng.2",
-      "h": "Sheffield United",
-      "a": "West Ham United",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "20:00; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-04",
-      "comp": "eng.fa",
-      "h": "Wimborne Town",
-      "a": "Bradford City",
-      "tv": [
-        "TNT Sports UK"
-      ],
-      "ok": 1,
-      "obs": "19:30; 2ª fase; TNT Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-04",
-      "comp": "esp.1",
-      "h": "Alavés",
-      "a": "Espanyol",
-      "tv": [
-        "LALIGA TV"
-      ],
-      "ok": 1,
-      "obs": "20:00; canal LALIGATV",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-04",
-      "comp": "ita.1",
-      "h": "Bologna",
-      "a": "Roma",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "19:45; DAZN",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-04",
-      "comp": "ger.1",
-      "h": "Bayern Munich",
-      "a": "Paderborn",
-      "tv": [
-        "BBC"
-      ],
-      "ok": 1,
-      "obs": "19:30; BBC iPlayer/site e YouTube da Bundesliga",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-04",
-      "comp": "fra.1",
-      "h": "Toulouse",
-      "a": "Paris Saint-Germain",
-      "tv": [
-        "Ligue 1+"
-      ],
-      "ok": 1,
-      "obs": "19:45; Ligue 1+",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "eng.1",
-      "h": "Nottingham Forest",
-      "a": "Brighton & Hove Albion",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "17:30; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "eng.1",
-      "h": "Brentford",
-      "a": "Manchester City",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "20:00; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "eng.1",
-      "h": "Chelsea",
-      "a": "Liverpool",
-      "tv": [
-        "TNT Sports UK"
-      ],
-      "ok": 1,
-      "obs": "12:30; TNT Sports 1",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "eng.2",
-      "h": "Bolton Wanderers",
-      "a": "Blackburn Rovers",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "12:30; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "eng.2",
-      "h": "Middlesbrough",
-      "a": "Derby County",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "12:30; Sky Sports+",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "eng.2",
-      "h": "Watford",
-      "a": "Millwall",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "12:30; Sky Sports+",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "eng.fa",
-      "h": "Barrow",
-      "a": "Kidderminster Harriers",
-      "tv": [
-        "TNT Sports UK"
-      ],
-      "ok": 1,
-      "obs": "20:00; 2ª fase; TNT Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "eng.fa",
-      "h": "Dover Athletic",
-      "a": "Leicester City",
-      "tv": [
-        "BBC",
-        "TNT Sports UK"
-      ],
-      "ok": 1,
-      "obs": "17:15; BBC Two e TNT Sports 2",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "sco.1",
-      "h": "St Mirren",
-      "a": "Hearts",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "17:30; Premier Sports 1",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "esp.1",
-      "h": "Racing Santander",
-      "a": "Deportivo La Coruña",
-      "tv": [
-        "LALIGA TV"
-      ],
-      "ok": 1,
-      "obs": "13:00; canal LALIGATV",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "esp.1",
-      "h": "Villarreal",
-      "a": "Real Sociedad",
-      "tv": [
-        "LALIGA TV"
-      ],
-      "ok": 1,
-      "obs": "17:30; canal LALIGATV",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "esp.1",
-      "h": "Rayo Vallecano",
-      "a": "Levante",
-      "tv": [
-        "LALIGA TV"
-      ],
-      "ok": 1,
-      "obs": "15:15; canal LALIGATV",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "esp.1",
-      "h": "Barcelona",
-      "a": "Celta Vigo",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "20:00; Disney+",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "ita.1",
-      "h": "Frosinone",
-      "a": "Inter Milan",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:00; DAZN",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "ita.1",
-      "h": "Napoli",
-      "a": "Lecce",
-      "tv": [
-        "TNT Sports UK",
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "19:45; TNT Sports e DAZN",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "ger.1",
-      "h": "Eintracht Frankfurt",
-      "a": "Werder Bremen",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "17:30; Sky Sports Football",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "fra.1",
-      "h": "Monaco",
-      "a": "Angers",
-      "tv": [
-        "Ligue 1+"
-      ],
-      "ok": 1,
-      "obs": "19:45; Ligue 1+",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "fra.1",
-      "h": "Paris FC",
-      "a": "Le Mans",
-      "tv": [
-        "Ligue 1+"
-      ],
-      "ok": 1,
-      "obs": "19:45; Ligue 1+",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "fra.1",
-      "h": "Lens",
-      "a": "Le Havre",
-      "tv": [
-        "Ligue 1+"
-      ],
-      "ok": 1,
-      "obs": "19:45; Ligue 1+",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "fra.1",
-      "h": "Strasbourg",
-      "a": "Lorient",
-      "tv": [
-        "Ligue 1+"
-      ],
-      "ok": 1,
-      "obs": "19:45; Ligue 1+",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "f1",
-      "h": "GP de Abu Dhabi",
-      "a": "Classificação",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "14:00; Sky Sports F1; Channel 4 só melhores momentos às 18:00",
-      "src": "racefans.net"
-    },
-    {
-      "d": "2026-12-05",
-      "comp": "ufc",
-      "h": "Israel Adesanya",
-      "a": "Shara Magomedov",
-      "tv": [
-        "TNT Sports UK"
-      ],
-      "ok": 0,
-      "obs": "Riade; preliminares 15:00, card principal 18:00; canal inferido pelos direitos da TNT",
-      "src": "mmastyle.co.uk"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "eng.1",
-      "h": "Tottenham Hotspur",
-      "a": "Arsenal",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "16:30; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "eng.1",
-      "h": "Everton",
-      "a": "Fulham",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "14:00; Sky Sports Premier League",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "eng.1",
-      "h": "Newcastle United",
-      "a": "Sunderland",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "14:00; Sky Sports Main Event",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "eng.2",
-      "h": "Burnley",
-      "a": "Preston North End",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "12:00; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "eng.fa",
-      "h": "AFC Fylde",
-      "a": "Luton Town",
-      "tv": [
-        "TNT Sports UK"
-      ],
-      "ok": 1,
-      "obs": "14:30; 2ª fase; TNT Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "eng.fa",
-      "h": "Crewe Alexandra",
-      "a": "Plymouth Argyle",
-      "tv": [
-        "TNT Sports UK"
-      ],
-      "ok": 1,
-      "obs": "15:15; 2ª fase; TNT Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "eng.fa",
-      "h": "Plymouth Parkway",
-      "a": "Barnet",
-      "tv": [
-        "TNT Sports UK"
-      ],
-      "ok": 1,
-      "obs": "17:30; 2ª fase; TNT Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "eng.fa",
-      "h": "Salisbury",
-      "a": "Blackpool",
-      "tv": [
-        "BBC",
-        "TNT Sports UK"
-      ],
-      "ok": 1,
-      "obs": "12:15; BBC Two e TNT Sports 2",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "esp.1",
-      "h": "Osasuna",
-      "a": "Elche",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "13:00; Premier Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "esp.1",
-      "h": "Athletic Club",
-      "a": "Real Madrid",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "15:15; Premier Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "esp.1",
-      "h": "Getafe",
-      "a": "Valencia",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "17:30; Premier Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "esp.1",
-      "h": "Atlético Madrid",
-      "a": "Real Betis",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "20:00; Premier Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "ita.1",
-      "h": "Genoa",
-      "a": "Torino",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "11:30; DAZN",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "ita.1",
-      "h": "Lazio",
-      "a": "Atalanta",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "14:00; DAZN",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "ita.1",
-      "h": "Juventus",
-      "a": "Udinese",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:00; DAZN",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "ita.1",
-      "h": "AC Milan",
-      "a": "Parma",
-      "tv": [
-        "TNT Sports UK",
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "19:45; TNT Sports e DAZN",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "ger.1",
-      "h": "Schalke 04",
-      "a": "Borussia Dortmund",
-      "tv": [
-        "Amazon Prime"
-      ],
-      "ok": 1,
-      "obs": "14:30; Prime Video pago por jogo (PPV)",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "ger.1",
-      "h": "Elversberg",
-      "a": "Stuttgart",
-      "tv": [
-        "Amazon Prime"
-      ],
-      "ok": 1,
-      "obs": "16:30; Prime Video pago por jogo (PPV)",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "fra.1",
-      "h": "Troyes",
-      "a": "Lyon",
-      "tv": [
-        "Ligue 1+"
-      ],
-      "ok": 1,
-      "obs": "14:00; Ligue 1+",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "fra.1",
-      "h": "Rennes",
-      "a": "Brest",
-      "tv": [
-        "Ligue 1+"
-      ],
-      "ok": 1,
-      "obs": "16:15; Ligue 1+",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "fra.1",
-      "h": "Marseille",
-      "a": "Nice",
-      "tv": [
-        "Ligue 1+"
-      ],
-      "ok": 1,
-      "obs": "19:45; Ligue 1+",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-06",
-      "comp": "f1",
-      "h": "GP de Abu Dhabi",
-      "a": "Corrida",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "13:00; Sky Sports F1; Channel 4 só melhores momentos às 21:00",
-      "src": "racefans.net"
-    },
-    {
-      "d": "2026-12-07",
-      "comp": "eng.fa",
-      "h": "Guiseley",
-      "a": "Notts County",
-      "tv": [
-        "TNT Sports UK"
-      ],
-      "ok": 1,
-      "obs": "19:30; 2ª fase; TNT Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-07",
-      "comp": "sco.1",
-      "h": "Hibernian",
-      "a": "Rangers",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "20:00; Sky Sports Football",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-07",
-      "comp": "esp.1",
-      "h": "Sevilla",
-      "a": "Málaga",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "20:00; Premier Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-07",
-      "comp": "ita.1",
-      "h": "Venezia",
-      "a": "Sassuolo",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:30; DAZN",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-07",
-      "comp": "ita.1",
-      "h": "Fiorentina",
-      "a": "Cagliari",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "19:45; DAZN",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "eng.2",
-      "h": "Blackburn Rovers",
-      "a": "Norwich City",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "19:45; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "eng.2",
-      "h": "Millwall",
-      "a": "Sheffield United",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "19:45; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "eng.2",
-      "h": "Queens Park Rangers",
-      "a": "Wolverhampton Wanderers",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "19:45; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "eng.2",
-      "h": "Swansea City",
-      "a": "Bolton Wanderers",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "19:45; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "eng.2",
-      "h": "West Bromwich Albion",
-      "a": "Cardiff City",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "19:45; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "eng.2",
-      "h": "Wrexham",
-      "a": "Charlton Athletic",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "19:45; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "eng.2",
-      "h": "Birmingham City",
-      "a": "Watford",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "20:00; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "eng.2",
-      "h": "West Ham United",
-      "a": "Middlesbrough",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "20:00; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "uefa.champions",
-      "h": "Barcelona",
-      "a": "Manchester City",
-      "tv": [
-        "Amazon Prime"
-      ],
-      "ok": 1,
-      "obs": "20:00; exclusivo Prime Video",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "uefa.champions",
-      "h": "Viking",
-      "a": "Feyenoord",
-      "tv": [
-        "TNT Sports UK",
-        "HBO Max"
-      ],
-      "ok": 1,
-      "obs": "17:45; TNT Sports 8 e HBO Max",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "uefa.champions",
-      "h": "Villarreal",
-      "a": "Sabah",
-      "tv": [
-        "TNT Sports UK",
-        "HBO Max"
-      ],
-      "ok": 1,
-      "obs": "17:45; TNT Sports 4 e HBO Max",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "uefa.champions",
-      "h": "AEK Athens",
-      "a": "Galatasaray",
-      "tv": [
-        "TNT Sports UK",
-        "HBO Max"
-      ],
-      "ok": 1,
-      "obs": "20:00; TNT Sports 7 e HBO Max",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "uefa.champions",
-      "h": "Aston Villa",
-      "a": "Paris Saint-Germain",
-      "tv": [
-        "TNT Sports UK",
-        "HBO Max"
-      ],
-      "ok": 1,
-      "obs": "20:00; TNT Sports 1 e HBO Max",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "uefa.champions",
-      "h": "Bayern Munich",
-      "a": "Slavia Prague",
-      "tv": [
-        "TNT Sports UK",
-        "HBO Max"
-      ],
-      "ok": 1,
-      "obs": "20:00; TNT Sports 4/9 e HBO Max",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "uefa.champions",
-      "h": "Manchester United",
-      "a": "RB Leipzig",
-      "tv": [
-        "TNT Sports UK",
-        "HBO Max"
-      ],
-      "ok": 1,
-      "obs": "20:00; TNT Sports 2 e HBO Max",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "uefa.champions",
-      "h": "Napoli",
-      "a": "Club Brugge",
-      "tv": [
-        "TNT Sports UK",
-        "HBO Max"
-      ],
-      "ok": 1,
-      "obs": "20:00; TNT Sports 6 e HBO Max",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-08",
-      "comp": "uefa.champions",
-      "h": "Roma",
-      "a": "Sporting CP",
-      "tv": [
-        "TNT Sports UK",
-        "HBO Max"
-      ],
-      "ok": 1,
-      "obs": "20:00; TNT Sports 5 e HBO Max",
-      "src": "live-footballontv.com"
-    },
     {
       "d": "2026-12-09",
       "comp": "eng.2",
@@ -1427,12 +403,11 @@
       "h": "Palmeiras",
       "a": "Toluca",
       "tv": [
-        "DAZN",
-        "FIFA+"
+        "DAZN"
       ],
-      "ok": 0,
-      "obs": "17:00; Dérbi das Américas; inferido da edição 2025 (grátis), sem confirmação para o Reino Unido",
-      "src": "broadcastnow.co.uk"
+      "ok": 1,
+      "obs": "17:00; Dérbi das Américas (2-1 Palmeiras); grátis no DAZN/FIFA+",
+      "src": "dazn.com"
     },
     {
       "d": "2026-12-10",
@@ -1694,10 +669,11 @@
       "h": "Real Sociedad",
       "a": "Torreense",
       "tv": [
+        "TNT Sports UK",
         "HBO Max"
       ],
       "ok": 1,
-      "obs": "20:00; HBO Max; canal TNT a definir",
+      "obs": "20:00; TNT Sports 8 e HBO Max",
       "src": "live-footballontv.com"
     },
     {
@@ -1883,6 +859,18 @@
       "src": "live-footballontv.com"
     },
     {
+      "d": "2026-12-10",
+      "comp": "tennis",
+      "h": "Next Gen ATP Finals",
+      "a": "Fase de grupos",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "Reggio Calabria; Sky Sports Tennis",
+      "src": "news.bet365.com"
+    },
+    {
       "d": "2026-12-11",
       "comp": "eng.2",
       "h": "Bolton Wanderers",
@@ -1892,18 +880,6 @@
       ],
       "ok": 1,
       "obs": "20:00; Sky Sports Football",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "esp.1",
-      "h": "Elche",
-      "a": "Sevilla",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "20:00; Premier Sports, canal a definir",
       "src": "live-footballontv.com"
     },
     {
@@ -1928,6 +904,42 @@
       ],
       "ok": 1,
       "obs": "19:45; Ligue 1+",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-11",
+      "comp": "tennis",
+      "h": "Next Gen ATP Finals",
+      "a": "Fase de grupos",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "Reggio Calabria; Sky Sports Tennis",
+      "src": "news.bet365.com"
+    },
+    {
+      "d": "2026-12-11",
+      "comp": "esp.1",
+      "h": "Elche",
+      "a": "Sevilla",
+      "tv": [
+        "LALIGA TV"
+      ],
+      "ok": 1,
+      "obs": "20:00; canal LALIGATV",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-11",
+      "comp": "ger.1",
+      "h": "Hamburg",
+      "a": "Schalke 04",
+      "tv": [
+        "BBC"
+      ],
+      "ok": 1,
+      "obs": "19:30; BBC iPlayer e YouTube da Bundesliga",
       "src": "live-footballontv.com"
     },
     {
@@ -1980,54 +992,6 @@
     },
     {
       "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Levante",
-      "a": "Alavés",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "13:00; Premier Sports, canal a definir",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Villarreal",
-      "a": "Rayo Vallecano",
-      "tv": [
-        "LALIGA TV"
-      ],
-      "ok": 1,
-      "obs": "15:15; canal LALIGATV",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Málaga",
-      "a": "Barcelona",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "17:30; Premier Sports, canal a definir",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Real Betis",
-      "a": "Racing Santander",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "20:00; Disney+",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-12",
       "comp": "ita.1",
       "h": "Lecce",
       "a": "Sassuolo",
@@ -2035,7 +999,7 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "17:00; DAZN",
+      "obs": "17:00; DAZN (transmissão entra com o jogo em andamento)",
       "src": "live-footballontv.com"
     },
     {
@@ -2104,10 +1068,83 @@
       "h": "Nice",
       "a": "Lens",
       "tv": [
-        "Ligue 1+"
+        "Ligue 1+",
+        "Amazon Prime"
       ],
       "ok": 1,
-      "obs": "19:45; Ligue 1+",
+      "obs": "19:45; Ligue 1+ ou PPV no Prime Video",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "fifa.intercontinental_cup",
+      "h": "Palmeiras",
+      "a": "Mamelodi Sundowns",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "17:00; Challenger Cup; grátis no DAZN (FIFA+)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "tennis",
+      "h": "Next Gen ATP Finals",
+      "a": "Semifinais",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "Reggio Calabria; Sky Sports Tennis",
+      "src": "news.bet365.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "esp.1",
+      "h": "Levante",
+      "a": "Alavés",
+      "tv": [
+        "LALIGA TV"
+      ],
+      "ok": 1,
+      "obs": "13:00; canal LALIGATV",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "esp.1",
+      "h": "Villarreal",
+      "a": "Rayo Vallecano",
+      "tv": [
+        "LALIGA TV"
+      ],
+      "ok": 1,
+      "obs": "15:15; canal LALIGATV",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "esp.1",
+      "h": "Málaga",
+      "a": "Barcelona",
+      "tv": [
+        "LALIGA TV"
+      ],
+      "ok": 1,
+      "obs": "17:30; canal LALIGATV",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-12",
+      "comp": "esp.1",
+      "h": "Real Betis",
+      "a": "Racing Santander",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "20:00; Disney+",
       "src": "live-footballontv.com"
     },
     {
@@ -2184,63 +1221,15 @@
     },
     {
       "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Atlético Madrid",
-      "a": "Valencia",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "13:00; Premier Sports, canal a definir",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Deportivo La Coruña",
-      "a": "Athletic Club",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "15:15; Premier Sports, canal a definir",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Real Sociedad",
-      "a": "Getafe",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "17:30; Premier Sports 1",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Real Madrid",
-      "a": "Osasuna",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "20:00; Premier Sports 1",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-13",
       "comp": "ita.1",
       "h": "Lazio",
       "a": "Roma",
       "tv": [
-        "TNT Sports UK",
-        "DAZN"
+        "DAZN",
+        "TNT Sports UK"
       ],
       "ok": 1,
-      "obs": "11:30; TNT Sports e DAZN",
+      "obs": "11:30; DAZN, TNT Sports 3 e HBO Max",
       "src": "live-footballontv.com"
     },
     {
@@ -2249,10 +1238,11 @@
       "h": "Inter Milan",
       "a": "Torino",
       "tv": [
-        "DAZN"
+        "DAZN",
+        "BBC"
       ],
       "ok": 1,
-      "obs": "14:00; DAZN",
+      "obs": "14:00; DAZN e BBC Alba/iPlayer",
       "src": "live-footballontv.com"
     },
     {
@@ -2273,11 +1263,11 @@
       "h": "Napoli",
       "a": "AC Milan",
       "tv": [
-        "TNT Sports UK",
-        "DAZN"
+        "DAZN",
+        "TNT Sports UK"
       ],
       "ok": 1,
-      "obs": "19:45; TNT Sports e DAZN",
+      "obs": "19:45; DAZN, TNT Sports 2 e HBO Max",
       "src": "live-footballontv.com"
     },
     {
@@ -2346,10 +1336,11 @@
       "h": "Lyon",
       "a": "Marseille",
       "tv": [
-        "Ligue 1+"
+        "Ligue 1+",
+        "Amazon Prime"
       ],
       "ok": 1,
-      "obs": "19:45; Ligue 1+",
+      "obs": "19:45; Ligue 1+ ou PPV no Prime Video",
       "src": "live-footballontv.com"
     },
     {
@@ -2365,6 +1356,67 @@
       "src": "tvradar.uk"
     },
     {
+      "d": "2026-12-13",
+      "comp": "tennis",
+      "h": "Next Gen ATP Finals",
+      "a": "Final",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "Reggio Calabria; Sky Sports Tennis",
+      "src": "news.bet365.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "esp.1",
+      "h": "Atlético Madrid",
+      "a": "Valencia",
+      "tv": [
+        "LALIGA TV"
+      ],
+      "ok": 1,
+      "obs": "13:00; canal LALIGATV",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "esp.1",
+      "h": "Deportivo La Coruña",
+      "a": "Athletic Club",
+      "tv": [
+        "LALIGA TV"
+      ],
+      "ok": 1,
+      "obs": "15:15; canal LALIGATV",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "esp.1",
+      "h": "Real Sociedad",
+      "a": "Getafe",
+      "tv": [
+        "Premier Sports",
+        "LALIGA TV"
+      ],
+      "ok": 1,
+      "obs": "17:30; Premier Sports 1 e LALIGATV",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-13",
+      "comp": "esp.1",
+      "h": "Real Madrid",
+      "a": "Osasuna",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "20:00; Premier Sports 1",
+      "src": "live-footballontv.com"
+    },
+    {
       "d": "2026-12-14",
       "comp": "eng.1",
       "h": "Hull City",
@@ -2374,18 +1426,6 @@
       ],
       "ok": 1,
       "obs": "20:00; Sky Sports",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "esp.1",
-      "h": "Espanyol",
-      "a": "Celta Vigo",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "20:00; Premier Sports 1",
       "src": "live-footballontv.com"
     },
     {
@@ -2413,6 +1453,18 @@
       "src": "live-footballontv.com"
     },
     {
+      "d": "2026-12-14",
+      "comp": "esp.1",
+      "h": "Espanyol",
+      "a": "Celta Vigo",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "20:00; Premier Sports 1",
+      "src": "live-footballontv.com"
+    },
+    {
       "d": "2026-12-15",
       "comp": "eng.league_cup",
       "h": "Manchester City",
@@ -2433,7 +1485,43 @@
         "Premier Sports"
       ],
       "ok": 1,
-      "obs": "20:00; oitavas; Premier Sports 2",
+      "obs": "20:00; oitavas; só no streaming Premier Player",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-15",
+      "comp": "esp.copa_del_rey",
+      "h": "Zamora",
+      "a": "Real Betis",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "18:00; Premier Sports 2",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-15",
+      "comp": "esp.copa_del_rey",
+      "h": "Cartagena",
+      "a": "Sevilla",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "20:00; só no streaming Premier Player",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-15",
+      "comp": "esp.copa_del_rey",
+      "h": "Real Zaragoza",
+      "a": "Barcelona",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "20:00; Premier Sports 1",
       "src": "live-footballontv.com"
     },
     {
@@ -2474,15 +1562,64 @@
       "src": "live-footballontv.com"
     },
     {
+      "d": "2026-12-16",
+      "comp": "fifa.intercontinental_cup",
+      "h": "Paris Saint-Germain",
+      "a": "Vencedor da Challenger Cup",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "16:00; final contra o vencedor de Palmeiras x Mamelodi Sundowns; grátis no DAZN (FIFA+)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-16",
+      "comp": "esp.copa_del_rey",
+      "h": "Girona",
+      "a": "Alavés",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "18:00; só no streaming Premier Player",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-16",
+      "comp": "esp.copa_del_rey",
+      "h": "Reus",
+      "a": "Real Sociedad",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "18:00; só no streaming Premier Player",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-16",
+      "comp": "esp.copa_del_rey",
+      "h": "Arosa",
+      "a": "Atlético Madrid",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "20:00; Premier Sports 1",
+      "src": "live-footballontv.com"
+    },
+    {
       "d": "2026-12-17",
       "comp": "eng.league_cup",
       "h": "Fleetwood Town",
       "a": "Everton",
       "tv": [
-        "Sky Sports"
+        "Sky Sports",
+        "ITV"
       ],
       "ok": 1,
-      "obs": "20:00; quartas; Sky Sports Main Event",
+      "obs": "20:00; quartas; Sky Sports Main Event e ITV1/STV",
       "src": "live-footballontv.com"
     },
     {
@@ -2702,6 +1839,478 @@
       ],
       "ok": 1,
       "obs": "20:00; HBO Max; canal TNT a definir",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "esp.copa_del_rey",
+      "h": "Granada",
+      "a": "Athletic Club",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "20:00; Premier Sports 1 e Premier Player",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "esp.copa_del_rey",
+      "h": "Real Ávila",
+      "a": "Real Madrid",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "20:00; Premier Sports 2",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ita.1",
+      "h": "Frosinone",
+      "a": "Lazio",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "17:30; DAZN",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ita.1",
+      "h": "Lecce",
+      "a": "Inter Milan",
+      "tv": [
+        "DAZN",
+        "TNT Sports UK"
+      ],
+      "ok": 1,
+      "obs": "19:45; DAZN, TNT Sports 3 e HBO Max",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ger.1",
+      "h": "Bayern Munich",
+      "a": "Werder Bremen",
+      "tv": [
+        "BBC"
+      ],
+      "ok": 1,
+      "obs": "19:30; BBC iPlayer e YouTube da Bundesliga",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "eng.2",
+      "h": "West Bromwich Albion",
+      "a": "Sheffield United",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "20:00; Sky Sports",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "esp.1",
+      "h": "Sevilla",
+      "a": "Racing Santander",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "13:00; Premier Sports, canal a definir",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "esp.1",
+      "h": "Valencia",
+      "a": "Espanyol",
+      "tv": [
+        "LALIGA TV"
+      ],
+      "ok": 1,
+      "obs": "15:15; canal LALIGATV",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "esp.1",
+      "h": "Osasuna",
+      "a": "Villarreal",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "17:30; Premier Sports, canal a definir",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "esp.1",
+      "h": "Barcelona",
+      "a": "Real Sociedad",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "20:00; Disney+",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ita.1",
+      "h": "AC Milan",
+      "a": "Como",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "17:00; DAZN (transmissão entra com o jogo em andamento)",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ita.1",
+      "h": "Roma",
+      "a": "Juventus",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "19:45; DAZN",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ger.1",
+      "h": "RB Leipzig",
+      "a": "Borussia Dortmund",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "17:30; Sky Sports Football",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "eng.2",
+      "h": "Birmingham City",
+      "a": "West Ham United",
+      "tv": [
+        "Sky Sports",
+        "ITV"
+      ],
+      "ok": 1,
+      "obs": "12:30; Sky Sports e ITV1/STV",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "eng.2",
+      "h": "Swansea City",
+      "a": "Preston North End",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "12:30; Sky Sports+",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "eng.2",
+      "h": "Watford",
+      "a": "Bolton Wanderers",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "12:30; Sky Sports+",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "eng.1",
+      "h": "Brentford",
+      "a": "Newcastle United",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "12:30; TNT Sports 1 e HBO Max",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "eng.1",
+      "h": "Liverpool",
+      "a": "Tottenham Hotspur",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "17:30; Sky Sports",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Rayo Vallecano",
+      "a": "Málaga",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "13:00; Premier Sports 1",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Celta Vigo",
+      "a": "Atlético Madrid",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "15:15; Premier Sports 1",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Alavés",
+      "a": "Elche",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "17:30; Premier Sports 1",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Getafe",
+      "a": "Levante",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "17:30; Premier Sports, canal a definir",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Deportivo La Coruña",
+      "a": "Real Madrid",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "20:00; Premier Sports 1",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Fiorentina",
+      "a": "Bologna",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "11:30; DAZN",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Torino",
+      "a": "Cagliari",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "14:00; DAZN",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Venezia",
+      "a": "Monza",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "14:00; DAZN",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Genoa",
+      "a": "Udinese",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "17:00; DAZN",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Atalanta",
+      "a": "Napoli",
+      "tv": [
+        "DAZN",
+        "TNT Sports UK"
+      ],
+      "ok": 1,
+      "obs": "19:45; DAZN, TNT Sports 1 e HBO Max",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ger.1",
+      "h": "Freiburg",
+      "a": "Stuttgart",
+      "tv": [
+        "Amazon Prime"
+      ],
+      "ok": 1,
+      "obs": "14:30; Prime Video pago por jogo (PPV)",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ger.1",
+      "h": "Union Berlin",
+      "a": "Hoffenheim",
+      "tv": [
+        "Amazon Prime"
+      ],
+      "ok": 1,
+      "obs": "16:30; Prime Video pago por jogo (PPV)",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ger.1",
+      "h": "Schalke 04",
+      "a": "Borussia Mönchengladbach",
+      "tv": [
+        "Amazon Prime"
+      ],
+      "ok": 1,
+      "obs": "18:30; Prime Video pago por jogo (PPV)",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "eng.1",
+      "h": "Brighton & Hove Albion",
+      "a": "Ipswich Town",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "14:00; Sky Sports Main Event",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "eng.1",
+      "h": "Nottingham Forest",
+      "a": "Everton",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "14:00; Sky Sports Premier League",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "eng.1",
+      "h": "Sunderland",
+      "a": "Crystal Palace",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "14:00; Sky Sports+",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "eng.1",
+      "h": "Arsenal",
+      "a": "Manchester United",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "16:30; Sky Sports",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "sco.1",
+      "h": "Aberdeen",
+      "a": "Celtic",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "12:00; Sky Sports Football",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "sco.1",
+      "h": "Rangers",
+      "a": "Hearts",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "14:30; Sky Sports Football",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-21",
+      "comp": "esp.1",
+      "h": "Athletic Club",
+      "a": "Real Betis",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "20:00; Premier Sports 1",
+      "src": "live-footballontv.com"
+    },
+    {
+      "d": "2026-12-21",
+      "comp": "eng.1",
+      "h": "Chelsea",
+      "a": "Aston Villa",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "20:00; Sky Sports",
       "src": "live-footballontv.com"
     }
   ]
