@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "country": "BR",
   "tz": "America/Sao_Paulo",
-  "note": "Onde costuma passar no Brasil. Pesquisado em fontes públicas em 10/12 e pode estar desatualizado: contratos e grades mudam. Atualizado toda semana; a seção games traz jogo a jogo dos próximos 14 dias.",
+  "note": "Onde costuma passar no Brasil. Pesquisado em fontes públicas em 17/12 e pode estar desatualizado: contratos e grades mudam. Atualizado toda semana; a seção games traz jogo a jogo dos próximos 14 dias.",
   "comps": {
     "bra.1": {
       "label": "Brasileirão Série A",
@@ -53,7 +53,7 @@
         "Paramount+",
         "GE TV"
       ],
-      "note": "Edição 2026 encerrada com a final de 28/11. Globo passa 1 jogo por rodada no mata-mata; ESPN, Disney+, Paramount+ e GE TV; confira o jogo."
+      "note": "Edição 2026 encerrada em 28/11; sorteio das fases preliminares de 2027 em 17/12. Globo passa 1 jogo por rodada no mata-mata; ESPN, Disney+, Paramount+ e GE TV; confira o jogo."
     },
     "conmebol.sudamericana": {
       "label": "Sul-Americana",
@@ -73,7 +73,7 @@
         "SporTV",
         "GE TV"
       ],
-      "note": "Em Doha: Palmeiras x Mamelodi Sundowns em 12/12, 14h; final contra o PSG em 16/12, 13h. Globo e CazéTV (YouTube)."
+      "note": "Edição 2026 encerrada com a final em Doha em 16/12 (PSG x Mamelodi Sundowns). Referência: Globo, CazéTV (YouTube), SporTV e GE TV."
     },
     "uefa.champions": {
       "label": "Champions League",
@@ -99,7 +99,7 @@
       "options": [
         "CazéTV"
       ],
-      "note": "Na temporada 2026/27 só a CazéTV (YouTube) está confirmada. Fase de liga termina em 17/12."
+      "note": "Na temporada 2026/27 só a CazéTV (YouTube) está confirmada. Fase de liga termina em 17/12; nem todos os jogos têm transmissão anunciada."
     },
     "eng.1": {
       "label": "Premier League",
@@ -116,7 +116,7 @@
         "CazéTV",
         "Sportynet"
       ],
-      "note": "CazéTV (YouTube) é a principal; Sportynet passa jogos selecionados (TV paga, canal FAST e YouTube)."
+      "note": "CazéTV (YouTube) é a principal; Sportynet passa jogos selecionados (TV paga, canal FAST e YouTube). Rodada de 19 a 21/12; volta em janeiro."
     },
     "ita.1": {
       "label": "Serie A",
@@ -126,7 +126,7 @@
         "Sportynet",
         "CazéTV"
       ],
-      "note": "ESPN/Disney+ são os detentores; Sportynet: jogos escolhidos (cerca de 2 por rodada); CazéTV: 1 por rodada."
+      "note": "ESPN/Disney+ são os detentores; Sportynet: jogos escolhidos (cerca de 2 por rodada); CazéTV: 1 por rodada. Rodada de 18 a 20/12; volta em 2 e 3/1."
     },
     "ger.1": {
       "label": "Bundesliga",
@@ -140,7 +140,7 @@
         "Jovem Pan",
         "RomárioTV"
       ],
-      "note": "OneFootball tem a rodada quase toda; Sportynet, Canal GOAT, SporTV, CazéTV, Xsports, Jovem Pan e RomárioTV passam alguns jogos. Pausa de inverno após 18-20/12."
+      "note": "OneFootball tem a rodada quase toda; Sportynet, Canal GOAT, SporTV, CazéTV, Xsports, Jovem Pan e RomárioTV passam alguns jogos. Pausa de inverno após 18 a 20/12."
     },
     "fra.1": {
       "label": "Ligue 1",
@@ -150,7 +150,7 @@
         "CNN Esportes",
         "Itatiaia"
       ],
-      "note": "CazéTV passa vários jogos por rodada; Xsports: até 3; CNN Esportes e Itatiaia em jogos escolhidos."
+      "note": "CazéTV passa vários jogos por rodada; Xsports: até 3; CNN Esportes e Itatiaia em jogos escolhidos. Pausa de inverno; volta no começo de janeiro."
     },
     "arg.1": {
       "label": "Campeonato Argentino",
@@ -159,14 +159,14 @@
         "Disney+",
         "Fox Sports"
       ],
-      "note": "Final do Clausura Rosario Central x River Plate em 12/12, 19h, em La Plata. ESPN/Disney+ em jogos escolhidos."
+      "note": "Trofeo de Campeones River Plate x Belgrano em 19/12, 19h30. ESPN/Disney+ em jogos escolhidos."
     },
     "usa.1": {
       "label": "MLS",
       "options": [
         "Apple TV"
       ],
-      "note": "Finais de conferência em 12/12 e MLS Cup em 18/12 (à noite). Apple TV; na lista do provedor costuma estar em Esportes PPV."
+      "note": "MLS Cup Vancouver Whitecaps x New England Revolution em 18/12, 23h. Apple TV; na lista do provedor costuma estar em Esportes PPV."
     },
     "f1": {
       "label": "Fórmula 1",
@@ -183,7 +183,7 @@
       "options": [
         "Paramount+"
       ],
-      "note": "Desde 2026 o UFC passa no Paramount+. UFC 335 em 12/12; o próximo evento é só em 16/1/2027."
+      "note": "Desde 2026 o UFC passa no Paramount+. Sem eventos até o fim do ano; o próximo é em 16/1/2027."
     },
     "tennis": {
       "label": "Tênis",
@@ -192,7 +192,7 @@
         "Disney+",
         "CazéTV"
       ],
-      "note": "Os direitos variam por torneio. Next Gen ATP Finals (9 a 13/12) na ESPN 3 e Disney+."
+      "note": "Os direitos variam por torneio. Road to Australia no Disney+ em dezembro."
     },
     "fifa.friendly": {
       "label": "Amistosos de seleções",
@@ -271,14 +271,14 @@
         "Disney+",
         "ESPN"
       ],
-      "note": "Jogos de 15 e 16/12 no Disney+."
+      "note": "Jogos de 15 a 17/12 no Disney+ (alguns também na ESPN)."
     },
     "ita.coppa_italia": {
       "label": "Copa da Itália",
       "options": [
         "Sportynet"
       ],
-      "note": "Sportynet (TV paga e YouTube)."
+      "note": "Sportynet (TV paga e YouTube). Restam oitavas em 12, 13 e 26/1/2027."
     },
     "eng.league_cup": {
       "label": "Copa da Liga Inglesa",
@@ -286,1225 +286,22 @@
         "Disney+",
         "ESPN"
       ],
-      "note": "Quartas de final de 15 a 17/12."
+      "note": "Quartas de final encerram em 17/12. Disney+ e ESPN."
+    },
+    "ita.super_cup": {
+      "label": "Supercopa da Itália",
+      "options": [
+        "Sportynet"
+      ],
+      "note": "Inter de Milão x Lazio em 22/12, 17h. Sportynet tem os direitos até 2026/27."
     }
   },
   "games": [
     {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Real Betis",
-      "a": "Como",
-      "tv": [
-        "HBO Max",
-        "TNT Sports"
-      ],
-      "ok": 1,
-      "obs": "14h45; TNT",
-      "src": "goal.com"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Slovan Bratislava",
-      "a": "Shakhtar Donetsk",
-      "tv": [
-        "HBO Max",
-        "Space"
-      ],
-      "ok": 1,
-      "obs": "14h45",
-      "src": "goal.com"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Arsenal",
-      "a": "Real Madrid",
-      "tv": [
-        "HBO Max",
-        "TNT Sports"
-      ],
-      "ok": 1,
-      "obs": "17h",
-      "src": "olhardigital.com.br"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Borussia Dortmund",
-      "a": "Inter de Milão",
-      "tv": [
-        "HBO Max",
-        "TNT Sports"
-      ],
-      "ok": 1,
-      "obs": "17h",
-      "src": "olhardigital.com.br"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "LASK",
-      "a": "Fenerbahçe",
-      "tv": [
-        "HBO Max"
-      ],
-      "ok": 1,
-      "obs": "17h",
-      "src": "goal.com"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Liverpool",
-      "a": "Porto",
-      "tv": [
-        "HBO Max",
-        "TNT Sports"
-      ],
-      "ok": 1,
-      "obs": "17h; TNT e YouTube",
-      "src": "goal.com"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "PSV",
-      "a": "Atlético de Madrid",
-      "tv": [
-        "HBO Max",
-        "Space"
-      ],
-      "ok": 1,
-      "obs": "17h",
-      "src": "goal.com"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Lens",
-      "a": "Bodø/Glimt",
-      "tv": [
-        "HBO Max"
-      ],
-      "ok": 1,
-      "obs": "17h",
-      "src": "goal.com"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Stuttgart",
-      "a": "Lille",
-      "tv": [
-        "HBO Max"
-      ],
-      "ok": 1,
-      "obs": "17h",
-      "src": "goal.com"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "fifa.intercontinental_cup",
-      "h": "Palmeiras",
-      "a": "Toluca",
-      "tv": [
-        "Globo",
-        "SporTV",
-        "GE TV",
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "14h, em Doha; Dérbi das Américas",
-      "src": "antenadosnatvestreaming.com"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Hapoel Be'er Sheva",
-      "a": "Juventus",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "14h45; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Milan",
-      "a": "Sunderland",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "17h; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Olympique de Marseille",
-      "a": "Celta de Vigo",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "14h45; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Jagiellonia",
-      "a": "Crystal Palace",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "14h45; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Omonia Nicosia",
-      "a": "Celtic",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "14h45; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Rennes",
-      "a": "Dinamo Zagreb",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "14h45; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Celje",
-      "a": "Olympiacos",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "14h45; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Anderlecht",
-      "a": "Hoffenheim",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "14h45; CazéTV no YouTube",
-      "src": "br.bolavip.com"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "AZ Alkmaar",
-      "a": "Sturm Graz",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "14h45; CazéTV no YouTube",
-      "src": "jogosdehojenatv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Ararat-Armenia",
-      "a": "NEC Nijmegen",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "14h45; CazéTV no YouTube",
-      "src": "br.bolavip.com"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Bournemouth",
-      "a": "Viktoria Plzen",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "17h; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Lyon",
-      "a": "Union Saint-Gilloise",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "17h; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "RB Salzburg",
-      "a": "Sparta Praga",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "17h; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Real Sociedad",
-      "a": "Torreense",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "17h; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Benfica",
-      "a": "OFI Creta",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "17h; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Levski Sofia",
-      "a": "Lillestrøm",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "17h; CazéTV no YouTube",
-      "src": "br.bolavip.com"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Bayer Leverkusen",
-      "a": "Besiktas",
-      "tv": [
-        "CazéTV",
-        "CNN Esportes",
-        "Itatiaia"
-      ],
-      "ok": 1,
-      "obs": "17h; YouTube",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Lech Poznan",
-      "a": "Ferencváros",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 0,
-      "obs": "17h; só um guia internacional indica a CazéTV",
-      "src": "livesoccertv.com"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Riga",
-      "a": "Atalanta",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "14h45; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Freiburg",
-      "a": "Panathinaikos",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "14h45; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Brighton",
-      "a": "Monaco",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "17h; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Hearts",
-      "a": "Borac Banja Luka",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "17h; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Sint-Truiden",
-      "a": "Ajax",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "17h; CazéTV no YouTube",
-      "src": "agendacazetv.com.br"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "tennis",
-      "h": "Next Gen ATP Finals",
-      "a": "Fase de grupos",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "10h e 15h30; ESPN 3",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "tennis",
-      "h": "Next Gen ATP Finals",
-      "a": "Fase de grupos",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "10h e 15h30; ESPN 3",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "ger.1",
-      "h": "Hamburgo",
-      "a": "Schalke 04",
-      "tv": [
-        "Sportynet",
-        "SporTV",
-        "OneFootball"
-      ],
-      "ok": 1,
-      "obs": "16h30; Sportynet no YouTube",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "ita.1",
-      "h": "Udinese",
-      "a": "Frosinone",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "16h45; ESPN 4",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "fra.1",
-      "h": "Auxerre",
-      "a": "Toulouse",
-      "tv": [
-        "CazéTV",
-        "CNN Esportes",
-        "Itatiaia"
-      ],
-      "ok": 1,
-      "obs": "16h45",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "esp.1",
-      "h": "Elche",
-      "a": "Sevilla",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "17h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ger.1",
-      "h": "Borussia Dortmund",
-      "a": "Augsburg",
-      "tv": [
-        "Sportynet",
-        "Xsports"
-      ],
-      "ok": 1,
-      "obs": "11h30",
-      "src": "ouniversodatv.com"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "eng.1",
-      "h": "Liverpool",
-      "a": "Leeds",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "12h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Brentford",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "12h; ESPN 4",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "eng.1",
-      "h": "Ipswich",
-      "a": "Newcastle",
-      "tv": [
-        "Disney+",
-        "ESPN"
-      ],
-      "ok": 1,
-      "obs": "12h; ESPN Brasil no YouTube",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "eng.1",
-      "h": "Manchester City",
-      "a": "Chelsea",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "14h30",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fra.1",
-      "h": "PSG",
-      "a": "Paris FC",
-      "tv": [
-        "CazéTV",
-        "Xsports"
-      ],
-      "ok": 1,
-      "obs": "13h15",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ufc",
-      "h": "Charles Oliveira",
-      "a": "Diego Lopes",
-      "tv": [
-        "Paramount+"
-      ],
-      "ok": 1,
-      "obs": "UFC 335; preliminares 19h, card principal 23h",
-      "src": "ufc.com.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "tennis",
-      "h": "Next Gen ATP Finals",
-      "a": "Semifinais",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "ESPN 3",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fifa.intercontinental_cup",
-      "h": "Palmeiras",
-      "a": "Mamelodi Sundowns",
-      "tv": [
-        "Globo",
-        "SporTV",
-        "GE TV",
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "14h, em Doha; Copa Challenger",
-      "src": "cnnbrasil.com.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ger.1",
-      "h": "Stuttgart",
-      "a": "Union Berlin",
-      "tv": [
-        "Canal GOAT",
-        "OneFootball"
-      ],
-      "ok": 1,
-      "obs": "11h30",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ger.1",
-      "h": "Colônia",
-      "a": "RB Leipzig",
-      "tv": [
-        "OneFootball"
-      ],
-      "ok": 1,
-      "obs": "11h30",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ger.1",
-      "h": "Paderborn",
-      "a": "Elversberg",
-      "tv": [
-        "OneFootball"
-      ],
-      "ok": 1,
-      "obs": "11h30",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ger.1",
-      "h": "Borussia Mönchengladbach",
-      "a": "Eintracht Frankfurt",
-      "tv": [
-        "OneFootball"
-      ],
-      "ok": 1,
-      "obs": "14h30",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Levante",
-      "a": "Alavés",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "10h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Villarreal",
-      "a": "Rayo Vallecano",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "12h15",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Málaga",
-      "a": "Barcelona",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "14h30",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Real Betis",
-      "a": "Racing Santander",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "17h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ita.1",
-      "h": "Cagliari",
-      "a": "Venezia",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "11h; ESPN 2",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ita.1",
-      "h": "Lecce",
-      "a": "Sassuolo",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "14h; ESPN 4",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ita.1",
-      "h": "Como",
-      "a": "Bologna",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "16h45",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fra.1",
-      "h": "Angers",
-      "a": "Strasbourg",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "16h45",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fra.1",
-      "h": "Brest",
-      "a": "Troyes",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "16h45",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fra.1",
-      "h": "Le Havre",
-      "a": "Le Mans",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "16h45",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fra.1",
-      "h": "Nice",
-      "a": "Lens",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "16h45",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "arg.1",
-      "h": "Rosario Central",
-      "a": "River Plate",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "19h; final do Clausura; ESPN 4",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "usa.1",
-      "h": "New England Revolution",
-      "a": "Charlotte FC",
-      "tv": [
-        "Apple TV"
-      ],
-      "ok": 1,
-      "obs": "20h30; final do Leste",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "usa.1",
-      "h": "Vancouver Whitecaps",
-      "a": "St. Louis City",
-      "tv": [
-        "Apple TV"
-      ],
-      "ok": 1,
-      "obs": "23h; final do Oeste",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Atlético de Madrid",
-      "a": "Valencia",
-      "tv": [
-        "Sportynet"
-      ],
-      "ok": 1,
-      "obs": "10h; exclusivo (TV paga, FAST e YouTube)",
-      "src": "ouniversodatv.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Real Madrid",
-      "a": "Osasuna",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "17h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ger.1",
-      "h": "Hoffenheim",
-      "a": "Bayern de Munique",
-      "tv": [
-        "CazéTV",
-        "Sportynet"
-      ],
-      "ok": 1,
-      "obs": "13h30; Sportynet só na TV paga",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Arsenal",
-      "a": "Bournemouth",
-      "tv": [
-        "CazéTV",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "11h; CazéTV no YouTube",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Brighton",
-      "a": "Everton",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "11h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Sunderland",
-      "a": "Nottingham Forest",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "11h; ESPN 4",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Aston Villa",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "13h30",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "Manchester United",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "16h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ita.1",
-      "h": "Inter de Milão",
-      "a": "Torino",
-      "tv": [
-        "Disney+",
-        "Sportynet"
-      ],
-      "ok": 1,
-      "obs": "11h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ita.1",
-      "h": "Napoli",
-      "a": "Milan",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "16h45",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "tennis",
-      "h": "Next Gen ATP Finals",
-      "a": "Final",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "ESPN 3, a partir das 13h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Deportivo La Coruña",
-      "a": "Athletic Bilbao",
-      "tv": [
-        "Sportynet",
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "12h15; Sportynet anuncia exclusividade no YouTube, outro guia cita CazéTV",
-      "src": "ouniversodatv.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Real Sociedad",
-      "a": "Getafe",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "14h30",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ger.1",
-      "h": "Mainz",
-      "a": "Freiburg",
-      "tv": [
-        "OneFootball"
-      ],
-      "ok": 1,
-      "obs": "11h30",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ger.1",
-      "h": "Werder Bremen",
-      "a": "Bayer Leverkusen",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "15h30",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ita.1",
-      "h": "Lazio",
-      "a": "Roma",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "8h30",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ita.1",
-      "h": "Parma",
-      "a": "Fiorentina",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "14h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "fra.1",
-      "h": "Lorient",
-      "a": "Lille",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "11h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "fra.1",
-      "h": "Rennes",
-      "a": "Monaco",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "13h15",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "fra.1",
-      "h": "Lyon",
-      "a": "Olympique de Marseille",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "16h45",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "ita.1",
-      "h": "Juventus",
-      "a": "Monza",
-      "tv": [
-        "CazéTV",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "16h45",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "eng.1",
-      "h": "Hull City",
-      "a": "Tottenham",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "17h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "ita.1",
-      "h": "Atalanta",
-      "a": "Genoa",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "14h30",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "esp.1",
-      "h": "Espanyol",
-      "a": "Celta de Vigo",
-      "tv": [
-        "CazéTV"
-      ],
-      "ok": 1,
-      "obs": "17h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-15",
-      "comp": "esp.copa_del_rey",
-      "h": "CE Europa",
-      "a": "Málaga",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "15h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-15",
-      "comp": "esp.copa_del_rey",
-      "h": "Zamora",
-      "a": "Real Betis",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "15h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-15",
-      "comp": "esp.copa_del_rey",
-      "h": "Antequera",
-      "a": "Villarreal",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "17h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-15",
-      "comp": "esp.copa_del_rey",
-      "h": "Cartagena",
-      "a": "Sevilla",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "17h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-15",
-      "comp": "esp.copa_del_rey",
-      "h": "Real Zaragoza",
-      "a": "Barcelona",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "17h",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-15",
-      "comp": "ita.coppa_italia",
-      "h": "Bologna",
-      "a": "Palermo",
-      "tv": [
-        "Sportynet"
-      ],
-      "ok": 1,
-      "obs": "17h; TV paga e YouTube",
-      "src": "ondeassistir.net.br"
-    },
-    {
-      "d": "2026-12-15",
-      "comp": "eng.league_cup",
-      "h": "Manchester City",
-      "a": "Bradford City",
-      "tv": [
-        "ESPN",
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "17h",
-      "src": "ondeassistir.net.br"
-    },
-    {
       "d": "2026-12-16",
       "comp": "fifa.intercontinental_cup",
       "h": "PSG",
-      "a": "Vencedor da Copa Challenger",
+      "a": "Mamelodi Sundowns",
       "tv": [
         "Globo",
         "CazéTV",
@@ -1512,8 +309,8 @@
         "GE TV"
       ],
       "ok": 1,
-      "obs": "Final, 13h; Globo e CazéTV confirmadas; SporTV/GE TV sobretudo se o Palmeiras chegar",
-      "src": "portalmidiaesporte.com"
+      "obs": "Final em Doha, 13h",
+      "src": "trivela.com.br"
     },
     {
       "d": "2026-12-16",
@@ -1629,11 +426,109 @@
       "h": "Fleetwood Town",
       "a": "Everton",
       "tv": [
+        "ESPN",
         "Disney+"
       ],
-      "ok": 0,
-      "obs": "17h; Disney+ vem passando as quartas, grade deste jogo não divulgada",
-      "src": "skysports.com"
+      "ok": 1,
+      "obs": "17h; ESPN 4",
+      "src": "guiadejogos.com.br"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Ajax",
+      "a": "Getafe",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 1,
+      "obs": "17h; CazéTV no YouTube",
+      "src": "horabrasil.com.br"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Panathinaikos",
+      "a": "Brighton",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 1,
+      "obs": "17h; CazéTV no YouTube",
+      "src": "horabrasil.com.br"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Monaco",
+      "a": "Lincoln Red Imps",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 1,
+      "obs": "17h; CazéTV no YouTube",
+      "src": "horabrasil.com.br"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "esp.copa_del_rey",
+      "h": "Andorra",
+      "a": "Tenerife",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "15h",
+      "src": "auvaromaia.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "esp.copa_del_rey",
+      "h": "Cádiz",
+      "a": "Sporting Gijón",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "15h",
+      "src": "auvaromaia.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "esp.copa_del_rey",
+      "h": "Granada",
+      "a": "Athletic Bilbao",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "17h",
+      "src": "auvaromaia.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "esp.copa_del_rey",
+      "h": "Real Ávila",
+      "a": "Real Madrid",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "17h",
+      "src": "horabrasil.com.br"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "tennis",
+      "h": "Road to Australia",
+      "a": "Quartas de final",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "13h",
+      "src": "auvaromaia.com"
     },
     {
       "d": "2026-12-18",
@@ -1641,12 +536,12 @@
       "h": "Frosinone",
       "a": "Lazio",
       "tv": [
-        "Disney+",
-        "ESPN"
+        "ESPN",
+        "Disney+"
       ],
-      "ok": 0,
-      "obs": "14h30; grade deste jogo ainda não divulgada",
-      "src": "ilcalcioquotidiano.it"
+      "ok": 1,
+      "obs": "14h30",
+      "src": "guiadejogos.com.br"
     },
     {
       "d": "2026-12-18",
@@ -1654,12 +549,40 @@
       "h": "Lecce",
       "a": "Inter de Milão",
       "tv": [
-        "Disney+",
-        "ESPN"
+        "ESPN",
+        "Disney+"
       ],
-      "ok": 0,
-      "obs": "16h45; grade deste jogo ainda não divulgada",
-      "src": "ilcalcioquotidiano.it"
+      "ok": 1,
+      "obs": "16h45",
+      "src": "guiadejogos.com.br"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ger.1",
+      "h": "Bayern de Munique",
+      "a": "Werder Bremen",
+      "tv": [
+        "CazéTV",
+        "SporTV",
+        "Canal GOAT",
+        "Xsports",
+        "OneFootball"
+      ],
+      "ok": 1,
+      "obs": "16h30",
+      "src": "guiadejogos.com.br"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "usa.1",
+      "h": "Vancouver Whitecaps",
+      "a": "New England Revolution",
+      "tv": [
+        "Apple TV"
+      ],
+      "ok": 1,
+      "obs": "MLS Cup, 23h",
+      "src": "mlssoccer.com"
     },
     {
       "d": "2026-12-19",
@@ -1667,12 +590,12 @@
       "h": "Milan",
       "a": "Como",
       "tv": [
-        "Disney+",
-        "ESPN"
+        "CazéTV",
+        "Disney+"
       ],
-      "ok": 0,
-      "obs": "14h; grade deste jogo ainda não divulgada",
-      "src": "ilcalcioquotidiano.it"
+      "ok": 1,
+      "obs": "14h",
+      "src": "guiadejogos.com.br"
     },
     {
       "d": "2026-12-19",
@@ -1680,12 +603,12 @@
       "h": "Roma",
       "a": "Juventus",
       "tv": [
-        "Disney+",
-        "ESPN"
+        "ESPN",
+        "Disney+"
       ],
-      "ok": 0,
-      "obs": "16h45; grade deste jogo ainda não divulgada",
-      "src": "ilcalcioquotidiano.it"
+      "ok": 1,
+      "obs": "16h45",
+      "src": "guiadejogos.com.br"
     },
     {
       "d": "2026-12-19",
@@ -1693,11 +616,12 @@
       "h": "Brentford",
       "a": "Newcastle",
       "tv": [
+        "ESPN",
         "Disney+"
       ],
       "ok": 1,
-      "obs": "9h30; Disney+ tem todos os jogos",
-      "src": "101greatgoals.com"
+      "obs": "9h30",
+      "src": "guiadejogos.com.br"
     },
     {
       "d": "2026-12-19",
@@ -1705,11 +629,12 @@
       "h": "Bournemouth",
       "a": "Coventry City",
       "tv": [
+        "ESPN",
         "Disney+"
       ],
       "ok": 1,
-      "obs": "12h; Disney+ tem todos os jogos",
-      "src": "101greatgoals.com"
+      "obs": "12h",
+      "src": "guiadejogos.com.br"
     },
     {
       "d": "2026-12-19",
@@ -1717,11 +642,12 @@
       "h": "Leeds",
       "a": "Fulham",
       "tv": [
+        "ESPN",
         "Disney+"
       ],
       "ok": 1,
-      "obs": "12h; Disney+ tem todos os jogos",
-      "src": "101greatgoals.com"
+      "obs": "12h; ESPN 4",
+      "src": "guiadejogos.com.br"
     },
     {
       "d": "2026-12-19",
@@ -1729,11 +655,12 @@
       "h": "Manchester City",
       "a": "Hull City",
       "tv": [
+        "CazéTV",
         "Disney+"
       ],
       "ok": 1,
-      "obs": "12h; Disney+ tem todos os jogos",
-      "src": "101greatgoals.com"
+      "obs": "12h",
+      "src": "guiadejogos.com.br"
     },
     {
       "d": "2026-12-19",
@@ -1741,11 +668,12 @@
       "h": "Liverpool",
       "a": "Tottenham",
       "tv": [
+        "ESPN",
         "Disney+"
       ],
       "ok": 1,
-      "obs": "14h30; Disney+ tem todos os jogos",
-      "src": "101greatgoals.com"
+      "obs": "14h30",
+      "src": "guiadejogos.com.br"
     },
     {
       "d": "2026-12-19",
@@ -1755,9 +683,97 @@
       "tv": [
         "CazéTV"
       ],
-      "ok": 0,
-      "obs": "17h; CazéTV é a principal da LaLiga, grade deste jogo não divulgada",
-      "src": "eldesmarque.com"
+      "ok": 1,
+      "obs": "17h",
+      "src": "guiadejogos.com.br"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "esp.1",
+      "h": "Sevilla",
+      "a": "Racing Santander",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 1,
+      "obs": "10h",
+      "src": "guiadejogos.com.br"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "esp.1",
+      "h": "Valencia",
+      "a": "Espanyol",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 1,
+      "obs": "12h15",
+      "src": "guiadejogos.com.br"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "esp.1",
+      "h": "Osasuna",
+      "a": "Villarreal",
+      "tv": [
+        "Sportynet",
+        "CazéTV"
+      ],
+      "ok": 1,
+      "obs": "14h30; Sportynet (FAST e YouTube), outro guia cita também a CazéTV",
+      "src": "antenadosnatvestreaming.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ita.1",
+      "h": "Sassuolo",
+      "a": "Parma",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "11h",
+      "src": "guiadejogos.com.br"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ger.1",
+      "h": "Bayer Leverkusen",
+      "a": "Eintracht Frankfurt",
+      "tv": [
+        "Sportynet",
+        "SporTV"
+      ],
+      "ok": 1,
+      "obs": "11h30",
+      "src": "guiadejogos.com.br"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ger.1",
+      "h": "RB Leipzig",
+      "a": "Borussia Dortmund",
+      "tv": [
+        "Sportynet",
+        "RomárioTV"
+      ],
+      "ok": 1,
+      "obs": "14h30; Sportynet na TV paga",
+      "src": "guiadejogos.com.br"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "arg.1",
+      "h": "River Plate",
+      "a": "Belgrano",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Trofeo de Campeones, 19h30",
+      "src": "guiadejogos.com.br"
     },
     {
       "d": "2026-12-20",
@@ -1768,8 +784,8 @@
         "Disney+"
       ],
       "ok": 1,
-      "obs": "11h; Disney+ tem todos os jogos; remarcado para 20/12",
-      "src": "premierleague.com"
+      "obs": "11h",
+      "src": "guiadejogos.com.br"
     },
     {
       "d": "2026-12-20",
@@ -1777,12 +793,12 @@
       "h": "Atalanta",
       "a": "Napoli",
       "tv": [
-        "Disney+",
-        "ESPN"
+        "Sportynet",
+        "Disney+"
       ],
-      "ok": 0,
-      "obs": "16h45; grade deste jogo ainda não divulgada",
-      "src": "ilcalcioquotidiano.it"
+      "ok": 1,
+      "obs": "16h45; Sportynet confirmada, Disney+ como detentora",
+      "src": "antenadosnatvestreaming.com"
     },
     {
       "d": "2026-12-20",
@@ -1805,8 +821,8 @@
         "Disney+"
       ],
       "ok": 1,
-      "obs": "11h; Disney+ tem todos os jogos",
-      "src": "101greatgoals.com"
+      "obs": "11h",
+      "src": "guiadejogos.com.br"
     },
     {
       "d": "2026-12-20",
@@ -1817,8 +833,8 @@
         "Disney+"
       ],
       "ok": 1,
-      "obs": "13h30; Disney+ tem todos os jogos",
-      "src": "espn.com.br"
+      "obs": "13h30",
+      "src": "guiadejogos.com.br"
     },
     {
       "d": "2026-12-20",
@@ -1828,9 +844,9 @@
       "tv": [
         "CazéTV"
       ],
-      "ok": 0,
-      "obs": "12h15; CazéTV é a principal da LaLiga, grade deste jogo não divulgada",
-      "src": "eldesmarque.com"
+      "ok": 1,
+      "obs": "12h15",
+      "src": "jogosdehojenatv.com.br"
     },
     {
       "d": "2026-12-20",
@@ -1840,9 +856,93 @@
       "tv": [
         "CazéTV"
       ],
-      "ok": 0,
-      "obs": "17h; CazéTV é a principal da LaLiga, grade deste jogo não divulgada",
-      "src": "eldesmarque.com"
+      "ok": 1,
+      "obs": "17h",
+      "src": "jogosdehojenatv.com.br"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Rayo Vallecano",
+      "a": "Málaga",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 1,
+      "obs": "10h",
+      "src": "guiadejogos.com.br"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Getafe",
+      "a": "Levante",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 1,
+      "obs": "14h30",
+      "src": "jogosdehojenatv.com.br"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Torino",
+      "a": "Cagliari",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "11h",
+      "src": "guiadejogos.com.br"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Venezia",
+      "a": "Monza",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "11h",
+      "src": "guiadejogos.com.br"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Genoa",
+      "a": "Udinese",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "14h",
+      "src": "guiadejogos.com.br"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Fiorentina",
+      "a": "Bologna",
+      "tv": [
+        "Sportynet"
+      ],
+      "ok": 1,
+      "obs": "8h30; TV paga, FAST e YouTube",
+      "src": "antenadosnatvestreaming.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ger.1",
+      "h": "Freiburg",
+      "a": "Stuttgart",
+      "tv": [
+        "Sportynet"
+      ],
+      "ok": 1,
+      "obs": "11h30; TV paga",
+      "src": "antenadosnatvestreaming.com"
     },
     {
       "d": "2026-12-21",
@@ -1853,8 +953,272 @@
         "Disney+"
       ],
       "ok": 1,
+      "obs": "17h",
+      "src": "guiadejogos.com.br"
+    },
+    {
+      "d": "2026-12-21",
+      "comp": "esp.1",
+      "h": "Athletic Bilbao",
+      "a": "Real Betis",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 1,
+      "obs": "17h",
+      "src": "jogosdehojenatv.com.br"
+    },
+    {
+      "d": "2026-12-22",
+      "comp": "ita.super_cup",
+      "h": "Inter de Milão",
+      "a": "Lazio",
+      "tv": [
+        "Sportynet"
+      ],
+      "ok": 0,
+      "obs": "17h, em Milão; Sportynet tem os direitos da Supercopa até 2026/27, grade do jogo não vista",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Aston Villa",
+      "a": "Leeds",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "9h30; Disney+ tem todos os jogos",
+      "src": "espn.com.br"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Everton",
+      "a": "Sunderland",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "12h; Disney+ tem todos os jogos",
+      "src": "espn.com.br"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Fulham",
+      "a": "Brighton",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "12h; Disney+ tem todos os jogos",
+      "src": "espn.com.br"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Ipswich",
+      "a": "Brentford",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "12h; Disney+ tem todos os jogos",
+      "src": "espn.com.br"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Tottenham",
+      "a": "Bournemouth",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "12h; Disney+ tem todos os jogos",
+      "src": "espn.com.br"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Hull City",
+      "a": "Liverpool",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "14h30; Disney+ tem todos os jogos",
+      "src": "espn.com.br"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Newcastle",
+      "a": "Manchester City",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
       "obs": "17h; Disney+ tem todos os jogos",
-      "src": "101greatgoals.com"
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "eng.1",
+      "h": "Coventry City",
+      "a": "Chelsea",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "11h; Disney+ tem todos os jogos",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Nottingham Forest",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "13h30; Disney+ tem todos os jogos",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "eng.1",
+      "h": "Crystal Palace",
+      "a": "Arsenal",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "16h; Disney+ tem todos os jogos",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "eng.1",
+      "h": "Hull City",
+      "a": "Leeds",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "16h30; Disney+ tem todos os jogos",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "eng.1",
+      "h": "Tottenham",
+      "a": "Brighton",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "16h30; Disney+ tem todos os jogos",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "eng.1",
+      "h": "Everton",
+      "a": "Manchester City",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "17h15; Disney+ tem todos os jogos",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Coventry City",
+      "a": "Brentford",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "16h30; Disney+ tem todos os jogos",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Crystal Palace",
+      "a": "Bournemouth",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "16h30; Disney+ tem todos os jogos",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Fulham",
+      "a": "Arsenal",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "16h30; Disney+ tem todos os jogos",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Sunderland",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "16h30; Disney+ tem todos os jogos",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Newcastle",
+      "a": "Nottingham Forest",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "16h30; Disney+ tem todos os jogos",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Aston Villa",
+      "a": "Liverpool",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "17h15; Disney+ tem todos os jogos",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Ipswich",
+      "a": "Chelsea",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "17h15; Disney+ tem todos os jogos",
+      "src": "premierleague.com"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "country": "ES",
   "tz": "Europe/Madrid",
-  "note": "Agenda de 10/12 a 24/12 (sem jogos identificados em 22-24/12). ok=0 indica inferência. Horários de Madri.",
+  "note": "Agenda de 16/12 a 31/12 (22-25, 28 e 31/12 sem jogos identificados). ok=0 indica inferência. Horários de Madri.",
   "comps": {
     "esp.1": {
       "label": "LaLiga",
@@ -11,7 +11,7 @@
         "Movistar+",
         "LaLiga TV"
       ],
-      "note": "LaLiga TV é o canal M+ LALIGA. Jornadas 16 (11-14/12) e 17 (19-21/12) divididas entre LaLiga TV e DAZN; um destaque também na Movistar Plus+. Volta em 2/1."
+      "note": "LaLiga TV é o canal M+ LALIGA. Jornada 17 (19-21/12) dividida entre LaLiga TV e DAZN. Pausa de Natal; volta em 2/1."
     },
     "esp.2": {
       "label": "LaLiga Hypermotion (Segunda)",
@@ -19,7 +19,7 @@
         "LaLiga TV",
         "DAZN"
       ],
-      "note": "Todos os jogos na LaLiga TV Hypermotion e na DAZN. Alguns também em TVs regionais."
+      "note": "Todos os jogos na LaLiga TV Hypermotion e na DAZN; alguns também em TVs regionais (IB3 etc.). Pausa após 21/12; volta em 2/1."
     },
     "esp.copa_del_rey": {
       "label": "Copa del Rey",
@@ -29,7 +29,15 @@
         "TVE",
         "LaLiga TV"
       ],
-      "note": "Movistar tem todos os jogos dos dieciseisavos (15-17/12), exceto Zaragoza x Barcelona, em aberto na La 1."
+      "note": "Movistar+ (canais M+ LALIGA e Movistar Plus+); um jogo por fase pode ir em aberto na RTVE. Dieciseisavos 15-17/12; sorteio das oitavas em 18/12."
+    },
+    "esp.super_cup": {
+      "label": "Supercopa de España",
+      "options": [
+        "Movistar+",
+        "LaLiga TV"
+      ],
+      "note": "Movistar+ tem os direitos exclusivos. Edição 2027 em Istambul: 2, 3 e 6/2/2027, 20h."
     },
     "uefa.champions": {
       "label": "Champions League",
@@ -43,14 +51,14 @@
       "options": [
         "Movistar+"
       ],
-      "note": "Exclusiva Movistar (Liga de Campeones, Vamos, Movistar Plus+). Rodada em 10/12; volta em janeiro."
+      "note": "Exclusiva Movistar (Liga de Campeones, Vamos, Movistar Plus+). Volta em janeiro."
     },
     "uefa.europa.conf": {
       "label": "Conference League",
       "options": [
         "Movistar+"
       ],
-      "note": "Exclusiva Movistar (Liga de Campeones, Movistar Plus+, app). Rodadas em 10 e 17/12."
+      "note": "Exclusiva Movistar (Liga de Campeones, Vamos, Movistar Plus+). Fase liga termina em 17/12."
     },
     "eng.1": {
       "label": "Premier League",
@@ -58,7 +66,7 @@
         "DAZN",
         "Movistar+"
       ],
-      "note": "DAZN passa os jogos; Movistar+ também exibe um destaque em várias rodadas (12/12 Man City x Chelsea; 19/12 Liverpool x Tottenham; 20/12 Arsenal x Man United)."
+      "note": "DAZN passa os jogos; Movistar+ exibe destaques (19/12 Liverpool x Tottenham; 21/12 Chelsea x Aston Villa; 26/12 Newcastle x Man City; 30/12 Fulham x Arsenal). Rodadas em 26-27 e 29-30/12; segue em 1/1."
     },
     "ita.1": {
       "label": "Serie A",
@@ -66,7 +74,7 @@
         "DAZN",
         "Movistar+"
       ],
-      "note": "DAZN; um destaque também em canais Movistar em algumas rodadas (12/12: Como x Bologna)."
+      "note": "DAZN; um destaque também em canais Movistar em algumas rodadas (18/12: Lecce x Inter). Pausa após 20/12; volta em 2/1."
     },
     "ger.1": {
       "label": "Bundesliga",
@@ -74,7 +82,7 @@
         "DAZN",
         "Movistar+"
       ],
-      "note": "DAZN; destaques pontuais também em canais Movistar (12/12 Dortmund x Augsburg; 19/12 Leipzig x Dortmund)."
+      "note": "DAZN; destaques pontuais também em canais Movistar (19/12 Leipzig x Dortmund). Pausa após 20/12; volta em 8/1."
     },
     "fra.1": {
       "label": "Ligue 1",
@@ -82,22 +90,23 @@
         "DAZN",
         "Movistar+"
       ],
-      "note": "DAZN tem a Ligue 1; Movistar+ mantida como alternativa. Sem jogos identificados entre 14 e 24/12."
+      "note": "DAZN tem a Ligue 1; Movistar+ mantida como alternativa. Sem jogos até 31/12; volta em 2/1."
     },
     "f1": {
       "label": "Fórmula 1",
       "options": [
         "DAZN"
       ],
-      "note": "DAZN exibe todas as sessões. Temporada 2026 encerrada; sem GP até 24/12."
+      "note": "DAZN exibe todas as sessões. Temporada 2026 encerrada; sem GP em dezembro."
     },
     "tennis": {
       "label": "Tênis",
       "options": [
         "Movistar+",
-        "Eurosport"
+        "Eurosport",
+        "Teledeporte"
       ],
-      "note": "Movistar: Wimbledon, US Open, Masters 1000, Copa Davis e Next Gen ATP Finals (9-13/12). Australian Open e Roland Garros na Eurosport (HBO Max)."
+      "note": "Movistar: Wimbledon, US Open, Masters 1000. Australian Open e Roland Garros na Eurosport (HBO Max). United Cup (1-10/1) na Teledeporte e RTVE Play; Espanha joga 4 e 5/1."
     },
     "fifa.friendly": {
       "label": "Amistosos de seleções",
@@ -170,1460 +179,10 @@
         "DAZN",
         "FIFA+"
       ],
-      "note": "Grátis pelo FIFA+ dentro da DAZN. 12/12 Palmeiras x Mamelodi Sundowns (18h); final 16/12 (17h) entre o PSG e o vencedor."
+      "note": "Grátis pelo FIFA+ dentro da DAZN. Edição 2026 encerrada em 16/12."
     }
   },
   "games": [
-    {
-      "d": "2026-12-09",
-      "comp": "fifa.intercontinental_cup",
-      "h": "Palmeiras",
-      "a": "Toluca",
-      "tv": [
-        "DAZN",
-        "FIFA+"
-      ],
-      "ok": 1,
-      "obs": "18h; grátis (FIFA+ dentro da DAZN)",
-      "src": "dazn.com"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Real Betis",
-      "a": "Como",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; canais M+ Liga de Campeones, dial exato a confirmar",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Slovan Bratislava",
-      "a": "Shakhtar Donetsk",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; canais M+ Liga de Campeones, dial exato a confirmar",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "esp.1",
-      "h": "Rayo Vallecano",
-      "a": "Athletic Club",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h; DAZN LaLiga, também grátis no app",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Arsenal",
-      "a": "Real Madrid",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; canais M+ Liga de Campeones, dial exato a confirmar",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Liverpool",
-      "a": "Porto",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; canais M+ Liga de Campeones, dial exato a confirmar",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "PSV Eindhoven",
-      "a": "Atlético de Madrid",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; canais M+ Liga de Campeones, dial exato a confirmar",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Borussia Dortmund",
-      "a": "Inter de Milão",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; canais M+ Liga de Campeones, dial exato a confirmar",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Stuttgart",
-      "a": "Lille",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; canais M+ Liga de Campeones, dial exato a confirmar",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Lens",
-      "a": "Bodø/Glimt",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; canais M+ Liga de Campeones, dial exato a confirmar",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "LASK",
-      "a": "Fenerbahçe",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; canais M+ Liga de Campeones, dial exato a confirmar",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "esp.2",
-      "h": "Granada",
-      "a": "Tenerife",
-      "tv": [
-        "LaLiga TV",
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "21h; LaLiga TV Hypermotion e DAZN",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "esp.2",
-      "h": "Castellón",
-      "a": "Eibar",
-      "tv": [
-        "LaLiga TV",
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "21h; LaLiga TV Hypermotion e DAZN",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "esp.2",
-      "h": "Andorra",
-      "a": "Mallorca",
-      "tv": [
-        "LaLiga TV",
-        "DAZN",
-        "IB3"
-      ],
-      "ok": 1,
-      "obs": "21h; também em aberto na IB3 (Baleares)",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "tennis",
-      "h": "Next Gen ATP Finals",
-      "a": "Fase de grupos",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "14h e 19h30; canais Movistar Plus+/Vamos/Deportes",
-      "src": "puntodebreak.com"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Kairat Almaty",
-      "a": "Universitatea Craiova",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "16h30; M+ Liga de Campeones 2",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Olympique de Marsella",
-      "a": "Celta",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; Movistar Plus+ e M+ Liga de Campeones",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Getafe",
-      "a": "Inter Club d'Escaldes",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; M+ Liga de Campeones 2",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "AZ Alkmaar",
-      "a": "Sturm Graz",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; M+ Liga de Campeones 5",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Anderlecht",
-      "a": "Hoffenheim",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; M+ Liga de Campeones 4",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Rennes",
-      "a": "Dinamo Zagreb",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; M+ Liga de Campeones 6",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Hapoel Beer Sheva",
-      "a": "Juventus",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; M+ Liga de Campeones 9",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Omonia",
-      "a": "Celtic",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; M+ Liga de Campeones 8",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Jagiellonia Bialystok",
-      "a": "Crystal Palace",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; M+ Liga de Campeones 7",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Ararat-Armenia",
-      "a": "NEC Nijmegen",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; M+ Liga de Campeones 13",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Freiburg",
-      "a": "Panathinaikos",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; M+ Liga de Campeones 12",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Trabzonspor",
-      "a": "Jablonec",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; app Movistar+ (sem canal próprio) e M+ Liga de Campeones 3",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Copenhague",
-      "a": "Lugano",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; M+ Liga de Campeones 11",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Lincoln Red Imps",
-      "a": "Midtjylland",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; app Movistar+ (sem canal próprio) e M+ Liga de Campeones 3",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "KuPS",
-      "a": "CSKA Sofia",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; app Movistar+ (sem canal próprio) e M+ Liga de Campeones 3",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Brann",
-      "a": "Braga",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; app Movistar+ (sem canal próprio) e M+ Liga de Campeones 3",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Riga FC",
-      "a": "Atalanta",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; app Movistar+ (sem canal próprio) e M+ Liga de Campeones 3",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Iberia 1999",
-      "a": "Estrela Vermelha",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; app Movistar+ (sem canal próprio) e M+ Liga de Campeones 3",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Celje",
-      "a": "Olympiacos",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h45; M+ Liga de Campeones 10",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Real Sociedad",
-      "a": "Torreense",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; M+ Liga de Campeones",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Bayer Leverkusen",
-      "a": "Besiktas",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; M+ Liga de Campeones 4",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "AC Milan",
-      "a": "Sunderland",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; M+ Liga de Campeones 2",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Benfica",
-      "a": "OFI Creta",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; M+ Liga de Campeones 8",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Lyon",
-      "a": "Union Saint-Gilloise",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; M+ Liga de Campeones 5",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Bournemouth",
-      "a": "Viktoria Plzen",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; M+ Liga de Campeones 9",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Red Bull Salzburg",
-      "a": "Sparta Praga",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; M+ Liga de Campeones 6",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Lech Poznan",
-      "a": "Ferencváros",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; M+ Liga de Campeones 12",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Levski Sofia",
-      "a": "Lillestrøm",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; M+ Liga de Campeones 7",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Brighton & Hove Albion",
-      "a": "Monaco",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; M+ Liga de Campeones 10",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Thun",
-      "a": "Gent",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; app Movistar+ (sem canal próprio) e M+ Liga de Campeones 3",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Hearts",
-      "a": "Borac Banja Luka",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; app Movistar+ (sem canal próprio) e M+ Liga de Campeones 3",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Sint-Truiden",
-      "a": "Ajax",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; M+ Liga de Campeones 11",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Hajduk Split",
-      "a": "Nordsjælland",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; M+ Liga de Campeones 13",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "AGF Aarhus",
-      "a": "Twente",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; app Movistar+ (sem canal próprio) e M+ Liga de Campeones 3",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Mjällby",
-      "a": "Pafos",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; app Movistar+ (sem canal próprio) e M+ Liga de Campeones 3",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Egnatia",
-      "a": "Kauno Žalgiris",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; app Movistar+ (sem canal próprio) e M+ Liga de Campeones 3",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "tennis",
-      "h": "Next Gen ATP Finals",
-      "a": "Fase de grupos",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "14h e 19h30; canais Movistar Plus+/Vamos/Deportes",
-      "src": "puntodebreak.com"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "esp.2",
-      "h": "Almería",
-      "a": "Albacete",
-      "tv": [
-        "LaLiga TV",
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h30; LaLiga TV Hypermotion e DAZN",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "ger.1",
-      "h": "Hamburgo",
-      "a": "Schalke 04",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "ita.1",
-      "h": "Udinese",
-      "a": "Frosinone",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h45",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "fra.1",
-      "h": "Auxerre",
-      "a": "Toulouse",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h45",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "esp.1",
-      "h": "Elche",
-      "a": "Sevilla",
-      "tv": [
-        "LaLiga TV"
-      ],
-      "ok": 1,
-      "obs": "21h; M+ LaLiga",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Levante",
-      "a": "Alavés",
-      "tv": [
-        "LaLiga TV"
-      ],
-      "ok": 1,
-      "obs": "14h; M+ LaLiga",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.2",
-      "h": "Leganés",
-      "a": "Ceuta",
-      "tv": [
-        "LaLiga TV",
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "14h; LaLiga TV Hypermotion e DAZN",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ita.1",
-      "h": "Cagliari",
-      "a": "Venezia",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15h",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ger.1",
-      "h": "Borussia Dortmund",
-      "a": "Augsburg",
-      "tv": [
-        "DAZN",
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "15h30; também M+ Vamos 2",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ger.1",
-      "h": "Stuttgart",
-      "a": "Union Berlin",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ger.1",
-      "h": "Colônia",
-      "a": "RB Leipzig",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ger.1",
-      "h": "Paderborn",
-      "a": "Elversberg",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "eng.1",
-      "h": "Liverpool",
-      "a": "Leeds United",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "16h",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Brentford",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "16h",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "eng.1",
-      "h": "Ipswich Town",
-      "a": "Newcastle United",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "16h",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Villarreal",
-      "a": "Rayo Vallecano",
-      "tv": [
-        "LaLiga TV"
-      ],
-      "ok": 1,
-      "obs": "16h15; M+ LaLiga",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.2",
-      "h": "Cádiz",
-      "a": "Sabadell",
-      "tv": [
-        "LaLiga TV",
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "16h15; LaLiga TV Hypermotion e DAZN",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fra.1",
-      "h": "Paris Saint-Germain",
-      "a": "Paris FC",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17h15",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ita.1",
-      "h": "Lecce",
-      "a": "Sassuolo",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "18h",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fifa.intercontinental_cup",
-      "h": "Palmeiras",
-      "a": "Mamelodi Sundowns",
-      "tv": [
-        "DAZN",
-        "FIFA+"
-      ],
-      "ok": 1,
-      "obs": "18h; grátis (FIFA+ dentro da DAZN)",
-      "src": "dazn.com"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Málaga",
-      "a": "Barcelona",
-      "tv": [
-        "LaLiga TV"
-      ],
-      "ok": 1,
-      "obs": "18h30; M+ LaLiga",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.2",
-      "h": "Real Oviedo",
-      "a": "Real Sociedad B",
-      "tv": [
-        "LaLiga TV",
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "18h30; LaLiga TV Hypermotion e DAZN",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "eng.1",
-      "h": "Manchester City",
-      "a": "Chelsea",
-      "tv": [
-        "DAZN",
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "18h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ger.1",
-      "h": "Borussia Mönchengladbach",
-      "a": "Eintracht Frankfurt",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "18h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "tennis",
-      "h": "Next Gen ATP Finals",
-      "a": "Semifinais",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "a partir das 19h; canais Movistar Plus+/Vamos/Deportes",
-      "src": "puntodebreak.com"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ita.1",
-      "h": "Como",
-      "a": "Bologna",
-      "tv": [
-        "DAZN",
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "20h45; também Movistar Plus+",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fra.1",
-      "h": "Nice",
-      "a": "Lens",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h45",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fra.1",
-      "h": "Brest",
-      "a": "Troyes",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h45",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fra.1",
-      "h": "Angers",
-      "a": "Strasbourg",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h45",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fra.1",
-      "h": "Le Havre",
-      "a": "Le Mans",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h45",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Real Betis",
-      "a": "Racing Santander",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "21h; DAZN LaLiga",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.2",
-      "h": "Las Palmas",
-      "a": "Celta Fortuna",
-      "tv": [
-        "LaLiga TV",
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "21h; LaLiga TV Hypermotion e DAZN",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ita.1",
-      "h": "Lazio",
-      "a": "Roma",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "12h30",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Atlético de Madrid",
-      "a": "Valencia",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "14h; DAZN LaLiga",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.2",
-      "h": "Eibar",
-      "a": "Sporting de Gijón",
-      "tv": [
-        "LaLiga TV",
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "14h; LaLiga TV Hypermotion e DAZN",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Arsenal",
-      "a": "Bournemouth",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15h",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Sunderland",
-      "a": "Nottingham Forest",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15h",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Brighton & Hove Albion",
-      "a": "Everton",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15h",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ita.1",
-      "h": "Inter de Milão",
-      "a": "Torino",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15h",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "fra.1",
-      "h": "Lorient",
-      "a": "Lille",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15h",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "tennis",
-      "h": "Next Gen ATP Finals",
-      "a": "Final",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "a partir das 15h; canais Movistar Plus+/Vamos/Deportes",
-      "src": "puntodebreak.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ger.1",
-      "h": "Mainz 05",
-      "a": "Freiburg",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Deportivo La Coruña",
-      "a": "Athletic Club",
-      "tv": [
-        "LaLiga TV",
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "16h15; M+ LaLiga e Movistar Plus+",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.2",
-      "h": "Granada",
-      "a": "Girona",
-      "tv": [
-        "LaLiga TV",
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "16h15; LaLiga TV Hypermotion e DAZN",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "fra.1",
-      "h": "Rennes",
-      "a": "Monaco",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17h15",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Aston Villa",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ger.1",
-      "h": "Hoffenheim",
-      "a": "Bayern de Munique",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ita.1",
-      "h": "Parma",
-      "a": "Fiorentina",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "18h",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Real Sociedad",
-      "a": "Getafe",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "18h30; DAZN LaLiga",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.2",
-      "h": "Córdoba",
-      "a": "Castellón",
-      "tv": [
-        "LaLiga TV",
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "18h30; LaLiga TV Hypermotion e DAZN",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.2",
-      "h": "Mallorca",
-      "a": "Burgos",
-      "tv": [
-        "LaLiga TV",
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "18h30; LaLiga TV Hypermotion e DAZN",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ger.1",
-      "h": "Werder Bremen",
-      "a": "Bayer Leverkusen",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "19h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "Manchester United",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ita.1",
-      "h": "Napoli",
-      "a": "AC Milan",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h45",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "fra.1",
-      "h": "Lyon",
-      "a": "Olympique de Marsella",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h45",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Real Madrid",
-      "a": "Osasuna",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "21h; DAZN LaLiga",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.2",
-      "h": "Real Valladolid",
-      "a": "Tenerife",
-      "tv": [
-        "LaLiga TV",
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "21h; LaLiga TV Hypermotion e DAZN",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "ita.1",
-      "h": "Atalanta",
-      "a": "Genoa",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "18h30",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "esp.2",
-      "h": "Eldense",
-      "a": "Andorra",
-      "tv": [
-        "LaLiga TV",
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h30; LaLiga TV Hypermotion e DAZN",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "ita.1",
-      "h": "Juventus",
-      "a": "Monza",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h45",
-      "src": "partidostv.com"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "esp.1",
-      "h": "Espanyol",
-      "a": "Celta",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "21h; DAZN LaLiga",
-      "src": "movistar.es"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "eng.1",
-      "h": "Hull City",
-      "a": "Tottenham Hotspur",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "21h",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-15",
-      "comp": "esp.copa_del_rey",
-      "h": "Zamora",
-      "a": "Real Betis",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "19h; canal Movistar a confirmar",
-      "src": "rfef.es"
-    },
-    {
-      "d": "2026-12-15",
-      "comp": "esp.copa_del_rey",
-      "h": "Europa",
-      "a": "Málaga",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "19h; canal Movistar a confirmar",
-      "src": "rfef.es"
-    },
-    {
-      "d": "2026-12-15",
-      "comp": "esp.copa_del_rey",
-      "h": "Antequera",
-      "a": "Villarreal",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; canal Movistar a confirmar",
-      "src": "rfef.es"
-    },
-    {
-      "d": "2026-12-15",
-      "comp": "esp.copa_del_rey",
-      "h": "Real Zaragoza",
-      "a": "Barcelona",
-      "tv": [
-        "TVE",
-        "TV3"
-      ],
-      "ok": 1,
-      "obs": "21h; em aberto na La 1 (e TV3 na Catalunha)",
-      "src": "rfef.es"
-    },
-    {
-      "d": "2026-12-15",
-      "comp": "esp.copa_del_rey",
-      "h": "Cartagena",
-      "a": "Sevilla",
-      "tv": [
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; canal Movistar a confirmar",
-      "src": "rfef.es"
-    },
     {
       "d": "2026-12-16",
       "comp": "esp.copa_del_rey",
@@ -1714,11 +273,12 @@
       "h": "Cádiz",
       "a": "Sporting de Gijón",
       "tv": [
+        "LaLiga TV",
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "19h; canal Movistar a confirmar",
-      "src": "rfef.es"
+      "obs": "19h; M+ LaLiga 3",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1726,11 +286,12 @@
       "h": "Andorra",
       "a": "Tenerife",
       "tv": [
+        "LaLiga TV",
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "19h; no Estadi Nacional; canal Movistar a confirmar",
-      "src": "rfef.es"
+      "obs": "19h; no Estadi Nacional; M+ LaLiga 4",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1741,7 +302,7 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; M+ Liga de Campeones",
+      "obs": "21h; M+ Vamos 2 e M+ Liga de Campeones",
       "src": "futbolenlatv.es"
     },
     {
@@ -1750,11 +311,12 @@
       "h": "Granada",
       "a": "Athletic Club",
       "tv": [
+        "LaLiga TV",
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; canal Movistar a confirmar",
-      "src": "rfef.es"
+      "obs": "21h; M+ LaLiga 2",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1762,11 +324,12 @@
       "h": "Real Ávila",
       "a": "Real Madrid",
       "tv": [
-        "Movistar+"
+        "Movistar+",
+        "LaLiga TV"
       ],
       "ok": 1,
-      "obs": "21h; canal Movistar a confirmar",
-      "src": "rfef.es"
+      "obs": "21h; Movistar Plus+ (dial 8) e M+ LaLiga",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1777,8 +340,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 9 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1789,8 +352,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 15 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1801,8 +364,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 17 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1813,8 +376,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 11 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1825,8 +388,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 7 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1837,8 +400,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 8 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1849,8 +412,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 5 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1861,8 +424,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 13 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1873,8 +436,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 12 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1885,8 +448,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 18 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1897,8 +460,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 14 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1909,8 +472,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 6 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1921,8 +484,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 16 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1933,8 +496,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 4 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1945,8 +508,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 19 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1957,8 +520,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 2 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-17",
@@ -1969,8 +532,8 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "21h; exclusivo Movistar, dial a confirmar",
-      "src": "partidostv.com"
+      "obs": "21h; M+ Liga de Campeones 10 (e multi no dial 3)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-18",
@@ -2002,10 +565,11 @@
       "h": "Lecce",
       "a": "Inter de Milão",
       "tv": [
-        "DAZN"
+        "DAZN",
+        "Movistar+"
       ],
       "ok": 1,
-      "obs": "20h45",
+      "obs": "20h45; também M+ Vamos",
       "src": "futbolenlatv.es"
     },
     {
@@ -2226,7 +790,7 @@
         "Movistar+"
       ],
       "ok": 1,
-      "obs": "18h30; também nos canais Movistar",
+      "obs": "18h30; também Movistar Plus+ (dial 8)",
       "src": "movistarplus.es"
     },
     {
@@ -2310,11 +874,12 @@
       "a": "Mallorca",
       "tv": [
         "LaLiga TV",
-        "DAZN"
+        "DAZN",
+        "IB3"
       ],
       "ok": 1,
-      "obs": "14h; LaLiga TV Hypermotion e DAZN",
-      "src": "partidostv.com"
+      "obs": "14h; LaLiga TV Hypermotion e DAZN; em aberto na IB3 (Baleares)",
+      "src": "futbolenlatv.es"
     },
     {
       "d": "2026-12-20",
@@ -2420,11 +985,10 @@
       "h": "Arsenal",
       "a": "Manchester United",
       "tv": [
-        "DAZN",
-        "Movistar+"
+        "DAZN"
       ],
       "ok": 1,
-      "obs": "17h30; também M+ Vamos e M+ Liga de Campeones",
+      "obs": "17h30; DAZN 1. Movistar+ retirado: não consta no blog oficial da Movistar nem no futbolenlatv hoje (partidostv ainda citava M+ Vamos)",
       "src": "futbolenlatv.es"
     },
     {
@@ -2581,10 +1145,253 @@
       "h": "Chelsea",
       "a": "Aston Villa",
       "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 1,
+      "obs": "21h; também Movistar Plus+/M+ Vamos",
+      "src": "movistarplus.es"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Aston Villa",
+      "a": "Leeds United",
+      "tv": [
         "DAZN"
       ],
       "ok": 1,
-      "obs": "21h",
+      "obs": "13h30",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Tottenham Hotspur",
+      "a": "Bournemouth",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "16h",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Everton",
+      "a": "Sunderland",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "16h",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Fulham",
+      "a": "Brighton & Hove Albion",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "16h",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Ipswich Town",
+      "a": "Brentford",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "16h",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Hull City",
+      "a": "Liverpool",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "18h30",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Newcastle United",
+      "a": "Manchester City",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 1,
+      "obs": "21h; também Movistar Plus+ (dial 8) e M+ Liga de Campeones",
+      "src": "movistarplus.es"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "eng.1",
+      "h": "Coventry City",
+      "a": "Chelsea",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15h",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Nottingham Forest",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "17h30",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "eng.1",
+      "h": "Crystal Palace",
+      "a": "Arsenal",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20h",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "eng.1",
+      "h": "Tottenham Hotspur",
+      "a": "Brighton & Hove Albion",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20h30",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "eng.1",
+      "h": "Hull City",
+      "a": "Leeds United",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20h30",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "eng.1",
+      "h": "Everton",
+      "a": "Manchester City",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "21h15",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Newcastle United",
+      "a": "Nottingham Forest",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20h30",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Fulham",
+      "a": "Arsenal",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 1,
+      "obs": "20h30; também Movistar Plus+ (dial 8) e M+ Liga de Campeones",
+      "src": "movistarplus.es"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Sunderland",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20h30",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Crystal Palace",
+      "a": "Bournemouth",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20h30",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Coventry City",
+      "a": "Brentford",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20h30",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Aston Villa",
+      "a": "Liverpool",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "21h15",
+      "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Ipswich Town",
+      "a": "Chelsea",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "21h15",
       "src": "futbolenlatv.es"
     }
   ]

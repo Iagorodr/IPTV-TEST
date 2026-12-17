@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "country": "PT",
   "tz": "Europe/Lisbon",
-  "note": "Onde costuma passar em Portugal (horas de Lisboa). Pesquisado em agendas públicas e pode mudar; jogos 'prováveis' ainda sem canal confirmado para o próprio jogo.",
+  "note": "Onde costuma passar em Portugal (horas de Lisboa). Agendas consultadas a 17/12 e podem mudar; jogos 'prováveis' ainda sem canal confirmado para o próprio jogo.",
   "comps": {
     "uefa.champions": {
       "label": "Champions League",
@@ -27,7 +27,7 @@
         "DAZN",
         "Sport TV"
       ],
-      "note": "DAZN passa a maioria (Brann x Braga na DAZN 1 em 10/12); Sport TV tem a primeira escolha por jornada."
+      "note": "DAZN passa a maioria; Sport TV tem a primeira escolha por jornada (Braga x Egnatia na Sport TV 5 em 17/12)."
     },
     "por.1": {
       "label": "Liga Portugal",
@@ -36,7 +36,7 @@
         "Benfica TV",
         "TVI"
       ],
-      "note": "Sport TV tem 272 dos 306 jogos; jogos em casa do Benfica na BTV (Benfica x Braga em 14/12) e em casa do Moreirense na TVI/V+ (até 2027/28)."
+      "note": "Sport TV tem 272 dos 306 jogos; jogos em casa do Benfica na BTV (Benfica x Sporting em 29/12) e em casa do Moreirense na TVI/V+ (até 2027/28)."
     },
     "por.taca": {
       "label": "Taça de Portugal",
@@ -45,7 +45,7 @@
         "Canal 11",
         "RTP1"
       ],
-      "note": "Varia por jogo. Oitavos: 16 e 17/12 (Sport TV, Canal 11 e RTP1), 31/12 e 3/1."
+      "note": "Varia por jogo. Oitavos: 16 e 17/12 (Sport TV, Canal 11 e RTP1), Felgueiras x Estrela em 31/12 (Canal 11) e restantes em 3/1 (Sport TV)."
     },
     "por.taca_liga": {
       "label": "Taça da Liga",
@@ -67,14 +67,14 @@
       "options": [
         "DAZN"
       ],
-      "note": "DAZN passa todos os jogos."
+      "note": "DAZN passa todos os jogos. Sem jornadas entre 22/12 e 1/1; regressa a 2/1."
     },
     "ita.1": {
       "label": "Serie A",
       "options": [
         "Sport TV"
       ],
-      "note": "Sport TV tem os direitos em exclusivo."
+      "note": "Sport TV tem os direitos em exclusivo. Depois de 20/12 regressa a 2/1."
     },
     "ger.1": {
       "label": "Bundesliga",
@@ -89,7 +89,7 @@
         "Sport TV",
         "Fanatiz"
       ],
-      "note": "Sport TV tem os direitos; as agendas indicam também a Fanatiz em streaming. Pausa após 13/12, até 2/1."
+      "note": "Sport TV tem os direitos; as agendas indicam também a Fanatiz em streaming. Pausa de inverno até 2/1."
     },
     "f1": {
       "label": "Fórmula 1",
@@ -204,7 +204,7 @@
       "options": [
         "LiveModeTV"
       ],
-      "note": "LiveModeTV tem os direitos em Portugal; meia-final em 12/12 e final em 16/12."
+      "note": "LiveModeTV tem os direitos em Portugal. Edição de 2026 terminada (final em 16/12)."
     },
     "eng.league_cup": {
       "label": "Taça da Liga Inglesa",
@@ -216,1300 +216,6 @@
     }
   },
   "games": [
-    {
-      "d": "2026-12-09",
-      "comp": "fifa.intercontinental_cup",
-      "h": "Palmeiras",
-      "a": "Toluca",
-      "tv": [
-        "LiveModeTV"
-      ],
-      "ok": 1,
-      "obs": "17:00; Dérbi das Américas",
-      "src": "ondebola.com"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Bétis",
-      "a": "Como",
-      "tv": [
-        "DAZN",
-        "LiveModeTV"
-      ],
-      "ok": 1,
-      "obs": "17:45; DAZN 1",
-      "src": "ondebola.com"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Slovan Bratislava",
-      "a": "Shakhtar Donetsk",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Liverpool",
-      "a": "FC Porto",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "20:00; Sport TV 5",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Arsenal",
-      "a": "Real Madrid",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Borussia Dortmund",
-      "a": "Inter",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "PSV",
-      "a": "Atlético de Madrid",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "LASK",
-      "a": "Fenerbahçe",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Lens",
-      "a": "Bodø/Glimt",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Estugarda",
-      "a": "Lille",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Kairat Almaty",
-      "a": "Universitatea Craiova",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15:30; DAZN 1",
-      "src": "ondedabola.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Brann",
-      "a": "SC Braga",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45; DAZN 1",
-      "src": "ondebola.com"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "AZ Alkmaar",
-      "a": "Sturm Graz",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Marselha",
-      "a": "Celta de Vigo",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45; DAZN 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Rennes",
-      "a": "Dínamo Zagreb",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Anderlecht",
-      "a": "Hoffenheim",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45; DAZN 4",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Jagiellonia",
-      "a": "Crystal Palace",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Omonia",
-      "a": "Celtic",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Hapoel Beer Sheva",
-      "a": "Juventus",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45; DAZN 3",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Ararat-Armenia",
-      "a": "NEC",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Copenhaga",
-      "a": "Lugano",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Iberia 1999",
-      "a": "Estrela Vermelha",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Friburgo",
-      "a": "Panathinaikos",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Getafe",
-      "a": "Inter Club d'Escaldes",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "KuPS",
-      "a": "CSKA Sofia",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Lincoln Red Imps",
-      "a": "Midtjylland",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Riga FC",
-      "a": "Atalanta",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Trabzonspor",
-      "a": "Jablonec",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:45",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Benfica",
-      "a": "OFI Creta",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "20:00; Sport TV 5",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Real Sociedad",
-      "a": "Torreense",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00; DAZN 1",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Milan",
-      "a": "Sunderland",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00; DAZN 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Bayer Leverkusen",
-      "a": "Besiktas",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00; DAZN 3",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Lyon",
-      "a": "Union Saint-Gilloise",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Salzburgo",
-      "a": "Sparta Praga",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Lech Poznań",
-      "a": "Ferencváros",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Bournemouth",
-      "a": "Viktoria Plzeň",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Celje",
-      "a": "Olympiacos",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Levski Sofia",
-      "a": "Lillestrøm",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "AGF",
-      "a": "Twente",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Hajduk Split",
-      "a": "Nordsjælland",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Hearts",
-      "a": "Borac Banja Luka",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Egnatia",
-      "a": "Kauno Žalgiris",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Mjällby",
-      "a": "Pafos",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Sint-Truiden",
-      "a": "Ajax",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Thun",
-      "a": "Gent",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Brighton",
-      "a": "Mónaco",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00; DAZN 4",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "ger.1",
-      "h": "Hamburgo",
-      "a": "Schalke 04",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "19:30; DAZN 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "ita.1",
-      "h": "Udinese",
-      "a": "Frosinone",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "19:45; Sport TV 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "fra.1",
-      "h": "Auxerre",
-      "a": "Toulouse",
-      "tv": [
-        "Sport TV",
-        "Fanatiz"
-      ],
-      "ok": 1,
-      "obs": "19:45; Sport TV 3",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "esp.1",
-      "h": "Elche",
-      "a": "Sevilha",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00; DAZN 1",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "por.1",
-      "h": "Académico de Viseu",
-      "a": "Arouca",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "20:15; Sport TV 1",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Levante",
-      "a": "Alavés",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "13:00; DAZN 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ita.1",
-      "h": "Cagliari",
-      "a": "Veneza",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "14:00; Sport TV 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ger.1",
-      "h": "Borussia Dortmund",
-      "a": "Augsburgo",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "14:30; DAZN 3",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ger.1",
-      "h": "Colónia",
-      "a": "RB Leipzig",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "14:30",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ger.1",
-      "h": "Paderborn",
-      "a": "Elversberg",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "14:30",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ger.1",
-      "h": "Estugarda",
-      "a": "Union Berlim",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "14:30",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "eng.1",
-      "h": "Liverpool",
-      "a": "Leeds United",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15:00; DAZN 1",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Brentford",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15:00",
-      "src": "futebolnatv.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "eng.1",
-      "h": "Ipswich Town",
-      "a": "Newcastle United",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15:00",
-      "src": "futebolnatv.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Villarreal",
-      "a": "Rayo Vallecano",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15:15; DAZN 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "por.1",
-      "h": "Estoril Praia",
-      "a": "Santa Clara",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "15:30; Sport TV 1",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fra.1",
-      "h": "PSG",
-      "a": "Paris FC",
-      "tv": [
-        "Sport TV",
-        "Fanatiz"
-      ],
-      "ok": 1,
-      "obs": "16:15; Sport TV 3",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ita.1",
-      "h": "Lecce",
-      "a": "Sassuolo",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "17:00; Sport TV+",
-      "src": "tudonumclick.com"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fifa.intercontinental_cup",
-      "h": "Palmeiras",
-      "a": "Mamelodi Sundowns",
-      "tv": [
-        "LiveModeTV"
-      ],
-      "ok": 1,
-      "obs": "17:00; Challenger Cup",
-      "src": "observador.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "eng.1",
-      "h": "Manchester City",
-      "a": "Chelsea",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:30; DAZN 1",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Málaga",
-      "a": "Barcelona",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:30; DAZN 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ger.1",
-      "h": "Borussia Mönchengladbach",
-      "a": "Eintracht Frankfurt",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:30; DAZN 3",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "por.1",
-      "h": "Marítimo",
-      "a": "Rio Ave",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "18:00; Sport TV 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ita.1",
-      "h": "Como",
-      "a": "Bolonha",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "19:45; Sport TV 3",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fra.1",
-      "h": "Angers",
-      "a": "Estrasburgo",
-      "tv": [
-        "Sport TV",
-        "Fanatiz"
-      ],
-      "ok": 1,
-      "obs": "19:45; Sport TV 6",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fra.1",
-      "h": "Nice",
-      "a": "Lens",
-      "tv": [
-        "Sport TV",
-        "Fanatiz"
-      ],
-      "ok": 1,
-      "obs": "19:45; Sport TV 7",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fra.1",
-      "h": "Brest",
-      "a": "Troyes",
-      "tv": [
-        "Sport TV",
-        "Fanatiz"
-      ],
-      "ok": 1,
-      "obs": "19:45; canal Sport TV por indicar",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fra.1",
-      "h": "Le Havre",
-      "a": "Le Mans",
-      "tv": [
-        "Sport TV",
-        "Fanatiz"
-      ],
-      "ok": 1,
-      "obs": "19:45; canal Sport TV por indicar",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Betis",
-      "a": "Racing Santander",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00; DAZN 1",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "por.1",
-      "h": "Gil Vicente",
-      "a": "Sporting",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "20:30; Sport TV 1",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ufc",
-      "h": "UFC 335: Oliveira x Lopes",
-      "a": "Card principal",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 0,
-      "obs": "madrugada de sábado para domingo, card principal às 02:00; canal Sport TV por confirmar",
-      "src": "ufc.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ita.1",
-      "h": "Lazio",
-      "a": "Roma",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "11:30; Sport TV 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Atlético de Madrid",
-      "a": "Valência",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "13:00; DAZN 3",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Arsenal",
-      "a": "Bournemouth",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "14:00; DAZN 1",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Sunderland",
-      "a": "Nottingham Forest",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "14:00",
-      "src": "futebolnatv.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Brighton",
-      "a": "Everton",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "14:00; DAZN 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ita.1",
-      "h": "Inter",
-      "a": "Torino",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "14:00; Sport TV 3",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "fra.1",
-      "h": "Lorient",
-      "a": "Lille",
-      "tv": [
-        "Sport TV",
-        "Fanatiz"
-      ],
-      "ok": 1,
-      "obs": "14:00; Sport TV 5",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ger.1",
-      "h": "Mainz",
-      "a": "Friburgo",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "14:30",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Deportivo La Coruña",
-      "a": "Athletic Bilbao",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15:15; DAZN 3",
-      "src": "tudonumclick.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "por.1",
-      "h": "Casa Pia",
-      "a": "Nacional",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "15:30; Sport TV 1",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "por.1",
-      "h": "Moreirense",
-      "a": "Famalicão",
-      "tv": [
-        "TVI"
-      ],
-      "ok": 1,
-      "obs": "15:30; TVI/V+",
-      "src": "bolanarede.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "fra.1",
-      "h": "Rennes",
-      "a": "Mónaco",
-      "tv": [
-        "Sport TV",
-        "Fanatiz"
-      ],
-      "ok": 1,
-      "obs": "16:15; Sport TV 3",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Aston Villa",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "16:30; DAZN 1",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ger.1",
-      "h": "Hoffenheim",
-      "a": "Bayern Munique",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "16:30; DAZN 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ita.1",
-      "h": "Parma",
-      "a": "Fiorentina",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "17:00; Sport TV+",
-      "src": "tudonumclick.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Real Sociedad",
-      "a": "Getafe",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17:30; DAZN 3",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "por.1",
-      "h": "Vitória SC",
-      "a": "Alverca",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "18:00; Sport TV 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ger.1",
-      "h": "Werder Bremen",
-      "a": "Bayer Leverkusen",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "18:30; DAZN 4",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "Manchester United",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "19:00; DAZN 1",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ita.1",
-      "h": "Nápoles",
-      "a": "Milan",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "19:45; Sport TV 4",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "fra.1",
-      "h": "Lyon",
-      "a": "Marselha",
-      "tv": [
-        "Sport TV",
-        "Fanatiz"
-      ],
-      "ok": 1,
-      "obs": "19:45; Sport TV 7",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Real Madrid",
-      "a": "Osasuna",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00; DAZN 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "por.1",
-      "h": "FC Porto",
-      "a": "Estrela da Amadora",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "20:30; Sport TV 1",
-      "src": "ondebola.com"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "ita.1",
-      "h": "Atalanta",
-      "a": "Génova",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "17:30; Sport TV 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "ita.1",
-      "h": "Juventus",
-      "a": "Monza",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "19:45; Sport TV 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "eng.1",
-      "h": "Hull City",
-      "a": "Tottenham",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00; DAZN 1",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "esp.1",
-      "h": "Espanyol",
-      "a": "Celta de Vigo",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20:00; DAZN 2",
-      "src": "diadejogo.pt"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "por.1",
-      "h": "Benfica",
-      "a": "SC Braga",
-      "tv": [
-        "Benfica TV"
-      ],
-      "ok": 1,
-      "obs": "20:15; jogo em casa do Benfica, na BTV",
-      "src": "ondebola.com"
-    },
-    {
-      "d": "2026-12-15",
-      "comp": "eng.league_cup",
-      "h": "Manchester City",
-      "a": "Bradford City",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "20:00; Sport TV 1",
-      "src": "ondedabola.pt"
-    },
-    {
-      "d": "2026-12-15",
-      "comp": "ita.coppa_italia",
-      "h": "Bolonha",
-      "a": "Palermo",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "20:00; Sport TV 2",
-      "src": "ondedabola.pt"
-    },
     {
       "d": "2026-12-16",
       "comp": "por.taca",
@@ -1526,12 +232,13 @@
       "d": "2026-12-16",
       "comp": "fifa.intercontinental_cup",
       "h": "PSG",
-      "a": "Vencedor da Challenger Cup",
+      "a": "Mamelodi Sundowns",
       "tv": [
-        "LiveModeTV"
+        "LiveModeTV",
+        "Fanatiz"
       ],
       "ok": 1,
-      "obs": "16:00; final",
+      "obs": "16:00; final (uma agenda indica Fanatiz)",
       "src": "observador.pt"
     },
     {
@@ -1566,9 +273,9 @@
       "tv": [
         "Sport TV"
       ],
-      "ok": 0,
-      "obs": "20:00; canal ainda não anunciado; Sport TV tem passado a prova",
-      "src": "footballwebpages.co.uk"
+      "ok": 1,
+      "obs": "20:00; Sport TV 3",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-16",
@@ -1579,8 +286,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "20:00; canal Sport TV por indicar",
-      "src": "fanpage.it"
+      "obs": "20:00; Sport TV 4",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-16",
@@ -1604,8 +311,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "19:00; oitavos de final",
-      "src": "abola.pt"
+      "obs": "19:00; oitavos de final; Sport TV 1",
+      "src": "diadejogo.pt"
     },
     {
       "d": "2026-12-17",
@@ -1613,11 +320,11 @@
       "h": "SC Braga",
       "a": "Egnatia",
       "tv": [
-        "DAZN"
+        "Sport TV"
       ],
-      "ok": 0,
-      "obs": "20:00; DAZN passa a maioria dos jogos, canal ainda não anunciado",
-      "src": "uefa.com"
+      "ok": 1,
+      "obs": "20:00; Sport TV 5",
+      "src": "diadejogo.pt"
     },
     {
       "d": "2026-12-17",
@@ -1627,9 +334,213 @@
       "tv": [
         "Sport TV"
       ],
-      "ok": 0,
-      "obs": "20:00; canal ainda não anunciado; Sport TV tem passado a prova",
-      "src": "footballwebpages.co.uk"
+      "ok": 1,
+      "obs": "20:00; Sport TV (agendas divergem no número: 3 ou 6)",
+      "src": "tudonumclick.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Ajax",
+      "a": "Getafe",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00; DAZN 1",
+      "src": "diadejogo.pt"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Panathinaikos",
+      "a": "Brighton",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00; DAZN 2",
+      "src": "diadejogo.pt"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Atalanta",
+      "a": "Mjällby",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00; DAZN 3",
+      "src": "diadejogo.pt"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Estrela Vermelha",
+      "a": "Trabzonspor",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00; DAZN 4",
+      "src": "diadejogo.pt"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Mónaco",
+      "a": "Lincoln Red Imps",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00",
+      "src": "diadejogo.pt"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Lugano",
+      "a": "Sint-Truiden",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00",
+      "src": "diadejogo.pt"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Inter Club d'Escaldes",
+      "a": "AGF",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00",
+      "src": "diadejogo.pt"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Borac Banja Luka",
+      "a": "Riga FC",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00",
+      "src": "diadejogo.pt"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Kauno Žalgiris",
+      "a": "Friburgo",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00",
+      "src": "diadejogo.pt"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Twente",
+      "a": "Kairat Almaty",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00",
+      "src": "diadejogo.pt"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Jablonec",
+      "a": "Iberia 1999",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00",
+      "src": "diadejogo.pt"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Midtjylland",
+      "a": "Hajduk Split",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00",
+      "src": "diadejogo.pt"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Nordsjælland",
+      "a": "KuPS",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00",
+      "src": "diadejogo.pt"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Pafos",
+      "a": "Hearts",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00",
+      "src": "diadejogo.pt"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "CSKA Sofia",
+      "a": "Thun",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00",
+      "src": "diadejogo.pt"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Universitatea Craiova",
+      "a": "Copenhaga",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00",
+      "src": "diadejogo.pt"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Gent",
+      "a": "Brann",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00",
+      "src": "diadejogo.pt"
     },
     {
       "d": "2026-12-17",
@@ -1641,8 +552,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "20:45; oitavos de final",
-      "src": "abola.pt"
+      "obs": "20:45; oitavos de final; RTP1 e Sport TV 2",
+      "src": "diadejogo.pt"
     },
     {
       "d": "2026-12-18",
@@ -1653,8 +564,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "17:30",
-      "src": "digital-news.it"
+      "obs": "17:30; Sport TV 1",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-18",
@@ -1665,8 +576,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "19:30",
-      "src": "fussballdaten.de"
+      "obs": "19:30; DAZN 1",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-18",
@@ -1677,8 +588,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "19:45",
-      "src": "digital-news.it"
+      "obs": "19:45; Sport TV 2",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-19",
@@ -1689,8 +600,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "12:30",
-      "src": "101greatgoals.com"
+      "obs": "12:30; DAZN 1",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-19",
@@ -1701,8 +612,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "13:00",
-      "src": "eldesmarque.com"
+      "obs": "13:00; DAZN 2",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-19",
@@ -1713,8 +624,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "14:00",
-      "src": "digital-news.it"
+      "obs": "14:00; Sport TV 1",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-19",
@@ -1725,8 +636,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "14:30",
-      "src": "fussballdaten.de"
+      "obs": "14:30; DAZN 3",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-19",
@@ -1773,8 +684,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "15:00",
-      "src": "101greatgoals.com"
+      "obs": "15:00; DAZN 4",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-19",
@@ -1797,8 +708,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "15:00",
-      "src": "101greatgoals.com"
+      "obs": "15:00; DAZN 1",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-19",
@@ -1809,8 +720,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "15:15",
-      "src": "eldesmarque.com"
+      "obs": "15:15; DAZN 2",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-19",
@@ -1821,8 +732,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "17:00",
-      "src": "digital-news.it"
+      "obs": "17:00; Sport TV 1",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-19",
@@ -1833,8 +744,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "17:30",
-      "src": "101greatgoals.com"
+      "obs": "17:30; DAZN 1",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-19",
@@ -1845,8 +756,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "17:30",
-      "src": "eldesmarque.com"
+      "obs": "17:30; DAZN 2",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-19",
@@ -1857,8 +768,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "17:30",
-      "src": "fussballdaten.de"
+      "obs": "17:30; DAZN 3",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-19",
@@ -1869,8 +780,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "18:00",
-      "src": "record.pt"
+      "obs": "18:00; Sport TV 2",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-19",
@@ -1881,8 +792,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "19:45",
-      "src": "digital-news.it"
+      "obs": "19:45; Sport TV 3",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-19",
@@ -1893,8 +804,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "20:00",
-      "src": "eldesmarque.com"
+      "obs": "20:00; DAZN 1",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-19",
@@ -1905,8 +816,32 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "20:30",
-      "src": "record.pt"
+      "obs": "20:30; Sport TV 1",
+      "src": "tudonumclick.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Fiorentina",
+      "a": "Bolonha",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "11:30; Sport TV 2",
+      "src": "tudonumclick.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Rayo Vallecano",
+      "a": "Málaga",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "13:00; DAZN 2",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-20",
@@ -1918,31 +853,7 @@
       ],
       "ok": 1,
       "obs": "14:00; remarcado para 20/12",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-20",
-      "comp": "ita.1",
-      "h": "Fiorentina",
-      "a": "Bolonha",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "11:30",
-      "src": "digital-news.it"
-    },
-    {
-      "d": "2026-12-20",
-      "comp": "esp.1",
-      "h": "Rayo Vallecano",
-      "a": "Málaga",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "13:00",
-      "src": "eldesmarque.com"
+      "src": "diadejogo.pt"
     },
     {
       "d": "2026-12-20",
@@ -1953,8 +864,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "14:00",
-      "src": "101greatgoals.com"
+      "obs": "14:00; DAZN 1",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-20",
@@ -1966,7 +877,7 @@
       ],
       "ok": 1,
       "obs": "14:00",
-      "src": "101greatgoals.com"
+      "src": "diadejogo.pt"
     },
     {
       "d": "2026-12-20",
@@ -1977,8 +888,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "14:00",
-      "src": "digital-news.it"
+      "obs": "14:00; Sport TV 3",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-20",
@@ -1989,8 +900,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "14:00",
-      "src": "digital-news.it"
+      "obs": "14:00; Sport TV 2",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-20",
@@ -2001,8 +912,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "14:30",
-      "src": "fussballdaten.de"
+      "obs": "14:30; DAZN 3",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-20",
@@ -2013,8 +924,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "15:15",
-      "src": "eldesmarque.com"
+      "obs": "15:15; DAZN 2",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-20",
@@ -2025,8 +936,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "15:30",
-      "src": "record.pt"
+      "obs": "15:30; Sport TV 1",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-20",
@@ -2037,8 +948,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "16:30",
-      "src": "101greatgoals.com"
+      "obs": "16:30; DAZN 1",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-20",
@@ -2049,8 +960,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "16:30",
-      "src": "fussballdaten.de"
+      "obs": "16:30; DAZN 3",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-20",
@@ -2061,8 +972,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "17:00",
-      "src": "digital-news.it"
+      "obs": "17:00; Sport TV 6",
+      "src": "diadejogo.pt"
     },
     {
       "d": "2026-12-20",
@@ -2073,8 +984,20 @@
         "DAZN"
       ],
       "ok": 1,
+      "obs": "17:30; DAZN 2",
+      "src": "tudonumclick.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Getafe",
+      "a": "Levante",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
       "obs": "17:30",
-      "src": "eldesmarque.com"
+      "src": "diadejogo.pt"
     },
     {
       "d": "2026-12-20",
@@ -2085,8 +1008,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "18:00",
-      "src": "record.pt"
+      "obs": "18:00; Sport TV 2",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-20",
@@ -2097,8 +1020,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "18:30",
-      "src": "fussballdaten.de"
+      "obs": "18:30; DAZN 3",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-20",
@@ -2109,8 +1032,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "19:45",
-      "src": "digital-news.it"
+      "obs": "19:45; Sport TV 4",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-20",
@@ -2121,8 +1044,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "20:00",
-      "src": "eldesmarque.com"
+      "obs": "20:00; DAZN 1",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-20",
@@ -2133,8 +1056,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "20:30",
-      "src": "record.pt"
+      "obs": "20:30; Sport TV 1",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-21",
@@ -2145,8 +1068,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "18:45",
-      "src": "ondebola.com"
+      "obs": "18:45; Sport TV 2",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-21",
@@ -2157,8 +1080,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "20:00",
-      "src": "skysports.com"
+      "obs": "20:00; DAZN 1",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-21",
@@ -2169,8 +1092,8 @@
         "DAZN"
       ],
       "ok": 1,
-      "obs": "20:00",
-      "src": "eldesmarque.com"
+      "obs": "20:00; DAZN 2",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-21",
@@ -2181,8 +1104,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "20:45",
-      "src": "ondebola.com"
+      "obs": "20:45; Sport TV 1",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-22",
@@ -2193,8 +1116,8 @@
         "Sport TV"
       ],
       "ok": 1,
-      "obs": "18:45",
-      "src": "record.pt"
+      "obs": "18:45; Sport TV 2",
+      "src": "tudonumclick.com"
     },
     {
       "d": "2026-12-22",
@@ -2205,8 +1128,344 @@
         "Sport TV"
       ],
       "ok": 1,
+      "obs": "20:45; Sport TV 1",
+      "src": "tudonumclick.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Aston Villa",
+      "a": "Leeds United",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "12:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Everton",
+      "a": "Sunderland",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "15:00; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Fulham",
+      "a": "Brighton",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "15:00; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Ipswich Town",
+      "a": "Brentford",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "15:00; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Tottenham",
+      "a": "Bournemouth",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "15:00; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Hull City",
+      "a": "Liverpool",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "17:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Newcastle United",
+      "a": "Manchester City",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:00; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "eng.1",
+      "h": "Coventry City",
+      "a": "Chelsea",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "14:00; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "por.1",
+      "h": "Santa Clara",
+      "a": "Estrela da Amadora",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 0,
+      "obs": "15:30; canal não listado nas agendas; a Sport TV detém os direitos deste mandante",
+      "src": "abola.pt"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Nottingham Forest",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "16:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "eng.1",
+      "h": "Crystal Palace",
+      "a": "Arsenal",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:00; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-28",
+      "comp": "por.1",
+      "h": "Marítimo",
+      "a": "SC Braga",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 0,
+      "obs": "18:00; canal não listado nas agendas; a Sport TV detém os direitos deste mandante",
+      "src": "abola.pt"
+    },
+    {
+      "d": "2026-12-28",
+      "comp": "por.1",
+      "h": "Gil Vicente",
+      "a": "Arouca",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 0,
+      "obs": "18:45; canal não listado nas agendas; a Sport TV detém os direitos deste mandante",
+      "src": "abola.pt"
+    },
+    {
+      "d": "2026-12-28",
+      "comp": "por.1",
+      "h": "FC Porto",
+      "a": "Nacional",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
       "obs": "20:45",
       "src": "ondebola.com"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "por.1",
+      "h": "Casa Pia",
+      "a": "Famalicão",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 0,
+      "obs": "18:45; canal não listado nas agendas; a Sport TV detém os direitos deste mandante",
+      "src": "abola.pt"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "eng.1",
+      "h": "Hull City",
+      "a": "Leeds United",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "eng.1",
+      "h": "Tottenham",
+      "a": "Brighton",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "eng.1",
+      "h": "Everton",
+      "a": "Manchester City",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:15; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "por.1",
+      "h": "Benfica",
+      "a": "Sporting",
+      "tv": [
+        "Benfica TV"
+      ],
+      "ok": 1,
+      "obs": "20:45; dérbi, na BTV",
+      "src": "ondebola.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Coventry City",
+      "a": "Brentford",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Crystal Palace",
+      "a": "Bournemouth",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Fulham",
+      "a": "Arsenal",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Sunderland",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Newcastle United",
+      "a": "Nottingham Forest",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "por.1",
+      "h": "Estoril Praia",
+      "a": "Alverca",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 0,
+      "obs": "20:15; canal não listado nas agendas; a Sport TV detém os direitos deste mandante",
+      "src": "abola.pt"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Aston Villa",
+      "a": "Liverpool",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:15; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Ipswich Town",
+      "a": "Chelsea",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:15; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2026-12-31",
+      "comp": "por.taca",
+      "h": "Felgueiras",
+      "a": "Estrela da Amadora",
+      "tv": [
+        "Canal 11"
+      ],
+      "ok": 1,
+      "obs": "11:00; oitavos de final",
+      "src": "fpf.pt"
     }
   ]
 }

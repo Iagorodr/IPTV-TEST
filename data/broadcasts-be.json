@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "country": "BE",
   "tz": "Europe/Brussels",
-  "note": "Verificado em 10/12/2026. Jupiler Pro League: DAZN (também via Telenet e Pickx). Premier League e Bundesliga: Play Sports (Telenet). Croky Cup volta em 2-4/02/2027.",
+  "note": "Verificado em 17/12/2026. Jupiler Pro League: DAZN. Premier League e Bundesliga: Play Sports (Telenet/VOO). Gent e Sint-Truiden em 17/12 em aberto na VRT/RTBF. Croky Cup volta em 2-4/02/2027.",
   "comps": {
     "bel.1": {
       "label": "Jupiler Pro League",
@@ -11,7 +11,7 @@
         "Pickx",
         "Telenet"
       ],
-      "note": "DAZN transmite os jogos (canais DAZN Pro League); acesso também por Pickx, Telenet e Orange. Rodadas de 11-13/12 e 18-20/12 conferidas no calendário do Pickx; a seguinte é em 26-27/12."
+      "note": "DAZN transmite os jogos (canais DAZN Pro League); acesso também por Pickx, Telenet e Orange. Rodadas de 18-20/12 e 26-27/12; depois só em janeiro."
     },
     "bel.cup": {
       "label": "Croky Cup",
@@ -33,25 +33,31 @@
       "label": "Europa League",
       "options": [
         "Telenet",
-        "Pickx"
+        "VOO Sport",
+        "Pickx",
+        "RTBF",
+        "VRT"
       ],
-      "note": "Telenet/Play Sports e Pickx (guia callmepower.be). Em 10/12 os jogos de Anderlecht e Union passam em aberto na VRT (Canvas) e RTBF (Tipik)."
+      "note": "Play Sports (Telenet) e VOO Sport (opção Orange); Pickx segundo guia callmepower.be. Jogos belgas costumam passar em aberto na VRT e RTBF. Próxima rodada em janeiro."
     },
     "uefa.europa.conf": {
       "label": "Conference League",
       "options": [
         "Telenet",
+        "VOO Sport",
+        "RTBF",
+        "VRT",
         "Pickx"
       ],
-      "note": "Telenet/Play Sports; Pickx apenas segundo guia callmepower.be. VRT e RTBF às vezes mostram um jogo belga em aberto. Rodadas em 10/12 e 17/12."
+      "note": "Play Sports (Telenet) e VOO Sport; em 17/12 Gent e Sint-Truiden passam em aberto na VRT e RTBF. Pickx só segundo guia callmepower.be."
     },
     "eng.1": {
       "label": "Premier League",
       "options": [
         "Telenet",
-        "Orange Sports"
+        "VOO Sport"
       ],
-      "note": "Play Sports (Telenet) tem os direitos na Bélgica; Proximus informou (jun/2026) que Pickx não tem mais Premier League. Orange Sports mantido; um guia cita DAZN, não confirmado pelas grades."
+      "note": "Play Sports (Telenet) tem os direitos; no VOO, via opção Orange Sports/VOO Sport (callmepower.be, dez/2026). Pickx não tem mais Premier League. Rodadas de 26-27 e 29-30/12."
     },
     "esp.1": {
       "label": "LaLiga",
@@ -60,7 +66,7 @@
         "Pickx",
         "Telenet"
       ],
-      "note": "LaLiga no DAZN; Pickx Sports tem uma seleção de jogos nos canais DAZN e a Telenet vende via DAZN Total (Proximus e Telenet, 2026)."
+      "note": "LaLiga no DAZN; Pickx Sports tem uma seleção de jogos nos canais DAZN e a Telenet vende via DAZN Total. Pausa de inverno de 22/12 a 02/01."
     },
     "ita.1": {
       "label": "Serie A",
@@ -69,15 +75,15 @@
         "Pickx",
         "Telenet"
       ],
-      "note": "Serie A no DAZN; Pickx Sports tem uma seleção de jogos nos canais DAZN e a Telenet vende via DAZN Total (Proximus e Telenet, 2026)."
+      "note": "Serie A no DAZN; Pickx Sports tem uma seleção de jogos nos canais DAZN e a Telenet vende via DAZN Total. Próxima rodada em 2-3/01/2027."
     },
     "ger.1": {
       "label": "Bundesliga",
       "options": [
         "Telenet",
-        "Orange Sports"
+        "VOO Sport"
       ],
-      "note": "Play Sports (Telenet) com direitos exclusivos até 2028/29 (press.telenet.be); Orange Sports mantido como possível distribuidor."
+      "note": "Play Sports (Telenet), direitos até 2028/29; no VOO via opção Orange Sports/VOO Sport. Pausa de inverno depois de 20/12."
     },
     "fra.1": {
       "label": "Ligue 1",
@@ -86,7 +92,7 @@
         "Pickx",
         "Telenet"
       ],
-      "note": "Ligue 1 no DAZN; Pickx Sports tem uma seleção de jogos nos canais DAZN e a Telenet vende via DAZN Total (Proximus e Telenet, 2026)."
+      "note": "Ligue 1 no DAZN; Pickx Sports tem uma seleção de jogos nos canais DAZN e a Telenet vende via DAZN Total. Próxima rodada em 2-3/01/2027."
     },
     "f1": {
       "label": "Fórmula 1",
@@ -103,7 +109,7 @@
         "Eurosport",
         "Telenet"
       ],
-      "note": "Grand Slams no Eurosport (callmepower.be); ATP e WTA no Play Sports (Telenet), line-up 2026/27 (decodetv, ago/2026). Next Gen ATP Finals (até 13/12) no Eurosport 2 segundo o Pickx."
+      "note": "Grand Slams no Eurosport (callmepower.be); ATP e WTA no Play Sports (Telenet), line-up 2026/27. Sem torneios relevantes até 31/12; temporada 2027 começa em janeiro."
     },
     "fifa.friendly": {
       "label": "Amistosos de seleções",
@@ -189,653 +195,6 @@
   },
   "games": [
     {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Real Betis",
-      "a": "Como",
-      "tv": [
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "Pickx+ Sports 2; Play Sports pelos direitos.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Arsenal",
-      "a": "Real Madrid",
-      "tv": [
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "Pickx+ Sports 2; Play Sports pelos direitos.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Slovan Bratislava",
-      "a": "Shakhtar Donetsk",
-      "tv": [
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "Pickx+ Sports 3; Play Sports pelos direitos.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Borussia Dortmund",
-      "a": "Inter",
-      "tv": [
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "Pickx+ Sports 3; Play Sports pelos direitos.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "PSV",
-      "a": "Atlético de Madrid",
-      "tv": [
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "Pickx+ Sports 4; Play Sports pelos direitos.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Liverpool",
-      "a": "Porto",
-      "tv": [
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "Pickx+ Sports 5; Play Sports pelos direitos.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Stuttgart",
-      "a": "Lille",
-      "tv": [
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "Pickx+ Sports 6; Play Sports pelos direitos.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "LASK",
-      "a": "Fenerbahçe",
-      "tv": [
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "Pickx+ Sports 7; Play Sports pelos direitos.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-09",
-      "comp": "uefa.champions",
-      "h": "Lens",
-      "a": "Bodø/Glimt",
-      "tv": [
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "Pickx+ Sports 8; Play Sports pelos direitos.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Anderlecht",
-      "a": "Hoffenheim",
-      "tv": [
-        "VRT",
-        "RTBF"
-      ],
-      "ok": 1,
-      "obs": "18h45; VRT (Canvas, depois Ketnet) e RTBF Tipik/Auvio, em aberto.",
-      "src": "voetbalnieuws.be"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Lyon",
-      "a": "Union Saint-Gilloise",
-      "tv": [
-        "VRT",
-        "RTBF"
-      ],
-      "ok": 1,
-      "obs": "21h; VRT Canvas e RTBF Tipik/Auvio, em aberto.",
-      "src": "voetbalnieuws.be"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Thun",
-      "a": "Gent",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "21h; Play Sports 5.",
-      "src": "press.telenet.be"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Sint-Truiden",
-      "a": "Ajax",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "21h; Play Sports 4.",
-      "src": "press.telenet.be"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Riga FC",
-      "a": "Atalanta",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "18h45; Play Sports 4.",
-      "src": "press.telenet.be"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa.conf",
-      "h": "Brighton",
-      "a": "Monaco",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "21h; Play Sports 6.",
-      "src": "press.telenet.be"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "uefa.europa",
-      "h": "Milan",
-      "a": "Sunderland",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "21h; Play Sports 7.",
-      "src": "press.telenet.be"
-    },
-    {
-      "d": "2026-12-10",
-      "comp": "tennis",
-      "h": "Next Gen ATP Finals",
-      "a": "Reggio Calabria",
-      "tv": [
-        "Eurosport"
-      ],
-      "ok": 1,
-      "obs": "Eurosport 2.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "bel.1",
-      "h": "Genk",
-      "a": "OH Leuven",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "20h45; DAZN Pro League 1.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-11",
-      "comp": "tennis",
-      "h": "Next Gen ATP Finals",
-      "a": "Reggio Calabria",
-      "tv": [
-        "Eurosport"
-      ],
-      "ok": 1,
-      "obs": "Eurosport 2.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "esp.1",
-      "h": "Málaga",
-      "a": "Barcelona",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "DAZN 2.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "fra.1",
-      "h": "PSG",
-      "a": "Paris FC",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "DAZN 1.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "bel.1",
-      "h": "Kortrijk",
-      "a": "Lommel",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "16h; DAZN Pro League 1.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "bel.1",
-      "h": "La Louvière",
-      "a": "Antwerp",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "18h15; DAZN Pro League 1.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "bel.1",
-      "h": "Zulte Waregem",
-      "a": "Standard de Liège",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "20h45; DAZN Pro League 1.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "bel.1",
-      "h": "Beveren",
-      "a": "Cercle Brugge",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "20h45; DAZN Pro League 2.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "tennis",
-      "h": "Next Gen ATP Finals",
-      "a": "Reggio Calabria",
-      "tv": [
-        "Eurosport"
-      ],
-      "ok": 1,
-      "obs": "Eurosport 2.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "ger.1",
-      "h": "Borussia Dortmund",
-      "a": "Augsburg",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "15h30; Play Sports 2.",
-      "src": "telenet.be"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "eng.1",
-      "h": "Liverpool",
-      "a": "Leeds United",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "16h; Play Sports 1.",
-      "src": "telenet.be"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "eng.1",
-      "h": "Manchester City",
-      "a": "Chelsea",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "18h30; Play Sports 1.",
-      "src": "telenet.be"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Brentford",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "16h; Play Sports (detentor na Bélgica); canal ainda não informado.",
-      "src": "101greatgoals.com"
-    },
-    {
-      "d": "2026-12-12",
-      "comp": "eng.1",
-      "h": "Ipswich Town",
-      "a": "Newcastle United",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "16h; Play Sports (detentor na Bélgica); canal ainda não informado.",
-      "src": "101greatgoals.com"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Atlético de Madrid",
-      "a": "Valencia",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "DAZN 2.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "esp.1",
-      "h": "Real Madrid",
-      "a": "Osasuna",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "DAZN 2.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ita.1",
-      "h": "Lazio",
-      "a": "Roma",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "DAZN 1.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ita.1",
-      "h": "Inter",
-      "a": "Torino",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "DAZN 1.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ita.1",
-      "h": "Napoli",
-      "a": "Milan",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "DAZN 1.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "fra.1",
-      "h": "Rennes",
-      "a": "Monaco",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "DAZN 2.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "bel.1",
-      "h": "Anderlecht",
-      "a": "Charleroi",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "13h30; DAZN Pro League 1.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "bel.1",
-      "h": "Club Brugge",
-      "a": "Westerlo",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "16h; DAZN Pro League 1.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "bel.1",
-      "h": "Mechelen",
-      "a": "Union Saint-Gilloise",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "18h30; DAZN Pro League 1.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "bel.1",
-      "h": "Gent",
-      "a": "Sint-Truiden",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "19h15; DAZN Pro League 2.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "tennis",
-      "h": "Next Gen ATP Finals",
-      "a": "Reggio Calabria",
-      "tv": [
-        "Eurosport"
-      ],
-      "ok": 1,
-      "obs": "Eurosport 2.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "ger.1",
-      "h": "Hoffenheim",
-      "a": "Bayern de Munique",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "17h30; Play Sports 2.",
-      "src": "telenet.be"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Arsenal",
-      "a": "Bournemouth",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "15h; Play Sports 1.",
-      "src": "telenet.be"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Brighton",
-      "a": "Everton",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "15h; Play Sports 2.",
-      "src": "telenet.be"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Aston Villa",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "17h30; Play Sports 1.",
-      "src": "telenet.be"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "Manchester United",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "20h; Play Sports 1.",
-      "src": "telenet.be"
-    },
-    {
-      "d": "2026-12-13",
-      "comp": "eng.1",
-      "h": "Sunderland",
-      "a": "Nottingham Forest",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "15h; Play Sports (detentor na Bélgica); canal ainda não informado.",
-      "src": "101greatgoals.com"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "ita.1",
-      "h": "Juventus",
-      "a": "Monza",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "DAZN 1.",
-      "src": "sports.pickx.be"
-    },
-    {
-      "d": "2026-12-14",
-      "comp": "eng.1",
-      "h": "Hull City",
-      "a": "Tottenham",
-      "tv": [
-        "Telenet"
-      ],
-      "ok": 1,
-      "obs": "21h; Play Sports (detentor na Bélgica); canal ainda não informado.",
-      "src": "101greatgoals.com"
-    },
-    {
       "d": "2026-12-16",
       "comp": "ita.coppa_italia",
       "h": "Napoli",
@@ -855,11 +214,12 @@
       "h": "Gent",
       "a": "Brann",
       "tv": [
-        "Telenet"
+        "VRT",
+        "RTBF"
       ],
-      "ok": 0,
-      "obs": "21h; provável Play Sports pelos direitos; canal ainda não publicado. RTBF Auvio prevê Conference sem citar o jogo.",
-      "src": "ziggo.nl"
+      "ok": 1,
+      "obs": "21h; em aberto na Ketnet/VRT MAX (desde 20h50) e na Tipik/Auvio.",
+      "src": "dhnet.be"
     },
     {
       "d": "2026-12-17",
@@ -867,11 +227,73 @@
       "h": "Lugano",
       "a": "Sint-Truiden",
       "tv": [
+        "VRT",
+        "RTBF"
+      ],
+      "ok": 1,
+      "obs": "21h; em aberto na VRT Canvas e no RTBF Auvio.",
+      "src": "dhnet.be"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Ajax",
+      "a": "Getafe",
+      "tv": [
         "Telenet"
       ],
-      "ok": 0,
-      "obs": "21h; provável Play Sports pelos direitos; canal ainda não publicado.",
-      "src": "ziggo.nl"
+      "ok": 1,
+      "obs": "21h; Play Sports 4.",
+      "src": "www2.telenet.be"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Panathinaikos",
+      "a": "Brighton",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 1,
+      "obs": "21h; Play Sports Golf; VOOsport World 1.",
+      "src": "dhnet.be"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Crvena Zvezda",
+      "a": "Trabzonspor",
+      "tv": [
+        "Telenet"
+      ],
+      "ok": 1,
+      "obs": "21h; Play Sports 6.",
+      "src": "www2.telenet.be"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Twente",
+      "a": "Kairat",
+      "tv": [
+        "Telenet"
+      ],
+      "ok": 1,
+      "obs": "21h; Play Sports 5.",
+      "src": "www2.telenet.be"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Atalanta",
+      "a": "Mjällby",
+      "tv": [
+        "VOO Sport"
+      ],
+      "ok": 1,
+      "obs": "21h; VOOsport World 2.",
+      "src": "dhnet.be"
     },
     {
       "d": "2026-12-18",
@@ -879,11 +301,12 @@
       "h": "Bayern de Munique",
       "a": "Werder Bremen",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
       "ok": 1,
-      "obs": "20h30; Play Sports (direitos exclusivos); canal ainda não informado.",
-      "src": "fussballdaten.de"
+      "obs": "20h30; Play Sports 1 (VOO: via opção Orange/VOO Sport).",
+      "src": "www2.telenet.be"
     },
     {
       "d": "2026-12-18",
@@ -919,10 +342,11 @@
       "h": "Bayer Leverkusen",
       "a": "Eintracht Frankfurt",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
-      "ok": 1,
-      "obs": "15h30; Play Sports (direitos exclusivos); canal ainda não informado.",
+      "ok": 0,
+      "obs": "15h30; provável Play Sports, detentor exclusivo na Bélgica; canal deste jogo não publicado.",
       "src": "fussballdaten.de"
     },
     {
@@ -931,10 +355,11 @@
       "h": "Augsburg",
       "a": "Paderborn",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
-      "ok": 1,
-      "obs": "15h30; Play Sports (direitos exclusivos); canal ainda não informado.",
+      "ok": 0,
+      "obs": "15h30; provável Play Sports, detentor exclusivo na Bélgica; canal deste jogo não publicado.",
       "src": "fussballdaten.de"
     },
     {
@@ -943,10 +368,11 @@
       "h": "Mainz 05",
       "a": "Köln",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
-      "ok": 1,
-      "obs": "15h30; Play Sports (direitos exclusivos); canal ainda não informado.",
+      "ok": 0,
+      "obs": "15h30; provável Play Sports, detentor exclusivo na Bélgica; canal deste jogo não publicado.",
       "src": "fussballdaten.de"
     },
     {
@@ -955,10 +381,11 @@
       "h": "Elversberg",
       "a": "Hamburger SV",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
-      "ok": 1,
-      "obs": "15h30; Play Sports (direitos exclusivos); canal ainda não informado.",
+      "ok": 0,
+      "obs": "15h30; provável Play Sports, detentor exclusivo na Bélgica; canal deste jogo não publicado.",
       "src": "fussballdaten.de"
     },
     {
@@ -967,11 +394,12 @@
       "h": "RB Leipzig",
       "a": "Borussia Dortmund",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
       "ok": 1,
-      "obs": "18h30; Play Sports (direitos exclusivos); canal ainda não informado.",
-      "src": "fussballdaten.de"
+      "obs": "18h30; Play Sports 2 (VOO: via opção Orange/VOO Sport).",
+      "src": "www2.telenet.be"
     },
     {
       "d": "2026-12-19",
@@ -979,11 +407,12 @@
       "h": "Brentford",
       "a": "Newcastle United",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
       "ok": 1,
-      "obs": "13h30; Play Sports (detentor na Bélgica); canal ainda não informado.",
-      "src": "101greatgoals.com"
+      "obs": "13h30; Play Sports 1 (VOO: via opção Orange/VOO Sport).",
+      "src": "www2.telenet.be"
     },
     {
       "d": "2026-12-19",
@@ -991,11 +420,12 @@
       "h": "Bournemouth",
       "a": "Coventry City",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
       "ok": 1,
-      "obs": "16h; Play Sports (detentor na Bélgica); canal ainda não informado.",
-      "src": "101greatgoals.com"
+      "obs": "16h; Play Sports 2 (VOO: via opção Orange/VOO Sport).",
+      "src": "www2.telenet.be"
     },
     {
       "d": "2026-12-19",
@@ -1003,10 +433,11 @@
       "h": "Leeds United",
       "a": "Fulham",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
-      "ok": 1,
-      "obs": "16h; Play Sports (detentor na Bélgica); canal ainda não informado.",
+      "ok": 0,
+      "obs": "16h; provável Play Sports, detentor exclusivo na Bélgica; canal deste jogo não publicado.",
       "src": "101greatgoals.com"
     },
     {
@@ -1015,11 +446,12 @@
       "h": "Manchester City",
       "a": "Hull City",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
       "ok": 1,
-      "obs": "16h; Play Sports (detentor na Bélgica); canal ainda não informado.",
-      "src": "101greatgoals.com"
+      "obs": "16h; Play Sports 1 (VOO: via opção Orange/VOO Sport).",
+      "src": "www2.telenet.be"
     },
     {
       "d": "2026-12-19",
@@ -1027,11 +459,12 @@
       "h": "Liverpool",
       "a": "Tottenham",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
       "ok": 1,
-      "obs": "18h30; Play Sports (detentor na Bélgica); canal ainda não informado.",
-      "src": "101greatgoals.com"
+      "obs": "18h30; Play Sports 1 (VOO: via opção Orange/VOO Sport).",
+      "src": "www2.telenet.be"
     },
     {
       "d": "2026-12-19",
@@ -1137,10 +570,11 @@
       "h": "Nottingham Forest",
       "a": "Everton",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
-      "ok": 1,
-      "obs": "15h; Play Sports (detentor na Bélgica); canal ainda não informado; remarcado para 20/12.",
+      "ok": 0,
+      "obs": "15h; provável Play Sports, detentor exclusivo na Bélgica; canal deste jogo não publicado.",
       "src": "premierleague.com"
     },
     {
@@ -1149,10 +583,11 @@
       "h": "Freiburg",
       "a": "Stuttgart",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
-      "ok": 1,
-      "obs": "15h30; Play Sports (direitos exclusivos); canal ainda não informado.",
+      "ok": 0,
+      "obs": "15h30; provável Play Sports, detentor exclusivo na Bélgica; canal deste jogo não publicado.",
       "src": "fussballdaten.de"
     },
     {
@@ -1161,10 +596,11 @@
       "h": "Union Berlin",
       "a": "Hoffenheim",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
-      "ok": 1,
-      "obs": "17h30; Play Sports (direitos exclusivos); canal ainda não informado.",
+      "ok": 0,
+      "obs": "17h30; provável Play Sports, detentor exclusivo na Bélgica; canal deste jogo não publicado.",
       "src": "fussballdaten.de"
     },
     {
@@ -1173,11 +609,12 @@
       "h": "Schalke 04",
       "a": "Borussia Mönchengladbach",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
       "ok": 1,
-      "obs": "19h30; Play Sports (direitos exclusivos); canal ainda não informado.",
-      "src": "fussballdaten.de"
+      "obs": "19h30; Play Sports 2 (VOO: via opção Orange/VOO Sport).",
+      "src": "www2.telenet.be"
     },
     {
       "d": "2026-12-20",
@@ -1185,11 +622,12 @@
       "h": "Brighton",
       "a": "Ipswich Town",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
       "ok": 1,
-      "obs": "15h; Play Sports (detentor na Bélgica); canal ainda não informado.",
-      "src": "101greatgoals.com"
+      "obs": "15h; Play Sports 1 (VOO: via opção Orange/VOO Sport).",
+      "src": "www2.telenet.be"
     },
     {
       "d": "2026-12-20",
@@ -1197,11 +635,12 @@
       "h": "Sunderland",
       "a": "Crystal Palace",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
       "ok": 1,
-      "obs": "15h; Play Sports (detentor na Bélgica); canal ainda não informado.",
-      "src": "101greatgoals.com"
+      "obs": "15h; Play Sports 2 (VOO: via opção Orange/VOO Sport).",
+      "src": "www2.telenet.be"
     },
     {
       "d": "2026-12-20",
@@ -1209,11 +648,12 @@
       "h": "Arsenal",
       "a": "Manchester United",
       "tv": [
-        "Telenet"
+        "Telenet",
+        "VOO Sport"
       ],
       "ok": 1,
-      "obs": "17h30; Play Sports (detentor na Bélgica); canal ainda não informado.",
-      "src": "101greatgoals.com"
+      "obs": "17h30; Play Sports 1 (VOO: via opção Orange/VOO Sport).",
+      "src": "www2.telenet.be"
     },
     {
       "d": "2026-12-20",
@@ -1319,11 +759,26 @@
       "h": "Chelsea",
       "a": "Aston Villa",
       "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "21h; provável Play Sports, detentor exclusivo na Bélgica; canal deste jogo não publicado.",
+      "src": "101greatgoals.com"
+    },
+    {
+      "d": "2026-12-21",
+      "comp": "esp.1",
+      "h": "Athletic Bilbao",
+      "a": "Real Betis",
+      "tv": [
+        "DAZN",
+        "Pickx",
         "Telenet"
       ],
-      "ok": 1,
-      "obs": "21h; Play Sports (detentor na Bélgica); canal ainda não informado.",
-      "src": "101greatgoals.com"
+      "ok": 0,
+      "obs": "21h; LaLiga está no DAZN; grade belga deste jogo não publicada.",
+      "src": "programmefoot.com"
     },
     {
       "d": "2026-12-22",
@@ -1338,6 +793,392 @@
       "ok": 1,
       "obs": "DAZN 1.",
       "src": "sports.pickx.be"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "bel.1",
+      "h": "Club Brugge",
+      "a": "Charleroi",
+      "tv": [
+        "DAZN",
+        "Pickx",
+        "Telenet"
+      ],
+      "ok": 0,
+      "obs": "13h30; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
+      "src": "voetbalkrant.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "bel.1",
+      "h": "Kortrijk",
+      "a": "Cercle Brugge",
+      "tv": [
+        "DAZN",
+        "Pickx",
+        "Telenet"
+      ],
+      "ok": 0,
+      "obs": "16h; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
+      "src": "voetbalkrant.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "bel.1",
+      "h": "OH Leuven",
+      "a": "Westerlo",
+      "tv": [
+        "DAZN",
+        "Pickx",
+        "Telenet"
+      ],
+      "ok": 0,
+      "obs": "18h15; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
+      "src": "voetbalkrant.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "bel.1",
+      "h": "La Louvière",
+      "a": "Beveren",
+      "tv": [
+        "DAZN",
+        "Pickx",
+        "Telenet"
+      ],
+      "ok": 0,
+      "obs": "20h45; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
+      "src": "voetbalkrant.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "bel.1",
+      "h": "Standard de Liège",
+      "a": "Union Saint-Gilloise",
+      "tv": [
+        "DAZN",
+        "Pickx",
+        "Telenet"
+      ],
+      "ok": 0,
+      "obs": "20h45; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
+      "src": "voetbalkrant.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Aston Villa",
+      "a": "Leeds United",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "13h30; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Ipswich Town",
+      "a": "Brentford",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "16h; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Fulham",
+      "a": "Brighton",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "16h; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Tottenham",
+      "a": "Bournemouth",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "16h; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Everton",
+      "a": "Sunderland",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "16h; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Hull City",
+      "a": "Liverpool",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "18h30; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Newcastle United",
+      "a": "Manchester City",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "21h; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "bel.1",
+      "h": "Anderlecht",
+      "a": "Sint-Truiden",
+      "tv": [
+        "DAZN",
+        "Pickx",
+        "Telenet"
+      ],
+      "ok": 0,
+      "obs": "13h30; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
+      "src": "truineer.be"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "bel.1",
+      "h": "Genk",
+      "a": "Lommel",
+      "tv": [
+        "DAZN",
+        "Pickx",
+        "Telenet"
+      ],
+      "ok": 0,
+      "obs": "16h; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
+      "src": "voetbalkrant.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "bel.1",
+      "h": "Gent",
+      "a": "Antwerp",
+      "tv": [
+        "DAZN",
+        "Pickx",
+        "Telenet"
+      ],
+      "ok": 0,
+      "obs": "18h30; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
+      "src": "voetbalkrant.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "bel.1",
+      "h": "Mechelen",
+      "a": "Zulte Waregem",
+      "tv": [
+        "DAZN",
+        "Pickx",
+        "Telenet"
+      ],
+      "ok": 0,
+      "obs": "19h15; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
+      "src": "fcupdate.nl"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "eng.1",
+      "h": "Coventry City",
+      "a": "Chelsea",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "15h; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Nottingham Forest",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "17h30; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "eng.1",
+      "h": "Crystal Palace",
+      "a": "Arsenal",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "20h; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "eng.1",
+      "h": "Tottenham",
+      "a": "Brighton",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "20h30; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "eng.1",
+      "h": "Hull City",
+      "a": "Leeds United",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "20h30; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "eng.1",
+      "h": "Everton",
+      "a": "Manchester City",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "21h15; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Sunderland",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "20h30; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Crystal Palace",
+      "a": "Bournemouth",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "20h30; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Coventry City",
+      "a": "Brentford",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "20h30; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Fulham",
+      "a": "Arsenal",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "20h30; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Newcastle United",
+      "a": "Nottingham Forest",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "20h30; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Aston Villa",
+      "a": "Liverpool",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "21h15; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Ipswich Town",
+      "a": "Chelsea",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "21h15; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
+      "src": "programmefoot.com"
     }
   ]
 }
