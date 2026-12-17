@@ -1,72 +1,72 @@
 {
-  "updated": "2026-11-03",
+  "updated": "2026-12-17",
   "country": "NL",
   "tz": "Europe/Amsterdam",
+  "note": "Jogos de 17 a 31/12/2026, horários de Amsterdã. Eredivisie na ESPN; LaLiga, Serie A e Europa na Ziggo Sport; Premier League, Bundesliga e Ligue 1 na Viaplay.",
   "comps": {
     "ned.1": {
       "label": "Eredivisie",
       "options": [
         "ESPN"
       ],
-      "note": "ESPN transmite os jogos; a NOS mostra só os melhores momentos (fonte: vi.nl, 2026)."
+      "note": "ESPN transmite todos os jogos; a NOS mostra os melhores momentos. Rodada de 18 a 20/12 é a última antes da pausa de inverno."
     },
     "uefa.champions": {
       "label": "Champions League",
       "options": [
         "Ziggo Sport"
       ],
-      "note": "Ziggo Sport; jogos de clube holandês e as finais europeias são de graça no Ziggo Sport Free, o resto precisa de assinatura (fonte: vi.nl, 2026)."
+      "note": "Ziggo Sport; jogos de clubes holandeses também de graça no Ziggo Sport Free. Volta em janeiro de 2027."
     },
     "uefa.europa": {
       "label": "Europa League",
       "options": [
         "Ziggo Sport"
       ],
-      "note": "Mesma regra da Champions League (fonte: vi.nl, 2026)."
+      "note": "Ziggo Sport; jogos de clubes holandeses também de graça no Ziggo Sport Free. Volta em janeiro de 2027."
     },
     "uefa.europa.conf": {
       "label": "Conference League",
       "options": [
         "Ziggo Sport"
       ],
-      "note": "Mesma regra da Champions League (fonte: vi.nl, 2026)."
+      "note": "Ziggo Sport; jogos de clubes holandeses também de graça no Ziggo Sport Free. Última rodada da fase de liga em 17/12."
     },
     "eng.1": {
       "label": "Premier League",
       "options": [
-        "ESPN",
-        "Ziggo Sport"
+        "Viaplay",
+        "Prime Video"
       ],
-      "note": "Não verificado nesta semana."
+      "note": "Viaplay (agora do grupo do Videoland) é a principal; o Prime Video tem jogos selecionados."
     },
     "esp.1": {
       "label": "LaLiga",
       "options": [
-        "ESPN"
+        "Ziggo Sport"
       ],
-      "note": "Não verificado nesta semana."
+      "note": "Ziggo Sport. Sem jogos no guia entre 22 e 31/12."
     },
     "ita.1": {
       "label": "Serie A",
       "options": [
-        "ESPN"
+        "Ziggo Sport"
       ],
-      "note": "Não verificado nesta semana."
+      "note": "Ziggo Sport. Próxima rodada no guia: 2 e 3/01/2027."
     },
     "ger.1": {
       "label": "Bundesliga",
       "options": [
-        "ESPN",
-        "Ziggo Sport"
+        "Viaplay"
       ],
-      "note": "Não verificado nesta semana."
+      "note": "Viaplay. Pausa de inverno depois de 20/12."
     },
     "fra.1": {
       "label": "Ligue 1",
       "options": [
-        "ESPN"
+        "Viaplay"
       ],
-      "note": "Não verificado nesta semana."
+      "note": "Viaplay. Sem jogos entre 17 e 31/12; volta em 02/01/2027."
     },
     "fifa.friendly": {
       "label": "Amistosos de seleções",
@@ -130,21 +130,1202 @@
         "Ziggo Sport"
       ],
       "note": "Oranje: NPO/NOS (gratuito). Outras seleções: Ziggo Sport e outros, varia por jogo."
+    },
+    "ned.2": {
+      "label": "Eerste Divisie",
+      "options": [
+        "ESPN"
+      ],
+      "note": "Keuken Kampioen Divisie na ESPN (ESPN 1-4 e ESPN Extra). Depois de 19/12, volta em 08/01/2027."
+    },
+    "ned.cup": {
+      "label": "KNVB Beker",
+      "options": [
+        "ESPN"
+      ],
+      "note": "ESPN; nem todo jogo é televisionado. Último jogo da 2ª fase na janela: 17/12."
+    },
+    "f1": {
+      "label": "Fórmula 1",
+      "options": [
+        "Viaplay"
+      ],
+      "note": "Viaplay até o fim de 2026; o Videoland anunciou que a F1 passa para lá a partir de 2027. Temporada 2026 encerrada."
+    },
+    "tennis": {
+      "label": "Tênis",
+      "options": [
+        "Ziggo Sport",
+        "Eurosport",
+        "HBO Max"
+      ],
+      "note": "Ziggo Sport: ATP 500/1000, Wimbledon, Copa Davis. Australian Open, Roland Garros e US Open: Eurosport e HBO Max. Fora de temporada no fim de dezembro."
     }
   },
   "games": [
     {
-      "d": "2026-11-16",
-      "comp": "uefa.nations",
-      "h": "Germany",
-      "a": "Netherlands",
+      "d": "2026-12-17",
+      "comp": "ned.cup",
+      "h": "Excelsior '31",
+      "a": "N.E.C.",
       "tv": [
-        "NPO 3",
-        "NOS"
+        "ESPN"
       ],
       "ok": 1,
-      "obs": "20h45; NPO 3, NOS live e app NOS",
+      "obs": "18h45; ESPN 1",
+      "src": "vi.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Ajax",
+      "a": "Getafe",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; Ziggo Sport 1 e Ziggo Sport Free",
       "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "FC Twente",
+      "a": "Kairat Almaty",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; Ziggo Sport 2 e Ziggo Sport Free",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Atalanta",
+      "a": "Mjällby AIF",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; Ziggo Sport 3",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Panathinaikos",
+      "a": "Brighton & Hove Albion",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; Ziggo Sport 5",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "KAA Gent",
+      "a": "SK Brann",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; Ziggo Sport 6",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "CSKA Sofia",
+      "a": "FC Thun",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; no Switch do Ziggo Sport 4",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "FC Nordsjælland",
+      "a": "KuPS",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; no Switch do Ziggo Sport 4",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "FC Lugano",
+      "a": "Sint-Truidense VV",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; no Switch do Ziggo Sport 4",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Universitatea Craiova",
+      "a": "FC København",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; no Switch do Ziggo Sport 4",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Red Star Belgrade",
+      "a": "Trabzonspor",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; no Switch do Ziggo Sport 4",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "AS Monaco",
+      "a": "Lincoln Red Imps",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; no Switch do Ziggo Sport 4",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Pafos FC",
+      "a": "Heart of Midlothian",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; no Switch do Ziggo Sport 4",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "SC Braga",
+      "a": "KF Egnatia",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; no Switch do Ziggo Sport 4",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Inter Club d'Escaldes",
+      "a": "AGF Aarhus",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; no Switch do Ziggo Sport 4",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Kauno Žalgiris",
+      "a": "SC Freiburg",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; no Switch do Ziggo Sport 4",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "FK Jablonec",
+      "a": "Iberia 1999",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; no Switch do Ziggo Sport 4",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "FC Midtjylland",
+      "a": "Hajduk Split",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; no Switch do Ziggo Sport 4",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Borac Banja Luka",
+      "a": "Riga FC",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; no Switch do Ziggo Sport 4",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ita.1",
+      "h": "Frosinone",
+      "a": "Lazio",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "18h30; Ziggo Sport 2",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ned.1",
+      "h": "Telstar",
+      "a": "Willem II",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "20h00; ESPN 2",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ned.2",
+      "h": "NAC Breda",
+      "a": "Roda JC",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "20h00; ESPN Extra",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ned.2",
+      "h": "FC Volendam",
+      "a": "FC Emmen",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "20h00; ESPN 4",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ned.2",
+      "h": "MVV Maastricht",
+      "a": "TOP Oss",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "20h00; ESPN Extra",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ned.2",
+      "h": "Helmond Sport",
+      "a": "Jong AZ",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "20h00; ESPN Extra",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ned.2",
+      "h": "RKC Waalwijk",
+      "a": "Jong Ajax",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "20h00; ESPN Extra",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ned.2",
+      "h": "Jong PSV",
+      "a": "FC Eindhoven",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "20h00; ESPN Extra",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ned.2",
+      "h": "De Graafschap",
+      "a": "Heracles Almelo",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "20h00; ESPN 3",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ned.2",
+      "h": "FC Dordrecht",
+      "a": "FC Den Bosch",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "20h00; ESPN Extra",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ger.1",
+      "h": "Bayern München",
+      "a": "Werder Bremen",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "20h30; Viaplay",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ita.1",
+      "h": "Lecce",
+      "a": "Inter",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "20h45; Ziggo Sport 2",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "eng.1",
+      "h": "Brentford",
+      "a": "Newcastle United",
+      "tv": [
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "13h30",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "esp.1",
+      "h": "Sevilla",
+      "a": "Racing Santander",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "14h00; Ziggo Sport 2",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ita.1",
+      "h": "Sassuolo",
+      "a": "Parma",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "15h00; Ziggo Sport 1",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ger.1",
+      "h": "Mainz 05",
+      "a": "1. FC Köln",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "15h30; Viaplay",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ger.1",
+      "h": "Bayer Leverkusen",
+      "a": "Eintracht Frankfurt",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "15h30; Viaplay",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ger.1",
+      "h": "FC Augsburg",
+      "a": "SC Paderborn 07",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "15h30; Viaplay",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ger.1",
+      "h": "SV Elversberg",
+      "a": "Hamburger SV",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "15h30; Viaplay",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "eng.1",
+      "h": "Leeds United",
+      "a": "Fulham",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "16h00",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "eng.1",
+      "h": "Manchester City",
+      "a": "Hull City",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "16h00",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "eng.1",
+      "h": "AFC Bournemouth",
+      "a": "Coventry City",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "16h00",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "esp.1",
+      "h": "Valencia",
+      "a": "Espanyol",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "16h15; Ziggo Sport 2",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ned.1",
+      "h": "Excelsior",
+      "a": "AZ",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "16h30; ESPN 2",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ned.2",
+      "h": "VVV-Venlo",
+      "a": "Jong FC Utrecht",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "16h30; ESPN 1",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ita.1",
+      "h": "AC Milan",
+      "a": "Como",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "18h00; Ziggo Sport 2",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "eng.1",
+      "h": "Liverpool",
+      "a": "Tottenham Hotspur",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "18h30",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "esp.1",
+      "h": "Osasuna",
+      "a": "Villarreal",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "18h30; Ziggo Sport 2",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ger.1",
+      "h": "RB Leipzig",
+      "a": "Borussia Dortmund",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "18h30; Viaplay",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ned.1",
+      "h": "Fortuna Sittard",
+      "a": "Sparta Rotterdam",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "18h45; ESPN 1",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ned.2",
+      "h": "Almere City",
+      "a": "Vitesse",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "20h00; ESPN 2",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ita.1",
+      "h": "AS Roma",
+      "a": "Juventus",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "20h45; Ziggo Sport 2",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ned.1",
+      "h": "FC Utrecht",
+      "a": "sc Heerenveen",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "21h00; ESPN 1",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "esp.1",
+      "h": "FC Barcelona",
+      "a": "Real Sociedad",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; Ziggo Sport 1",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ned.1",
+      "h": "N.E.C.",
+      "a": "ADO Den Haag",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "12h15; ESPN 2",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Fiorentina",
+      "a": "Bologna",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "12h30; Ziggo Sport 2",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Rayo Vallecano",
+      "a": "Málaga",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "14h00; Ziggo Sport 1",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ned.1",
+      "h": "SC Cambuur",
+      "a": "FC Groningen",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "14h30; ESPN 3",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ned.1",
+      "h": "Feyenoord",
+      "a": "FC Twente",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "14h30; ESPN 1",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "eng.1",
+      "h": "Brighton & Hove Albion",
+      "a": "Ipswich Town",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "15h00",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "eng.1",
+      "h": "Nottingham Forest",
+      "a": "Everton",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "15h00",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "eng.1",
+      "h": "Sunderland",
+      "a": "Crystal Palace",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "15h00",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Venezia",
+      "a": "Monza",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 0,
+      "obs": "15h00; provável: a Serie A é da Ziggo Sport, mas o guia não indica canal para este jogo",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Torino",
+      "a": "Cagliari",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "15h00; Ziggo Sport 2",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ger.1",
+      "h": "SC Freiburg",
+      "a": "VfB Stuttgart",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "15h30; Viaplay",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Celta de Vigo",
+      "a": "Atlético Madrid",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "16h15; Ziggo Sport 1",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ned.1",
+      "h": "Go Ahead Eagles",
+      "a": "Ajax",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "16h45; ESPN 2",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "eng.1",
+      "h": "Arsenal",
+      "a": "Manchester United",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "17h30",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ger.1",
+      "h": "Union Berlin",
+      "a": "TSG Hoffenheim",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "17h30; Viaplay",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Genoa",
+      "a": "Udinese",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "18h00; Ziggo Sport 2",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Getafe",
+      "a": "Levante",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 0,
+      "obs": "18h30; provável: a LaLiga é da Ziggo Sport, mas o guia não indica canal para este jogo",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Deportivo Alavés",
+      "a": "Elche",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "18h30; Ziggo Sport 1",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ger.1",
+      "h": "Schalke 04",
+      "a": "Borussia Mönchengladbach",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "19h30; Viaplay",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ned.1",
+      "h": "PSV",
+      "a": "PEC Zwolle",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 1,
+      "obs": "20h00; ESPN 1",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Atalanta",
+      "a": "Napoli",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "20h45; Ziggo Sport 2",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Deportivo La Coruña",
+      "a": "Real Madrid",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; Ziggo Sport 1",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-21",
+      "comp": "eng.1",
+      "h": "Chelsea",
+      "a": "Aston Villa",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "21h00",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-21",
+      "comp": "esp.1",
+      "h": "Athletic Club",
+      "a": "Real Betis",
+      "tv": [
+        "Ziggo Sport"
+      ],
+      "ok": 1,
+      "obs": "21h00; Ziggo Sport 1 e Ziggo Sport 3",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Aston Villa",
+      "a": "Leeds United",
+      "tv": [
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "13h30",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Everton",
+      "a": "Sunderland",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "16h00",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Fulham",
+      "a": "Brighton & Hove Albion",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "16h00",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Ipswich Town",
+      "a": "Brentford",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "16h00",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Tottenham Hotspur",
+      "a": "AFC Bournemouth",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "16h00",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Hull City",
+      "a": "Liverpool",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "18h30",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "eng.1",
+      "h": "Newcastle United",
+      "a": "Manchester City",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "21h00",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "eng.1",
+      "h": "Coventry City",
+      "a": "Chelsea",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "15h00",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Nottingham Forest",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "17h30",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "eng.1",
+      "h": "Crystal Palace",
+      "a": "Arsenal",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 1,
+      "obs": "20h00",
+      "src": "ziggo.nl"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "eng.1",
+      "h": "Hull City",
+      "a": "Leeds United",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 0,
+      "obs": "20h30; provável: a Viaplay tem os jogos que não vão para o Prime Video; canal ainda não publicado",
+      "src": "premierleaguenewsnow.com"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "eng.1",
+      "h": "Tottenham Hotspur",
+      "a": "Brighton & Hove Albion",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 0,
+      "obs": "20h30; provável: a Viaplay tem os jogos que não vão para o Prime Video; canal ainda não publicado",
+      "src": "premierleaguenewsnow.com"
+    },
+    {
+      "d": "2026-12-29",
+      "comp": "eng.1",
+      "h": "Everton",
+      "a": "Manchester City",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 0,
+      "obs": "21h15; provável: a Viaplay tem os jogos que não vão para o Prime Video; canal ainda não publicado",
+      "src": "premierleaguenewsnow.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Sunderland",
+      "tv": [
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "20h30; seleção do Prime Video",
+      "src": "voetbalplus.nl"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Coventry City",
+      "a": "Brentford",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 0,
+      "obs": "20h30; provável: a Viaplay tem os jogos que não vão para o Prime Video; canal ainda não publicado",
+      "src": "premierleaguenewsnow.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Crystal Palace",
+      "a": "AFC Bournemouth",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 0,
+      "obs": "20h30; provável: a Viaplay tem os jogos que não vão para o Prime Video; canal ainda não publicado",
+      "src": "premierleaguenewsnow.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Fulham",
+      "a": "Arsenal",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 0,
+      "obs": "20h30; provável: a Viaplay tem os jogos que não vão para o Prime Video; canal ainda não publicado",
+      "src": "premierleaguenewsnow.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Newcastle United",
+      "a": "Nottingham Forest",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 0,
+      "obs": "20h30; provável: a Viaplay tem os jogos que não vão para o Prime Video; canal ainda não publicado",
+      "src": "premierleaguenewsnow.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Aston Villa",
+      "a": "Liverpool",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 0,
+      "obs": "21h15; provável: a Viaplay tem os jogos que não vão para o Prime Video; canal ainda não publicado",
+      "src": "premierleaguenewsnow.com"
+    },
+    {
+      "d": "2026-12-30",
+      "comp": "eng.1",
+      "h": "Ipswich Town",
+      "a": "Chelsea",
+      "tv": [
+        "Viaplay"
+      ],
+      "ok": 0,
+      "obs": "21h15; provável: a Viaplay tem os jogos que não vão para o Prime Video; canal ainda não publicado",
+      "src": "premierleaguenewsnow.com"
     }
   ]
 }

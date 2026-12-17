@@ -1,7 +1,8 @@
 {
-  "updated": "2026-11-03",
+  "updated": "2026-12-17",
   "country": "IT",
   "tz": "Europe/Rome",
+  "note": "Jogos de 17 a 27/12. Sem jogos confirmados depois disso: Premier 26-31/12 ainda sem canal por jogo.",
   "comps": {
     "ita.1": {
       "label": "Serie A",
@@ -9,14 +10,14 @@
         "DAZN",
         "Sky Italia"
       ],
-      "note": "DAZN mostra todas as 380 partidas da temporada (até 5 de graça); Sky tem 3 jogos co-exclusivos por rodada, no satélite e no NOW (fonte: calcioefinanza.it, jun/2026)."
+      "note": "DAZN mostra todos os jogos; Sky/NOW tem 3 por rodada em co-exclusividade. Depois de 20/12, volta em 02-03/01."
     },
     "ita.coppa_italia": {
       "label": "Coppa Italia",
       "options": [
         "Mediaset"
       ],
-      "note": "Coppa Italia e Supercoppa com a Mediaset (Canale 5/Italia 1/Infinity+). Canal exato não verificado nesta semana."
+      "note": "Exclusivo na Mediaset, em aberto (Canale 5/Italia 1) e no Mediaset Infinity."
     },
     "uefa.champions": {
       "label": "Champions League",
@@ -24,50 +25,49 @@
         "Sky Italia",
         "Prime Video"
       ],
-      "note": "Sky com 185 dos 203 jogos (satélite e NOW); Prime Video com o jogo de quarta-feira (18 partidas) (fonte: calcioefinanza.it, jun/2026)."
+      "note": "Sky/NOW com 185 dos 203 jogos; Prime Video com o principal jogo de quarta (18). Volta em janeiro."
     },
     "uefa.europa": {
       "label": "Europa League",
       "options": [
         "Sky Italia"
       ],
-      "note": "Sky, satélite e streaming (fonte: calcioefinanza.it, jun/2026)."
+      "note": "Todos os jogos na Sky e no NOW. Volta em janeiro."
     },
     "uefa.europa.conf": {
       "label": "Conference League",
       "options": [
         "Sky Italia"
       ],
-      "note": "Sky, satélite e streaming (fonte: calcioefinanza.it, jun/2026)."
+      "note": "Todos os jogos na Sky e no NOW. Última rodada da fase de liga em 17/12."
     },
     "eng.1": {
       "label": "Premier League",
       "options": [
-        "Sky Italia",
-        "DAZN"
+        "Sky Italia"
       ],
-      "note": "Não verificado nesta semana."
+      "note": "Exclusivo Sky/NOW até 2027/28."
     },
     "esp.1": {
       "label": "LaLiga",
       "options": [
         "DAZN"
       ],
-      "note": "Não verificado nesta semana."
+      "note": "DAZN até 2029."
     },
     "ger.1": {
       "label": "Bundesliga",
       "options": [
-        "DAZN"
+        "Sky Italia"
       ],
-      "note": "Não verificado nesta semana."
+      "note": "Exclusivo Sky/NOW até 2028/29. Pausa de inverno após 20/12."
     },
     "fra.1": {
       "label": "Ligue 1",
       "options": [
-        "DAZN"
+        "Ligue 1+"
       ],
-      "note": "Não verificado nesta semana."
+      "note": "Temporada completa no streaming pago Ligue 1+; acordo com a Sky para 2026/27 não confirmado."
     },
     "fifa.friendly": {
       "label": "Amistosos de seleções",
@@ -88,26 +88,26 @@
     "uefa.nations": {
       "label": "Liga das Nações",
       "options": [
-        "Rai",
-        "Sky Italia"
+        "Sky Italia",
+        "Rai"
       ],
-      "note": "Itália: Rai 1 (gratuito, também RaiPlay) para a maioria dos jogos. Outras seleções: varia por jogo."
+      "note": "Sky/NOW tem os direitos de 2026/27; jogos da Itália também já passaram na Rai 1 (RaiPlay)."
     },
     "uefa.euro": {
       "label": "Eurocopa",
       "options": [
-        "Rai",
-        "Sky Italia"
+        "Sky Italia",
+        "Rai"
       ],
-      "note": "Itália: Rai 1 (gratuito, também RaiPlay) para a maioria dos jogos. Outras seleções: varia por jogo."
+      "note": "Sky/NOW tem os direitos do ciclo da Euro 2028 (todos os 51 jogos do torneio); transmissão em aberto na Rai não confirmada."
     },
     "uefa.euroq": {
       "label": "Eliminatórias da Euro",
       "options": [
-        "Rai",
-        "Sky Italia"
+        "Sky Italia",
+        "Rai"
       ],
-      "note": "Itália: Rai 1 (gratuito, também RaiPlay) para a maioria dos jogos. Outras seleções: varia por jogo."
+      "note": "Sky/NOW tem os direitos do ciclo da Euro 2028 (todos os 51 jogos do torneio); transmissão em aberto na Rai não confirmada."
     },
     "conmebol.america": {
       "label": "Copa América",
@@ -124,20 +124,939 @@
         "Sky Italia"
       ],
       "note": "Itália: Rai 1 (gratuito, também RaiPlay) para a maioria dos jogos. Outras seleções: varia por jogo."
+    },
+    "ita.2": {
+      "label": "Serie B",
+      "options": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "note": "DAZN mostra todos os jogos; também no Prime Video pelo canal pago LaB Channel."
+    },
+    "ita.super_cup": {
+      "label": "Supercoppa Italiana",
+      "options": [
+        "Mediaset"
+      ],
+      "note": "Jogo único Inter x Lazio em 22/12, 21h00, Canale 5."
+    },
+    "f1": {
+      "label": "Fórmula 1",
+      "options": [
+        "Sky Italia",
+        "TV8"
+      ],
+      "note": "Exclusivo Sky/NOW até 2032; TV8 passa parte em aberto. Temporada 2027 começa em março."
+    },
+    "tennis": {
+      "label": "Tênis",
+      "options": [
+        "Sky Italia",
+        "SuperTennis",
+        "Eurosport"
+      ],
+      "note": "ATP/WTA e Wimbledon na Sky; SuperTennis tem US Open, WTA e United Cup (a partir de 01/01); Australian Open e Roland Garros no Eurosport; ATP Finals também na Mediaset."
     }
   },
   "games": [
     {
-      "d": "2026-11-15",
-      "comp": "uefa.nations",
-      "h": "Belgium",
-      "a": "Italy",
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Atalanta",
+      "a": "Mjällby",
       "tv": [
-        "Rai"
+        "Sky Italia"
       ],
       "ok": 1,
-      "obs": "20h45; Rai 1 e RaiPlay",
-      "src": "oasport.it"
+      "obs": "21h00; Sky Sport Uno, 4K e 252; NOW",
+      "src": "corrieredellosport.it"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Panathinaikos",
+      "a": "Brighton & Hove Albion",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; Sky Sport Calcio e 253; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Ajax",
+      "a": "Getafe",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; Sky Sport 254; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "AS Monaco",
+      "a": "Lincoln Red Imps",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; Sky Sport 255; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Lugano",
+      "a": "Sint-Truiden",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; Sky Sport 256; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Inter Club d'Escaldes",
+      "a": "AGF Aarhus",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; só no Diretta Gol (Sky Sport 251); NOW",
+      "src": "napolimagazine.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Borac Banja Luka",
+      "a": "Riga FC",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; só no Diretta Gol (Sky Sport 251); NOW",
+      "src": "napolimagazine.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Kauno Žalgiris",
+      "a": "SC Freiburg",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; só no Diretta Gol (Sky Sport 251); NOW",
+      "src": "napolimagazine.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Sporting Braga",
+      "a": "Egnatia",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; só no Diretta Gol (Sky Sport 251); NOW",
+      "src": "napolimagazine.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Twente",
+      "a": "Kairat Almaty",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; só no Diretta Gol (Sky Sport 251); NOW",
+      "src": "napolimagazine.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Jablonec",
+      "a": "Saburtalo",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; só no Diretta Gol (Sky Sport 251); NOW",
+      "src": "napolimagazine.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Midtjylland",
+      "a": "Hajduk Split",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; só no Diretta Gol (Sky Sport 251); NOW",
+      "src": "napolimagazine.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Nordsjælland",
+      "a": "KuPS",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; só no Diretta Gol (Sky Sport 251); NOW",
+      "src": "napolimagazine.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Pafos",
+      "a": "Heart of Midlothian",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; só no Diretta Gol (Sky Sport 251); NOW",
+      "src": "napolimagazine.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Crvena Zvezda",
+      "a": "Trabzonspor",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; só no Diretta Gol (Sky Sport 251); NOW",
+      "src": "napolimagazine.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "CSKA Sofia",
+      "a": "Thun",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; só no Diretta Gol (Sky Sport 251); NOW",
+      "src": "napolimagazine.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Universitatea Craiova",
+      "a": "FC Copenhagen",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; só no Diretta Gol (Sky Sport 251); NOW",
+      "src": "napolimagazine.com"
+    },
+    {
+      "d": "2026-12-17",
+      "comp": "uefa.europa.conf",
+      "h": "Gent",
+      "a": "Brann",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "21h00; só no Diretta Gol (Sky Sport 251); NOW",
+      "src": "napolimagazine.com"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ita.1",
+      "h": "Frosinone",
+      "a": "Lazio",
+      "tv": [
+        "DAZN",
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "18h30; também Sky/NOW",
+      "src": "digital-news.it"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ita.1",
+      "h": "Lecce",
+      "a": "Inter",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20h45",
+      "src": "digital-news.it"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ita.2",
+      "h": "Hellas Verona",
+      "a": "Cremonese",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "20h30; Prime Video via canal pago LaB Channel",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-18",
+      "comp": "ger.1",
+      "h": "Bayern Munich",
+      "a": "Werder Bremen",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "20h30; Sky Sport Arena; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ita.1",
+      "h": "Sassuolo",
+      "a": "Parma",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15h00",
+      "src": "digital-news.it"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ita.1",
+      "h": "Milan",
+      "a": "Como",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "18h00",
+      "src": "digital-news.it"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ita.1",
+      "h": "Roma",
+      "a": "Juventus",
+      "tv": [
+        "DAZN",
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "20h45; também Sky/NOW",
+      "src": "digital-news.it"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ita.2",
+      "h": "Benevento",
+      "a": "Pisa",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "15h00; Prime Video via canal pago LaB Channel",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ita.2",
+      "h": "Carrarese",
+      "a": "Avellino",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "15h00; Prime Video via canal pago LaB Channel",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ita.2",
+      "h": "Juve Stabia",
+      "a": "Mantova",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "15h00; Prime Video via canal pago LaB Channel",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ita.2",
+      "h": "Vicenza",
+      "a": "Südtirol",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "15h00; Prime Video via canal pago LaB Channel",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ita.2",
+      "h": "Padova",
+      "a": "Cesena",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "15h00; Prime Video via canal pago LaB Channel",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ita.2",
+      "h": "Empoli",
+      "a": "Sampdoria",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "17h15; Prime Video via canal pago LaB Channel",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ita.2",
+      "h": "Ascoli",
+      "a": "Modena",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "19h30; Prime Video via canal pago LaB Channel",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "eng.1",
+      "h": "Brentford",
+      "a": "Newcastle United",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "13h30; Sky Sport Uno e 4K; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "eng.1",
+      "h": "Manchester City",
+      "a": "Hull City",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "16h00; Sky Sport Uno e 4K; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "eng.1",
+      "h": "AFC Bournemouth",
+      "a": "Coventry City",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "16h00; Sky Sport Max; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "eng.1",
+      "h": "Leeds United",
+      "a": "Fulham",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "16h00; Sky Sport; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "eng.1",
+      "h": "Liverpool",
+      "a": "Tottenham Hotspur",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "18h30; Sky Sport Uno e 4K; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ger.1",
+      "h": "Bayer Leverkusen",
+      "a": "Eintracht Frankfurt",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "15h30; Sky Sport Mix; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "ger.1",
+      "h": "RB Leipzig",
+      "a": "Borussia Dortmund",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "18h30; Sky Sport Arena; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "esp.1",
+      "h": "Sevilla",
+      "a": "Racing Santander",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "14h00",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "esp.1",
+      "h": "Valencia",
+      "a": "Espanyol",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "16h15",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "esp.1",
+      "h": "Osasuna",
+      "a": "Villarreal",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "18h30",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-19",
+      "comp": "esp.1",
+      "h": "Barcelona",
+      "a": "Real Sociedad",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "21h00; também DAZN 1 (canal Sky 214)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Fiorentina",
+      "a": "Bologna",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "12h30",
+      "src": "digital-news.it"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Torino",
+      "a": "Cagliari",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15h00",
+      "src": "digital-news.it"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Venezia",
+      "a": "Monza",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15h00",
+      "src": "digital-news.it"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Genoa",
+      "a": "Udinese",
+      "tv": [
+        "DAZN",
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "18h00; também Sky/NOW",
+      "src": "digital-news.it"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.1",
+      "h": "Atalanta",
+      "a": "Napoli",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20h45",
+      "src": "digital-news.it"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.2",
+      "h": "Catanzaro",
+      "a": "Arezzo",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "15h00; Prime Video via canal pago LaB Channel",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ita.2",
+      "h": "Palermo",
+      "a": "Virtus Entella",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "17h15; Prime Video via canal pago LaB Channel",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "eng.1",
+      "h": "Sunderland",
+      "a": "Crystal Palace",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "15h00; Sky Sport; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "eng.1",
+      "h": "Brighton & Hove Albion",
+      "a": "Ipswich Town",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "15h00; Sky Sport Calcio; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "eng.1",
+      "h": "Nottingham Forest",
+      "a": "Everton",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "15h00; Sky Sport Arena e 4K; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "eng.1",
+      "h": "Arsenal",
+      "a": "Manchester United",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "17h30; Sky Sport Uno; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ger.1",
+      "h": "Union Berlin",
+      "a": "Hoffenheim",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "17h30; Sky Sport 256; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "ger.1",
+      "h": "Schalke 04",
+      "a": "Borussia Mönchengladbach",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "19h30; Sky Sport 257; NOW",
+      "src": "goal.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Rayo Vallecano",
+      "a": "Málaga",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "14h00",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Celta de Vigo",
+      "a": "Atlético de Madrid",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "16h15",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Alavés",
+      "a": "Elche",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "18h30",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Getafe",
+      "a": "Levante",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "18h30",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-20",
+      "comp": "esp.1",
+      "h": "Deportivo La Coruña",
+      "a": "Real Madrid",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "21h00",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-21",
+      "comp": "esp.1",
+      "h": "Athletic Bilbao",
+      "a": "Real Betis",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "21h00",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-22",
+      "comp": "ita.super_cup",
+      "h": "Inter",
+      "a": "Lazio",
+      "tv": [
+        "Mediaset"
+      ],
+      "ok": 1,
+      "obs": "21h00, San Siro; Canale 5, exclusivo; Mediaset Infinity",
+      "src": "sportmediaset.mediaset.it"
+    },
+    {
+      "d": "2026-12-26",
+      "comp": "ita.2",
+      "h": "Avellino",
+      "a": "Juve Stabia",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "17h15; DAZN (página oficial); Prime Video via LaB Channel",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "ita.2",
+      "h": "Modena",
+      "a": "Palermo",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "12h30; DAZN (página oficial); Prime Video via LaB Channel",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "ita.2",
+      "h": "Arezzo",
+      "a": "Vicenza",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "15h00; DAZN (página oficial); Prime Video via LaB Channel",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "ita.2",
+      "h": "Catanzaro",
+      "a": "Empoli",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "15h00; DAZN (página oficial); Prime Video via LaB Channel",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "ita.2",
+      "h": "Cremonese",
+      "a": "Ascoli",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "15h00; DAZN (página oficial); Prime Video via LaB Channel",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "ita.2",
+      "h": "Mantova",
+      "a": "Padova",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "15h00; DAZN (página oficial); Prime Video via LaB Channel",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "ita.2",
+      "h": "Südtirol",
+      "a": "Carrarese",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "15h00; DAZN (página oficial); Prime Video via LaB Channel",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "ita.2",
+      "h": "Virtus Entella",
+      "a": "Benevento",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "15h00; DAZN (página oficial); Prime Video via LaB Channel",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "ita.2",
+      "h": "Cesena",
+      "a": "Pisa",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "17h15; DAZN (página oficial); Prime Video via LaB Channel",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2026-12-27",
+      "comp": "ita.2",
+      "h": "Sampdoria",
+      "a": "Hellas Verona",
+      "tv": [
+        "DAZN",
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "19h30; DAZN (página oficial); Prime Video via LaB Channel",
+      "src": "dazn.com"
     }
   ]
 }
