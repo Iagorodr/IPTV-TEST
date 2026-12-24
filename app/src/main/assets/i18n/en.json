@@ -797,5 +797,7 @@
 "O servidor do provedor recusou este canal: ele manda para um endereço de bloqueio ({0}). Isso vem do provedor da lista, não do app; peça a ele para liberar a conta ou o canal.": "The provider's server refused this channel: it redirects to a blocking address ({0}). This comes from the list provider, not the app; ask them to unblock the account or the channel.",
 "O app fechou sozinho da última vez. O motivo já foi guardado para o suporte.": "The app closed by itself last time. The reason has been saved for support.",
 "A conexão caiu. Tentando de novo do mesmo ponto ({0} de 5)...": "The connection dropped. Retrying from the same point ({0} of 5)...",
-"O som deste vídeo está num formato que este aparelho não toca. Tente outra versão, se houver.": "This video's sound is in a format this device can't play. Try another version, if there is one."
+"O som deste vídeo está num formato que este aparelho não toca. Tente outra versão, se houver.": "This video's sound is in a format this device can't play. Try another version, if there is one.",
+"Dia sem jogos nas principais ligas.": "No games in the main leagues on this day.",
+"Ver {0}: {1} jogos": "See {0}: {1} games"
 }

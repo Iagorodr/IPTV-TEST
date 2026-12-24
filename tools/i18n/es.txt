@@ -797,3 +797,5 @@
 796	La app se cerró sola la última vez. El motivo ya quedó guardado para el soporte.
 797	Se cayó la conexión. Reintentando desde el mismo punto ({0} de 5)...
 798	El sonido de este vídeo está en un formato que este aparato no reproduce. Prueba otra versión, si la hay.
+799	Día sin partidos en las ligas principales.
+800	Ver {0}: {1} partidos

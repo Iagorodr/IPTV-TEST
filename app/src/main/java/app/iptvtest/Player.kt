@@ -1442,12 +1442,12 @@ fun PlayerScreen(
                     .padding(horizontal = 28.dp, vertical = 14.dp),
             ) {
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Bottom) {
-                    Text(tr("◀ Adiantar a legenda"), color = Muted, fontSize = 14.sp, modifier = Modifier.weight(1f))
+                    Text(tr("◀ Adiantar a legenda"), color = Muted, fontSize = 15.5.sp, modifier = Modifier.weight(1f))
                     Text(
                         String.format(Locale.getDefault(), "%+.1f s", ovShift / 1000.0),
                         color = Accent, fontSize = 40.sp, fontWeight = FontWeight.ExtraBold,
                     )
-                    Text(tr("Atrasar a legenda ▶"), color = Muted, fontSize = 14.sp, textAlign = TextAlign.End, modifier = Modifier.weight(1f))
+                    Text(tr("Atrasar a legenda ▶"), color = Muted, fontSize = 15.5.sp, textAlign = TextAlign.End, modifier = Modifier.weight(1f))
                 }
                 androidx.compose.foundation.Canvas(Modifier.fillMaxWidth().height(34.dp)) {
                     val w = size.width
@@ -1470,7 +1470,7 @@ fun PlayerScreen(
                             label,
                             color = if (adjStep == st) Color(0xFF16203A) else Muted,
                             fontWeight = if (adjStep == st) FontWeight.SemiBold else FontWeight.Normal,
-                            fontSize = 13.sp,
+                            fontSize = 14.5.sp,
                             modifier = Modifier.clip(RoundedCornerShape(50)).background(if (adjStep == st) Color(0xFFE8EEFC) else PanelAlt).padding(horizontal = 12.dp, vertical = 5.dp),
                         )
                     }
@@ -1479,7 +1479,7 @@ fun PlayerScreen(
                 Text(
                     if (pinned == null) tr("▲ ▼ troca o passo · ◀ ▶ move · OK marca a fala que está na legenda · Voltar fecha")
                     else tr("Fala marcada. Quando ouvir essa fala no vídeo, aperte OK. Se ela já passou, use ◀ ▶."),
-                    color = TextMain, fontSize = 13.sp, textAlign = TextAlign.Center,
+                    color = TextMain, fontSize = 14.5.sp, textAlign = TextAlign.Center,
                 )
             }
         }
@@ -1495,7 +1495,7 @@ fun PlayerScreen(
                     else -> tr("Não consegui sincronizar com certeza. Legenda sem ajuste. Dá para ajustar à mão em Legendas > Ajustar o tempo.")
                 },
                 color = Color.White,
-                fontSize = 15.sp,
+                fontSize = 16.sp,
                 modifier = Modifier
                     .align(Alignment.TopEnd)
                     .padding(24.dp)
@@ -1522,12 +1522,12 @@ fun PlayerScreen(
             ) {
                 Text(tr("Não foi possível reproduzir"), color = ErrorColor, fontSize = 20.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(8.dp))
-                Text(err, color = TextMain, fontSize = 14.sp, textAlign = TextAlign.Center)
+                Text(err, color = TextMain, fontSize = 15.5.sp, textAlign = TextAlign.Center)
                 Spacer(Modifier.height(12.dp))
                 Text(
                     text = if (isLive) tr("Abra \"Fontes\" para escolher outra, ou aperte Voltar para sair.") else tr("Aperte Voltar para sair."),
                     color = Muted,
-                    fontSize = 13.sp,
+                    fontSize = 14.5.sp,
                 )
             }
         }
@@ -1541,9 +1541,9 @@ fun PlayerScreen(
                     .padding(horizontal = 28.dp, vertical = 18.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
-                Text(tr("Testando as fontes de ") + req.title, color = TextMain, fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                Text(tr("Testando as fontes de ") + req.title, color = TextMain, fontSize = 16.5.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(4.dp))
-                Text(tr("O vídeo fica parado enquanto medimos. Voltar cancela."), color = Muted, fontSize = 12.sp)
+                Text(tr("O vídeo fica parado enquanto medimos. Voltar cancela."), color = Muted, fontSize = 13.5.sp)
             }
         }
 
@@ -1553,7 +1553,7 @@ fun PlayerScreen(
             Text(
                 text = n,
                 color = Color.Black,
-                fontSize = 14.sp,
+                fontSize = 15.5.sp,
                 fontWeight = FontWeight.Bold,
                 modifier = Modifier
                     .align(Alignment.TopCenter)
@@ -1580,7 +1580,7 @@ fun PlayerScreen(
                     Text(
                         text = tr("Fonte: ") + cur.label + "  ·  " + statusLabel(rel) + (if (pinnedId == cur.id) tr("  ·  fixada") else tr("  ·  automática")),
                         color = statusColor(rel),
-                        fontSize = 13.sp,
+                        fontSize = 14.5.sp,
                         fontWeight = FontWeight.SemiBold,
                     )
                 }
@@ -1588,12 +1588,12 @@ fun PlayerScreen(
                     Text(
                         text = tr("⏪ Reprise · ") + SportsTime.clock(tsStart + position, java.util.TimeZone.getDefault()),
                         color = Warn,
-                        fontSize = 13.sp,
+                        fontSize = 14.5.sp,
                         fontWeight = FontWeight.Bold,
                     )
                 }
                 Spacer(Modifier.height(4.dp))
-                Text(trackSummary(tracks), color = Color(0xFFC9C9D8), fontSize = 12.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                Text(trackSummary(tracks), color = Color(0xFFC9C9D8), fontSize = 13.5.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
             }
         }
 
@@ -1647,7 +1647,7 @@ fun PlayerScreen(
                                 if (barFocused) (if (hint.isNotEmpty()) hint + "   ·   " else "") + tr("◀ ▶ para andar (aperte seguido para pular mais)   ·   OK pausa")
                                 else tr("Suba para a linha do tempo para avançar ou voltar"),
                                 color = if (hint.isNotEmpty()) Accent else Color(0xFFC9C9D8),
-                                fontSize = 12.sp,
+                                fontSize = 13.5.sp,
                                 modifier = Modifier.padding(top = 4.dp),
                             )
                         }
@@ -1807,9 +1807,9 @@ fun PlayerScreen(
                     .background(glass(0.95f))
                     .padding(14.dp),
             ) {
-                Text(tr("Gravar por quanto tempo?"), color = TextMain, fontSize = 18.sp, fontWeight = FontWeight.Bold)
+                Text(tr("Gravar por quanto tempo?"), color = TextMain, fontSize = 19.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(4.dp))
-                Text(tr("Usa mais uma conexão da sua lista."), color = Muted, fontSize = 12.sp)
+                Text(tr("Usa mais uma conexão da sua lista."), color = Muted, fontSize = 13.5.sp)
                 Spacer(Modifier.height(10.dp))
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     val opts = listOf(30 to tr("30 minutos"), 60 to tr("1 hora"), 120 to tr("2 horas"), 180 to tr("3 horas"), 240 to tr("4 horas"))
@@ -1836,7 +1836,7 @@ fun PlayerScreen(
                                     .background(if (focused) PanelAlt else Panel.copy(alpha = 0.6f))
                                     .padding(horizontal = 14.dp, vertical = 10.dp),
                             ) {
-                                Text(o.second, color = TextMain, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
+                                Text(o.second, color = TextMain, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
                             }
                         }
                     }
@@ -1853,13 +1853,13 @@ fun PlayerScreen(
                                 .background(if (focused) PanelAlt else Panel.copy(alpha = 0.6f))
                                 .padding(horizontal = 14.dp, vertical = 10.dp),
                         ) {
-                            Text(tr("Qualidade: ") + Recorder.qualityLabel(recQ), color = Accent, fontSize = 15.sp, fontWeight = FontWeight.Bold)
+                            Text(tr("Qualidade: ") + Recorder.qualityLabel(recQ), color = Accent, fontSize = 16.sp, fontWeight = FontWeight.Bold)
                         }
                     }
                     Text(
                         tr("Média e Baixa só valem para canais com mais de uma versão da imagem."),
                         color = Muted,
-                        fontSize = 11.sp,
+                        fontSize = 12.5.sp,
                     )
                 }
             }
@@ -1882,12 +1882,12 @@ fun PlayerScreen(
                     .background(glass(0.95f))
                     .padding(14.dp),
             ) {
-                Text(if (subLang == null) tr("Buscar legenda: idioma") else tr("Legendas em ") + Subs.langName(subLang ?: ""), color = TextMain, fontSize = 18.sp, fontWeight = FontWeight.Bold)
-                Text(q.name + (if (q.season > 0) tr(" · T{0} E{1}", q.season, q.episode) else if (q.year.isNotEmpty()) tr(" ({0})", q.year) else ""), color = Muted, fontSize = 12.sp, maxLines = 1)
+                Text(if (subLang == null) tr("Buscar legenda: idioma") else tr("Legendas em ") + Subs.langName(subLang ?: ""), color = TextMain, fontSize = 19.sp, fontWeight = FontWeight.Bold)
+                Text(q.name + (if (q.season > 0) tr(" · T{0} E{1}", q.season, q.episode) else if (q.year.isNotEmpty()) tr(" ({0})", q.year) else ""), color = Muted, fontSize = 13.5.sp, maxLines = 1)
                 Spacer(Modifier.height(8.dp))
                 val m = subMsg
                 if (m != null) {
-                    Text(m, color = Accent, fontSize = 13.sp)
+                    Text(m, color = Accent, fontSize = 14.5.sp)
                     Spacer(Modifier.height(6.dp))
                 }
                 LazyColumn(modifier = Modifier.fillMaxHeight(0.7f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -1895,7 +1895,7 @@ fun PlayerScreen(
                     val ask = subAsk
                     if (ask != null) {
                         item {
-                            Text(tr("Sincronizar a legenda com as falas do vídeo? O app ouve o som enquanto você assiste e encaixa a legenda sozinho (leva de 1 a 3 minutos)."), color = TextMain, fontSize = 14.sp)
+                            Text(tr("Sincronizar a legenda com as falas do vídeo? O app ouve o som enquanto você assiste e encaixa a legenda sozinho (leva de 1 a 3 minutos)."), color = TextMain, fontSize = 15.5.sp)
                         }
                         item {
                             FocusBox(
@@ -1910,7 +1910,7 @@ fun PlayerScreen(
                                 },
                             ) { focused ->
                                 Box(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 10.dp)) {
-                                    Text(tr("Sim, sincronizar"), color = TextMain, fontSize = 14.sp)
+                                    Text(tr("Sim, sincronizar"), color = TextMain, fontSize = 15.5.sp)
                                 }
                             }
                         }
@@ -1926,7 +1926,7 @@ fun PlayerScreen(
                                 },
                             ) { focused ->
                                 Box(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 10.dp)) {
-                                    Text(tr("Não, usar como baixada"), color = TextMain, fontSize = 14.sp)
+                                    Text(tr("Não, usar como baixada"), color = TextMain, fontSize = 15.5.sp)
                                 }
                             }
                         }
@@ -2033,7 +2033,7 @@ fun PlayerScreen(
                                 },
                             ) { focused ->
                                 Box(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 10.dp)) {
-                                    Text(tr(l.second), color = TextMain, fontSize = 14.sp)
+                                    Text(tr(l.second), color = TextMain, fontSize = 15.5.sp)
                                 }
                             }
                         }
@@ -2050,7 +2050,7 @@ fun PlayerScreen(
                                 },
                             ) { focused ->
                                 Box(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 10.dp)) {
-                                    Text(tr("‹ Outro idioma"), color = Muted, fontSize = 14.sp)
+                                    Text(tr("‹ Outro idioma"), color = Muted, fontSize = 15.5.sp)
                                 }
                             }
                         }
@@ -2073,14 +2073,14 @@ fun PlayerScreen(
                                 },
                             ) { focused ->
                                 Column(Modifier.fillMaxWidth().background(if (focused) PanelAlt else Panel).padding(horizontal = 12.dp, vertical = 8.dp)) {
-                                    Text(r.release.ifEmpty { tr("Legenda ") + (idx + 1) }, color = TextMain, fontSize = 13.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                                    Text((if (r.exact) tr("✓ Sincronizada com este vídeo") + " · " else if (r.fileId in subGood) tr("✓ Conferida com este episódio") + " · " else "") + (if (r.what.isNotEmpty()) r.what + " · " else "") + tr("{0} downloads", r.downloads) + (if (r.hearing) tr(" · para surdos") else ""), color = Muted, fontSize = 11.sp)
+                                    Text(r.release.ifEmpty { tr("Legenda ") + (idx + 1) }, color = TextMain, fontSize = 14.5.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                                    Text((if (r.exact) tr("✓ Sincronizada com este vídeo") + " · " else if (r.fileId in subGood) tr("✓ Conferida com este episódio") + " · " else "") + (if (r.what.isNotEmpty()) r.what + " · " else "") + tr("{0} downloads", r.downloads) + (if (r.hearing) tr(" · para surdos") else ""), color = Muted, fontSize = 12.5.sp)
                                 }
                             }
                         }
                     }
                 }
-                Text(tr("Ficam guardadas por 7 dias e depois são apagadas."), color = Muted, fontSize = 11.sp)
+                Text(tr("Ficam guardadas por 7 dias e depois são apagadas."), color = Muted, fontSize = 12.5.sp)
             }
         } else if (which == "audio" || which == "text" || which == "versions") {
             val type = if (which == "audio") C.TRACK_TYPE_AUDIO else C.TRACK_TYPE_TEXT
@@ -2107,12 +2107,12 @@ fun PlayerScreen(
                 Text(
                     text = if (which == "audio") tr("Áudio") else if (which == "versions") tr("Idioma / versão") else tr("Legendas"),
                     color = TextMain,
-                    fontSize = 18.sp,
+                    fontSize = 19.sp,
                     fontWeight = FontWeight.Bold,
                 )
                 Spacer(Modifier.height(10.dp))
                 if (options.isEmpty()) {
-                    Text(tr("Nenhuma faixa encontrada neste vídeo."), color = Muted, fontSize = 14.sp)
+                    Text(tr("Nenhuma faixa encontrada neste vídeo."), color = Muted, fontSize = 15.5.sp)
                     // sem opção para focar: Voltar fecha o painel
                 } else {
                     LazyColumn(
@@ -2139,13 +2139,13 @@ fun PlayerScreen(
                                     Text(
                                         text = if (opt.selected) "●" else "○",
                                         color = if (opt.selected) Accent else Muted,
-                                        fontSize = 14.sp,
+                                        fontSize = 15.5.sp,
                                         modifier = Modifier.width(26.dp),
                                     )
                                     Text(
                                         text = if (opt.supported) opt.label else opt.label + tr("  (sem suporte neste aparelho)"),
                                         color = if (opt.supported) TextMain else ErrorColor,
-                                        fontSize = 14.sp,
+                                        fontSize = 15.5.sp,
                                         maxLines = 2,
                                         overflow = TextOverflow.Ellipsis,
                                     )
@@ -2191,17 +2191,17 @@ private fun SourcesPanel(
             .background(glass(0.95f))
             .padding(14.dp),
     ) {
-        Text(tr("Fontes · ") + channelName, color = TextMain, fontSize = 18.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        Text(tr("Fontes · ") + channelName, color = TextMain, fontSize = 19.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
         Spacer(Modifier.height(2.dp))
         Text(
             text = if (stabilityFirst) tr("Ordenadas por estabilidade (a melhor primeiro)") else tr("Ordenadas por qualidade de imagem"),
             color = Muted,
-            fontSize = 12.sp,
+            fontSize = 13.5.sp,
         )
         Text(
             tr("Imagem = qualidade do vídeo (Mbps). O \"x\" mostra quanto a conexão sobra: acima de 3x já é bom, abaixo de 1x trava."),
             color = Muted,
-            fontSize = 11.sp,
+            fontSize = 12.5.sp,
             modifier = Modifier.padding(top = 3.dp),
         )
         Spacer(Modifier.height(8.dp))
@@ -2220,7 +2220,7 @@ private fun SourcesPanel(
         Text(
             tr("Escolhe a de maior estabilidade e qualidade. Se ainda não mediu alguma, mede antes."),
             color = Muted,
-            fontSize = 11.sp,
+            fontSize = 12.5.sp,
             modifier = Modifier.padding(top = 3.dp),
         )
         Spacer(Modifier.height(8.dp))
@@ -2261,27 +2261,27 @@ private fun SourcesPanel(
                         Text(
                             text = if (s.id == currentId) "▶" else if (index == 0) "★" else "",
                             color = if (s.id == currentId) Accent else Warn,
-                            fontSize = 13.sp,
+                            fontSize = 14.5.sp,
                             modifier = Modifier.width(22.dp),
                         )
                         Column(modifier = Modifier.weight(1f)) {
                             Text(
                                 text = s.label + (if (s.id == pinnedId) tr("  (fixada)") else ""),
                                 color = TextMain,
-                                fontSize = 14.sp,
+                                fontSize = 15.5.sp,
                                 fontWeight = FontWeight.SemiBold,
                                 maxLines = 1,
                                 overflow = TextOverflow.Ellipsis,
                             )
                             if (detail.isNotEmpty()) {
-                                Text(detail, color = Muted, fontSize = 11.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                                Text(detail, color = Muted, fontSize = 12.5.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
                             }
                         }
                         Spacer(Modifier.width(8.dp))
                         Column(horizontalAlignment = Alignment.End) {
                             StabilityBars(shownR)
                             Spacer(Modifier.height(2.dp))
-                            Text(statusLabel(shownR), color = statusColor(shownR), fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                            Text(statusLabel(shownR), color = statusColor(shownR), fontSize = 12.5.sp, fontWeight = FontWeight.Bold)
                         }
                     }
                 }
@@ -2289,13 +2289,13 @@ private fun SourcesPanel(
         }
         Spacer(Modifier.height(8.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(tr("Priorizar"), color = Muted, fontSize = 12.sp)
+            Text(tr("Priorizar"), color = Muted, fontSize = 13.5.sp)
             ChipItem(text = tr("Estabilidade"), selected = stabilityFirst) { onToggleStability(true) }
             ChipItem(text = tr("Qualidade"), selected = !stabilityFirst) { onToggleStability(false) }
         }
         Spacer(Modifier.height(6.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(tr("Trocar sozinho se travar"), color = Muted, fontSize = 12.sp)
+            Text(tr("Trocar sozinho se travar"), color = Muted, fontSize = 13.5.sp)
             ChipItem(text = tr("Sim"), selected = autoSwitch) { onToggleAuto(true) }
             ChipItem(text = tr("Não"), selected = !autoSwitch) { onToggleAuto(false) }
         }
@@ -2339,9 +2339,9 @@ private fun VariantsPanel(
             .background(glass(0.95f))
             .padding(14.dp),
     ) {
-        Text(tr("Praça · ") + brand.name, color = TextMain, fontSize = 18.sp, fontWeight = FontWeight.ExtraBold)
+        Text(tr("Praça · ") + brand.name, color = TextMain, fontSize = 19.sp, fontWeight = FontWeight.ExtraBold)
         Spacer(Modifier.height(2.dp))
-        Text(tr("Escolha a sua região. Fica salva para a próxima vez."), color = Muted, fontSize = 12.sp)
+        Text(tr("Escolha a sua região. Fica salva para a próxima vez."), color = Muted, fontSize = 13.5.sp)
         Spacer(Modifier.height(8.dp))
         LazyColumn(
             state = state,
@@ -2354,7 +2354,7 @@ private fun VariantsPanel(
                     Text(
                         r.uppercase(),
                         color = Accent,
-                        fontSize = 11.sp,
+                        fontSize = 12.5.sp,
                         fontWeight = FontWeight.ExtraBold,
                         modifier = Modifier.padding(top = 6.dp, start = 4.dp),
                     )
@@ -2376,13 +2376,13 @@ private fun VariantsPanel(
                             Text(
                                 text = if (isCur) "▶" else "",
                                 color = Accent,
-                                fontSize = 13.sp,
+                                fontSize = 14.5.sp,
                                 modifier = Modifier.width(22.dp),
                             )
                             Text(
                                 text = r.label,
                                 color = TextMain,
-                                fontSize = 14.sp,
+                                fontSize = 15.5.sp,
                                 fontWeight = FontWeight.SemiBold,
                                 maxLines = 1,
                                 overflow = TextOverflow.Ellipsis,
@@ -2391,7 +2391,7 @@ private fun VariantsPanel(
                             Text(
                                 text = tr("{0} fontes", r.channel.sources.size),
                                 color = Muted,
-                                fontSize = 11.sp,
+                                fontSize = 12.5.sp,
                             )
                         }
                     }
@@ -2411,7 +2411,7 @@ private fun ProgressRow(position: Long, duration: Long, live: Boolean) {
         Text(
             text = if (live) tr("AO VIVO") else formatTime(position),
             color = Color.White,
-            fontSize = 13.sp,
+            fontSize = 14.5.sp,
             modifier = Modifier.width(76.dp),
         )
         Box(
@@ -2434,7 +2434,7 @@ private fun ProgressRow(position: Long, duration: Long, live: Boolean) {
         Text(
             text = if (live || duration <= 0L) "" else formatTime(duration),
             color = Color.White,
-            fontSize = 13.sp,
+            fontSize = 14.5.sp,
             textAlign = TextAlign.End,
             modifier = Modifier.width(76.dp),
         )

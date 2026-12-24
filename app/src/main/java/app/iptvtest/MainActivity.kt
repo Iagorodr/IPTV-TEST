@@ -191,12 +191,12 @@ fun App(vm: MainViewModel = viewModel()) {
                     .padding(horizontal = 40.dp, vertical = 28.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
-                Text(tr("Fechar o app?"), color = TextMain, fontSize = 18.sp, fontWeight = FontWeight.Bold)
+                Text(tr("Fechar o app?"), color = TextMain, fontSize = 19.sp, fontWeight = FontWeight.Bold)
                 if (vm.anyRecording()) {
                     Spacer(Modifier.height(8.dp))
                     Text(
                         tr("Há uma gravação em andamento. Ela continua, mas a TV precisa ficar ligada."),
-                        color = Accent, fontSize = 13.sp, textAlign = TextAlign.Center,
+                        color = Accent, fontSize = 14.5.sp, textAlign = TextAlign.Center,
                         modifier = Modifier.width(300.dp),
                     )
                 }
@@ -410,7 +410,7 @@ private fun DueReminderDialog(vm: MainViewModel, r: Reminder) {
                 .padding(28.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Text(tr("⏰ Já vai começar"), color = Accent, fontSize = 14.sp, fontWeight = FontWeight.ExtraBold)
+            Text(tr("⏰ Já vai começar"), color = Accent, fontSize = 15.5.sp, fontWeight = FontWeight.ExtraBold)
             Spacer(Modifier.height(8.dp))
             Text(r.title, color = TextMain, fontSize = 26.sp, fontWeight = FontWeight.ExtraBold, textAlign = TextAlign.Center)
             Spacer(Modifier.height(4.dp))
@@ -418,7 +418,7 @@ private fun DueReminderDialog(vm: MainViewModel, r: Reminder) {
             Text(
                 (if (m <= 0L) tr("Está começando agora") else tr("Começa em {0} min", m)) + (if (r.league.isNotEmpty()) " · " + r.league else ""),
                 color = Muted,
-                fontSize = 15.sp,
+                fontSize = 16.sp,
             )
             Spacer(Modifier.height(20.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -440,7 +440,7 @@ private fun DueReminderStrip(vm: MainViewModel, r: Reminder) {
         Text(
             "⏰ " + r.title + (if (m <= 0L) tr(" está começando") else tr(" começa em {0} min", m)),
             color = TextMain,
-            fontSize = 16.sp,
+            fontSize = 16.5.sp,
             fontWeight = FontWeight.Bold,
             modifier = Modifier
                 .padding(top = 18.dp)
@@ -487,7 +487,7 @@ private fun BlockedScreen(vm: MainViewModel) {
             Text(
                 if (vm.pendingApproval) tr("Aguardando liberação") else tr("Acesso suspenso"),
                 color = Accent,
-                fontSize = 18.sp,
+                fontSize = 19.sp,
                 fontWeight = FontWeight.Bold,
             )
             Spacer(Modifier.height(8.dp))
@@ -501,11 +501,11 @@ private fun BlockedScreen(vm: MainViewModel) {
                         tr("O acesso deste aparelho ao app foi pausado. Você pode pedir a liberação.")
                     },
                     color = TextMain,
-                    fontSize = 14.sp,
+                    fontSize = 15.5.sp,
                     textAlign = TextAlign.Center,
                 )
                 Spacer(Modifier.height(12.dp))
-                Text(tr("Código: ") + vm.deviceCode(), color = Muted, fontSize = 14.sp, letterSpacing = 2.sp)
+                Text(tr("Código: ") + vm.deviceCode(), color = Muted, fontSize = 15.5.sp, letterSpacing = 2.sp)
                 Spacer(Modifier.height(22.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     if (vm.requestState != 2) {
@@ -517,14 +517,14 @@ private fun BlockedScreen(vm: MainViewModel) {
                     TvButton(text = tr("Sair")) { quitApp(ctx, vm) }
                 }
             } else if (vm.requestState == 2) {
-                Text(tr("Pedido enviado! Ele está em análise e a gente entra em contato."), color = TextMain, fontSize = 15.sp, textAlign = TextAlign.Center)
+                Text(tr("Pedido enviado! Ele está em análise e a gente entra em contato."), color = TextMain, fontSize = 16.sp, textAlign = TextAlign.Center)
                 Spacer(Modifier.height(18.dp))
                 TvButton(text = tr("Voltar"), primary = true, focusRequester = first) { form = false }
             } else {
                 Text(
                     tr("Seus dados vão só para quem desenvolve o app, para ele entrar em contato. Preencha aqui ou pelo celular."),
                     color = Muted,
-                    fontSize = 12.sp,
+                    fontSize = 13.5.sp,
                     textAlign = TextAlign.Center,
                 )
                 Spacer(Modifier.height(12.dp))
@@ -562,13 +562,13 @@ private fun BlockedScreen(vm: MainViewModel) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
                             QrCode(text = url, modifier = Modifier.size(140.dp))
                             Spacer(Modifier.height(6.dp))
-                            Text(tr("Ou aponte a câmera do celular"), color = Muted, fontSize = 11.sp)
+                            Text(tr("Ou aponte a câmera do celular"), color = Muted, fontSize = 12.5.sp)
                         }
                     }
                 }
                 Spacer(Modifier.height(14.dp))
                 if (vm.requestState == 3) {
-                    Text(tr("Não consegui enviar. Preencha tudo e confira a internet."), color = ErrorColor, fontSize = 13.sp)
+                    Text(tr("Não consegui enviar. Preencha tudo e confira a internet."), color = ErrorColor, fontSize = 14.5.sp)
                     Spacer(Modifier.height(8.dp))
                 }
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -605,9 +605,9 @@ private fun NoticeDialog(vm: MainViewModel, text: String) {
                 .padding(28.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Text(tr("Aviso"), color = Accent, fontSize = 14.sp, fontWeight = FontWeight.ExtraBold, letterSpacing = 2.sp)
+            Text(tr("Aviso"), color = Accent, fontSize = 15.5.sp, fontWeight = FontWeight.ExtraBold, letterSpacing = 2.sp)
             Spacer(Modifier.height(10.dp))
-            Text(text, color = TextMain, fontSize = 16.sp, textAlign = TextAlign.Center)
+            Text(text, color = TextMain, fontSize = 16.5.sp, textAlign = TextAlign.Center)
             Spacer(Modifier.height(20.dp))
             TvButton(text = "OK", primary = true, focusRequester = ok) { vm.dismissNotice() }
         }
@@ -634,10 +634,10 @@ private fun NoticeBanner(vm: MainViewModel, id: Int, text: String, secs: Int, ki
         ) {
             Text(
                 if (kind == "suporte") tr("Suporte") else tr("Aviso"),
-                color = Accent, fontSize = 12.sp, fontWeight = FontWeight.ExtraBold, letterSpacing = 2.sp,
+                color = Accent, fontSize = 13.5.sp, fontWeight = FontWeight.ExtraBold, letterSpacing = 2.sp,
             )
             Spacer(Modifier.height(4.dp))
-            Text(text, color = TextMain, fontSize = 16.sp, textAlign = TextAlign.Center)
+            Text(text, color = TextMain, fontSize = 16.5.sp, textAlign = TextAlign.Center)
         }
     }
 }

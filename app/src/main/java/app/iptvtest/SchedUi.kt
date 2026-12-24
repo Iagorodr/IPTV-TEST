@@ -63,14 +63,14 @@ private fun StepRow(
     focus: FocusRequester? = null,
 ) {
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        Text(label, color = Muted, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.width(64.dp))
+        Text(label, color = Muted, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.width(64.dp))
         minus.forEachIndexed { i, (t, f) ->
             TvButton(text = t, minWidth = 72.dp, focusRequester = if (i == 0) focus else null) { f() }
         }
         Text(
             value,
             color = TextMain,
-            fontSize = 17.sp,
+            fontSize = 18.5.sp,
             fontWeight = FontWeight.ExtraBold,
             textAlign = TextAlign.Center,
             modifier = Modifier.width(190.dp),
@@ -121,13 +121,13 @@ fun ScheduleDialog(vm: MainViewModel, init: SchedInit) {
             if (done != null) {
                 Text(tr("Agendado!"), color = Good, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold)
                 Spacer(Modifier.height(8.dp))
-                Text(done ?: "", color = TextMain, fontSize = 15.sp)
+                Text(done ?: "", color = TextMain, fontSize = 16.sp)
                 Spacer(Modifier.height(10.dp))
                 Text(
                     tr("Deixe a TV (ou a box) ligada e com internet. O app não precisa ficar aberto na tela, mas se você ") +
                         tr("fechar o app à força ou a TV desligar, a gravação não acontece."),
                     color = Warn,
-                    fontSize = 13.sp,
+                    fontSize = 14.5.sp,
                 )
                 Spacer(Modifier.height(16.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -140,17 +140,17 @@ fun ScheduleDialog(vm: MainViewModel, init: SchedInit) {
                 return@Column
             }
 
-            Text(tr("Agendar gravação"), color = Muted, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+            Text(tr("Agendar gravação"), color = Muted, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold)
             Spacer(Modifier.height(4.dp))
             Text(init.title, color = TextMain, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold, maxLines = 2)
-            Text(tr("Canal: ") + init.channelName, color = Accent, fontSize = 15.sp, fontWeight = FontWeight.Bold)
+            Text(tr("Canal: ") + init.channelName, color = Accent, fontSize = 16.sp, fontWeight = FontWeight.Bold)
             if (init.fromGame) {
                 Spacer(Modifier.height(4.dp))
                 Text(
                     tr("Confira se o jogo realmente passa nesse canal. O app pode errar: se o canal estiver passando outra coisa, ") +
                         tr("a gravação sai com o programa errado."),
                     color = Warn,
-                    fontSize = 12.sp,
+                    fontSize = 13.5.sp,
                 )
             }
             Spacer(Modifier.height(14.dp))
@@ -185,7 +185,7 @@ fun ScheduleDialog(vm: MainViewModel, init: SchedInit) {
             }
             Spacer(Modifier.height(10.dp))
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text(tr("Qualidade"), color = Muted, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.width(88.dp))
+                Text(tr("Qualidade"), color = Muted, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.width(88.dp))
                 for (q in 0..2) {
                     ChipItem(text = Recorder.qualityLabel(q), selected = quality == q) { quality = q }
                 }
@@ -194,20 +194,20 @@ fun ScheduleDialog(vm: MainViewModel, init: SchedInit) {
             Text(
                 tr("Média e Baixa só funcionam em canais que oferecem mais de uma versão da imagem; nos outros, grava como o canal manda."),
                 color = Muted,
-                fontSize = 11.sp,
+                fontSize = 12.5.sp,
             )
             Spacer(Modifier.height(10.dp))
             Text(
                 tr("Duração: ") + durationText(end - start) + tr(" · espaço estimado: até ") + String.format(Locale.US, "%.1f", estGb) +
                     tr(" GB · livre no aparelho: ") + String.format(Locale.US, "%.1f", freeGb) + tr(" GB"),
                 color = if (estGb > freeGb * 0.8) ErrorColor else TextMain,
-                fontSize = 13.sp,
+                fontSize = 14.5.sp,
                 fontWeight = FontWeight.SemiBold,
             )
             val err = error
             if (err != null) {
                 Spacer(Modifier.height(6.dp))
-                Text(err, color = ErrorColor, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                Text(err, color = ErrorColor, fontSize = 14.5.sp, fontWeight = FontWeight.SemiBold)
             }
             Spacer(Modifier.height(16.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -242,7 +242,7 @@ fun PickBanner(label: String) {
         Text(
             text = label + tr("  ·  Voltar cancela"),
             color = TextMain,
-            fontSize = 14.sp,
+            fontSize = 15.5.sp,
             fontWeight = FontWeight.Bold,
             modifier = Modifier
                 .padding(bottom = 18.dp)
@@ -266,7 +266,7 @@ private fun PickBanner2(text: String) {
         Text(
             text = text,
             color = TextMain,
-            fontSize = 14.sp,
+            fontSize = 15.5.sp,
             fontWeight = FontWeight.Bold,
             modifier = Modifier
                 .padding(bottom = 18.dp)
@@ -306,25 +306,25 @@ fun UpdateDialog(vm: MainViewModel, u: UpdateInfo) {
             Text(
                 tr("Você tem o build ") + vm.installedBuild() + tr(" · novo: build ") + u.code,
                 color = Muted,
-                fontSize = 13.sp,
+                fontSize = 14.5.sp,
             )
             if (u.notes.isNotBlank() && I18n.lang == "pt") { // as novidades vêm só em português: nos outros idiomas ficam de fora
                 Spacer(Modifier.height(10.dp))
-                Text(tr("O que mudou"), color = Accent, fontSize = 13.sp, fontWeight = FontWeight.Bold)
-                Text(u.notes, color = TextMain, fontSize = 14.sp)
+                Text(tr("O que mudou"), color = Accent, fontSize = 14.5.sp, fontWeight = FontWeight.Bold)
+                Text(u.notes, color = TextMain, fontSize = 15.5.sp)
             }
             if (vm.anyRecording()) {
                 Spacer(Modifier.height(10.dp))
-                Text(tr("Há uma gravação em andamento: ela seria cortada. Atualize depois que terminar."), color = Warn, fontSize = 13.sp)
+                Text(tr("Há uma gravação em andamento: ela seria cortada. Atualize depois que terminar."), color = Warn, fontSize = 14.5.sp)
             }
             val msg = vm.updateMsg
             if (msg != null) {
                 Spacer(Modifier.height(10.dp))
-                Text(msg, color = ErrorColor, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                Text(msg, color = ErrorColor, fontSize = 14.5.sp, fontWeight = FontWeight.SemiBold)
             }
             Spacer(Modifier.height(16.dp))
             if (vm.updateState == "baixando") {
-                Text(tr("Baixando... ") + vm.updateProgress + "%", color = TextMain, fontSize = 15.sp, fontWeight = FontWeight.Bold)
+                Text(tr("Baixando... ") + vm.updateProgress + "%", color = TextMain, fontSize = 16.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(8.dp))
                 Box(
                     modifier = Modifier
@@ -351,7 +351,7 @@ fun UpdateDialog(vm: MainViewModel, u: UpdateInfo) {
                 Text(
                     tr("Ao terminar de baixar, o Android pede para confirmar a instalação. O app fecha e você abre de novo."),
                     color = Muted,
-                    fontSize = 11.sp,
+                    fontSize = 12.5.sp,
                 )
             }
         }
@@ -390,7 +390,7 @@ fun CountryDialog(vm: MainViewModel) {
             Text(
                 tr("Vale para filmes, séries e canais. Dica: escolha 2 ou 3 e a lista fica bem mais leve. O que não tem país indicado aparece sempre."),
                 color = Muted,
-                fontSize = 12.sp,
+                fontSize = 13.5.sp,
             )
             Spacer(Modifier.height(14.dp))
             androidx.compose.foundation.layout.FlowRow(
@@ -451,14 +451,14 @@ fun ClockDialog(vm: MainViewModel) {
         ) {
             Text(tr("O relógio deste aparelho está errado"), color = Warn, fontSize = 20.sp, fontWeight = FontWeight.ExtraBold)
             Spacer(Modifier.height(10.dp))
-            Text(tr("O aparelho mostra: ") + full(now), color = TextMain, fontSize = 15.sp)
-            Text(tr("Hora certa: ") + full(real), color = Good, fontSize = 15.sp, fontWeight = FontWeight.Bold)
+            Text(tr("O aparelho mostra: ") + full(now), color = TextMain, fontSize = 16.sp)
+            Text(tr("Hora certa: ") + full(real), color = Good, fontSize = 16.sp, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(10.dp))
             Text(
                 tr("Com a data errada, jogos, capas, atualização do app e gravações agendadas deixam de funcionar. ") +
                     tr("Nas configurações da TV ou da box, abra Data e hora e ligue \"Data e hora automáticas\" (e confira o fuso). Depois reabra o app."),
                 color = TextMain,
-                fontSize = 13.sp,
+                fontSize = 14.5.sp,
             )
             Spacer(Modifier.height(16.dp))
             TvButton(text = tr("Entendi"), primary = true, focusRequester = first) { vm.clockDismissed = true }
@@ -489,9 +489,9 @@ fun LocalCountryDialog(vm: MainViewModel, tab: Tab) {
                 .background(Panel)
                 .padding(20.dp),
         ) {
-            Text(tr("Mostrar nesta tela"), color = TextMain, fontSize = 18.sp, fontWeight = FontWeight.ExtraBold)
+            Text(tr("Mostrar nesta tela"), color = TextMain, fontSize = 19.sp, fontWeight = FontWeight.ExtraBold)
             Spacer(Modifier.height(4.dp))
-            Text(tr("Só muda esta tela. Os países do app ficam em Ajustes."), color = Muted, fontSize = 12.sp)
+            Text(tr("Só muda esta tela. Os países do app ficam em Ajustes."), color = Muted, fontSize = 13.5.sp)
             Spacer(Modifier.height(12.dp))
             androidx.compose.foundation.lazy.LazyColumn(
                 modifier = Modifier.heightIn(max = 380.dp),
@@ -515,8 +515,8 @@ fun LocalCountryDialog(vm: MainViewModel, tab: Tab) {
                                 .padding(horizontal = 14.dp, vertical = 10.dp),
                             verticalAlignment = Alignment.CenterVertically,
                         ) {
-                            Text(if (sel) "●" else "○", color = if (sel) Accent else Muted, fontSize = 14.sp, modifier = Modifier.width(24.dp))
-                            Text(if (cc.isEmpty()) tr("Todos os países") else Countries.label(cc), color = TextMain, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
+                            Text(if (sel) "●" else "○", color = if (sel) Accent else Muted, fontSize = 15.5.sp, modifier = Modifier.width(24.dp))
+                            Text(if (cc.isEmpty()) tr("Todos os países") else Countries.label(cc), color = TextMain, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
                         }
                     }
                 }

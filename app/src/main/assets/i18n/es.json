@@ -797,5 +797,7 @@
 "O servidor do provedor recusou este canal: ele manda para um endereço de bloqueio ({0}). Isso vem do provedor da lista, não do app; peça a ele para liberar a conta ou o canal.": "El servidor del proveedor rechazó este canal: redirige a una dirección de bloqueo ({0}). Esto viene del proveedor de la lista, no de la app; pídele que libere la cuenta o el canal.",
 "O app fechou sozinho da última vez. O motivo já foi guardado para o suporte.": "La app se cerró sola la última vez. El motivo ya quedó guardado para el soporte.",
 "A conexão caiu. Tentando de novo do mesmo ponto ({0} de 5)...": "Se cayó la conexión. Reintentando desde el mismo punto ({0} de 5)...",
-"O som deste vídeo está num formato que este aparelho não toca. Tente outra versão, se houver.": "El sonido de este vídeo está en un formato que este aparato no reproduce. Prueba otra versión, si la hay."
+"O som deste vídeo está num formato que este aparelho não toca. Tente outra versão, se houver.": "El sonido de este vídeo está en un formato que este aparato no reproduce. Prueba otra versión, si la hay.",
+"Dia sem jogos nas principais ligas.": "Día sin partidos en las ligas principales.",
+"Ver {0}: {1} jogos": "Ver {0}: {1} partidos"
 }

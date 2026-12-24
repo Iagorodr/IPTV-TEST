@@ -797,3 +797,5 @@
 796	L'ultima volta l'app si è chiusa da sola. Il motivo è stato salvato per l'assistenza.
 797	La connessione è caduta. Riprovo dallo stesso punto ({0} di 5)...
 798	L'audio di questo video è in un formato che questo dispositivo non riproduce. Prova un'altra versione, se c'è.
+799	Nessuna partita nei campionati principali in questo giorno.
+800	Vedi {0}: {1} partite

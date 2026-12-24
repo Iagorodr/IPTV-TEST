@@ -195,7 +195,7 @@ fun ChannelsTab(vm: MainViewModel) {
                     Text(
                         tr("Escolha um canal na lista e aperte OK: ele toca aqui. Aperte OK de novo no mesmo canal para abrir em tela cheia."),
                         color = Muted,
-                        fontSize = 14.sp,
+                        fontSize = 15.5.sp,
                         lineHeight = 19.sp,
                     )
                 } else {
@@ -241,7 +241,7 @@ private fun PreviewInfo(
             Text(
                 info.joinToString(" · "),
                 color = Muted,
-                fontSize = 13.sp,
+                fontSize = 14.5.sp,
                 maxLines = 1,
                 modifier = Modifier.padding(bottom = 3.dp),
             )
@@ -288,7 +288,7 @@ private fun ChipsLine(label: String, content: androidx.compose.foundation.lazy.L
         Text(
             label,
             color = Muted,
-            fontSize = 11.sp,
+            fontSize = 12.5.sp,
             fontWeight = FontWeight.ExtraBold,
             letterSpacing = 1.5.sp,
             modifier = Modifier.width(60.dp),
@@ -357,24 +357,24 @@ private fun ChannelRow(
                 Text(
                     ch.name,
                     color = if (focused) Color.White else TextMain,
-                    fontSize = 15.sp,
+                    fontSize = 16.sp,
                     fontWeight = FontWeight.Bold,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )
                 val count = if (ch.isBrand) tr("{0} praças", ch.variants.size) else if (ch.sources.size == 1) tr("1 fonte") else tr("{0} fontes", ch.sources.size)
                 val sub = if (stability != null && stability >= 0.7f) count + " · " + statusLabel(stability).lowercase() else count
-                Text(sub, color = Muted, fontSize = 12.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                Text(sub, color = Muted, fontSize = 13.5.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
             }
             if (fav) {
-                Text("★", color = Accent, fontSize = 13.sp, modifier = Modifier.padding(start = 6.dp))
+                Text("★", color = Accent, fontSize = 14.5.sp, modifier = Modifier.padding(start = 6.dp))
             }
             val q = if (ch.isBrand) null else ch.sources.maxByOrNull { it.rank }?.quality
             if (!q.isNullOrEmpty()) {
                 Text(
                     q,
                     color = Accent,
-                    fontSize = 11.sp,
+                    fontSize = 12.5.sp,
                     fontWeight = FontWeight.ExtraBold,
                     modifier = Modifier
                         .padding(start = 8.dp)

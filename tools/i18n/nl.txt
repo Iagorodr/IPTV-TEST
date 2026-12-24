@@ -797,3 +797,5 @@
 796	De app sloot de vorige keer vanzelf af. De reden is bewaard voor ondersteuning.
 797	De verbinding viel weg. Opnieuw proberen vanaf hetzelfde punt ({0} van 5)...
 798	Het geluid van deze video heeft een formaat dat dit apparaat niet afspeelt. Probeer een andere versie, als die er is.
+799	Geen wedstrijden in de grote competities op deze dag.
+800	Bekijk {0}: {1} wedstrijden

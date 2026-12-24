@@ -1,4 +1,5 @@
 Visual novo para a sala escura: fundo quase preto em todas as telas e menus. O infantil também ficou escuro, com detalhes coloridos.
+Letras novas, maiores e mais fáceis de ler do sofá.
 Lançamentos: sempre na ordem da sua lista, do mais novo para o mais antigo, em qualquer idioma. O resto continua sorteado.
 Legenda baixada: o app agora reconhece a voz (e não confunde com música), então encaixa a legenda sozinho com muito mais acerto.
 Canal recusado: o app testa outros jeitos de abrir, guarda o que funcionou e já abre certo da próxima vez.

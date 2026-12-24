@@ -1,6 +1,7 @@
 package app.iptvtest
 
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -11,6 +12,12 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.em
+import androidx.compose.ui.unit.sp
 
 /**
  * Liga o tema do modo infantil: é um estado do Compose, então toda tela que lê uma cor abaixo se refaz
@@ -29,8 +36,11 @@ val Accent: Color get() = if (KidsTheme.on) Color(0xFFFFCB47) else Color(0xFFF59
 val AccentDark: Color get() = if (KidsTheme.on) Color(0xFF5B2A7A) else Color(0xFF45172A)
 val Red = Color(0xFFB51A2B)
 val Wine: Color get() = if (KidsTheme.on) Color(0xFF8A2A55) else Color(0xFF541A2E)
-val TextMain = Color(0xFFF1E9E4)
-val Muted: Color get() = if (KidsTheme.on) Color(0xFFB9A9D6) else Color(0xFF949BAB)
+/** Hierarquia dos textos: título (quase branco, sem ofuscar), leitura (sinopse, explicações) e apoio ([Muted]). */
+val TextMain = Color(0xFFF4EEEA)
+val TextSoft: Color get() = if (KidsTheme.on) Color(0xFFDCD2EE) else Color(0xFFCBC8CC)
+val Gold = Color(0xFFF2C14E)
+val Muted: Color get() = if (KidsTheme.on) Color(0xFFB9A9D6) else Color(0xFF9AA1B1)
 val ErrorColor = Color(0xFFFF8A8A)
 val Good = Color(0xFF3DDC84)
 val Lime = Color(0xFF9BE15D)
@@ -72,6 +82,23 @@ fun Modifier.kidsDecor(): Modifier = drawBehind {
     }
 }
 
+/**
+ * Figtree (Erik Kennedy, licença OFL): letras abertas e números claros, feita para tela. Vem dentro do app, então fica igual
+ * em qualquer TV. Só os estilos que o app usa mudam: sem o espaçamento largo do Material e com linhas mais juntas.
+ */
+private val AppFont = FontFamily(
+    Font(R.font.figtree_regular, FontWeight.Normal),
+    Font(R.font.figtree_medium, FontWeight.Medium),
+    Font(R.font.figtree_semibold, FontWeight.SemiBold),
+    Font(R.font.figtree_bold, FontWeight.Bold),
+    Font(R.font.figtree_extrabold, FontWeight.ExtraBold),
+)
+
+private val AppType: Typography = Typography().let { t ->
+    fun TextStyle.app() = copy(fontFamily = AppFont, letterSpacing = 0.1.sp, lineHeight = 1.3.em)
+    t.copy(bodyLarge = t.bodyLarge.app(), bodyMedium = t.bodyMedium.app(), bodySmall = t.bodySmall.app(), labelLarge = t.labelLarge.app(), titleMedium = t.titleMedium.app())
+}
+
 @Composable
 fun AppTheme(content: @Composable () -> Unit) {
     // visual minimalista: todo o texto do app um pouco menor
@@ -87,6 +114,7 @@ fun AppTheme(content: @Composable () -> Unit) {
             onSurface = TextMain,
             onBackground = TextMain,
         ),
+        typography = AppType,
         content = content,
     )
     }

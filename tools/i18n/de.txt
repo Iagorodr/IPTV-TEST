@@ -797,3 +797,5 @@
 796	Die App wurde beim letzten Mal von selbst beendet. Der Grund ist für den Support gespeichert.
 797	Verbindung unterbrochen. Neuer Versuch an derselben Stelle ({0} von 5)...
 798	Der Ton dieses Videos hat ein Format, das dieses Gerät nicht abspielt. Versuche eine andere Version, falls vorhanden.
+799	An diesem Tag keine Spiele in den großen Ligen.
+800	{0} ansehen: {1} Spiele

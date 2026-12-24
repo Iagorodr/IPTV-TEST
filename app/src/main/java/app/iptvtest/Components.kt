@@ -131,7 +131,7 @@ fun TvButton(
             Text(
                 text = text,
                 color = if (primary) Color.White else TextMain,
-                fontSize = 15.sp,
+                fontSize = 16.sp,
                 fontWeight = FontWeight.SemiBold,
                 letterSpacing = 0.3.sp,
                 maxLines = 1,
@@ -243,7 +243,7 @@ fun ChipItem(
             Text(
                 text = text,
                 color = if (selected) Color(0xFFFFE3D8) else Muted.copy(alpha = 0.95f),
-                fontSize = 13.sp,
+                fontSize = 14.5.sp,
                 fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal,
                 maxLines = 1,
             )
@@ -318,7 +318,7 @@ fun TitlePoster(
                             .background(glass(0.82f))
                             .padding(horizontal = 6.dp, vertical = 2.dp),
                     ) {
-                        Text("4K", color = Accent, fontSize = 11.sp, fontWeight = FontWeight.ExtraBold)
+                        Text("4K", color = Accent, fontSize = 12.5.sp, fontWeight = FontWeight.ExtraBold)
                     }
                 }
                 if (progress != null) {
@@ -341,7 +341,7 @@ fun TitlePoster(
             Text(
                 text = title.name,
                 color = if (focused) Color.White else TextMain,
-                fontSize = 12.sp,
+                fontSize = 13.5.sp,
                 fontWeight = FontWeight.Medium,
                 maxLines = 2,
                 minLines = 1,
@@ -352,7 +352,7 @@ fun TitlePoster(
                 Text(
                     text = subtitle,
                     color = Muted,
-                    fontSize = 12.sp,
+                    fontSize = 13.5.sp,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.padding(start = 8.dp, end = 8.dp, bottom = 6.dp),
@@ -372,9 +372,9 @@ fun SeeAllTile(total: Int, modifier: Modifier = Modifier, onClick: () -> Unit) {
             contentAlignment = Alignment.Center,
         ) {
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                Text(tr("Ver todos"), color = TextMain, fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                Text(tr("Ver todos"), color = TextMain, fontSize = 16.5.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(4.dp))
-                Text(tr("{0} títulos", total), color = Muted, fontSize = 12.sp)
+                Text(tr("{0} títulos", total), color = Muted, fontSize = 13.5.sp)
             }
         }
     }
@@ -390,7 +390,7 @@ private fun ShelfTitle(name: String) {
             Box(Modifier.size(10.dp).background(c, CircleShape))
             Spacer(Modifier.width(8.dp))
         }
-        Text(tr(name), color = if (kid) c else TextMain, fontSize = 17.sp, fontWeight = FontWeight.Bold)
+        Text(tr(name), color = if (kid) c else TextMain, fontSize = 18.5.sp, fontWeight = FontWeight.Bold)
     }
 }
 
@@ -535,7 +535,7 @@ fun ChannelTile(
                     Text(
                         text = if (ch.isBrand) tr("{0} praças", ch.variants.size) else if (ch.sources.size == 1) tr("1 fonte") else tr("{0} fontes", ch.sources.size),
                         color = TextMain,
-                        fontSize = 11.sp,
+                        fontSize = 12.5.sp,
                         fontWeight = FontWeight.Bold,
                     )
                 }
@@ -543,7 +543,7 @@ fun ChannelTile(
             Text(
                 text = ch.name,
                 color = if (focused) Color.White else TextMain,
-                fontSize = 14.sp,
+                fontSize = 15.5.sp,
                 fontWeight = FontWeight.SemiBold,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,

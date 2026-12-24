@@ -797,3 +797,5 @@
 796	L'appli s'est fermée toute seule la dernière fois. La raison a été gardée pour l'assistance.
 797	La connexion a coupé. Nouvel essai au même endroit ({0} sur 5)...
 798	Le son de cette vidéo est dans un format que cet appareil ne lit pas. Essayez une autre version, s'il y en a.
+799	Pas de match dans les grands championnats ce jour-là.
+800	Voir {0} : {1} matchs

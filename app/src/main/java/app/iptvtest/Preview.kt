@@ -227,7 +227,7 @@ fun ChannelPreview(
             Text(
                 tr("Aperte OK em um canal\npara ver aqui"),
                 color = TextMain,
-                fontSize = 15.sp,
+                fontSize = 16.sp,
                 fontWeight = FontWeight.SemiBold,
                 textAlign = TextAlign.Center,
                 modifier = Modifier.align(Alignment.Center),
@@ -259,7 +259,7 @@ fun ChannelPreview(
                 Text(
                     err,
                     color = TextMain,
-                    fontSize = 14.sp,
+                    fontSize = 15.5.sp,
                     textAlign = TextAlign.Center,
                     modifier = Modifier
                         .align(Alignment.Center)
@@ -278,7 +278,7 @@ fun ChannelPreview(
                 ) {
                     Box(modifier = Modifier.size(7.dp).clip(CircleShape).background(Color.White))
                     Spacer(Modifier.width(6.dp))
-                    Text(tr("AO VIVO"), color = Color.White, fontSize = 11.sp, fontWeight = FontWeight.ExtraBold)
+                    Text(tr("AO VIVO"), color = Color.White, fontSize = 12.5.sp, fontWeight = FontWeight.ExtraBold)
                 }
             }
             val q = current?.quality
@@ -286,7 +286,7 @@ fun ChannelPreview(
                 Text(
                     q,
                     color = Accent,
-                    fontSize = 11.sp,
+                    fontSize = 12.5.sp,
                     fontWeight = FontWeight.ExtraBold,
                     modifier = Modifier
                         .align(Alignment.BottomEnd)
