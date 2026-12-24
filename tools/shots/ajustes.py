@@ -47,22 +47,32 @@ def focused():
     it, f = dump()
     return " ".join(i[0] for i in it if f and i[1] >= f[0]-2 and i[2] >= f[1]-2 and i[3] <= f[2]+2 and i[4] <= f[3]+2) if f else ""
 
-def goto(label, exact=True, steps=34, min_x=0):
-    """Leva o cursor até o texto, como uma pessoa faria. Devolve True se chegou."""
+SIDE = 470  # à esquerda disto fica o menu lateral; acima de TOPO, o menu do topo
+TOPO = 130
+
+def goto(label, exact=True, steps=40, where="conteudo"):
+    """Leva o cursor até o texto só com as setas, como uma pessoa faria. Devolve True se chegou."""
     last, stuck = None, 0
+    def area(x, y): return "topo" if y < TOPO else "menu" if x < SIDE else "conteudo"
     for _ in range(steps):
         it, f = dump()
-        m = [i for i in it if (i[0] == label if exact else label in i[0]) and i[1] >= min_x]
         if not f: key(DOWN); continue
+        m = [i for i in it if (i[0] == label if exact else label in i[0]) and area(i[1], i[2]) == where]
+        here = area(f[0], f[1])
+        if here != where:
+            if where == "topo": key(UP)
+            elif here == "topo": key(DOWN)
+            else: key(RIGHT if where == "conteudo" else LEFT)
+            continue
         if not m: key(DOWN); continue
         x, y = (m[0][1]+m[0][3])/2, (m[0][2]+m[0][4])/2
         if f[0]-2 <= x <= f[2]+2 and f[1]-2 <= y <= f[3]+2: return True
-        fy, fx = (f[1]+f[3])/2, (f[0]+f[2])/2
         stuck = stuck+1 if last == f else 0
         last = f
-        if y > f[3] or y < f[1]: k = DOWN if y > fy else UP
-        else: k = RIGHT if x > fx else LEFT
-        if stuck: k = {DOWN: RIGHT, UP: LEFT, RIGHT: DOWN, LEFT: UP}[k] if stuck % 2 else k
+        if y > f[3]: k = DOWN
+        elif y < f[1]: k = UP
+        else: k = RIGHT if x > (f[0]+f[2])/2 else LEFT
+        if stuck % 2: k = {DOWN: RIGHT, UP: LEFT, RIGHT: DOWN, LEFT: UP}[k]
         key(k)
     return False
 
@@ -73,24 +83,20 @@ def press(label, wait=1.5, **kw):
 def pref(f="iptv_user"): return sh("shell", "run-as " + PKG + " cat shared_prefs/" + f + ".xml").decode("utf-8", "replace")
 def shot(n): open("shots/" + n + ".png", "wb").write(sh("exec-out", "screencap", "-p"))
 def section(name):
-    """Pelo menu da esquerda. O cursor sai do conteúdo com a seta Esquerda."""
-    for _ in range(6):
-        it, f = dump()
-        if f and f[0] < 200 and f[1] > 120: break
-        key(LEFT)
-    r = goto(name)
-    time.sleep(1.2)
-    return r
+    r = goto(name, where="menu"); time.sleep(1.2); return r
+def ajustes():
+    goto("Infantil", where="topo"); key(LEFT); key(OK, 2.5)
 def saved(what, pat, f="iptv_user"):
     time.sleep(0.8); p = pref(f); say(re.search(pat, p) is not None, what, p)
 
 # ------- chega nos Ajustes
 for _ in range(7): key(UP, 0.4)
-say(goto("Infantil"), "menu do topo alcança o botão Infantil")
+say(goto("Infantil", where="topo"), "menu do topo alcança o botão Infantil")
 say("Gravações" not in texts(), "Gravações saiu do menu do topo")
 key(LEFT); key(OK, 2.5)
 say("Fale com a gente" in texts(), "engrenagem abre os Ajustes", texts())
-key(DOWN); say(focused() == "Listas", "do topo, o cursor cai no menu lateral", focused())
+key(DOWN); say(focused() == "Atualizar catálogo agora", "do topo, o cursor desce para o conteúdo", focused())
+key(LEFT); say(focused() == "Listas", "Esquerda leva ao menu lateral", focused())
 shot("40_listas")
 
 # ------- País
@@ -103,8 +109,8 @@ else: say(False, "seção País aparece")
 
 # ------- Jogos
 say(section("Jogos"), "seção Jogos"); shot("42_jogos")
-say(press("Portugal", min_x=400), "Jogos: país Portugal"); saved("Jogos: país gravado", r'"bcs">[^<]*PT')
-say(press("Automático", min_x=400), "Jogos: país automático"); say(not re.search(r'"bcs">[^<]', pref()), "Jogos: automático gravado", pref())
+say(press("Portugal"), "Jogos: país Portugal"); saved("Jogos: país gravado", r'"bcs">[^<]*PT')
+say(press("Automático"), "Jogos: país automático"); say(not re.search(r'"bcs">[^<]', pref()), "Jogos: automático gravado", pref())
 say(press("Escolher times e ligas", 3), "Jogos: abre a escolha de times"); say("Concluir" in texts(), "Jogos: tela de times aberta", texts()); shot("42b_times")
 key(BACK, 2); say("Onde passa" in texts(), "Jogos: Voltar retorna aos Ajustes", texts())
 
@@ -127,7 +133,7 @@ say(press("English", 3), "Perfil: trocar idioma"); saved("Perfil: idioma gravado
 say(press("Português", 3, exact=False), "Perfil: voltar ao português"); saved("Perfil: português gravado", r'"plang">pt-BR')
 say(press("Lisboa"), "Perfil: fuso Lisboa"); saved("Perfil: fuso gravado", r'"tz">Europe/Lisbon')
 say(press("Automático (do aparelho)"), "Perfil: fuso automático"); say(not re.search(r'"tz">[^<]', pref()), "Perfil: fuso automático gravado")
-a = pref(); say(press("Terror", min_x=300), "Perfil: gênero preferido"); time.sleep(1); say("Terror" in pref() and pref() != a, "Perfil: gênero gravado"); shot("45c_perfil")
+a = pref(); say(press("Terror"), "Perfil: gênero preferido"); time.sleep(1); say("Terror" in pref() and pref() != a, "Perfil: gênero gravado"); shot("45c_perfil")
 
 # ------- Fale e Sobre
 say(section("Fale com a gente"), "seção Fale com a gente"); shot("46_fale")
@@ -144,13 +150,11 @@ sh("shell", "svc", "wifi", "enable"); sh("shell", "svc", "data", "enable"); time
 say(section("Listas"), "seção Listas")
 say(press("Atualizar catálogo agora", 1), "Listas: atualizar catálogo"); shot("48_atualizando"); time.sleep(25)
 say(press("Juntar listas", 2), "Listas: juntar"); saved("Listas: juntar gravado", r'"merge" value="true"', "iptv_account"); time.sleep(40); shot("48b_juntas")
-for _ in range(7): key(UP, 0.4)
-if "Fale com a gente" not in texts(): goto("Infantil"); key(LEFT); key(OK, 2.5)
+if "Fale com a gente" not in texts(): ajustes()
 section("Listas")
 say(press("Juntar listas", 2), "Listas: separar"); saved("Listas: separar gravado", r'"merge" value="false"', "iptv_account"); time.sleep(35)
 if "Fale com a gente" not in texts():
-    for _ in range(7): key(UP, 0.4)
-    goto("Infantil"); key(LEFT); key(OK, 2.5)
+    ajustes()
 section("Listas"); shot("48c_listas")
 say(press("Remover", 0.5), "Listas: remover pede confirmação"); say("Confirmar remover?" in texts(), "Listas: confirmação na tela")
 time.sleep(6); say("Confirmar remover?" not in texts(), "Listas: confirmação se desarma sozinha")
