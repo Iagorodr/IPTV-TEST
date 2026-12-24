@@ -161,8 +161,11 @@ private fun ListsSection(vm: MainViewModel) {
                     tr("{0} filmes · {1} séries · {2} canais · atualizado {3}", cat.movies.size, cat.series.size, cat.channels.size, vm.catalogAgeText())
                 },
             ) {
-                TvButton(text = if (vm.refreshing) tr("Atualizando...") else tr("Atualizar catálogo agora")) {
-                    if (!vm.refreshing) vm.loadCatalog(force = true)
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    TvButton(text = if (vm.refreshing) tr("Atualizando...") else tr("Atualizar catálogo agora")) {
+                        if (!vm.refreshing) vm.loadCatalog(force = true)
+                    }
+                    TvButton(text = if (lists.isEmpty()) tr("Adicionar lista") else tr("+ Adicionar outra lista")) { vm.startAddList() }
                 }
             }
         }
@@ -198,9 +201,6 @@ private fun ListsSection(vm: MainViewModel) {
                 if (!vm.mergeLists && i != vm.activeList) TvButton(text = tr("Usar esta")) { vm.selectList(i) }
                 ConfirmButton(tr("Remover"), tr("Confirmar remover?")) { vm.removeList(i) }
             }
-        }
-        item(key = "add") {
-            TvButton(text = if (lists.isEmpty()) tr("Adicionar lista") else tr("+ Adicionar outra lista")) { vm.startAddList() }
         }
     }
 }
@@ -277,17 +277,20 @@ private fun GamesSection(vm: MainViewModel) {
 @Composable
 private fun LiveSection(vm: MainViewModel) {
     @Suppress("UNUSED_VARIABLE") val rev = vm.dataRev
+    // lidos aqui fora de propósito: dentro da lista a tela não se refazia quando a escolha mudava
+    val stable = vm.user.stabilityFirst
+    val auto = vm.user.autoSwitch
     SectionList {
         item(key = "prio") {
             Block(tr("Priorizar"), tr("Quando um canal tem várias fontes, o app escolhe a melhor para você.")) {
                 Chips {
-                    ChipItem(text = tr("Estabilidade"), selected = vm.user.stabilityFirst) { vm.setStabilityFirst(true) }
-                    ChipItem(text = tr("Qualidade máxima"), selected = !vm.user.stabilityFirst) { vm.setStabilityFirst(false) }
+                    ChipItem(text = tr("Estabilidade"), selected = stable) { vm.setStabilityFirst(true) }
+                    ChipItem(text = tr("Qualidade máxima"), selected = !stable) { vm.setStabilityFirst(false) }
                 }
             }
         }
         item(key = "auto") {
-            SwitchRow(tr("Trocar de fonte sozinho se travar"), tr("Desligado, o app espera na mesma fonte até você trocar."), vm.user.autoSwitch) { vm.setAutoSwitch(it) }
+            SwitchRow(tr("Trocar de fonte sozinho se travar"), tr("Desligado, o app espera na mesma fonte até você trocar."), auto) { vm.setAutoSwitch(it) }
         }
     }
 }
@@ -298,6 +301,7 @@ private fun ProfileSection(vm: MainViewModel) {
     var name by rememberSaveable { mutableStateOf(vm.user.profileName) }
     var lang by rememberSaveable { mutableStateOf(vm.user.profileLang.ifEmpty { detectLang(vm.deviceLang()) }) }
     var saved by remember { mutableStateOf(vm.user.profileName) }
+    val tz = vm.user.tzId
     val clock = remember(AppTz.rev) { SportsTime.clock(System.currentTimeMillis(), java.util.TimeZone.getDefault()) }
     SectionList {
         item(key = "nome") {
@@ -327,7 +331,7 @@ private fun ProfileSection(vm: MainViewModel) {
         item(key = "fuso") {
             Block(tr("Fuso horário"), tr("Agora são {0}. Mude só se os jogos aparecerem na hora errada.", clock)) {
                 Chips {
-                    for (o in AppTz.OPTIONS.distinctBy { it.first }) ChipItem(text = tr(o.second), selected = vm.user.tzId == o.first) { vm.setTimeZone(o.first) }
+                    for (o in AppTz.OPTIONS.distinctBy { it.first }) ChipItem(text = tr(o.second), selected = tz == o.first) { vm.setTimeZone(o.first) }
                 }
             }
         }
@@ -411,8 +415,17 @@ private fun AboutSection(vm: MainViewModel) {
             }
         }
         item(key = "apoio") {
-            Block(tr("Apoiar o projeto"), tr("Curtiu o app? Aponte o celular aqui e doe pelo PayPal. Qualquer valor ajuda a manter tudo no ar.")) {
-                QrCode(text = DONATE_URL, modifier = Modifier.size(118.dp))
+            Row(
+                modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Panel.copy(alpha = 0.55f)).padding(horizontal = 18.dp, vertical = 14.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(tr("Apoiar o projeto"), color = TextMain, fontSize = 17.sp, fontWeight = FontWeight.Bold)
+                    Spacer(Modifier.height(3.dp))
+                    Text(tr("Curtiu o app? Aponte o celular aqui e doe pelo PayPal. Qualquer valor ajuda a manter tudo no ar."), color = Muted, fontSize = 14.sp, lineHeight = 19.sp)
+                }
+                Spacer(Modifier.width(24.dp))
+                QrCode(text = DONATE_URL, modifier = Modifier.size(104.dp))
             }
         }
         item(key = "tmdb") {

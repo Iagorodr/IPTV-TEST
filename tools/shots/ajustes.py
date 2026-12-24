@@ -159,5 +159,7 @@ section("Listas"); shot("48c_listas")
 say(press("Remover", 0.5), "Listas: remover pede confirmação"); say("Confirmar remover?" in texts(), "Listas: confirmação na tela")
 time.sleep(6); say("Confirmar remover?" not in texts(), "Listas: confirmação se desarma sozinha")
 say(press("+ Adicionar outra lista", 3), "Listas: adicionar outra"); say("Entrar" in texts(), "Listas: tela de entrada aberta", texts()); shot("48d_adicionar")
-key(BACK, 1); key(BACK, 2.5); say("Fale com a gente" in texts(), "Listas: Voltar retorna aos Ajustes", texts())
+key(BACK, 2.5)
+if "Fale com a gente" not in texts() and "Entrar" in texts(): key(BACK, 2.5)  # o primeiro só fechou o teclado
+say("Fale com a gente" in texts(), "Listas: Voltar retorna aos Ajustes", texts())
 print("falhas:", bad); log.write(f"falhas: {bad}\n")
