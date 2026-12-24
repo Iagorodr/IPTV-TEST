@@ -95,8 +95,8 @@ say(goto("Infantil", where="topo"), "menu do topo alcança o botão Infantil")
 say("Gravações" not in texts(), "Gravações saiu do menu do topo")
 key(LEFT); key(OK, 2.5)
 say("Fale com a gente" in texts(), "engrenagem abre os Ajustes", texts())
-key(DOWN); say(focused() == "Atualizar catálogo agora", "do topo, o cursor desce para o conteúdo", focused())
-key(LEFT); say(focused() == "Listas", "Esquerda leva ao menu lateral", focused())
+key(DOWN); say(focused() == "+ Adicionar outra lista", "do topo, o cursor desce para o conteúdo", focused())
+key(LEFT); key(LEFT); say(focused() == "Listas", "Esquerda leva ao menu lateral", focused())
 shot("40_listas")
 
 # ------- País
