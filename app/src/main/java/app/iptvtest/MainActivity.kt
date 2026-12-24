@@ -482,7 +482,7 @@ private fun BlockedScreen(vm: MainViewModel) {
     Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
         SunBackdrop(modifier = Modifier.fillMaxSize(), sunX = 0.5f, sunY = 0.3f, sunR = 0.17f)
         Column(modifier = Modifier.width(if (form) 760.dp else 520.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-            Text(stringResource(R.string.app_name), color = TextMain, fontSize = 26.sp, fontWeight = FontWeight.Light, letterSpacing = 6.sp)
+            AppWordmark(capDp = 24)
             Spacer(Modifier.height(22.dp))
             Text(
                 if (vm.pendingApproval) tr("Aguardando liberação") else tr("Acesso suspenso"),

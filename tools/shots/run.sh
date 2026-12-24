@@ -45,4 +45,12 @@ shot 10_kids_inicio
 key 20 1; key 20 1; key 20 2; shot 11_kids_foco
 top; key 22 1; key 23 6; shot 12_kids_filmes
 
+# primeira abertura (boas-vindas) e tela de entrada, sem conta nenhuma
+adb shell pm clear app.iptvtest
+adb shell monkey -p app.iptvtest -c android.intent.category.LEANBACK_LAUNCHER 1; sleep 9; shot 13_boas_vindas
+adb push seed/iptv_control.xml /data/local/tmp/c.xml; adb push seed/iptv_user.xml /data/local/tmp/u.xml
+adb shell am force-stop app.iptvtest
+adb shell "run-as app.iptvtest sh -c 'mkdir -p shared_prefs && cp /data/local/tmp/c.xml shared_prefs/iptv_control.xml && cp /data/local/tmp/u.xml shared_prefs/iptv_user.xml'"
+adb shell monkey -p app.iptvtest -c android.intent.category.LEANBACK_LAUNCHER 1; sleep 9; shot 14_entrada
+
 exit 0

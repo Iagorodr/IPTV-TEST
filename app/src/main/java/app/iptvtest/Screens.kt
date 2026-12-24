@@ -245,8 +245,8 @@ fun LoginScreen(vm: MainViewModel) {
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.Bottom,
             ) {
-                Text(stringResource(R.string.app_name), color = Accent, fontSize = 36.sp, fontWeight = FontWeight.ExtraBold)
-                Spacer(Modifier.height(6.dp))
+                AppWordmark(capDp = 28)
+                Spacer(Modifier.height(16.dp))
                 Text(
                     if (vm.addingList) tr("Adicionar outra lista.\nElas ficam guardadas só nesta TV.") else tr("Entre com a sua lista.\nOs dados ficam guardados só nesta TV."),
                     color = TextMain,
