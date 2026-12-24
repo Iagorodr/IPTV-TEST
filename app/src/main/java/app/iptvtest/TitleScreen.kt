@@ -218,29 +218,29 @@ fun TitleScreen(vm: MainViewModel, title: Title) {
                             Text(
                                 if (title.series) tr("SÉRIE") else tr("FILME"),
                                 color = Accent,
-                                fontSize = 12.sp,
+                                fontSize = 13.5.sp,
                                 fontWeight = FontWeight.ExtraBold,
                                 letterSpacing = 1.5.sp,
                             )
                             if (title.year.isNotEmpty()) {
                                 Spacer(Modifier.width(10.dp))
-                                Text(title.year, color = TextMain, fontSize = 13.sp)
+                                Text(title.year, color = TextMain, fontSize = 14.5.sp)
                             }
                             if (title.series && seasons.isNotEmpty()) {
                                 Spacer(Modifier.width(10.dp))
-                                Text(if (seasons.size == 1) tr("1 temporada") else tr("{0} temporadas", seasons.size), color = TextMain, fontSize = 13.sp)
+                                Text(if (seasons.size == 1) tr("1 temporada") else tr("{0} temporadas", seasons.size), color = TextMain, fontSize = 14.5.sp)
                             }
                             val dur = durationText(info?.durationSecs ?: 0)
                             if (dur.isNotEmpty()) {
                                 Spacer(Modifier.width(10.dp))
-                                Text(dur, color = TextMain, fontSize = 13.sp)
+                                Text(dur, color = TextMain, fontSize = 14.5.sp)
                             }
                             if (title.has4k) {
                                 Spacer(Modifier.width(10.dp))
                                 Text(
                                     "4K",
                                     color = Accent,
-                                    fontSize = 11.sp,
+                                    fontSize = 12.5.sp,
                                     fontWeight = FontWeight.ExtraBold,
                                     modifier = Modifier
                                         .border(1.dp, Accent, RoundedCornerShape(5.dp))
@@ -250,10 +250,11 @@ fun TitleScreen(vm: MainViewModel, title: Title) {
                         }
                         Spacer(Modifier.height(4.dp))
                         Text(
-                            text = title.name.uppercase(),
+                            text = title.name,
                             color = TextMain,
-                            fontSize = 32.sp,
-                            lineHeight = 35.sp,
+                            fontSize = 34.sp,
+                            lineHeight = 37.sp,
+                            letterSpacing = (-0.4).sp,
                             fontWeight = FontWeight.ExtraBold,
                             maxLines = 2,
                             overflow = TextOverflow.Ellipsis,
@@ -261,27 +262,33 @@ fun TitleScreen(vm: MainViewModel, title: Title) {
                         Spacer(Modifier.height(5.dp))
                         val rate = shownRating(if ((info?.rating ?: 0f) > 0f) info?.rating ?: 0f else title.rating, tm)
                         val ratingText = if (rate > 0f) "★ " + String.format(Locale.US, "%.1f", rate).replace('.', ',') else ""
-                        val meta = listOf(ratingText, title.genres.take(3).joinToString(" · ")).filter { it.isNotEmpty() }.joinToString("   ")
-                        if (meta.isNotEmpty()) {
-                            Text(meta, color = TextMain, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        val gen = title.genres.take(3).joinToString(" · ") { tr(it) }
+                        if (ratingText.isNotEmpty() || gen.isNotEmpty()) {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                if (ratingText.isNotEmpty()) {
+                                    Text(ratingText, color = Gold, fontSize = 15.5.sp, fontWeight = FontWeight.Bold)
+                                    Spacer(Modifier.width(12.dp))
+                                }
+                                Text(gen, color = TextMain, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                            }
                         }
                         if (title.platforms.isNotEmpty()) {
                             Spacer(Modifier.height(2.dp))
-                            Text(title.platforms.take(3).joinToString(" · "), color = Accent, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                            Text(title.platforms.take(3).joinToString(" · "), color = Accent, fontSize = 14.5.sp, fontWeight = FontWeight.Bold)
                         }
                         if (plot.isNotEmpty()) {
                             Spacer(Modifier.height(6.dp))
-                            Text(plot, color = TextMain.copy(alpha = 0.88f), fontSize = 13.sp, lineHeight = 18.sp, maxLines = 3, overflow = TextOverflow.Ellipsis)
+                            Text(plot, color = TextSoft, fontSize = 15.sp, lineHeight = 20.sp, maxLines = 3, overflow = TextOverflow.Ellipsis)
                         } else if (!title.series && info == null) {
                             Spacer(Modifier.height(6.dp))
-                            Text(tr("Carregando sinopse..."), color = Muted, fontSize = 13.sp)
+                            Text(tr("Carregando sinopse..."), color = Muted, fontSize = 14.5.sp)
                         }
                         if (info != null && (info.cast.isNotEmpty() || info.director.isNotEmpty())) {
                             Spacer(Modifier.height(4.dp))
                             val extra = ArrayList<String>()
                             if (info.director.isNotEmpty()) extra.add(tr("Direção: ") + info.director)
                             if (info.cast.isNotEmpty()) extra.add(tr("Elenco: ") + info.cast.take(110))
-                            Text(extra.joinToString("   "), color = Muted, fontSize = 12.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                            Text(extra.joinToString("   "), color = Muted, fontSize = 13.5.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
                         }
                     }
 
@@ -292,7 +299,7 @@ fun TitleScreen(vm: MainViewModel, title: Title) {
                             Box(
                                 modifier = Modifier
                                     .size(42.dp)
-                                    .background(if (focused) PanelAlt else Color(0x33FFF3EC)),
+                                    .background(if (focused) PanelAlt else Color(0x1FFFF3EC)),
                                 contentAlignment = Alignment.Center,
                             ) {
                                 Text(
@@ -315,7 +322,7 @@ fun TitleScreen(vm: MainViewModel, title: Title) {
                             }
                         } else if (hasLeg && !hasDub) {
                             Spacer(Modifier.width(6.dp))
-                            Text(tr("Só legendado"), color = Muted, fontSize = 14.sp)
+                            Text(tr("Só legendado"), color = Muted, fontSize = 15.5.sp)
                         }
                     }
 
@@ -342,7 +349,7 @@ fun TitleScreen(vm: MainViewModel, title: Title) {
                             item(key = "q-std") { ChipItem(text = tr("Padrão"), selected = !k4Eff) { k4 = false; copyIdx = 0 } }
                             item(key = "q-4k") { ChipItem(text = "4K", selected = k4Eff) { k4 = true; copyIdx = 0 } }
                         } else if (has4kHere) {
-                            item(key = "q-only") { Text(tr("Só 4K"), color = Muted, fontSize = 14.sp, modifier = Modifier.padding(horizontal = 6.dp, vertical = 7.dp)) }
+                            item(key = "q-only") { Text(tr("Só 4K"), color = Muted, fontSize = 15.5.sp, modifier = Modifier.padding(horizontal = 6.dp, vertical = 7.dp)) }
                         }
                         if (copies.size > 1) {
                             items(copies.size, key = { "c|$it" }) { i ->
@@ -361,7 +368,7 @@ fun TitleScreen(vm: MainViewModel, title: Title) {
                         Text(
                             tr("Gravação de cinema: a imagem e o som podem ter qualidade menor."),
                             color = Warn,
-                            fontSize = 12.sp,
+                            fontSize = 13.5.sp,
                         )
                     }
                 }
@@ -384,7 +391,7 @@ fun TitleScreen(vm: MainViewModel, title: Title) {
                         val err = epState?.error
                         if (err != null && eps.isEmpty()) {
                             Spacer(Modifier.height(10.dp))
-                            Text(err, color = ErrorColor, fontSize = 14.sp)
+                            Text(err, color = ErrorColor, fontSize = 15.5.sp)
                             Spacer(Modifier.height(8.dp))
                             TvButton(text = tr("Tentar de novo")) {
                                 if (chosen != null) vm.ensureInfo(title, chosen)
@@ -427,9 +434,9 @@ fun TitleScreen(vm: MainViewModel, title: Title) {
 }
 
 private val EP_GRADIENTS = listOf(
-    listOf(Color(0xFF34415F), Color(0xFF1F2A44)),
-    listOf(Color(0xFF541A2E), Color(0xFF2A1626)),
-    listOf(Color(0xFF3A3558), Color(0xFF5A2038)),
+    listOf(Color(0xFF1C2536), Color(0xFF0F141F)),
+    listOf(Color(0xFF35121F), Color(0xFF170B12)),
+    listOf(Color(0xFF211D38), Color(0xFF331424)),
 )
 
 /** Cartão de episódio: faixa colorida com o número, e o título embaixo. O episódio onde parou fica em salmão com a barra de progresso. */
@@ -447,13 +454,13 @@ private fun EpisodeCard(ep: Episode, resumeHere: Boolean, progress: Float?, onCl
                 Text(
                     text = "E" + ep.number,
                     color = TextMain,
-                    fontSize = 12.sp,
+                    fontSize = 13.5.sp,
                     fontWeight = FontWeight.ExtraBold,
                     modifier = Modifier
                         .align(Alignment.TopStart)
                         .padding(8.dp)
                         .clip(RoundedCornerShape(8.dp))
-                        .background(Color(0x99161E2F))
+                        .background(glass(0.62f))
                         .padding(horizontal = 8.dp, vertical = 2.dp),
                 )
                 if (progress != null) {
@@ -480,7 +487,7 @@ private fun EpisodeCard(ep: Episode, resumeHere: Boolean, progress: Float?, onCl
         Text(
             text = ep.title.ifEmpty { tr("Episódio ") + ep.number },
             color = TextMain,
-            fontSize = 14.sp,
+            fontSize = 15.5.sp,
             fontWeight = FontWeight.Bold,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
@@ -488,7 +495,7 @@ private fun EpisodeCard(ep: Episode, resumeHere: Boolean, progress: Float?, onCl
         Text(
             text = if (resumeHere) tr("parou aqui") else tr("Episódio ") + ep.number,
             color = if (resumeHere) Accent else Muted,
-            fontSize = 12.sp,
+            fontSize = 13.5.sp,
             maxLines = 1,
         )
     }

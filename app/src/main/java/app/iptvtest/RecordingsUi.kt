@@ -117,7 +117,7 @@ fun RecordingsTab(vm: MainViewModel) {
                     Text(
                         tr("Dica: para um jogo, abra o jogo e aperte OK em \"● Gravar\"."),
                         color = Muted,
-                        fontSize = 12.sp,
+                        fontSize = 13.5.sp,
                     )
                 }
             }
@@ -126,7 +126,7 @@ fun RecordingsTab(vm: MainViewModel) {
                     Text(
                         tr("Nenhuma gravação ainda.\nAbra um canal ao vivo e escolha \"Gravar\", ou agende uma acima.\nA gravação continua com a tela apagada."),
                         color = Muted,
-                        fontSize = 15.sp,
+                        fontSize = 16.sp,
                         textAlign = TextAlign.Center,
                         modifier = Modifier.fillMaxWidth().padding(top = 40.dp),
                     )
@@ -145,7 +145,7 @@ fun RecordingsTab(vm: MainViewModel) {
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
                     Column(modifier = Modifier.weight(1f)) {
-                        Text("⏰ " + sc.title, color = TextMain, fontSize = 16.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        Text("⏰ " + sc.title, color = TextMain, fontSize = 16.5.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
                         Spacer(Modifier.height(2.dp))
                         Text(
                             if (missed) {
@@ -155,7 +155,7 @@ fun RecordingsTab(vm: MainViewModel) {
                                     " · " + Recorder.qualityLabel(sc.quality)
                             },
                             color = if (missed) ErrorColor else Warn,
-                            fontSize = 13.sp,
+                            fontSize = 14.5.sp,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
                         )
@@ -183,7 +183,7 @@ fun RecordingsTab(vm: MainViewModel) {
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
                     Column(modifier = Modifier.weight(1f)) {
-                        Text(r.title, color = TextMain, fontSize = 16.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        Text(r.title, color = TextMain, fontSize = 16.5.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
                         Spacer(Modifier.height(2.dp))
                         val status = when {
                             r.recording -> tr("Gravando · ") + lengthText(System.currentTimeMillis() - r.startedAt)
@@ -193,7 +193,7 @@ fun RecordingsTab(vm: MainViewModel) {
                         Text(
                             fmt.format(Date(r.startedAt)) + " · " + sizeText(r.size) + " · " + status,
                             color = if (r.recording) Accent else if (r.state == "error") ErrorColor else Muted,
-                            fontSize = 13.sp,
+                            fontSize = 14.5.sp,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
                         )
@@ -342,18 +342,18 @@ fun RecordingModeScreen(vm: MainViewModel) {
         ) {
             val dim = Color(0xFF6B6F7B)
             if (rec == null) {
-                Text(tr("Gravação não encontrada."), color = dim, fontSize = 16.sp)
+                Text(tr("Gravação não encontrada."), color = dim, fontSize = 16.5.sp)
             } else if (running) {
-                Text(tr("● Gravando"), color = Color(0xFF8A2E3B), fontSize = 18.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 2.sp)
+                Text(tr("● Gravando"), color = Color(0xFF8A2E3B), fontSize = 19.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 2.sp)
                 Spacer(Modifier.height(8.dp))
                 Text(rec.title, color = dim, fontSize = 22.sp, fontWeight = FontWeight.Medium, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 Spacer(Modifier.height(4.dp))
                 Text(
                     fmt.format(Date(rec.startedAt)) + tr(" às ") + fmt.format(Date(rec.endsAt)),
-                    color = dim, fontSize = 16.sp,
+                    color = dim, fontSize = 16.5.sp,
                 )
                 Spacer(Modifier.height(4.dp))
-                Text(tr("Faltam ") + lengthText(rec.endsAt - now) + " · " + sizeText(rec.size), color = dim, fontSize = 14.sp)
+                Text(tr("Faltam ") + lengthText(rec.endsAt - now) + " · " + sizeText(rec.size), color = dim, fontSize = 15.5.sp)
             } else {
                 Text(
                     if (rec.state == "error") tr("A gravação não deu certo.") else tr("Gravação concluída"),
@@ -362,11 +362,11 @@ fun RecordingModeScreen(vm: MainViewModel) {
                 Spacer(Modifier.height(4.dp))
                 Text(
                     if (rec.state == "error") rec.error else rec.title + " · " + sizeText(rec.size),
-                    color = dim, fontSize = 14.sp, textAlign = TextAlign.Center,
+                    color = dim, fontSize = 15.5.sp, textAlign = TextAlign.Center,
                 )
                 if (!controls) {
                     Spacer(Modifier.height(10.dp))
-                    Text(tr("Aperte qualquer botão."), color = dim, fontSize = 13.sp)
+                    Text(tr("Aperte qualquer botão."), color = dim, fontSize = 14.5.sp)
                 }
             }
             if (controls || (rec != null && !running)) {
@@ -406,7 +406,7 @@ fun RecordingModeScreen(vm: MainViewModel) {
                     Spacer(Modifier.height(10.dp))
                     Text(
                         tr("Para a TV desligar sozinha, ative o temporizador de desligamento nos ajustes dela."),
-                        color = dim, fontSize = 12.sp, textAlign = TextAlign.Center,
+                        color = dim, fontSize = 13.5.sp, textAlign = TextAlign.Center,
                         modifier = Modifier.widthIn(max = 480.dp),
                     )
                 }

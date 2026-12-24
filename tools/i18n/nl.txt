@@ -794,3 +794,11 @@
 793	De server weigerde dit kanaal. Andere identificaties van de app proberen...
 794	Ik heb de identificatie van de app gewijzigd en het kanaal heropend.
 795	De server van de aanbieder weigerde dit kanaal: hij verwijst door naar een blokkeeradres ({0}). Dit komt van de aanbieder van de lijst, niet van de app; vraag hem het account of het kanaal vrij te geven.
+796	De app sloot de vorige keer vanzelf af. De reden is bewaard voor ondersteuning.
+797	De verbinding viel weg. Opnieuw proberen vanaf hetzelfde punt ({0} van 5)...
+798	Het geluid van deze video heeft een formaat dat dit apparaat niet afspeelt. Probeer een andere versie, als die er is.
+799	Geen wedstrijden in de grote competities op deze dag.
+800	Bekijk {0}: {1} wedstrijden
+801	Zojuist uit de lucht
+802	Bron uit de lucht (stilstaand beeld).
+803	Stilstaand beeld: dit kanaal lijkt uit de lucht bij de aanbieder.

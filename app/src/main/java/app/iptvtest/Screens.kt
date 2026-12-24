@@ -169,7 +169,7 @@ fun ListEntryForm(vm: MainViewModel) {
                 tr("Links do tipo get.php?username=...&password=... entram como Xtream (mais completo, com sinopse e episódios). ") +
                     tr("Listas M3U comuns trazem só nome, imagem e categoria."),
                 color = Muted,
-                fontSize = 12.sp,
+                fontSize = 13.5.sp,
                 textAlign = TextAlign.Center,
             )
             Spacer(Modifier.height(14.dp))
@@ -184,28 +184,28 @@ fun ListEntryForm(vm: MainViewModel) {
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(18.dp)) {
                     QrCode(text = url, modifier = Modifier.size(170.dp))
                     Column(modifier = Modifier.weight(1f)) {
-                        Text(tr("1. Conecte o celular no mesmo Wi-Fi da TV."), color = TextMain, fontSize = 13.sp)
+                        Text(tr("1. Conecte o celular no mesmo Wi-Fi da TV."), color = TextMain, fontSize = 14.5.sp)
                         Spacer(Modifier.height(6.dp))
-                        Text(tr("2. Aponte a câmera para o QR code."), color = TextMain, fontSize = 13.sp)
+                        Text(tr("2. Aponte a câmera para o QR code."), color = TextMain, fontSize = 14.5.sp)
                         Spacer(Modifier.height(6.dp))
-                        Text(tr("3. Digite os dados no celular e toque em Enviar."), color = TextMain, fontSize = 13.sp)
+                        Text(tr("3. Digite os dados no celular e toque em Enviar."), color = TextMain, fontSize = 14.5.sp)
                         Spacer(Modifier.height(10.dp))
-                        Text(tr("Ou abra no navegador do celular:"), color = Muted, fontSize = 12.sp)
-                        Text(url, color = Accent, fontSize = 11.sp)
+                        Text(tr("Ou abra no navegador do celular:"), color = Muted, fontSize = 13.5.sp)
+                        Text(url, color = Accent, fontSize = 12.5.sp)
                     }
                 }
             } else {
                 Text(
                     vm.phoneMsg ?: tr("Preparando o QR code..."),
                     color = Muted,
-                    fontSize = 14.sp,
+                    fontSize = 15.5.sp,
                     textAlign = TextAlign.Center,
                 )
             }
             val pm = vm.phoneMsg
             if (url != null && pm != null) {
                 Spacer(Modifier.height(10.dp))
-                Text(pm, color = Accent, fontSize = 14.sp, textAlign = TextAlign.Center)
+                Text(pm, color = Accent, fontSize = 15.5.sp, textAlign = TextAlign.Center)
             }
         }
     }
@@ -213,7 +213,7 @@ fun ListEntryForm(vm: MainViewModel) {
     val err = vm.loginError
     if (err != null) {
         Spacer(Modifier.height(14.dp))
-        Text(err, color = ErrorColor, fontSize = 14.sp, textAlign = TextAlign.Center)
+        Text(err, color = ErrorColor, fontSize = 15.5.sp, textAlign = TextAlign.Center)
     }
     if (vm.loginBusy) {
         Spacer(Modifier.height(14.dp))
@@ -221,7 +221,7 @@ fun ListEntryForm(vm: MainViewModel) {
         val st = vm.loginStatus
         if (st != null) {
             Spacer(Modifier.height(8.dp))
-            Text(st, color = Muted, fontSize = 12.sp, textAlign = TextAlign.Center)
+            Text(st, color = Muted, fontSize = 13.5.sp, textAlign = TextAlign.Center)
         }
     }
 }
@@ -249,7 +249,7 @@ fun LoginScreen(vm: MainViewModel) {
                 Text(
                     if (vm.addingList) tr("Adicionar outra lista.\nElas ficam guardadas só nesta TV.") else tr("Entre com a sua lista.\nOs dados ficam guardados só nesta TV."),
                     color = TextMain,
-                    fontSize = 14.sp,
+                    fontSize = 15.5.sp,
                     lineHeight = 19.sp,
                     textAlign = TextAlign.Center,
                 )
@@ -264,7 +264,7 @@ fun LoginScreen(vm: MainViewModel) {
             modifier = Modifier
                 .weight(0.58f)
                 .clip(RoundedCornerShape(22.dp))
-                .background(Color(0xE6161E2F))
+                .background(glass(0.92f))
                 .padding(24.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
@@ -371,16 +371,16 @@ fun LoadingScreen(vm: MainViewModel) {
         animationSpec = androidx.compose.animation.core.infiniteRepeatable(tween<Float>(900), androidx.compose.animation.core.RepeatMode.Reverse),
         label = "scale",
     )
-    Box(modifier = Modifier.fillMaxSize().background(AppBackground)) {
+    Box(modifier = Modifier.fillMaxSize().background(AppBackground).kidsDecor()) {
         Column(modifier = Modifier.fillMaxSize().padding(horizontal = 64.dp, vertical = 36.dp)) {
             // a logo escrita (IPTVRO + o D que aponta + PRO), com o D pulsando enquanto carrega
             Box(modifier = Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) { AppWordmark(capDp = 30, pulse = scale) }
             val err = vm.loadError
             if (err != null) {
                 Column(modifier = Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
-                    Text(tr("Não foi possível carregar o catálogo"), color = ErrorColor, fontSize = 18.sp, fontWeight = FontWeight.Bold)
+                    Text(tr("Não foi possível carregar o catálogo"), color = ErrorColor, fontSize = 19.sp, fontWeight = FontWeight.Bold)
                     Spacer(Modifier.height(8.dp))
-                    Text(err, color = TextMain, fontSize = 14.sp, textAlign = TextAlign.Center, modifier = Modifier.widthIn(max = 560.dp))
+                    Text(err, color = TextMain, fontSize = 15.5.sp, textAlign = TextAlign.Center, modifier = Modifier.widthIn(max = 560.dp))
                     Spacer(Modifier.height(18.dp))
                     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                         TvButton(text = tr("Tentar de novo"), primary = true) { vm.loadCatalog(force = true) }
@@ -410,7 +410,7 @@ fun LoadingScreen(vm: MainViewModel) {
                         Column(modifier = Modifier.width(380.dp)) {
                             Text(tr(tip.title), color = Accent, fontSize = 24.sp, fontWeight = FontWeight.ExtraBold, lineHeight = 29.sp)
                             Spacer(Modifier.height(10.dp))
-                            Text(tr(tip.text), color = TextMain, fontSize = 16.sp, lineHeight = 23.sp)
+                            Text(tr(tip.text), color = TextMain, fontSize = 16.5.sp, lineHeight = 23.sp)
                             Spacer(Modifier.height(18.dp))
                             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                                 for (k in LOAD_TIPS.indices) {
@@ -419,7 +419,7 @@ fun LoadingScreen(vm: MainViewModel) {
                                             .width(if (k == i) 22.dp else 8.dp)
                                             .height(8.dp)
                                             .clip(RoundedCornerShape(4.dp))
-                                            .background(if (k == i) Accent else Color(0x33FFF3EC)),
+                                            .background(if (k == i) Accent else Color(0x1FFFF3EC)),
                                     )
                                 }
                             }
@@ -443,9 +443,9 @@ fun LoadingScreen(vm: MainViewModel) {
             val shown by androidx.compose.animation.core.animateFloatAsState(frac, tween(600), label = "progress")
             Column(modifier = Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
                 if (step == 0) {
-                    androidx.compose.material3.LinearProgressIndicator(modifier = Modifier.width(420.dp).height(4.dp), color = Accent, trackColor = Color(0x22FFF3EC))
+                    androidx.compose.material3.LinearProgressIndicator(modifier = Modifier.width(420.dp).height(4.dp), color = Accent, trackColor = Color(0x1AFFF3EC))
                 } else {
-                    androidx.compose.material3.LinearProgressIndicator(progress = { shown }, modifier = Modifier.width(420.dp).height(4.dp), color = Accent, trackColor = Color(0x22FFF3EC))
+                    androidx.compose.material3.LinearProgressIndicator(progress = { shown }, modifier = Modifier.width(420.dp).height(4.dp), color = Accent, trackColor = Color(0x1AFFF3EC))
                 }
                 Spacer(Modifier.height(10.dp))
                 val count = if (step in 3..6) vm.loadCount() else 0
@@ -454,14 +454,14 @@ fun LoadingScreen(vm: MainViewModel) {
                 Text(
                     msg + (if (step > 0) "  ·  " + tr("Etapa {0} de 6", step) + "  ·  " + (secs / 60) + ":" + String.format("%02d", secs % 60) else ""),
                     color = TextMain,
-                    fontSize = 14.sp,
+                    fontSize = 15.5.sp,
                     textAlign = TextAlign.Center,
                 )
                 Spacer(Modifier.height(4.dp))
                 Text(
                     tr("Listas muito grandes podem levar alguns minutos. Isso só acontece na primeira vez: depois o catálogo fica guardado e abre na hora, e as atualizações acontecem em segundo plano."),
                     color = Muted,
-                    fontSize = 12.sp,
+                    fontSize = 13.5.sp,
                     textAlign = TextAlign.Center,
                     modifier = Modifier.widthIn(max = 720.dp),
                 )
@@ -474,7 +474,7 @@ fun LoadingScreen(vm: MainViewModel) {
         ) {
             QrCode(text = DONATE_URL, modifier = Modifier.size(56.dp))
             Spacer(Modifier.height(4.dp))
-            Text(tr("Apoiar"), color = Muted, fontSize = 10.sp)
+            Text(tr("Apoiar"), color = Muted, fontSize = 12.sp)
         }
     }
 }
@@ -502,7 +502,7 @@ private fun NavItem(text: String, selected: Boolean, vm: MainViewModel? = null, 
             Text(
                 text = text,
                 color = if (selected || focused) TextMain else Muted,
-                fontSize = 15.sp,
+                fontSize = 16.sp,
                 // mesmo peso nas duas situações: com peso diferente a largura muda e o menu andava de lado
                 fontWeight = FontWeight.SemiBold,
                 maxLines = 1,
@@ -593,7 +593,7 @@ fun AppLogo(name: String = "") {
             Text(
                 tr("Olá, {0}", n),
                 color = TextMain,
-                fontSize = 14.sp,
+                fontSize = 15.5.sp,
                 fontWeight = FontWeight.SemiBold,
                 maxLines = 1,
                 overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
@@ -607,7 +607,7 @@ fun AppLogo(name: String = "") {
 @Composable
 private fun KidsAvatar(on: Boolean, onClick: () -> Unit) {
     val kidA = Color(0xFFFFC145)
-    val kidB = Color(0xFFFF7A9C)
+    val kidB = Color(0xFF5CCBEA)
     FocusBox(shape = RoundedCornerShape(16.dp), focusScale = 1.06f, onClick = onClick) { focused ->
         Box(
             modifier = Modifier
@@ -624,61 +624,8 @@ private fun KidsAvatar(on: Boolean, onClick: () -> Unit) {
             Text(
                 if (on && focused) tr("Sair do infantil") else tr("Infantil"),
                 color = if (on) Color(0xFF3A1A00) else kidA,
-                fontSize = 13.sp,
+                fontSize = 14.5.sp,
                 fontWeight = FontWeight.ExtraBold,
-                maxLines = 1,
-            )
-        }
-    }
-}
-
-/** Troca rápida Normal/Infantil: cápsula colorida com carinha, diferente das abas de texto. */
-@Composable
-private fun KidsSwitch(on: Boolean, onClick: () -> Unit) {
-    val kidA = Color(0xFFFFB02E)
-    val kidB = Color(0xFFFF6B8B)
-    FocusBox(
-        shape = RoundedCornerShape(20.dp),
-        focusScale = 1f,
-        onClick = onClick,
-    ) { focused ->
-        Row(
-            modifier = Modifier
-                .background(
-                    if (on) androidx.compose.ui.graphics.Brush.horizontalGradient(listOf(kidA, kidB))
-                    else androidx.compose.ui.graphics.Brush.horizontalGradient(
-                        listOf(if (focused) kidA.copy(alpha = 0.28f) else kidA.copy(alpha = 0.14f), if (focused) kidB.copy(alpha = 0.28f) else kidB.copy(alpha = 0.14f)),
-                    ),
-                )
-                .border(1.5.dp, if (on) Color.Transparent else kidA.copy(alpha = if (focused) 0.95f else 0.65f), RoundedCornerShape(20.dp))
-                .widthIn(min = 150.dp)
-                .padding(horizontal = 14.dp, vertical = 6.dp),
-            horizontalArrangement = Arrangement.Center,
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            val face = if (on) Color(0xFF3A1A00) else kidA
-            androidx.compose.foundation.Canvas(modifier = Modifier.size(16.dp)) {
-                val w = size.minDimension
-                val st = w * 0.1f
-                drawCircle(color = face, radius = w * 0.45f, style = androidx.compose.ui.graphics.drawscope.Stroke(width = st))
-                drawCircle(color = face, radius = w * 0.06f, center = androidx.compose.ui.geometry.Offset(w * 0.36f, w * 0.40f))
-                drawCircle(color = face, radius = w * 0.06f, center = androidx.compose.ui.geometry.Offset(w * 0.64f, w * 0.40f))
-                drawArc(
-                    color = face,
-                    startAngle = 20f,
-                    sweepAngle = 140f,
-                    useCenter = false,
-                    topLeft = androidx.compose.ui.geometry.Offset(w * 0.30f, w * 0.38f),
-                    size = androidx.compose.ui.geometry.Size(w * 0.40f, w * 0.30f),
-                    style = androidx.compose.ui.graphics.drawscope.Stroke(width = st, cap = androidx.compose.ui.graphics.StrokeCap.Round),
-                )
-            }
-            Spacer(Modifier.width(7.dp))
-            Text(
-                text = if (on) tr("Sair do infantil") else tr("Infantil"),
-                color = if (on) Color(0xFF3A1A00) else kidA,
-                fontSize = 14.sp,
-                fontWeight = FontWeight.Bold,
                 maxLines = 1,
             )
         }
@@ -719,7 +666,7 @@ private fun BrandButton(selected: Boolean, onClick: () -> Unit) {
                 .padding(horizontal = 12.dp, vertical = 7.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Text(stringResource(R.string.app_name), color = Accent, fontSize = 18.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1)
+            Text(stringResource(R.string.app_name), color = Accent, fontSize = 19.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1)
             Spacer(Modifier.width(8.dp))
             GearIcon(color = if (selected || focused) TextMain else Muted)
         }
@@ -813,20 +760,20 @@ private fun HeroContent(t: Title) {
                 Text(
                     if (t.series) tr("SÉRIE") else tr("FILME"),
                     color = Accent,
-                    fontSize = 12.sp,
+                    fontSize = 13.5.sp,
                     fontWeight = FontWeight.ExtraBold,
                     letterSpacing = 1.5.sp,
                 )
                 if (t.year.isNotEmpty()) {
                     Spacer(Modifier.width(10.dp))
-                    Text(t.year, color = TextMain, fontSize = 13.sp)
+                    Text(t.year, color = TextMain, fontSize = 14.5.sp)
                 }
                 if (t.has4k) {
                     Spacer(Modifier.width(10.dp))
                     Text(
                         "4K",
                         color = Accent,
-                        fontSize = 11.sp,
+                        fontSize = 12.5.sp,
                         fontWeight = FontWeight.ExtraBold,
                         modifier = Modifier
                             .border(1.dp, Accent, RoundedCornerShape(5.dp))
@@ -839,34 +786,41 @@ private fun HeroContent(t: Title) {
                 ).joinToString(" · ")
                 if (langs.isNotEmpty()) {
                     Spacer(Modifier.width(10.dp))
-                    Text(langs, color = Muted, fontSize = 13.sp)
+                    Text(langs, color = Muted, fontSize = 14.5.sp)
                 }
             }
             Spacer(Modifier.height(4.dp))
             Text(
-                t.name.uppercase(),
+                t.name,
                 color = TextMain,
-                fontSize = 26.sp,
-                lineHeight = 29.sp,
-                fontWeight = FontWeight.Bold,
+                fontSize = 29.sp,
+                lineHeight = 32.sp,
+                letterSpacing = (-0.3).sp,
+                fontWeight = FontWeight.ExtraBold,
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
             )
             Spacer(Modifier.height(5.dp))
             val shown = shownRating(t.rating, tm)
             val rating = if (shown > 0f) "★ " + String.format(java.util.Locale.US, "%.1f", shown).replace('.', ',') else ""
-            val meta = listOf(rating, t.genres.take(2).joinToString(" · ")).filter { it.isNotEmpty() }.joinToString("   ")
-            if (meta.isNotEmpty()) {
-                Text(meta, color = TextMain, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            val gen = t.genres.take(2).joinToString(" · ") { tr(it) }
+            if (rating.isNotEmpty() || gen.isNotEmpty()) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    if (rating.isNotEmpty()) {
+                        Text(rating, color = Gold, fontSize = 15.5.sp, fontWeight = FontWeight.Bold)
+                        Spacer(Modifier.width(12.dp))
+                    }
+                    Text(gen, color = TextMain, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                }
             }
             val heroPlot = t.plot.ifEmpty { tm?.overview ?: "" }
             if (heroPlot.isNotEmpty()) {
                 Spacer(Modifier.height(4.dp))
                 Text(
                     heroPlot,
-                    color = TextMain.copy(alpha = 0.85f),
-                    fontSize = 13.sp,
-                    lineHeight = 17.sp,
+                    color = TextSoft,
+                    fontSize = 14.5.sp,
+                    lineHeight = 19.sp,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.width(400.dp),
@@ -905,10 +859,10 @@ private fun CircleAction(symbol: String, onClick: () -> Unit) {
         Box(
             modifier = Modifier
                 .size(34.dp)
-                .background(if (focused) PanelAlt else Color(0x22FFF3EC)),
+                .background(if (focused) PanelAlt else Color(0x1AFFF3EC)),
             contentAlignment = Alignment.Center,
         ) {
-            Text(symbol, color = TextMain, fontSize = 18.sp, fontWeight = FontWeight.Bold)
+            Text(symbol, color = TextMain, fontSize = 19.sp, fontWeight = FontWeight.Bold)
         }
     }
 }
@@ -969,7 +923,7 @@ private fun HeroCarousel(vm: MainViewModel, titles: List<Title>, listState: Lazy
                 Text(
                     text = tr("{0} / {1}", idx + 1, n),
                     color = Muted,
-                    fontSize = 12.sp,
+                    fontSize = 13.5.sp,
                     fontWeight = FontWeight.SemiBold,
                 )
             }
@@ -1012,7 +966,7 @@ private fun LazyListScope.filteredShelf(shelf: Shelf, onOpen: (Title) -> Unit) {
                 Text(
                     text = tr(shelf.name) + "  ·  " + shelf.all.size + tr(" títulos"),
                     color = TextMain,
-                    fontSize = 16.sp,
+                    fontSize = 16.5.sp,
                     fontWeight = FontWeight.Bold,
                     modifier = Modifier.padding(horizontal = 40.dp),
                 )
@@ -1069,7 +1023,7 @@ fun HomeTab(vm: MainViewModel) {
                 // âncora 0: ao voltar para o destaque a lista sobe até o topo e mostra o destaque inteiro
                 item(key = "hero") { HeroCarousel(vm, hero, listState, 0) }
             }
-            item(key = "games") { Box(modifier = Modifier.topOnFocus(listState)) { GamesStrip(vm, now) } }
+            if (!KidsTheme.on) item(key = "games") { Box(modifier = Modifier.topOnFocus(listState)) { GamesStrip(vm, now) } }
             item(key = "chips") {
                 Box(modifier = Modifier.topOnFocus(listState)) { FilterChips(vm, shelves, sel, hasContinue = cont.isNotEmpty()) { sel = it } }
             }
@@ -1084,7 +1038,7 @@ fun HomeTab(vm: MainViewModel) {
                             Text(
                                 tr("Seus canais"),
                                 color = TextMain,
-                                fontSize = 16.sp,
+                                fontSize = 16.5.sp,
                                 fontWeight = FontWeight.Bold,
                                 modifier = Modifier.padding(horizontal = 40.dp),
                             )
@@ -1193,7 +1147,7 @@ fun GridScreen(vm: MainViewModel, shelf: Shelf) {
             Spacer(Modifier.width(16.dp))
             Text(tr(shelf.name), color = TextMain, fontSize = 22.sp, fontWeight = FontWeight.ExtraBold)
             Spacer(Modifier.width(12.dp))
-            Text(tr("{0} títulos", shelf.all.size), color = Muted, fontSize = 14.sp)
+            Text(tr("{0} títulos", shelf.all.size), color = Muted, fontSize = 15.5.sp)
         }
         LazyVerticalGrid(
             columns = GridCells.Adaptive(108.dp),
@@ -1255,7 +1209,7 @@ fun SearchTab(vm: MainViewModel) {
             Text(
                 tr("Canais"),
                 color = TextMain,
-                fontSize = 18.sp,
+                fontSize = 19.sp,
                 fontWeight = FontWeight.ExtraBold,
                 modifier = Modifier.padding(horizontal = 48.dp, vertical = 4.dp),
             )
@@ -1320,7 +1274,7 @@ fun FavoritesTab(vm: MainViewModel) {
                     Text(
                         tr("Nada por aqui ainda.\nAbra um filme ou série e escolha \"+ Favoritos\".\nNos canais, use a estrela ★ dentro do player."),
                         color = Muted,
-                        fontSize = 15.sp,
+                        fontSize = 16.sp,
                         textAlign = TextAlign.Center,
                     )
                     Spacer(Modifier.height(18.dp))
@@ -1386,13 +1340,13 @@ private fun TimeZoneSettings(vm: MainViewModel) {
     val clock = remember(rev) { SportsTime.clock(now, java.util.TimeZone.getDefault()) }
     val chosen = vm.user.tzId
     Column {
-        Text(tr("Fuso horário"), color = TextMain, fontSize = 18.sp, fontWeight = FontWeight.ExtraBold)
+        Text(tr("Fuso horário"), color = TextMain, fontSize = 19.sp, fontWeight = FontWeight.ExtraBold)
         Spacer(Modifier.height(4.dp))
         Text(
             tr("Os horários dos jogos usam este fuso. Agora, no app: ") + clock + " (" + AppTz.describe() + "). " +
                 tr("Se a hora estiver errada, escolha o seu fuso (ou acerte o fuso nas configurações da TV)."),
             color = Muted,
-            fontSize = 14.sp,
+            fontSize = 15.5.sp,
         )
         Spacer(Modifier.height(8.dp))
         LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -1412,7 +1366,7 @@ private fun BroadcastSettings(vm: MainViewModel) {
     var msg by remember { mutableStateOf<String?>(null) }
     var checking by remember { mutableStateOf(false) }
     Column {
-        Text(tr("Países da busca (onde passa)"), color = TextMain, fontSize = 18.sp, fontWeight = FontWeight.ExtraBold)
+        Text(tr("Países da busca (onde passa)"), color = TextMain, fontSize = 19.sp, fontWeight = FontWeight.ExtraBold)
         Spacer(Modifier.height(4.dp))
         val jogos = if (t.games.isEmpty()) tr("sem jogos confirmados ainda") else t.games.size.toString() + tr(" jogos dos próximos dias")
         Text(
@@ -1420,7 +1374,7 @@ private fun BroadcastSettings(vm: MainViewModel) {
                 tr("(ou os marcados no botão País). Agora: ") + BroadcastStore.countriesLine() +
                 tr(", tabela de ") + t.updatedPretty() + " (" + jogos + tr("). Pesquisada na internet e atualizada toda semana."),
             color = Muted,
-            fontSize = 14.sp,
+            fontSize = 15.5.sp,
         )
         Spacer(Modifier.height(8.dp))
         LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp), contentPadding = PaddingValues(vertical = 4.dp)) {
@@ -1448,7 +1402,7 @@ private fun BroadcastSettings(vm: MainViewModel) {
         val m = msg
         if (m != null) {
             Spacer(Modifier.height(4.dp))
-            Text(m, color = Muted, fontSize = 13.sp)
+            Text(m, color = Muted, fontSize = 14.5.sp)
         }
     }
 }
@@ -1467,10 +1421,10 @@ private fun listLabel(a: Account, i: Int): String {
 
 @Composable
 private fun SectionTitle(text: String, sub: String? = null) {
-    Text(text, color = TextMain, fontSize = 18.sp, fontWeight = FontWeight.Bold)
+    Text(text, color = TextMain, fontSize = 19.sp, fontWeight = FontWeight.Bold)
     if (sub != null) {
         Spacer(Modifier.height(3.dp))
-        Text(sub, color = Muted, fontSize = 13.sp)
+        Text(sub, color = Muted, fontSize = 14.5.sp)
     }
 }
 
@@ -1499,7 +1453,7 @@ private fun ListsSection(vm: MainViewModel) {
                 Text(
                     listLabel(a, i),
                     color = TextMain,
-                    fontSize = 15.sp,
+                    fontSize = 16.sp,
                     fontWeight = FontWeight.SemiBold,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
@@ -1507,10 +1461,10 @@ private fun ListsSection(vm: MainViewModel) {
                 Text(
                     if (!inUse) tr("Guardada") else if (vm.mergeLists) tr("Incluída no conteúdo junto") else tr("Em uso"),
                     color = if (inUse) Accent else Muted,
-                    fontSize = 12.sp,
+                    fontSize = 13.5.sp,
                 )
                 if (inUse && !vm.mergeLists && vm.accountInfo.isNotEmpty()) {
-                    Text(vm.accountInfo, color = Muted, fontSize = 12.sp, maxLines = 3, overflow = TextOverflow.Ellipsis)
+                    Text(vm.accountInfo, color = Muted, fontSize = 13.5.sp, maxLines = 3, overflow = TextOverflow.Ellipsis)
                 }
                 Spacer(Modifier.height(6.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -1546,7 +1500,7 @@ private fun ListsSection(vm: MainViewModel) {
                     }
                     if (vm.mergeLists && vm.accountInfo.isNotEmpty()) {
                         Spacer(Modifier.height(6.dp))
-                        Text(vm.accountInfo, color = Muted, fontSize = 12.sp)
+                        Text(vm.accountInfo, color = Muted, fontSize = 13.5.sp)
                     }
                     val counts = if (vm.mergeLists) vm.listChannelCounts() else null
                     if (counts != null) {
@@ -1554,7 +1508,7 @@ private fun ListsSection(vm: MainViewModel) {
                         Text(
                             counts.mapIndexed { i, n -> tr("Lista {0}: {1} canais", i + 1, n) + if (n == 0) " ⚠" else "" }.joinToString("  ·  "),
                             color = Muted,
-                            fontSize = 12.sp,
+                            fontSize = 13.5.sp,
                         )
                     }
                 }
@@ -1602,7 +1556,7 @@ private fun CountrySection(vm: MainViewModel) {
                 Text(
                     if (vm.catalog == null) tr("Catálogo ainda não carregado.") else tr("Esta lista não indica país nas categorias: nada para filtrar."),
                     color = Muted,
-                    fontSize = 13.sp,
+                    fontSize = 14.5.sp,
                 )
             }
         } else {
@@ -1612,7 +1566,7 @@ private fun CountrySection(vm: MainViewModel) {
                     Text(
                         if (picked.isEmpty()) tr("Nenhum filtro") else tr("Mostrando: ") + picked.joinToString(", ") { Countries.label(it) },
                         color = Muted,
-                        fontSize = 12.sp,
+                        fontSize = 13.5.sp,
                     )
                 }
             }
@@ -1649,7 +1603,7 @@ private fun CatalogSection(vm: MainViewModel) {
         } else {
             tr("{0} filmes · {1} séries · {2} canais · atualizado {3}", cat.movies.size, cat.series.size, cat.channels.size, vm.catalogAgeText())
         }
-        Text(resumo, color = Muted, fontSize = 13.sp)
+        Text(resumo, color = Muted, fontSize = 14.5.sp)
         Spacer(Modifier.height(10.dp))
         TvButton(text = if (vm.refreshing) tr("Atualizando...") else tr("Atualizar catálogo agora")) {
             if (!vm.refreshing) vm.loadCatalog(force = true)
@@ -1676,13 +1630,13 @@ private fun LiveSection(vm: MainViewModel) {
         SectionTitle(tr("Canais ao vivo"), tr("Quando um canal tem várias fontes, o app escolhe a melhor para você."))
         Spacer(Modifier.height(10.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(tr("Priorizar"), color = Muted, fontSize = 14.sp)
+            Text(tr("Priorizar"), color = Muted, fontSize = 15.5.sp)
             ChipItem(text = tr("Estabilidade"), selected = vm.user.stabilityFirst) { vm.setStabilityFirst(true) }
             ChipItem(text = tr("Qualidade máxima"), selected = !vm.user.stabilityFirst) { vm.setStabilityFirst(false) }
         }
         Spacer(Modifier.height(8.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(tr("Trocar de fonte sozinho se travar"), color = Muted, fontSize = 14.sp)
+            Text(tr("Trocar de fonte sozinho se travar"), color = Muted, fontSize = 15.5.sp)
             ChipItem(text = tr("Sim"), selected = vm.user.autoSwitch) { vm.setAutoSwitch(true) }
             ChipItem(text = tr("Não"), selected = !vm.user.autoSwitch) { vm.setAutoSwitch(false) }
         }
@@ -1691,7 +1645,7 @@ private fun LiveSection(vm: MainViewModel) {
         Spacer(Modifier.height(18.dp))
         SectionTitle(tr("Voltar no tempo (catch-up)"), tr("Com isso você volta lances no ao vivo e revê jogos de até 24 h."))
         Spacer(Modifier.height(4.dp))
-        Text(vm.catchupSummary(), color = Muted, fontSize = 13.sp)
+        Text(vm.catchupSummary(), color = Muted, fontSize = 14.5.sp)
     }
 }
 
@@ -1713,7 +1667,7 @@ private fun SideItem(text: String, selected: Boolean, onFocus: () -> Unit) {
                 Text(
                     text,
                     color = if (selected || focused) TextMain else Muted,
-                    fontSize = 15.sp,
+                    fontSize = 16.sp,
                     fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
                     maxLines = 1,
                 )
@@ -1744,7 +1698,7 @@ private fun ProfileSection(vm: MainViewModel) {
                 modifier = Modifier.width(360.dp),
             )
             Spacer(Modifier.height(12.dp))
-            Text(tr("Idioma"), color = TextMain, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+            Text(tr("Idioma"), color = TextMain, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold)
             Spacer(Modifier.height(6.dp))
             androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 for ((tag, label) in APP_LANGS) ChipItem(text = label, selected = lang == tag) {
@@ -1760,14 +1714,14 @@ private fun ProfileSection(vm: MainViewModel) {
                         saved = true
                     }
                 }
-                if (saved) Text(tr("Salvo."), color = Good, fontSize = 13.sp)
+                if (saved) Text(tr("Salvo."), color = Good, fontSize = 14.5.sp)
             }
             Spacer(Modifier.height(20.dp))
-            Text(tr("Gêneros preferidos (até 3)"), color = TextMain, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+            Text(tr("Gêneros preferidos (até 3)"), color = TextMain, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold)
             Spacer(Modifier.height(6.dp))
             GenreChips(vm)
             Spacer(Modifier.height(20.dp))
-            Text(tr("Times e ligas favoritos"), color = TextMain, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+            Text(tr("Times e ligas favoritos"), color = TextMain, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold)
             Spacer(Modifier.height(6.dp))
             TvButton(text = tr("Escolher times")) { vm.openPicker() }
         }
@@ -1779,7 +1733,7 @@ private fun AboutSection(vm: MainViewModel) {
     Column(modifier = Modifier.fillMaxSize().padding(end = 40.dp, top = 6.dp)) {
         SectionTitle(tr("Sobre"), tr("Informações deste aparelho."))
         Spacer(Modifier.height(16.dp))
-        Text(tr("Código deste aparelho"), color = Muted, fontSize = 13.sp)
+        Text(tr("Código deste aparelho"), color = Muted, fontSize = 14.5.sp)
         Spacer(Modifier.height(4.dp))
         Text(vm.deviceCode(), color = TextMain, fontSize = 24.sp, fontWeight = FontWeight.Light, letterSpacing = 4.sp)
         Spacer(Modifier.height(10.dp))
@@ -1787,29 +1741,29 @@ private fun AboutSection(vm: MainViewModel) {
             tr("Se precisar de ajuda, passe este código a quem te deu o app. Ele serve só para contar quantos aparelhos usam o app: ") +
                 tr("não envia o link da sua lista, senha nem o que você assiste."),
             color = Muted,
-            fontSize = 12.sp,
+            fontSize = 13.5.sp,
         )
         Spacer(Modifier.height(14.dp))
         Text(
             tr("Capas e sinopses extras: este produto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB."),
             color = Muted,
-            fontSize = 11.sp,
+            fontSize = 12.5.sp,
         )
         Spacer(Modifier.height(14.dp))
-        Text(tr("Versão instalada: build ") + vm.installedBuild(), color = TextMain, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+        Text(tr("Versão instalada: build ") + vm.installedBuild(), color = TextMain, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold)
         Spacer(Modifier.height(6.dp))
         TvButton(text = tr("Procurar atualização")) { vm.checkUpdate(manual = true) }
         val um = vm.updateMsg
         if (um != null) {
             Spacer(Modifier.height(6.dp))
-            Text(um, color = Muted, fontSize = 12.sp)
+            Text(um, color = Muted, fontSize = 13.5.sp)
         }
         Spacer(Modifier.height(28.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(28.dp), verticalAlignment = Alignment.CenterVertically) {
             QrCode(text = DONATE_URL, modifier = Modifier.size(130.dp))
             Column(verticalArrangement = Arrangement.spacedBy(6.dp), modifier = Modifier.widthIn(max = 420.dp)) {
-                Text(tr("Apoiar o projeto"), color = Accent, fontSize = 16.sp, fontWeight = FontWeight.Bold)
-                Text(tr("Curtiu o app? Aponte o celular aqui e doe pelo PayPal. Qualquer valor ajuda a manter tudo no ar."), color = Muted, fontSize = 13.sp)
+                Text(tr("Apoiar o projeto"), color = Accent, fontSize = 16.5.sp, fontWeight = FontWeight.Bold)
+                Text(tr("Curtiu o app? Aponte o celular aqui e doe pelo PayPal. Qualquer valor ajuda a manter tudo no ar."), color = Muted, fontSize = 14.5.sp)
             }
         }
     }
@@ -1842,22 +1796,22 @@ private fun FeedbackSection(vm: MainViewModel) {
             Row(horizontalArrangement = Arrangement.spacedBy(28.dp), verticalAlignment = Alignment.CenterVertically) {
                 QrCode(text = vm.feedbackUrl(), modifier = Modifier.size(200.dp))
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.widthIn(max = 420.dp)) {
-                    Text(tr("1. Aponte a câmera do celular para o QR code."), color = TextMain, fontSize = 15.sp)
-                    Text(tr("2. Escreva sua mensagem e toque em Enviar."), color = TextMain, fontSize = 15.sp)
-                    Text(tr("3. A resposta aparece aqui na TV e na mesma página do celular."), color = TextMain, fontSize = 15.sp)
+                    Text(tr("1. Aponte a câmera do celular para o QR code."), color = TextMain, fontSize = 16.sp)
+                    Text(tr("2. Escreva sua mensagem e toque em Enviar."), color = TextMain, fontSize = 16.sp)
+                    Text(tr("3. A resposta aparece aqui na TV e na mesma página do celular."), color = TextMain, fontSize = 16.sp)
                     Spacer(Modifier.height(4.dp))
-                    Text(tr("Código deste aparelho: ") + vm.deviceCode(), color = Muted, fontSize = 13.sp, letterSpacing = 1.sp)
+                    Text(tr("Código deste aparelho: ") + vm.deviceCode(), color = Muted, fontSize = 14.5.sp, letterSpacing = 1.sp)
                 }
             }
             Spacer(Modifier.height(30.dp))
             Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.width(600.dp)) {
-                Text(tr("Suas mensagens"), color = TextMain, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+                Text(tr("Suas mensagens"), color = TextMain, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold)
                 Spacer(Modifier.weight(1f))
                 TvButton(text = tr("Atualizar")) { vm.loadFeedbackHistory() }
             }
             Spacer(Modifier.height(10.dp))
             if (vm.feedbackHistory.isEmpty() && !vm.feedbackHistoryLoading) {
-                Text(tr("Nenhuma mensagem ainda."), color = Muted, fontSize = 13.sp)
+                Text(tr("Nenhuma mensagem ainda."), color = Muted, fontSize = 14.5.sp)
             }
         }
         items(vm.feedbackHistory) { f ->
@@ -1870,12 +1824,12 @@ private fun FeedbackSection(vm: MainViewModel) {
                     .padding(16.dp),
             ) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(feedbackKindLabel(f.kind), color = Accent, fontSize = 12.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
+                    Text(feedbackKindLabel(f.kind), color = Accent, fontSize = 13.5.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
                     Spacer(Modifier.weight(1f))
-                    Text(feedbackWhen(f.createdAt), color = Muted, fontSize = 12.sp)
+                    Text(feedbackWhen(f.createdAt), color = Muted, fontSize = 13.5.sp)
                 }
                 Spacer(Modifier.height(6.dp))
-                Text(f.message, color = TextMain, fontSize = 14.sp)
+                Text(f.message, color = TextMain, fontSize = 15.5.sp)
                 val reply = f.reply
                 if (reply != null) {
                     Spacer(Modifier.height(10.dp))
@@ -1885,13 +1839,13 @@ private fun FeedbackSection(vm: MainViewModel) {
                             .background(Accent.copy(alpha = 0.12f))
                             .padding(10.dp),
                     ) {
-                        Text(tr("Resposta") + " · " + feedbackWhen(f.repliedAt), color = Accent, fontSize = 11.sp, fontWeight = FontWeight.SemiBold)
+                        Text(tr("Resposta") + " · " + feedbackWhen(f.repliedAt), color = Accent, fontSize = 12.5.sp, fontWeight = FontWeight.SemiBold)
                         Spacer(Modifier.height(4.dp))
-                        Text(reply, color = TextMain, fontSize = 13.sp)
+                        Text(reply, color = TextMain, fontSize = 14.5.sp)
                     }
                 } else {
                     Spacer(Modifier.height(6.dp))
-                    Text(tr("Aguardando resposta"), color = Muted, fontSize = 12.sp)
+                    Text(tr("Aguardando resposta"), color = Muted, fontSize = 13.5.sp)
                 }
             }
         }

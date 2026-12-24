@@ -166,7 +166,7 @@ fun WelcomeScreen(vm: MainViewModel) {
                             )
                             if (warn) {
                                 Spacer(Modifier.height(8.dp))
-                                Text(tr("Digite seu nome para continuar."), color = ErrorColor, fontSize = 13.sp)
+                                Text(tr("Digite seu nome para continuar."), color = ErrorColor, fontSize = 14.5.sp)
                             }
                             Spacer(Modifier.height(20.dp))
                             TvButton(text = tr("Continuar"), primary = true, minWidth = 160.dp, focusRequester = primary) {
@@ -211,7 +211,7 @@ fun WelcomeScreen(vm: MainViewModel) {
                                 Spacer(Modifier.height(10.dp))
                                 Text(
                                     vm.favTeams.joinToString("   ") { "★ " + it.short },
-                                    color = Accent, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, textAlign = TextAlign.Center,
+                                    color = Accent, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold, textAlign = TextAlign.Center,
                                 )
                             }
                             Spacer(Modifier.height(22.dp))
@@ -236,7 +236,7 @@ fun WelcomeScreen(vm: MainViewModel) {
                                 modifier = Modifier
                                     .width(560.dp)
                                     .clip(RoundedCornerShape(22.dp))
-                                    .background(Color(0xE6161E2F))
+                                    .background(glass(0.92f))
                                     .padding(24.dp),
                                 horizontalAlignment = Alignment.CenterHorizontally,
                             ) {
@@ -256,7 +256,7 @@ fun WelcomeScreen(vm: MainViewModel) {
 private fun StepHeader(title: String, sub: String) {
     Text(title, color = TextMain, fontSize = 26.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
     Spacer(Modifier.height(6.dp))
-    Text(sub, color = Muted, fontSize = 14.sp, textAlign = TextAlign.Center, modifier = Modifier.width(560.dp))
+    Text(sub, color = Muted, fontSize = 15.5.sp, textAlign = TextAlign.Center, modifier = Modifier.width(560.dp))
     Spacer(Modifier.height(20.dp))
 }
 
@@ -303,10 +303,10 @@ private fun ChoiceCard(text: String, selected: Boolean, tag: String? = null, onC
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Column(modifier = Modifier.weight(1f)) {
-                Text(text, color = if (selected) TextMain else Muted.copy(alpha = 0.95f), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
-                if (tag != null) Text(tag, color = Accent, fontSize = 11.sp, maxLines = 1)
+                Text(text, color = if (selected) TextMain else Muted.copy(alpha = 0.95f), fontSize = 16.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+                if (tag != null) Text(tag, color = Accent, fontSize = 12.5.sp, maxLines = 1)
             }
-            if (selected) Text("✓", color = Accent, fontSize = 16.sp, fontWeight = FontWeight.Bold)
+            if (selected) Text("✓", color = Accent, fontSize = 16.5.sp, fontWeight = FontWeight.Bold)
         }
     }
 }
@@ -333,7 +333,7 @@ fun GenreChips(vm: MainViewModel, centered: Boolean = false) {
     Text(
         if (chosen.isEmpty()) tr("Nenhum escolhido.") else chosen.size.toString() + tr(" de 3: ") + chosen.joinToString(", ") { tr(it) },
         color = Muted,
-        fontSize = 11.sp,
+        fontSize = 12.5.sp,
         textAlign = if (centered) TextAlign.Center else TextAlign.Start,
         modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
     )

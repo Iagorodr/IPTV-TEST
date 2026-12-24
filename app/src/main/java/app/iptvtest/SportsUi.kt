@@ -120,7 +120,7 @@ private fun StatusPill(game: Game, now: Long) {
             .background(bg)
             .padding(horizontal = 8.dp, vertical = 3.dp),
     ) {
-        Text(text, color = fg, fontSize = 11.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1)
+        Text(text, color = fg, fontSize = 12.5.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1)
     }
 }
 
@@ -132,7 +132,7 @@ private fun TeamLine(side: Side, showScore: Boolean) {
         Text(
             text = side.short,
             color = TextMain,
-            fontSize = 14.sp,
+            fontSize = 15.5.sp,
             fontWeight = FontWeight.SemiBold,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
@@ -142,7 +142,7 @@ private fun TeamLine(side: Side, showScore: Boolean) {
             Text(
                 text = side.score ?: "-",
                 color = TextMain,
-                fontSize = 17.sp,
+                fontSize = 18.5.sp,
                 fontWeight = FontWeight.ExtraBold,
             )
         }
@@ -173,18 +173,18 @@ fun GameCard(
     ) { focused ->
         Column(
             modifier = Modifier
-                .background(if (focused) PanelAlt else if (fav) Color(0xFF30263F) else Panel)
+                .background(if (focused) PanelAlt else if (fav) AccentDark.copy(alpha = 0.55f) else Panel)
                 .then(if (fav) Modifier.border(2.dp, Accent, RoundedCornerShape(14.dp)) else Modifier)
                 .padding(horizontal = 12.dp, vertical = 9.dp),
         ) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 if (fav) {
-                    Text("★ ", color = Accent, fontSize = 12.sp, fontWeight = FontWeight.ExtraBold)
+                    Text("★ ", color = Accent, fontSize = 13.5.sp, fontWeight = FontWeight.ExtraBold)
                 }
                 Text(
                     text = game.leagueName,
                     color = Accent,
-                    fontSize = 11.sp,
+                    fontSize = 12.5.sp,
                     fontWeight = FontWeight.Bold,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
@@ -208,7 +208,7 @@ fun GameCard(
                     else -> tr("Aperte OK para ver detalhes")
                 },
                 color = if (reminded) Warn else if (channelCount > 0) Good else Muted,
-                fontSize = 12.sp,
+                fontSize = 13.5.sp,
                 fontWeight = FontWeight.SemiBold,
                 maxLines = 1,
             )
@@ -240,11 +240,11 @@ private fun StripGameItem(sg: StripGame, now: Long, tz: TimeZone, onClick: () ->
                 .padding(horizontal = 12.dp, vertical = 5.dp),
         ) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                if (sg.fav) Text("★ ", color = Accent, fontSize = 12.sp, fontWeight = FontWeight.ExtraBold)
+                if (sg.fav) Text("★ ", color = Accent, fontSize = 13.5.sp, fontWeight = FontWeight.ExtraBold)
                 Text(
                     text = g.home.short + " × " + g.away.short,
                     color = TextMain,
-                    fontSize = 14.sp,
+                    fontSize = 15.5.sp,
                     fontWeight = FontWeight.Bold,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
@@ -266,7 +266,7 @@ private fun StripWhen(live: Boolean, done: Boolean, detail: String, startMs: Lon
             Text(
                 text = if (detail.isEmpty()) tr("Ao vivo") else tr("Ao vivo · {0}", detail),
                 color = Accent,
-                fontSize = 12.sp,
+                fontSize = 13.5.sp,
                 fontWeight = FontWeight.Bold,
                 maxLines = 1,
             )
@@ -275,7 +275,7 @@ private fun StripWhen(live: Boolean, done: Boolean, detail: String, startMs: Lon
         Text(
             text = if (done) tr("Encerrado") else SportsTime.dayLabel(startMs, now, tz) + " · " + SportsTime.clock(startMs, tz),
             color = Muted,
-            fontSize = 12.sp,
+            fontSize = 13.5.sp,
             maxLines = 1,
         )
     }
@@ -301,10 +301,10 @@ private fun StripSportItem(kind: SportKind, ev: SportEvent?, now: Long, tz: Time
                 .background(if (focused) PanelAlt else Color.Transparent)
                 .padding(horizontal = 12.dp, vertical = 5.dp),
         ) {
-            Text(tr(kind.label), color = TextMain, fontSize = 14.sp, fontWeight = FontWeight.Bold, maxLines = 1)
+            Text(tr(kind.label), color = TextMain, fontSize = 15.5.sp, fontWeight = FontWeight.Bold, maxLines = 1)
             Spacer(Modifier.height(1.dp))
             if (ev == null) {
-                Text(tr("ver canais"), color = Muted, fontSize = 12.sp, maxLines = 1)
+                Text(tr("ver canais"), color = Muted, fontSize = 13.5.sp, maxLines = 1)
             } else {
                 StripWhen(live = ev.state == 1, done = false, detail = "", startMs = ev.startMs, now = now, tz = tz)
             }
@@ -320,7 +320,7 @@ private fun StripTextItem(text: String, modifier: Modifier = Modifier, onClick: 
                 .background(if (focused) PanelAlt else Color.Transparent)
                 .padding(horizontal = 12.dp, vertical = 9.dp),
         ) {
-            Text(text, color = TextMain, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+            Text(text, color = TextMain, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
         }
     }
 }
@@ -335,14 +335,14 @@ fun GamesStrip(vm: MainViewModel, now: Long) {
     val noPicks = vm.favTeams.isEmpty() && vm.favLeagues.isEmpty()
     val shown = if (noPicks) emptyList() else vm.stripGames(now)
     val events = vm.sportEvents
-    val lineColor = Color(0x22FFF3EC)
+    val lineColor = Color(0x1AFFF3EC)
     Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 40.dp)) {
         Box(modifier = Modifier.fillMaxWidth().height(1.dp).background(lineColor))
         Row(modifier = Modifier.fillMaxWidth().padding(vertical = 3.dp), verticalAlignment = Alignment.CenterVertically) {
             Text(
                 tr("JOGOS"),
                 color = Accent,
-                fontSize = 11.sp,
+                fontSize = 12.5.sp,
                 fontWeight = FontWeight.ExtraBold,
                 letterSpacing = 2.sp,
                 modifier = Modifier.padding(end = 12.dp),
@@ -364,7 +364,7 @@ fun GamesStrip(vm: MainViewModel, now: Long) {
                             Text(
                                 text = if (vm.gamesLoading) tr("Buscando os jogos...") else tr("Nenhum jogo dos seus times hoje ou amanhã"),
                                 color = Muted,
-                                fontSize = 13.sp,
+                                fontSize = 14.5.sp,
                                 modifier = Modifier.padding(horizontal = 12.dp),
                             )
                         }
@@ -423,7 +423,7 @@ fun GameDialog(vm: MainViewModel, g: Game) {
             Text(
                 text = g.leagueName + " · " + SportsTime.dayLabel(g.startMs, now, tz) + " " + SportsTime.clock(g.startMs, tz),
                 color = Muted,
-                fontSize = 14.sp,
+                fontSize = 15.5.sp,
                 fontWeight = FontWeight.SemiBold,
             )
             Spacer(Modifier.height(12.dp))
@@ -431,7 +431,7 @@ fun GameDialog(vm: MainViewModel, g: Game) {
                 Column(modifier = Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
                     TeamLogo(g.home.logo, 64)
                     Spacer(Modifier.height(6.dp))
-                    Text(g.home.short, color = TextMain, fontSize = 17.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    Text(g.home.short, color = TextMain, fontSize = 18.5.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
                 Text(
                     text = if (g.state == 0) "x" else (g.home.score ?: "-") + "  x  " + (g.away.score ?: "-"),
@@ -443,7 +443,7 @@ fun GameDialog(vm: MainViewModel, g: Game) {
                 Column(modifier = Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
                     TeamLogo(g.away.logo, 64)
                     Spacer(Modifier.height(6.dp))
-                    Text(g.away.short, color = TextMain, fontSize = 17.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    Text(g.away.short, color = TextMain, fontSize = 18.5.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
             }
             Spacer(Modifier.height(10.dp))
@@ -454,7 +454,7 @@ fun GameDialog(vm: MainViewModel, g: Game) {
                     else -> tr("Começa ") + SportsTime.dayLabel(g.startMs, now, tz).lowercase() + tr(" às ") + SportsTime.clock(g.startMs, tz) + tr(" (hora daqui)")
                 },
                 color = if (g.state == 1) Good else TextMain,
-                fontSize = 14.sp,
+                fontSize = 15.5.sp,
                 fontWeight = FontWeight.SemiBold,
             )
 
@@ -469,7 +469,7 @@ fun GameDialog(vm: MainViewModel, g: Game) {
                         else -> tr("Jogo encerrado há mais de 24 horas: não dá mais para rever.")
                     },
                     color = Muted,
-                    fontSize = 13.sp,
+                    fontSize = 14.5.sp,
                 )
                 if (replayList.isNotEmpty()) {
                     Spacer(Modifier.height(8.dp))
@@ -488,51 +488,51 @@ fun GameDialog(vm: MainViewModel, g: Game) {
                 Text(
                     text = if (bg.confirmed) tr("Passa em (") + info.country + ")" else tr("Provavelmente passa em (") + info.country + ")",
                     color = if (bg.confirmed) Good else Warn,
-                    fontSize = 12.sp,
+                    fontSize = 13.5.sp,
                     fontWeight = FontWeight.Bold,
                 )
                 Spacer(Modifier.height(2.dp))
                 Text(
                     text = Broadcasts.line(bg.tv, info.inList),
                     color = TextMain,
-                    fontSize = 16.sp,
+                    fontSize = 16.5.sp,
                     fontWeight = FontWeight.Bold,
                 )
                 if (bg.obs.isNotEmpty()) {
-                    Text(bg.obs, color = TextMain, fontSize = 12.sp)
+                    Text(bg.obs, color = TextMain, fontSize = 13.5.sp)
                 }
                 Text(
                     text = tr("✓ = tem na sua lista. ") + (if (bg.confirmed) tr("Confirmado") else tr("Ainda não confirmado")) +
                         (if (bg.src.isNotEmpty()) tr(" em ") + bg.src else "") + tr(" · tabela de ") + info.tableDate + ".",
                     color = Muted,
-                    fontSize = 11.sp,
+                    fontSize = 12.5.sp,
                 )
             } else if (comp != null) {
-                Text(tr("Costuma passar em (") + info.country + ")", color = Muted, fontSize = 12.sp)
+                Text(tr("Costuma passar em (") + info.country + ")", color = Muted, fontSize = 13.5.sp)
                 Spacer(Modifier.height(2.dp))
                 Text(
                     text = Broadcasts.line(comp.options, info.inList),
                     color = TextMain,
-                    fontSize = 16.sp,
+                    fontSize = 16.5.sp,
                     fontWeight = FontWeight.Bold,
                 )
                 if (comp.note.isNotEmpty()) {
-                    Text(comp.note, color = Muted, fontSize = 12.sp)
+                    Text(comp.note, color = Muted, fontSize = 13.5.sp)
                 }
                 Text(
                     text = tr("✓ = tem na sua lista. Este jogo ainda não foi confirmado na tabela de ") + info.tableDate +
                         tr(": pode variar por jogo e por região."),
                     color = Muted,
-                    fontSize = 11.sp,
+                    fontSize = 12.5.sp,
                 )
                 if (comp.options.size < 2) {
-                    Text(tr("Só tenho uma opção registrada: confira também os canais de esporte da sua lista."), color = Warn, fontSize = 12.sp)
+                    Text(tr("Só tenho uma opção registrada: confira também os canais de esporte da sua lista."), color = Warn, fontSize = 13.5.sp)
                 }
             } else {
                 Text(
                     tr("Ainda não tenho o registro de onde esse campeonato passa em ") + info.country + tr(". Veja os canais de esporte da sua lista."),
                     color = Muted,
-                    fontSize = 13.sp,
+                    fontSize = 14.5.sp,
                 )
             }
             if (!finished) {
@@ -550,7 +550,7 @@ fun GameDialog(vm: MainViewModel, g: Game) {
                     }
                     val cm = checkMsg
                     if (cm != null) {
-                        Text(cm, color = Muted, fontSize = 12.sp, modifier = Modifier.weight(1f))
+                        Text(cm, color = Muted, fontSize = 13.5.sp, modifier = Modifier.weight(1f))
                     }
                 }
             }
@@ -559,7 +559,7 @@ fun GameDialog(vm: MainViewModel, g: Game) {
                 Text(
                     text = if (info.matched.size == 1) tr("▶ Achei 1 canal desse jogo na sua lista") else tr("▶ Achei {0} canais desse jogo na sua lista", info.matched.size),
                     color = Good,
-                    fontSize = 13.sp,
+                    fontSize = 14.5.sp,
                     fontWeight = FontWeight.Bold,
                 )
             }
@@ -591,7 +591,7 @@ fun GameDialog(vm: MainViewModel, g: Game) {
             val n = notice
             if (n != null) {
                 Spacer(Modifier.height(8.dp))
-                Text(n, color = Warn, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                Text(n, color = Warn, fontSize = 14.5.sp, fontWeight = FontWeight.SemiBold)
             }
         }
     }
@@ -636,7 +636,7 @@ fun AllGamesScreen(vm: MainViewModel) {
                         Text(
                             parts.joinToString(" · ").ifEmpty { tr("Escolha times e ligas para ver os jogos aqui.") },
                             color = Muted,
-                            fontSize = 13.sp,
+                            fontSize = 14.5.sp,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
                         )
@@ -644,23 +644,23 @@ fun AllGamesScreen(vm: MainViewModel) {
                 }
                 if (loading) {
                     Spacer(Modifier.height(8.dp))
-                    Text(tr("Buscando os jogos..."), color = Muted, fontSize = 13.sp)
+                    Text(tr("Buscando os jogos..."), color = Muted, fontSize = 14.5.sp)
                 } else if (err != null) {
                     Spacer(Modifier.height(8.dp))
                     Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
-                        Text(err, color = ErrorColor, fontSize = 13.sp)
+                        Text(err, color = ErrorColor, fontSize = 14.5.sp)
                         TvButton(text = tr("Tentar de novo")) { vm.loadAllGames(force = true) }
                     }
                 } else if (days.isEmpty()) {
                     Spacer(Modifier.height(8.dp))
-                    Text(tr("Nenhum jogo nos próximos dias."), color = Muted, fontSize = 13.sp)
+                    Text(tr("Nenhum jogo nos próximos dias."), color = Muted, fontSize = 14.5.sp)
                 }
             }
         }
         for ((day, list) in days) {
             item(key = "day|$day", span = { GridItemSpan(maxLineSpan) }) {
                 val label = SportsTime.dayLabel(day * SportsTime.DAY + SportsTime.DAY / 2 - tz.rawOffset, now, tz)
-                Text(label, color = Accent, fontSize = 18.sp, fontWeight = FontWeight.ExtraBold, modifier = Modifier.padding(top = 6.dp))
+                Text(label, color = Accent, fontSize = 19.sp, fontWeight = FontWeight.ExtraBold, modifier = Modifier.padding(top = 6.dp))
             }
             gridItems(list.distinctBy { "g|" + it.game.key }, key = { "g|" + it.game.key }) { sg ->
                 GameCard(
@@ -729,10 +729,22 @@ fun GamesTab(vm: MainViewModel) {
                     else -> tr("Nenhum jogo das principais ligas neste dia.")
                 },
                 color = if (list.isEmpty() && err != null && !loading) ErrorColor else Muted,
-                fontSize = 12.sp,
+                fontSize = 13.5.sp,
             )
             if (err != null && !loading && list.isEmpty()) {
                 TvButton(text = tr("Tentar de novo")) { vm.loadDayGames(force = true) }
+            }
+        }
+        // dia vazio: em vez de uma tela em branco, um atalho para o próximo dia que tem jogo
+        val nextDay = if (list.isEmpty() && !loading && err == null) offsets.distinct().filter { it > offset }.sorted().firstOrNull { perDay[it + 1].isNotEmpty() } else null
+        if (nextDay != null) {
+            Column(modifier = Modifier.fillMaxWidth().padding(top = 70.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                Text(tr("Dia sem jogos nas principais ligas."), color = TextMain, fontSize = 19.sp, fontWeight = FontWeight.Bold)
+                Spacer(Modifier.height(14.dp))
+                TvButton(
+                    text = tr("Ver {0}: {1} jogos", SportsTime.dayLabel(now + nextDay * SportsTime.DAY, now, tz), perDay[nextDay + 1].size),
+                    primary = true,
+                ) { offset = nextDay }
             }
         }
         LazyVerticalGrid(
@@ -783,12 +795,12 @@ private fun CountryCard(c: Country, focusId: String, modifier: Modifier = Modifi
                 .background(if (focused) PanelAlt else Panel)
                 .padding(14.dp),
         ) {
-            Text(c.name, color = TextMain, fontSize = 17.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1)
+            Text(c.name, color = TextMain, fontSize = 18.5.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1)
             Spacer(Modifier.height(4.dp))
             Text(
                 text = c.leagues.joinToString(" · ") { it.label } + tr(" · Seleção"),
                 color = Muted,
-                fontSize = 12.sp,
+                fontSize = 13.5.sp,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
@@ -811,7 +823,7 @@ private fun TeamCard(info: TeamInfo, selected: Boolean, modifier: Modifier = Mod
             Text(
                 text = info.short,
                 color = TextMain,
-                fontSize = 13.sp,
+                fontSize = 14.5.sp,
                 fontWeight = FontWeight.SemiBold,
                 maxLines = 2,
                 minLines = 2,
@@ -821,7 +833,7 @@ private fun TeamCard(info: TeamInfo, selected: Boolean, modifier: Modifier = Mod
             Text(
                 text = if (selected) tr("✓ Escolhido") else " ",
                 color = if (selected) Color.White else Muted,
-                fontSize = 12.sp,
+                fontSize = 13.5.sp,
                 fontWeight = FontWeight.ExtraBold,
                 maxLines = 1,
             )
@@ -868,7 +880,7 @@ private fun CountryTeams(vm: MainViewModel, country: Country, onNotice: (String?
     val list = teams
     if (list == null || error != null) {
         Box(modifier = Modifier.fillMaxWidth().padding(top = 30.dp), contentAlignment = Alignment.TopCenter) {
-            Text(error ?: tr("Carregando times..."), color = if (error != null) ErrorColor else Muted, fontSize = 14.sp)
+            Text(error ?: tr("Carregando times..."), color = if (error != null) ErrorColor else Muted, fontSize = 15.5.sp)
         }
         return
     }
@@ -914,11 +926,11 @@ private fun LeagueCard(label: String, selected: Boolean, modifier: Modifier = Mo
                 .background(if (selected) AccentDark else if (focused) PanelAlt else Panel)
                 .padding(14.dp),
         ) {
-            Text(label, color = TextMain, fontSize = 15.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            Text(label, color = TextMain, fontSize = 16.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
             Text(
                 text = if (selected) tr("✓ Escolhida") else " ",
                 color = if (selected) Color.White else Muted,
-                fontSize = 12.sp,
+                fontSize = 13.5.sp,
                 fontWeight = FontWeight.ExtraBold,
                 maxLines = 1,
             )
@@ -938,7 +950,7 @@ private fun LeaguePicker(vm: MainViewModel, onNotice: (String?) -> Unit) {
     ) {
         for ((group, slugs) in SportsData.leagueGroups) {
             item(key = "h|$group", span = { GridItemSpan(maxLineSpan) }) {
-                Text(group, color = Accent, fontSize = 16.sp, fontWeight = FontWeight.ExtraBold, modifier = Modifier.padding(top = 6.dp))
+                Text(group, color = Accent, fontSize = 16.5.sp, fontWeight = FontWeight.ExtraBold, modifier = Modifier.padding(top = 6.dp))
             }
             gridItems(slugs.distinctBy { "l|$it" }, key = { "l|$it" }) { slug ->
                 LeagueCard(
@@ -984,13 +996,13 @@ fun TeamPickerScreen(vm: MainViewModel) {
                         else -> country.name + tr(" · aperte OK para escolher ou tirar um time.")
                     },
                     color = Muted,
-                    fontSize = 13.sp,
+                    fontSize = 14.5.sp,
                 )
             }
             Text(
                 text = tr("{0}/5 times · {1}/{2} ligas", chosen.size, leagues.size, SportsData.MAX_LEAGUES),
                 color = TextMain,
-                fontSize = 16.sp,
+                fontSize = 16.5.sp,
                 fontWeight = FontWeight.ExtraBold,
             )
             Spacer(Modifier.width(14.dp))
@@ -1019,7 +1031,7 @@ fun TeamPickerScreen(vm: MainViewModel) {
         }
         val n = notice
         if (n != null) {
-            Text(n, color = Warn, fontSize = 13.sp, modifier = Modifier.padding(horizontal = 48.dp, vertical = 4.dp))
+            Text(n, color = Warn, fontSize = 14.5.sp, modifier = Modifier.padding(horizontal = 48.dp, vertical = 4.dp))
         }
 
         if (isLeagues) {
@@ -1079,14 +1091,14 @@ fun ChannelListScreen(vm: MainViewModel, req: ChannelListRequest) {
                     Spacer(Modifier.width(16.dp))
                     Column {
                         Text(req.title, color = TextMain, fontSize = 22.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1)
-                        Text(req.subtitle, color = Muted, fontSize = 13.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        Text(req.subtitle, color = Muted, fontSize = 14.5.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     }
                 }
                 Spacer(Modifier.height(10.dp))
                 Text(
                     text = req.hint,
                     color = if (req.highlight.isNotEmpty()) Good else Muted,
-                    fontSize = 13.sp,
+                    fontSize = 14.5.sp,
                 )
             }
         }
@@ -1107,11 +1119,11 @@ fun ChannelListScreen(vm: MainViewModel, req: ChannelListRequest) {
                     Text(
                         tr("Canais que costumam passar"),
                         color = TextMain,
-                        fontSize = 17.sp,
+                        fontSize = 18.5.sp,
                         fontWeight = FontWeight.ExtraBold,
                     )
                     if (req.extraTitle.isNotEmpty()) {
-                        Text(req.extraTitle + tr(" (pode variar por jogo)"), color = Muted, fontSize = 12.sp)
+                        Text(req.extraTitle + tr(" (pode variar por jogo)"), color = Muted, fontSize = 13.5.sp)
                     }
                 }
             }
@@ -1139,7 +1151,7 @@ fun ChannelListScreen(vm: MainViewModel, req: ChannelListRequest) {
                     Text(
                         tr("Canais de esporte da sua lista"),
                         color = TextMain,
-                        fontSize = 17.sp,
+                        fontSize = 18.5.sp,
                         fontWeight = FontWeight.ExtraBold,
                     )
                     Spacer(Modifier.height(6.dp))
@@ -1171,7 +1183,7 @@ fun ChannelListScreen(vm: MainViewModel, req: ChannelListRequest) {
 @Composable
 fun FavTeamsSettings(vm: MainViewModel) {
     Column {
-        Text(tr("Times e ligas favoritos"), color = TextMain, fontSize = 18.sp, fontWeight = FontWeight.ExtraBold)
+        Text(tr("Times e ligas favoritos"), color = TextMain, fontSize = 19.sp, fontWeight = FontWeight.ExtraBold)
         Spacer(Modifier.height(4.dp))
         Text(
             text = if (vm.favTeams.isEmpty() && vm.favLeagues.isEmpty()) {
@@ -1180,7 +1192,7 @@ fun FavTeamsSettings(vm: MainViewModel) {
                 tr("{0}/5 times · {1}/{2} ligas · os jogos aparecem no topo do Início.", vm.favTeams.size, vm.favLeagues.size, SportsData.MAX_LEAGUES)
             },
             color = Muted,
-            fontSize = 14.sp,
+            fontSize = 15.5.sp,
         )
         Spacer(Modifier.height(8.dp))
         androidx.compose.foundation.layout.FlowRow(
@@ -1189,17 +1201,17 @@ fun FavTeamsSettings(vm: MainViewModel) {
         ) {
             TvButton(text = if (vm.favTeams.isEmpty() && vm.favLeagues.isEmpty()) tr("Escolher times e ligas") else tr("Trocar times e ligas")) { vm.openPicker() }
             for (t in vm.favTeams) {
-                Text("★ " + t.short, color = TextMain, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, softWrap = false)
+                Text("★ " + t.short, color = TextMain, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, softWrap = false)
             }
             for (l in vm.favLeagues) {
-                Text(SportsData.leagueLabel(l, l), color = Muted, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, softWrap = false)
+                Text(SportsData.leagueLabel(l, l), color = Muted, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, softWrap = false)
             }
         }
         Spacer(Modifier.height(4.dp))
         Text(
             tr("Onde passa: tabela ") + BroadcastStore.countriesLine() + tr(" de ") + BroadcastStore.table.updatedPretty() + tr(" (atualizada toda semana)."),
             color = Muted,
-            fontSize = 12.sp,
+            fontSize = 13.5.sp,
         )
     }
 }

@@ -186,13 +186,13 @@ class PhoneLoginServer(
         out.flush()
     }
 
-    private val style = "body{margin:0;padding:20px;background:#161E2F;color:#FFF3EC;font-family:system-ui,sans-serif}" +
+    private val style = "body{margin:0;padding:20px;background:#07090E;color:#FFF3EC;font-family:system-ui,sans-serif}" +
         "h1{font-size:22px;color:#FFA586;margin:0 0 6px}h2{font-size:17px;margin:0}" +
         "p{color:#9AA3B8;font-size:14px;line-height:1.45}a{color:#FFA586}" +
-        ".card{background:#242F49;border-radius:14px;padding:16px;margin:16px 0}" +
+        ".card{background:#12161F;border-radius:14px;padding:16px;margin:16px 0}" +
         "label{display:block;font-size:13px;color:#9AA3B8;margin:12px 0 4px}" +
         "input{width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid #3A4766;" +
-        "background:#161E2F;color:#FFF3EC;font-size:16px}" +
+        "background:#07090E;color:#FFF3EC;font-size:16px}" +
         "button{width:100%;margin-top:18px;padding:14px;border:0;border-radius:24px;background:#B51A2B;" +
         "color:#FFF3EC;font-size:17px;font-weight:700}"
 

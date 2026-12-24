@@ -42,6 +42,8 @@ class Title(
     val plot: String,
     val launch: Boolean,
     val versions: List<Version>,
+    /** Lugar na categoria de lançamentos da própria lista (1 = o primeiro, o mais novo). 0 = não se sabe. */
+    val launchPos: Int = 0,
 ) {
     val fold: String by lazy(LazyThreadSafetyMode.NONE) { Organizer.fold(name) }
     val national: Boolean get() = genres.contains("Nacionais")
@@ -49,7 +51,7 @@ class Title(
     val has4k: Boolean get() = versions.any { it.is4k }
 
     fun withVersions(v: List<Version>): Title =
-        Title(key, series, name, year, image, rating, added, genres, platforms, plot, launch, v)
+        Title(key, series, name, year, image, rating, added, genres, platforms, plot, launch, v, launchPos)
 
     /** Pontuação simples para ordenar prateleiras: nota + um bônus para títulos recentes. */
     fun score(): Float {

@@ -119,7 +119,7 @@ fun TvButton(
             modifier = Modifier
                 .then(if (minWidth != null) Modifier.widthIn(min = minWidth) else Modifier)
                 .background(
-                    if (primary) Brush.horizontalGradient(listOf(Color(0xFFD02338), Color(0xFF9E1626)))
+                    if (primary) Brush.horizontalGradient(listOf(Color(0xFFB81D30), Color(0xFF851220)))
                     else Brush.horizontalGradient(
                         listOf(if (focused || selected) PanelAlt else Panel, if (focused || selected) PanelAlt else Panel.copy(alpha = 0.8f)),
                     ),
@@ -131,7 +131,7 @@ fun TvButton(
             Text(
                 text = text,
                 color = if (primary) Color.White else TextMain,
-                fontSize = 15.sp,
+                fontSize = 16.sp,
                 fontWeight = FontWeight.SemiBold,
                 letterSpacing = 0.3.sp,
                 maxLines = 1,
@@ -206,7 +206,7 @@ fun RoundIconButton(onClick: () -> Unit, modifier: Modifier = Modifier, icon: @C
         Box(
             modifier = Modifier
                 .size(34.dp)
-                .background(if (focused) PanelAlt else Color(0x33FFF3EC)),
+                .background(if (focused) PanelAlt else Color(0x1FFFF3EC)),
             contentAlignment = Alignment.Center,
         ) {
             icon(TextMain)
@@ -243,7 +243,7 @@ fun ChipItem(
             Text(
                 text = text,
                 color = if (selected) Color(0xFFFFE3D8) else Muted.copy(alpha = 0.95f),
-                fontSize = 13.sp,
+                fontSize = 14.5.sp,
                 fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal,
                 maxLines = 1,
             )
@@ -289,7 +289,7 @@ fun TitlePoster(
                 modifier = Modifier
                     .fillMaxWidth()
                     .aspectRatio(2f / 3f)
-                    .background(PanelAlt),
+                    .background(Brush.verticalGradient(listOf(PanelAlt, Panel))),
                 contentAlignment = Alignment.Center,
             ) {
                 val tm by rememberTmdb(title, needed = title.image == null)
@@ -315,10 +315,10 @@ fun TitlePoster(
                             .align(Alignment.TopEnd)
                             .padding(6.dp)
                             .clip(RoundedCornerShape(6.dp))
-                            .background(Color(0xCC161E2F))
+                            .background(glass(0.82f))
                             .padding(horizontal = 6.dp, vertical = 2.dp),
                     ) {
-                        Text("4K", color = Accent, fontSize = 11.sp, fontWeight = FontWeight.ExtraBold)
+                        Text("4K", color = Accent, fontSize = 12.5.sp, fontWeight = FontWeight.ExtraBold)
                     }
                 }
                 if (progress != null) {
@@ -341,7 +341,7 @@ fun TitlePoster(
             Text(
                 text = title.name,
                 color = if (focused) Color.White else TextMain,
-                fontSize = 12.sp,
+                fontSize = 13.5.sp,
                 fontWeight = FontWeight.Medium,
                 maxLines = 2,
                 minLines = 1,
@@ -352,7 +352,7 @@ fun TitlePoster(
                 Text(
                     text = subtitle,
                     color = Muted,
-                    fontSize = 12.sp,
+                    fontSize = 13.5.sp,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.padding(start = 8.dp, end = 8.dp, bottom = 6.dp),
@@ -372,11 +372,25 @@ fun SeeAllTile(total: Int, modifier: Modifier = Modifier, onClick: () -> Unit) {
             contentAlignment = Alignment.Center,
         ) {
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                Text(tr("Ver todos"), color = TextMain, fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                Text(tr("Ver todos"), color = TextMain, fontSize = 16.5.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(4.dp))
-                Text(tr("{0} títulos", total), color = Muted, fontSize = 12.sp)
+                Text(tr("{0} títulos", total), color = Muted, fontSize = 13.5.sp)
             }
         }
+    }
+}
+
+/** Nome da prateleira. No infantil cada uma ganha a sua cor (bolinha + texto), para a criança reconhecer pela cor. */
+@Composable
+private fun ShelfTitle(name: String) {
+    val kid = KidsTheme.on
+    val c = KidColors[Math.floorMod(name.hashCode(), KidColors.size)]
+    Row(modifier = Modifier.padding(horizontal = 40.dp), verticalAlignment = Alignment.CenterVertically) {
+        if (kid) {
+            Box(Modifier.size(10.dp).background(c, CircleShape))
+            Spacer(Modifier.width(8.dp))
+        }
+        Text(tr(name), color = if (kid) c else TextMain, fontSize = 18.5.sp, fontWeight = FontWeight.Bold)
     }
 }
 
@@ -388,13 +402,7 @@ fun ShelfRow(
     modifier: Modifier = Modifier,
 ) {
     Column(modifier = modifier) {
-        Text(
-            text = tr(shelf.name),
-            color = TextMain,
-            fontSize = 17.sp,
-            fontWeight = FontWeight.Bold,
-            modifier = Modifier.padding(horizontal = 40.dp),
-        )
+        ShelfTitle(shelf.name)
         Spacer(Modifier.height(2.dp))
         LazyRow(
             contentPadding = PaddingValues(horizontal = 40.dp, vertical = 6.dp),
@@ -430,13 +438,7 @@ fun ContinueRow(
     modifier: Modifier = Modifier,
 ) {
     Column(modifier = modifier) {
-        Text(
-            text = tr("Continuar assistindo"),
-            color = TextMain,
-            fontSize = 17.sp,
-            fontWeight = FontWeight.Bold,
-            modifier = Modifier.padding(horizontal = 40.dp),
-        )
+        ShelfTitle(tr("Continuar assistindo"))
         Spacer(Modifier.height(2.dp))
         LazyRow(
             contentPadding = PaddingValues(horizontal = 40.dp, vertical = 6.dp),
@@ -519,7 +521,7 @@ fun ChannelTile(
                         .align(Alignment.TopEnd)
                         .padding(6.dp)
                         .clip(RoundedCornerShape(10.dp))
-                        .background(Color(0xCC161E2F))
+                        .background(glass(0.82f))
                         .padding(horizontal = 8.dp, vertical = 3.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
@@ -533,7 +535,7 @@ fun ChannelTile(
                     Text(
                         text = if (ch.isBrand) tr("{0} praças", ch.variants.size) else if (ch.sources.size == 1) tr("1 fonte") else tr("{0} fontes", ch.sources.size),
                         color = TextMain,
-                        fontSize = 11.sp,
+                        fontSize = 12.5.sp,
                         fontWeight = FontWeight.Bold,
                     )
                 }
@@ -541,7 +543,7 @@ fun ChannelTile(
             Text(
                 text = ch.name,
                 color = if (focused) Color.White else TextMain,
-                fontSize = 14.sp,
+                fontSize = 15.5.sp,
                 fontWeight = FontWeight.SemiBold,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,

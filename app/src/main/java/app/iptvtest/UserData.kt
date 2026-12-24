@@ -468,7 +468,7 @@ class UserData(ctx: Context) {
         sp.edit().putString("pinned", o.toString()).apply()
     }
 
-    fun lastOkSource(channelKey: String): String? = lastOk[channelKey]
+    fun lastOkSource(channelKey: String): String? = lastOk[channelKey]?.takeIf { !OffAir.has(it) }
 
     fun setLastOk(channelKey: String, sourceId: String) {
         if (lastOk[channelKey] == sourceId) return
@@ -557,7 +557,8 @@ class UserData(ctx: Context) {
             else -> 0.50f
         }
         val rr = reliability(s.id) ?: prior
-        return if (stabilityFirst) rr * 100f + s.rank * 6f else s.rank * 40f + rr * 40f
+        val off = if (OffAir.has(s.id)) 1_000f else 0f // vista fora do ar há pouco: só em último caso
+        return (if (stabilityFirst) rr * 100f + s.rank * 6f else s.rank * 40f + rr * 40f) - off
     }
 
     /** Nota que pesa estabilidade e qualidade juntas (botão "melhor fonte automática"). */
@@ -570,7 +571,7 @@ class UserData(ctx: Context) {
             else -> 0.50f
         }
         val rr = reliability(s.id) ?: prior
-        return rr * 60f + s.rank * 10f
+        return rr * 60f + s.rank * 10f - (if (OffAir.has(s.id)) 1_000f else 0f)
     }
 
     /** A fonte com a melhor mistura de estabilidade e qualidade, independente da prioridade escolhida nos Ajustes. */

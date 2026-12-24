@@ -45,6 +45,7 @@ object Probe {
     private fun resolve(base: String, ref: String): String = URL(URL(base), ref.trim()).toString()
 
     private fun probe(url: String): ProbeResult {
+        val ua = StreamGate.agentFor(url)
         val t0 = System.nanoTime()
         fun elapsedMs(): Long = (System.nanoTime() - t0) / 1_000_000L
 
@@ -53,7 +54,7 @@ object Probe {
         var firstByteMs = 0L
 
         for (round in 0 until 2) {
-            val conn = Net.open(playlistUrl, readTimeoutMs = 6_000)
+            val conn = Net.open(playlistUrl, readTimeoutMs = 6_000, agent = ua)
             try {
                 val ins = BufferedInputStream(conn.inputStream, 64 * 1024)
                 ins.mark(16)
@@ -123,7 +124,7 @@ object Probe {
         for ((idx, seg) in pick.withIndex()) {
             if (elapsedMs() > DEADLINE_MS) break
             val s0 = System.nanoTime()
-            val conn = Net.open(seg.second, readTimeoutMs = 8_000)
+            val conn = Net.open(seg.second, readTimeoutMs = 8_000, agent = ua)
             var bytes = 0L
             try {
                 val ins = conn.inputStream

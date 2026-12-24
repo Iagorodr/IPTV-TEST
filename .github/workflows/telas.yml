@@ -24,8 +24,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.10.2"
-      - name: Compilar (debug)
-        run: gradle :app:assembleDebug --no-daemon
+      - name: Compilar (debug e release)
+        run: gradle :app:assembleDebug :app:assembleRelease --no-daemon
       - name: Liberar acesso ao KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
@@ -40,6 +40,16 @@ jobs:
           profile: tv_1080p
           disable-animations: true
           script: bash tools/shots/run.sh
+      - name: Emulador com root (APK de verdade, com R8)
+        if: always()
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          target: google_apis
+          arch: x86
+          profile: tv_1080p
+          disable-animations: true
+          script: bash tools/shots/release.sh
       - uses: actions/upload-artifact@v4
         if: always()
         with:

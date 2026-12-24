@@ -794,3 +794,11 @@
 793	Der Server hat diesen Sender abgelehnt. Teste andere Kennungen der App...
 794	Ich habe die Kennung der App geändert und den Sender neu geöffnet.
 795	Der Server des Anbieters hat diesen Sender abgelehnt: Er leitet auf eine Sperradresse um ({0}). Das kommt vom Anbieter der Liste, nicht von der App; bitte ihn, das Konto oder den Sender freizuschalten.
+796	Die App wurde beim letzten Mal von selbst beendet. Der Grund ist für den Support gespeichert.
+797	Verbindung unterbrochen. Neuer Versuch an derselben Stelle ({0} von 5)...
+798	Der Ton dieses Videos hat ein Format, das dieses Gerät nicht abspielt. Versuche eine andere Version, falls vorhanden.
+799	An diesem Tag keine Spiele in den großen Ligen.
+800	{0} ansehen: {1} Spiele
+801	Vor Kurzem nicht auf Sendung
+802	Quelle nicht auf Sendung (Standbild).
+803	Standbild: Dieser Sender ist beim Anbieter offenbar nicht auf Sendung.

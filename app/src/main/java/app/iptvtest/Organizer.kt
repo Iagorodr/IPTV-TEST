@@ -286,6 +286,46 @@ object Organizer {
         val k4: Boolean,
     )
 
+    /** Categoria de lançamentos nos idiomas das listas (texto já sem acento e em minúsculas). */
+    private val LAUNCH = Regex(
+        "lancamento|\\bnovidades\\b|\\bestreias?\\b|\\bestrenos?\\b|\\bnovedades\\b|\\brecien (llegad|agregad|anadid)|" +
+            "\\bnouveautes?\\b|\\bnouveaux (films|ajouts)|\\bnouvelles (series|sorties)|\\bdernieres sorties\\b|" +
+            "\\bnew (release|movies|films|series|added|arrival)|\\b(latest|newest) (release|movies|films|series)|\\brecently (added|released)|\\bjust added\\b|" +
+            "\\bnovita\\b|\\bnuove uscite\\b|\\bultime uscite\\b|\\bneuheiten\\b|\\bneuerscheinung|\\bneue (filme|serien)\\b|" +
+            "\\bnieuwe? (films|series|releases)\\b|\\bnieuwste\\b|\\bnieuw toegevoegd\\b",
+    )
+
+    /**
+     * Ordem dos lançamentos como a lista manda: o lugar de cada título dentro da categoria. Se a data de inclusão mostra
+     * que a lista vem do mais velho para o mais novo, vira ao contrário, para o mais novo abrir a fileira. Com várias
+     * categorias (uma por idioma ou por lista), elas se alternam: o 1º de cada, o 2º de cada...
+     */
+    private fun launchOrder(byCat: Map<String, List<Pair<String, Long>>>): Map<String, Int> {
+        val pos = HashMap<String, Int>()
+        val n = byCat.size
+        for ((ci, l0) in byCat.values.withIndex()) {
+            var up = 0
+            var down = 0
+            for (i in 1 until l0.size) {
+                val a = l0[i - 1].second
+                val b = l0[i].second
+                if (a <= 0L || b <= 0L) continue
+                if (b > a) up++ else if (b < a) down++
+            }
+            val l = if (up > down * 2 && up >= 3) l0.asReversed() else l0
+            var rank = 0
+            val seen = HashSet<String>()
+            for ((key, _) in l) {
+                if (!seen.add(key)) continue
+                val p = rank * n + ci + 1
+                rank++
+                val old = pos[key]
+                if (old == null || p < old) pos[key] = p
+            }
+        }
+        return pos
+    }
+
     private fun classify(name: String): CatInfo {
         val cleaned = cleanName(name)
         val adult = isAdultCategory(cleaned)
@@ -308,7 +348,7 @@ object Organizer {
             genre = genre,
             platform = platform,
             leg = leg,
-            launch = core.contains("lancamento"),
+            launch = LAUNCH.containsMatchIn(core),
             k4 = core.contains("4k"),
         )
     }
@@ -345,6 +385,8 @@ object Organizer {
         val map = LinkedHashMap<String, Acc>()
         // mesmo código TMDB = mesmo filme/série, mesmo que o nome venha em outra língua
         val byTmdb = HashMap<String, String>()
+        // categoria de lançamentos -> títulos na ordem em que a lista os traz
+        val launches = LinkedHashMap<String, ArrayList<Pair<String, Long>>>()
         var nDone = 0
         for (raw in items) {
             if (++nDone % 500 == 0) LoadCounter.items = nDone
@@ -433,7 +475,9 @@ object Organizer {
                 if (launch) acc.launch = true
                 acc.versions.add(ver)
             }
+            if (launch) for (cid in raw.cats) if (info[cid]?.launch == true) launches.getOrPut(cid) { ArrayList() }.add(Pair(acc?.key ?: key, raw.added))
         }
+        val lpos = launchOrder(launches)
         val out = ArrayList<Title>(map.size)
         for (a in map.values) {
             out.add(
@@ -450,6 +494,7 @@ object Organizer {
                     plot = a.plot,
                     launch = a.launch,
                     versions = a.versions.toList(),
+                    launchPos = lpos[a.key] ?: 0,
                 ),
             )
         }
@@ -726,8 +771,8 @@ object Shelves {
     fun forTitles(titles: List<Title>, maxGenres: Int, rnd: java.util.Random): List<Shelf> {
         val out = ArrayList<Shelf>()
         val launches = titles.filter { it.launch && !it.onlyCam }
-        // Lançamentos e Adicionados não são sorteados: o mais novo vem primeiro
-        val newest = launches.sortedWith(compareByDescending<Title> { it.year.toIntOrNull() ?: 0 }.thenByDescending { it.added })
+        // Lançamentos nunca é sorteado: fica na ordem da própria lista (o mais novo primeiro), em qualquer idioma
+        val newest = launches.sortedWith(compareBy<Title> { if (it.launchPos > 0) it.launchPos else Int.MAX_VALUE }.thenByDescending { it.added })
         if (launches.size >= 6) out.add(Shelf("Lançamentos", newest))
         val recent = titles.filter { !it.onlyCam }.sortedByDescending { it.added }.take(80)
         if (recent.size >= 6) out.add(Shelf("Adicionados recentemente", recent))

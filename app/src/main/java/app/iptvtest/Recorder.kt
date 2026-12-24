@@ -385,7 +385,7 @@ class RecordService : Service() {
                 c.connectTimeout = 10_000
                 c.readTimeout = 15_000
                 c.instanceFollowRedirects = false
-                c.setRequestProperty("User-Agent", USER_AGENT)
+                c.setRequestProperty("User-Agent", StreamGate.agentFor(cur))
                 val code = c.responseCode
                 if (code in 300..399) {
                     val loc = c.getHeaderField("Location") ?: throw java.io.IOException(tr("redirecionamento sem destino"))

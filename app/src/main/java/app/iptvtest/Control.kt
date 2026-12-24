@@ -70,8 +70,14 @@ object Control {
         "?"
     }
 
-    /** Chama uma função do servidor. Devolve o JSON da resposta ou null se não deu. */
-    private fun call(fn: String, body: JSONObject): String? {
+    // servidor fora do ar (ou em pausa): espera cada vez mais antes de tentar de novo, para não gastar rede à toa
+    @Volatile private var downUntil = 0L
+    @Volatile private var fails = 0
+
+    /** Chama uma função do servidor. Devolve o JSON da resposta ou null se não deu. [force] ignora a espera. */
+    private fun call(fn: String, body: JSONObject, force: Boolean = false): String? {
+        val now = android.os.SystemClock.elapsedRealtime()
+        if (!force && now < downUntil) return null
         return try {
             val conn = URL(BASE + fn).openConnection() as HttpURLConnection
             try {
@@ -82,28 +88,35 @@ object Control {
                 conn.setRequestProperty("apikey", KEY)
                 conn.setRequestProperty("Content-Type", "application/json")
                 conn.outputStream.use { it.write(body.toString().toByteArray(Charsets.UTF_8)) }
-                if (conn.responseCode !in 200..299) null
+                val code = conn.responseCode
+                if (code >= 500) throw java.io.IOException("HTTP $code")
+                fails = 0
+                downUntil = 0L
+                if (code !in 200..299) null
                 else conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
             } finally {
                 conn.disconnect()
             }
         } catch (e: Exception) {
+            fails++
+            downUntil = now + longArrayOf(30_000L, 60_000L, 180_000L, 600_000L)[(fails - 1).coerceIn(0, 3)]
             null
         }
     }
 
+    /** Cabeçalho comum dos relatórios: versão do app, aparelho e Android. */
+    fun reportHead(ctx: Context): String = "[RELATÓRIO DE ERRO] v" + versionText(ctx) + " · " +
+        (Build.MANUFACTURER + " " + Build.MODEL).trim() + " · Android " + Build.VERSION.RELEASE
 
-    /** Manda um relatório de erro para o "Fale com a gente" (aparece no painel como problema). Devolve true se o servidor recebeu. */
-    suspend fun sendReport(ctx: Context, text: String): Boolean = withContext(Dispatchers.IO) {
-        val msg = "[RELATÓRIO DE ERRO] v" + versionText(ctx) + " · " + (Build.MANUFACTURER + " " + Build.MODEL).trim() +
-            " · Android " + Build.VERSION.RELEASE + "\n" + text
+    /** Entrega um relatório já pronto. true = recebido, false = o servidor respondeu que não, null = não deu para falar com ele. */
+    fun deliver(ctx: Context, msg: String): Boolean? {
         val body = JSONObject()
             .put("p_id", installId(ctx))
             .put("p_kind", "problema")
             .put("p_message", msg.take(1900))
             .put("p_contact", "")
-        val txt = call("send_feedback", body) ?: return@withContext false
-        try { JSONObject(txt).optBoolean("ok", false) } catch (e: Exception) { false }
+        val txt = call("send_feedback", body) ?: return null
+        return try { JSONObject(txt).optBoolean("ok", false) } catch (e: Exception) { false }
     }
 
     fun clearRequest(ctx: Context) {
@@ -119,7 +132,7 @@ object Control {
             .put("p_name", name)
             .put("p_email", email)
             .put("p_phone", phone)
-        val txt = call("request_access", body) ?: return@withContext false
+        val txt = call("request_access", body, force = true) ?: return@withContext false
         val ok = try {
             JSONObject(txt).optBoolean("ok", false)
         } catch (e: Exception) {
@@ -130,107 +143,60 @@ object Control {
     }
 
     /** Avisa que o app está em uso e pega o estado. Devolve null se não deu para falar com o servidor. */
-    suspend fun ping(ctx: Context, newSession: Boolean, name: String = "", lang: String = "", tz: String = "", kids: Boolean = false): Reply? = withContext(Dispatchers.IO) {
-        try {
-            val body = JSONObject()
-                .put("p_id", installId(ctx))
-                .put("p_version", versionText(ctx))
-                .put("p_model", (Build.MANUFACTURER + " " + Build.MODEL).trim())
-                .put("p_country", Locale.getDefault().country)
-                .put("p_new_session", newSession)
-                .put("p_name", name)
-                .put("p_lang", lang)
-                .put("p_tz", tz)
-                .put("p_kids", kids)
-            val conn = URL(BASE + "ping_v2").openConnection() as HttpURLConnection
-            try {
-                conn.connectTimeout = 8_000
-                conn.readTimeout = 10_000
-                conn.requestMethod = "POST"
-                conn.doOutput = true
-                conn.setRequestProperty("apikey", KEY)
-                conn.setRequestProperty("Content-Type", "application/json")
-                conn.outputStream.use { it.write(body.toString().toByteArray(Charsets.UTF_8)) }
-                if (conn.responseCode !in 200..299) return@withContext null
-                val txt = conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
-                val o = JSONObject(txt)
-                val status = o.optString("status").ifEmpty { "pending" }
-                val notice = if (o.isNull("notice")) null else o.optString("notice").trim().ifEmpty { null }
-                prefs(ctx).edit().putString("status", status).apply()
-                Reply(status, notice, o.optInt("notice_id", 0), o.optInt("notice_secs", 0), o.optString("notice_kind", "aviso"))
-            } finally {
-                conn.disconnect()
-            }
-        } catch (e: Exception) {
-            null
+    suspend fun ping(ctx: Context, newSession: Boolean, name: String = "", lang: String = "", tz: String = "", kids: Boolean = false, force: Boolean = false): Reply? = withContext(Dispatchers.IO) {
+        val body = JSONObject()
+            .put("p_id", installId(ctx))
+            .put("p_version", versionText(ctx))
+            .put("p_model", (Build.MANUFACTURER + " " + Build.MODEL).trim())
+            .put("p_country", Locale.getDefault().country)
+            .put("p_new_session", newSession)
+            .put("p_name", name)
+            .put("p_lang", lang)
+            .put("p_tz", tz)
+            .put("p_kids", kids)
+        reply(ctx, call("ping_v2", body, force), registered = true)
+    }
+
+    private fun reply(ctx: Context, txt: String?, registered: Boolean): Reply? = try {
+        val o = JSONObject(txt ?: "")
+        if (!registered && o.isNull("status")) {
+            null // aparelho ainda não registrado
+        } else {
+            val status = o.optString("status").ifEmpty { "pending" }
+            val notice = if (o.isNull("notice")) null else o.optString("notice").trim().ifEmpty { null }
+            prefs(ctx).edit().putString("status", status).apply()
+            Reply(status, notice, o.optInt("notice_id", 0), o.optInt("notice_secs", 0), o.optString("notice_kind", "aviso"))
         }
+    } catch (e: Exception) {
+        null
     }
 
     /** Até 20 mensagens que este aparelho já mandou no Fale com a gente, mais novas primeiro, com a resposta se já tiver. */
     suspend fun myFeedback(ctx: Context): List<FeedbackItem> = withContext(Dispatchers.IO) {
+        val out = ArrayList<FeedbackItem>()
         try {
-            val body = JSONObject().put("p_id", installId(ctx))
-            val conn = URL(BASE + "my_feedback").openConnection() as HttpURLConnection
-            try {
-                conn.connectTimeout = 8_000
-                conn.readTimeout = 10_000
-                conn.requestMethod = "POST"
-                conn.doOutput = true
-                conn.setRequestProperty("apikey", KEY)
-                conn.setRequestProperty("Content-Type", "application/json")
-                conn.outputStream.use { it.write(body.toString().toByteArray(Charsets.UTF_8)) }
-                if (conn.responseCode !in 200..299) return@withContext emptyList()
-                val o = JSONObject(conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() })
-                if (!o.optBoolean("ok", false)) return@withContext emptyList()
-                val arr = o.optJSONArray("items") ?: return@withContext emptyList()
-                val out = ArrayList<FeedbackItem>(arr.length())
-                for (i in 0 until arr.length()) {
-                    val f = arr.optJSONObject(i) ?: continue
-                    val reply = if (f.isNull("reply")) null else f.optString("reply").ifEmpty { null }
-                    out.add(
-                        FeedbackItem(
-                            kind = f.optString("kind"),
-                            message = f.optString("message"),
-                            reply = reply,
-                            createdAt = parseIsoUtc(f.optString("created_at")),
-                            repliedAt = if (f.isNull("replied_at")) 0L else parseIsoUtc(f.optString("replied_at")),
-                        ),
-                    )
-                }
-                out
-            } finally {
-                conn.disconnect()
+            val o = JSONObject(call("my_feedback", JSONObject().put("p_id", installId(ctx)), force = true) ?: "")
+            val arr = if (o.optBoolean("ok", false)) o.optJSONArray("items") else null
+            for (i in 0 until (arr?.length() ?: 0)) {
+                val f = arr?.optJSONObject(i) ?: continue
+                out.add(
+                    FeedbackItem(
+                        kind = f.optString("kind"),
+                        message = f.optString("message"),
+                        reply = if (f.isNull("reply")) null else f.optString("reply").ifEmpty { null },
+                        createdAt = parseIsoUtc(f.optString("created_at")),
+                        repliedAt = if (f.isNull("replied_at")) 0L else parseIsoUtc(f.optString("replied_at")),
+                    ),
+                )
             }
         } catch (e: Exception) {
-            emptyList()
+            // sem servidor: a tela mostra a lista vazia
         }
+        out
     }
 
     /** Pergunta só o estado e o aviso (leve, sem contar uso): é o que faz o aviso chegar em segundos. */
     suspend fun poll(ctx: Context): Reply? = withContext(Dispatchers.IO) {
-        try {
-            val body = JSONObject().put("p_id", installId(ctx))
-            val conn = URL(BASE + "poll_notice").openConnection() as HttpURLConnection
-            try {
-                conn.connectTimeout = 6_000
-                conn.readTimeout = 8_000
-                conn.requestMethod = "POST"
-                conn.doOutput = true
-                conn.setRequestProperty("apikey", KEY)
-                conn.setRequestProperty("Content-Type", "application/json")
-                conn.outputStream.use { it.write(body.toString().toByteArray(Charsets.UTF_8)) }
-                if (conn.responseCode !in 200..299) return@withContext null
-                val o = JSONObject(conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() })
-                if (o.isNull("status")) return@withContext null // aparelho ainda não registrado
-                val status = o.optString("status").ifEmpty { "pending" }
-                val notice = if (o.isNull("notice")) null else o.optString("notice").trim().ifEmpty { null }
-                prefs(ctx).edit().putString("status", status).apply()
-                Reply(status, notice, o.optInt("notice_id", 0), o.optInt("notice_secs", 0), o.optString("notice_kind", "aviso"))
-            } finally {
-                conn.disconnect()
-            }
-        } catch (e: Exception) {
-            null
-        }
+        reply(ctx, call("poll_notice", JSONObject().put("p_id", installId(ctx))), registered = false)
     }
 }
