@@ -7,23 +7,24 @@
 <meta name="theme-color" content="#07090E">
 <title>IPTVROD</title>
 <style>
-:root{--bg:#07090E;--panel:#12161F;--panel2:#232A38;--acc:#FFA586;--wine:#541A2E;--red:#B51A2B;--fg:#FFF3EC;--mut:#A9B1C4;--ok:#7EE2A8;--bad:#FF9A9A;color-scheme:dark}
+@font-face{font-family:Figtree;src:url(../painel/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{--bg:#07090E;--panel:#12161F;--panel2:#232A38;--acc:#F59A7B;--wine:#541A2E;--red:#B51A2B;--fg:#FFF3EC;--mut:#A9B1C4;--ok:#7EE2A8;--bad:#FF9A9A;color-scheme:dark}
 *{box-sizing:border-box}
 html{background:#07090E}
-body{margin:0;min-height:100vh;background:linear-gradient(160deg,#07090E 0%,#0A0C13 55%,#1A0911 100%) fixed;color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#07090E 0%,#0A0C13 55%,#1A0911 100%) fixed;color:var(--fg);font:16px/1.5 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 main{max-width:520px;margin:0 auto;padding:22px 16px 48px}
 header{display:flex;align-items:center;gap:12px;margin-bottom:22px}
 header b{font-size:20px;letter-spacing:.06em}
 header small{display:block;color:var(--mut);font-size:12px;letter-spacing:.08em}
 h1{font-size:26px;line-height:1.2;margin:0 0 6px}
 p.lead{color:var(--mut);margin:0 0 18px}
-.card{background:rgba(36,47,73,.72);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:18px;margin-bottom:16px}
+.card{background:#12161F;border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:18px;margin-bottom:16px}
 .kinds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:14px}
 .kinds button{display:flex;align-items:center;gap:8px;justify-content:center;font:inherit;font-size:15px;color:var(--fg);background:rgba(255,255,255,.06);border:1.5px solid transparent;border-radius:12px;padding:12px 8px;min-height:48px;cursor:pointer}
-.kinds button[aria-pressed="true"]{border-color:var(--acc);background:rgba(255,165,134,.14);font-weight:600}
+.kinds button[aria-pressed="true"]{border-color:var(--acc);background:rgba(245,154,123,.14);font-weight:600}
 .kinds svg{color:var(--acc);flex:none}
 label{display:block;font-size:13px;color:var(--mut);margin:0 0 6px}
-textarea,input{width:100%;font:inherit;color:var(--fg);background:#121a29;border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px}
+textarea,input{width:100%;font:inherit;color:var(--fg);background:#07090E;border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px}
 textarea{min-height:130px;resize:vertical}
 textarea:focus,input:focus{outline:2px solid var(--acc);outline-offset:1px}
 .field{margin-bottom:14px}
@@ -38,7 +39,7 @@ h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)
 .meta{font-size:12px;color:var(--mut);margin-bottom:4px}
 .tag{color:var(--acc);font-weight:600;text-transform:uppercase;letter-spacing:.06em;margin-right:6px}
 .text{white-space:pre-wrap;word-break:break-word}
-.reply{margin-top:10px;background:rgba(255,165,134,.10);border-left:3px solid var(--acc);border-radius:8px;padding:10px 12px}
+.reply{margin-top:10px;background:rgba(245,154,123,.10);border-left:3px solid var(--acc);border-radius:8px;padding:10px 12px}
 .reply .meta{color:var(--acc)}
 .wait{font-size:13px;color:var(--mut);margin-top:6px}
 .code{font-size:12px;color:var(--mut);text-align:center;margin-top:22px;letter-spacing:.1em}
@@ -48,7 +49,7 @@ h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)
 <body>
 <main>
 <header>
-  <svg width="40" height="40" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#541A2E"/><stop offset="1" stop-color="#B51A2B"/></linearGradient></defs><rect width="100" height="100" rx="24" fill="url(#g)"/><g transform="translate(9.125 12.5) scale(.75)"><path fill="#FFF3EC" fill-rule="evenodd" d="M25 10 H50 C72 10 86 30 91 50 C86 70 72 90 50 90 H25 Q18 90 18 83 V17 Q18 10 25 10 Z M38 31 Q35 29.5 35 33 V67 Q35 70.5 38 69 L64 52 Q66.5 50 64 48 Z"/></g></svg>
+  <svg width="40" height="40" viewBox="0 0 100 100" aria-hidden="true"><rect x=".5" y=".5" width="99" height="99" rx="24" fill="#140C12" stroke="#FFE2D6" stroke-opacity=".18"/><g transform="translate(18 20) scale(.6)"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="18" y1="10" x2="85" y2="50"><stop offset="0" stop-color="#FFD3BE"/><stop offset=".55" stop-color="#FF9A7A"/><stop offset="1" stop-color="#F4604E"/></linearGradient><linearGradient id="gb" gradientUnits="userSpaceOnUse" x1="18" y1="90" x2="85" y2="50"><stop offset="0" stop-color="#A5152E"/><stop offset="1" stop-color="#E23B43"/></linearGradient><clipPath id="gt"><path d="M0 0H100V50.2H0Z"/></clipPath><clipPath id="gl"><path d="M0 50H100V100H0Z"/></clipPath></defs><path clip-path="url(#gl)" fill="url(#gb)" fill-rule="evenodd" d="M25 10H50C72 10 86 30 91 50C86 70 72 90 50 90H25Q18 90 18 83V17Q18 10 25 10ZM38 31Q35 29.5 35 33V67Q35 70.5 38 69L64 52Q66.5 50 64 48Z"/><path clip-path="url(#gt)" fill="url(#g)" fill-rule="evenodd" d="M25 10H50C72 10 86 30 91 50C86 70 72 90 50 90H25Q18 90 18 83V17Q18 10 25 10ZM38 31Q35 29.5 35 33V67Q35 70.5 38 69L64 52Q66.5 50 64 48Z"/></g></svg>
   <div><b>IPTVROD</b><small>PRO</small></div>
 </header>
 

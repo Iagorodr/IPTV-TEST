@@ -12,8 +12,10 @@ for f in iptv_account iptv_user iptv_control; do
 done
 adb shell pm grant app.iptvtest android.permission.POST_NOTIFICATIONS 2>/dev/null
 adb shell monkey -p app.iptvtest -c android.intent.category.LEANBACK_LAUNCHER 1 || adb shell monkey -p app.iptvtest 1
-sleep 40
 shot() { adb exec-out screencap -p > "shots/$1.png"; }
+# carregamento (logo e dicas): várias capturas seguidas, porque a lista de demonstração abre rápido
+for i in 1 2 3 4 5 6 7 8; do sleep 1.5; shot "00_carga_$i"; done
+sleep 28
 key() { adb shell input keyevent "$1"; sleep "${2:-2}"; }
 top() { for i in 1 2 3 4 5 6; do key 19 0.7; done; }
 # fecha o aviso de "nova versão" (o build de teste tem número baixo): Direita = "Depois", Enter

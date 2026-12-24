@@ -50,6 +50,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.drawscope.clipRect
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.focus.FocusDirection
 import androidx.compose.ui.focus.FocusRequester
@@ -289,26 +290,34 @@ internal fun fieldColors() = OutlinedTextFieldDefaults.colors(
 // Carregando o catálogo (primeira vez)
 // =========================================================================
 
-/** Só o "D que aponta" (sem selo), em degradê salmão -> vermelho, com a altura das maiúsculas [capDp]. */
+/** O "D que aponta" da marca: metade de cima iluminada, metade de baixo na dobra. Mesmo desenho de tools/brandmark.py. */
+private fun androidx.compose.ui.graphics.drawscope.DrawScope.drawBrandD(left: Float, top: Float, height: Float) {
+    val k = height / 80f
+    fun X(u: Float) = left + (u - 18f) * k
+    fun Y(v: Float) = top + (v - 10f) * k
+    fun at(u: Float, v: Float) = androidx.compose.ui.geometry.Offset(X(u), Y(v))
+    val d = androidx.compose.ui.graphics.Path().apply {
+        fillType = androidx.compose.ui.graphics.PathFillType.EvenOdd
+        moveTo(X(25f), Y(10f)); lineTo(X(50f), Y(10f))
+        cubicTo(X(72f), Y(10f), X(86f), Y(30f), X(91f), Y(50f))
+        cubicTo(X(86f), Y(70f), X(72f), Y(90f), X(50f), Y(90f))
+        lineTo(X(25f), Y(90f)); quadraticBezierTo(X(18f), Y(90f), X(18f), Y(83f))
+        lineTo(X(18f), Y(17f)); quadraticBezierTo(X(18f), Y(10f), X(25f), Y(10f)); close()
+        // miolo em forma de play (vazado)
+        moveTo(X(38f), Y(31f)); quadraticBezierTo(X(35f), Y(29.5f), X(35f), Y(33f))
+        lineTo(X(35f), Y(67f)); quadraticBezierTo(X(35f), Y(70.5f), X(38f), Y(69f))
+        lineTo(X(64f), Y(52f)); quadraticBezierTo(X(66.5f), Y(50f), X(64f), Y(48f)); close()
+    }
+    val light = androidx.compose.ui.graphics.Brush.linearGradient(0f to Color(0xFFFFD3BE), 0.55f to Color(0xFFFF9A7A), 1f to Color(0xFFF4604E), start = at(18f, 10f), end = at(85f, 50f))
+    val fold = androidx.compose.ui.graphics.Brush.linearGradient(listOf(Color(0xFFA5152E), Color(0xFFE23B43)), start = at(18f, 90f), end = at(85f, 50f))
+    clipRect(left = X(10f), top = Y(0f), right = X(100f), bottom = Y(50f)) { drawPath(d, brush = light) }
+    clipRect(left = X(10f), top = Y(50f), right = X(100f), bottom = Y(100f)) { drawPath(d, brush = fold) }
+}
+
+/** Só o D da marca (sem selo), com a altura das maiúsculas [capDp]. */
 @Composable
 fun DMark(capDp: Int, modifier: Modifier = Modifier) {
-    androidx.compose.foundation.Canvas(modifier = modifier.width((capDp * 73f / 80f).dp).height(capDp.dp)) {
-        val k = size.height / 80f
-        fun X(u: Float) = (u - 18f) * k
-        fun Y(v: Float) = (v - 10f) * k
-        val d = androidx.compose.ui.graphics.Path().apply {
-            fillType = androidx.compose.ui.graphics.PathFillType.EvenOdd
-            moveTo(X(25f), Y(10f)); lineTo(X(50f), Y(10f))
-            cubicTo(X(72f), Y(10f), X(86f), Y(30f), X(91f), Y(50f))
-            cubicTo(X(86f), Y(70f), X(72f), Y(90f), X(50f), Y(90f))
-            lineTo(X(25f), Y(90f)); quadraticBezierTo(X(18f), Y(90f), X(18f), Y(83f))
-            lineTo(X(18f), Y(17f)); quadraticBezierTo(X(18f), Y(10f), X(25f), Y(10f)); close()
-            moveTo(X(38f), Y(31f)); quadraticBezierTo(X(35f), Y(29.5f), X(35f), Y(33f))
-            lineTo(X(35f), Y(67f)); quadraticBezierTo(X(35f), Y(70.5f), X(38f), Y(69f))
-            lineTo(X(64f), Y(52f)); quadraticBezierTo(X(66.5f), Y(50f), X(64f), Y(48f)); close()
-        }
-        drawPath(d, brush = androidx.compose.ui.graphics.Brush.linearGradient(listOf(Accent, Red), start = androidx.compose.ui.geometry.Offset(0f, 0f), end = androidx.compose.ui.geometry.Offset(size.width, size.height)))
-    }
+    androidx.compose.foundation.Canvas(modifier = modifier.width((capDp * 73f / 80f).dp).height(capDp.dp)) { drawBrandD(0f, 0f, size.height) }
 }
 
 /**
@@ -320,14 +329,14 @@ fun AppWordmark(capDp: Int, pulse: Float = 1f) {
     val name = stringResource(R.string.app_name)
     val useMark = name.length > 1 && name.endsWith("D", ignoreCase = true)
     val letters = if (useMark) name.dropLast(1) else name
-    // Poppins/padrão: maiúscula ~0,72 do tamanho da fonte
+    // Figtree: maiúscula ~0,72 do tamanho da fonte
     val fs = (capDp / 0.72f)
     val capPx = with(androidx.compose.ui.platform.LocalDensity.current) { capDp.dp.roundToPx() }
     // tudo alinhado pela linha de base das letras: o D fica em pé nela e o PRO encosta no topo das maiúsculas
     Row {
         Text(letters, color = TextMain, fontSize = fs.sp, fontWeight = FontWeight.ExtraBold, letterSpacing = (-1).sp, modifier = Modifier.alignByBaseline())
         if (useMark) {
-            Spacer(Modifier.width((capDp * 0.06f).dp))
+            Spacer(Modifier.width((capDp * 0.13f).dp))
             DMark(capDp, modifier = Modifier.alignBy { it.measuredHeight }.graphicsLayer(scaleX = pulse, scaleY = pulse))
         }
         Spacer(Modifier.width((capDp * 0.3f).dp))
@@ -539,44 +548,26 @@ fun LocalCountryChip(vm: MainViewModel, tab: Tab) {
     ChipItem(text = vm.localLabel(tab) + " ▾", selected = cc.isNotEmpty()) { vm.localPickFor = tab }
 }
 
-/**
- * Logo da IPTVROD: o "D que aponta" (a curva do D fecha numa ponta, como um play, e o miolo vazado tem forma de play),
- * num selo com o degradê vinho -> vermelho da marca. Mesmo desenho de tools/brandmark.py (ícone e capa da TV).
- */
+/** Logo do topo do app: o D da marca num selo escuro, igual ao ícone. */
 @Composable
 fun AppLogoMark(sizeDp: Int = 32) {
     androidx.compose.foundation.Canvas(modifier = Modifier.size(sizeDp.dp)) {
         val w = size.minDimension
-        val r = w * 0.24f
+        val r = androidx.compose.ui.geometry.CornerRadius(w * 0.24f, w * 0.24f)
         drawRoundRect(
-            brush = androidx.compose.ui.graphics.Brush.linearGradient(listOf(Wine, Red), start = androidx.compose.ui.geometry.Offset(0f, 0f), end = androidx.compose.ui.geometry.Offset(w, w)),
-            cornerRadius = androidx.compose.ui.geometry.CornerRadius(r, r),
+            brush = androidx.compose.ui.graphics.Brush.radialGradient(listOf(Color(0xFF4A1828), Color(0xFF1A0D14), Color(0xFF09090E)), center = androidx.compose.ui.geometry.Offset(w * 0.26f, w * 0.10f), radius = w * 1.1f),
+            cornerRadius = r,
         )
-        // o D é desenhado numa grade de 100x100 (caixa do D: x 18..91, y 10..90) e centralizado no selo
-        val k = w * 0.0075f
-        fun X(u: Float) = (u - 54.5f) * k + w / 2f
-        fun Y(v: Float) = (v - 50f) * k + w / 2f
-        val d = androidx.compose.ui.graphics.Path().apply {
-            fillType = androidx.compose.ui.graphics.PathFillType.EvenOdd
-            moveTo(X(25f), Y(10f))
-            lineTo(X(50f), Y(10f))
-            cubicTo(X(72f), Y(10f), X(86f), Y(30f), X(91f), Y(50f))
-            cubicTo(X(86f), Y(70f), X(72f), Y(90f), X(50f), Y(90f))
-            lineTo(X(25f), Y(90f))
-            quadraticBezierTo(X(18f), Y(90f), X(18f), Y(83f))
-            lineTo(X(18f), Y(17f))
-            quadraticBezierTo(X(18f), Y(10f), X(25f), Y(10f))
-            close()
-            // miolo em forma de play (vazado)
-            moveTo(X(38f), Y(31f))
-            quadraticBezierTo(X(35f), Y(29.5f), X(35f), Y(33f))
-            lineTo(X(35f), Y(67f))
-            quadraticBezierTo(X(35f), Y(70.5f), X(38f), Y(69f))
-            lineTo(X(64f), Y(52f))
-            quadraticBezierTo(X(66.5f), Y(50f), X(64f), Y(48f))
-            close()
-        }
-        drawPath(d, color = TextMain)
+        val line = 1.dp.toPx()
+        drawRoundRect(
+            color = Color(0x2EFFE2D6),
+            topLeft = androidx.compose.ui.geometry.Offset(line / 2f, line / 2f),
+            size = androidx.compose.ui.geometry.Size(w - line, w - line),
+            cornerRadius = r,
+            style = androidx.compose.ui.graphics.drawscope.Stroke(line),
+        )
+        val h = w * 0.60f
+        drawBrandD((w - h * 73f / 80f) / 2f + w * 0.012f, (w - h) / 2f, h)
     }
 }
 

@@ -9,35 +9,30 @@ script antes de compilar).
 Uso:  python3 tools/make_banner.py            -> escreve app/src/main/res/drawable-xhdpi/tv_banner.png
 Precisa só do Pillow:  pip install pillow
 """
-import math
 import os
 import re
 import sys
 
-from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from brandmark import d_mask  # noqa: E402
+from brandmark import d_image, glow, lerp  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STRINGS = os.path.join(ROOT, "app/src/main/res/values/strings.xml")
 OUT = os.path.join(ROOT, "app/src/main/res/drawable-xhdpi/tv_banner.png")
-BOLD = os.path.join(ROOT, "tools/fonts/Poppins-Bold.ttf")
-MEDIUM = os.path.join(ROOT, "tools/fonts/Poppins-Medium.ttf")
+BOLD = os.path.join(ROOT, "app/src/main/res/font/figtree_extrabold.ttf")
+MEDIUM = os.path.join(ROOT, "app/src/main/res/font/figtree_bold.ttf")
 
 BRAND_TAG = "PRO"  # selinho que acompanha o nome só na logo
 
 W, H = 640, 360  # banner de TV: 320x180 dp em xhdpi
 S = 2  # desenha em dobro e reduz no fim (bordas lisas)
 
-NAVY = (22, 30, 47)
-NAVY2 = (36, 47, 73)
-CARMIM = (84, 26, 46)
-SALMON = (255, 165, 134)
-RED = (181, 26, 43)
-TEXT = (255, 243, 236)
-MUTED = (154, 163, 184)
-MTN_BACK = (31, 42, 68)
+NIGHT = (7, 9, 14)
+WINE = (30, 10, 19)
+TEXT = (244, 238, 234)
+ACCENT = (245, 154, 123)
 
 
 def app_name() -> str:
@@ -51,154 +46,67 @@ def app_name() -> str:
     return name
 
 
-def lerp(a, b, t):
-    return tuple(int(round(a[i] + (b[i] - a[i]) * t)) for i in range(3))
-
-
-def gradient_bg(w, h):
-    """Degradê diagonal (115°): azul-noite -> azul médio -> carmim."""
-    ang = math.radians(115)
-    dx, dy = math.sin(ang), -math.cos(ang)
-    corners = [(0, 0), (w, 0), (0, h), (w, h)]
-    proj = [x * dx + y * dy for x, y in corners]
-    lo, hi = min(proj), max(proj)
-    px = []
-    for y in range(h):
-        for x in range(w):
-            t = (x * dx + y * dy - lo) / (hi - lo)
-            if t < 0.42:
-                px.append(lerp(NAVY, NAVY2, t / 0.42))
-            else:
-                px.append(lerp(NAVY2, CARMIM, (t - 0.42) / 0.58))
-    img = Image.new("RGB", (w, h))
-    img.putdata(px)
-    return img
-
-
-def diagonal_gradient(w, h, c0, c1, angle_deg=135):
-    """Degradê diagonal simples entre duas cores (usado no selo da marca)."""
-    ang = math.radians(angle_deg)
-    dx, dy = math.sin(ang), -math.cos(ang)
-    corners = [(0, 0), (w, 0), (0, h), (w, h)]
-    proj = [x * dx + y * dy for x, y in corners]
-    lo, hi = min(proj), max(proj)
-    px = []
-    for y in range(h):
-        for x in range(w):
-            t = (x * dx + y * dy - lo) / (hi - lo)
-            px.append(lerp(c0, c1, t))
-    img = Image.new("RGB", (w, h))
-    img.putdata(px)
-    return img
-
-
-def vertical_gradient(w, h, stops):
-    img = Image.new("RGB", (w, h))
-    d = ImageDraw.Draw(img)
-    for y in range(h):
-        t = y / max(1, h - 1)
-        for i in range(len(stops) - 1):
-            t0, c0 = stops[i]
-            t1, c1 = stops[i + 1]
-            if t0 <= t <= t1:
-                d.line([(0, y), (w, y)], fill=lerp(c0, c1, (t - t0) / (t1 - t0)))
-                break
-    return img
-
-
-def spaced_width(font, text, spacing):
-    return sum(font.getlength(ch) + spacing for ch in text) - spacing
-
-
-def draw_spaced(draw, xy, text, font, fill, spacing):
-    x, y = xy
-    for ch in text:
-        draw.text((x, y), ch, font=font, fill=fill)
-        x += font.getlength(ch) + spacing
-
-
 def main():
     name = app_name()
-    img = gradient_bg(W * S, H * S).convert("RGBA")
+    # fundo: noite à esquerda (onde fica o nome) -> vinho bem escuro à direita
+    strip = Image.new("RGB", (W, 1))
+    strip.putdata([lerp(NIGHT, WINE, max(0.0, (x / W - 0.35) / 0.65)) for x in range(W)])
+    img = strip.resize((W * S, H * S), Image.BICUBIC).convert("RGBA")
 
-    # selo da marca (o "D que aponta"), grande, vazando pela borda direita
-    # (estilo "hero graphic" dos cartões de app de streaming), com brilho atrás e um brilho de vidro por cima
-    bs = 300 * S
-    bx, by = 420 * S, (H * S - bs) // 2
-    bcx, bcy = bx + bs // 2, by + bs // 2
-    glow = Image.new("RGBA", img.size, (0, 0, 0, 0))
-    gd = ImageDraw.Draw(glow)
-    gr = bs * 0.80
-    gd.ellipse([bcx - gr, bcy - gr, bcx + gr, bcy + gr], fill=SALMON + (60,))
-    glow = glow.filter(ImageFilter.GaussianBlur(48 * S))
-    img = Image.alpha_composite(img, glow)
-
-    badge = diagonal_gradient(bs, bs, CARMIM, RED).convert("RGBA")
-    mask = Image.new("L", (bs, bs), 0)
-    ImageDraw.Draw(mask).rounded_rectangle([0, 0, bs - 1, bs - 1], radius=int(bs * 0.22), fill=255)
-    img.paste(badge, (bx, by), mask)
-
-    # o D no selo: 50% da altura, centrado na parte que aparece (o selo vaza pela direita)
-    dm = d_mask(int(bs * 0.50))
-    visible = W * S - bx
-    dx = bx + (visible - dm.width) // 2
-    img.paste(Image.new("RGBA", dm.size, TEXT + (255,)), (dx, by + (bs - dm.height) // 2), dm)
-
-    # brilho de vidro (sheen) no selo: uma luz suave no canto superior esquerdo, recortada pelo mesmo arredondado
-    sheen = Image.new("RGBA", (bs, bs), (0, 0, 0, 0))
-    ImageDraw.Draw(sheen).ellipse([-bs * 0.35, -bs * 0.55, bs * 0.70, bs * 0.55], fill=(255, 255, 255, 50))
-    sheen.putalpha(ImageChops.multiply(sheen.split()[3], mask))
-    img.paste(sheen, (bx, by), sheen)
-
+    # o D da marca, grande e inteiro, à direita, com a luz dele atrás
+    big = d_image(216 * S)
+    bx, by = 408 * S, (H * S - big.height) // 2
+    img = Image.alpha_composite(img, glow(img.size, (bx + big.width // 2, H * S // 2), 240 * S, (190, 34, 56), 92))
+    img.alpha_composite(big, (bx, by))
     d = ImageDraw.Draw(img)
 
-    # nome: a primeira palavra; se ela termina em "D", o D vira o símbolo da marca (em degradê salmão -> vermelho).
-    # As outras palavras (ex.: PRO) viram um selinho discreto ao lado. Encolhe se o nome for comprido.
+    # nome: a primeira palavra; se termina em "D", o D vira o símbolo da marca. As outras palavras (ou BRAND_TAG)
+    # viram um selinho ao lado. Encolhe se o nome for comprido.
     words = name.split()
     first = words[0] if words else name
     tag = " ".join(words[1:]).upper() or BRAND_TAG  # o selinho da logo (ex.: PRO) não faz parte do nome do app
     use_mark = first.upper().endswith("D") and len(first) > 1
     letters = first[:-1] if use_mark else first
-    max_w = 330 * S
-    size = 70 * S
+    x0, max_w = 36 * S, 344 * S
 
     def measure(sz):
         f = ImageFont.truetype(BOLD, sz)
-        cap_top, cap_bot = f.getbbox("H")[1], f.getbbox("H")[3]
-        cap = cap_bot - cap_top
+        top, bot = f.getbbox("H")[1], f.getbbox("H")[3]
+        cap = bot - top
         mark_w = int(cap * 73 / 80) if use_mark else 0
-        ft = ImageFont.truetype(BOLD, max(10 * S, int(sz * 0.22)))
-        tag_w = int(ft.getlength(tag) + len(tag) * 1.5 * S + 14 * S) if tag else 0
-        total = f.getlength(letters) + (mark_w + int(sz * 0.04) if use_mark else 0) + (tag_w + 10 * S if tag else 0)
-        return f, ft, cap_top, cap, mark_w, tag_w, total
+        gap = int(cap * 0.13) if use_mark else 0
+        ft = ImageFont.truetype(MEDIUM, max(9 * S, int(cap * 0.30)))
+        sp = ft.size * 0.12
+        tag_w = int(sum(ft.getlength(c) + sp for c in tag) - sp + ft.size * 0.9) if tag else 0
+        total = f.getlength(letters) + gap + mark_w + (cap * 0.2 + tag_w if tag else 0)
+        return f, ft, top, cap, mark_w, gap, sp, tag_w, total
 
+    size = 62 * S
     while True:
-        f_name, f_tag, cap_top, cap, mark_w, tag_w, total = measure(size)
+        f, ft, top, cap, mark_w, gap, sp, tag_w, total = measure(size)
         if total <= max_w or size <= 24 * S:
             break
-        size -= 2 * S
+        size -= S
 
-    base_y = (H * S + cap) // 2  # nome centrado na altura do cartão
-    x = 40 * S
-    d.text((x, base_y - cap_top - cap), letters, font=f_name, fill=TEXT + (255,))
-    x += f_name.getlength(letters)
+    y = (H * S - cap) // 2
+    d.text((x0, y - top), letters, font=f, fill=TEXT + (255,))
+    x = x0 + f.getlength(letters)
     if use_mark:
-        x += int(size * 0.04)
-        mm = d_mask(cap)
-        fill = diagonal_gradient(mm.width, mm.height, SALMON, RED).convert("RGBA")
-        img.paste(fill, (int(x), base_y - cap), mm)
-        x += mm.width
+        x += gap
+        img.alpha_composite(d_image(cap), (int(x), y))
+        x += mark_w
     if tag:
-        x += 10 * S
-        th = int(f_tag.size * 1.55)
-        ty = base_y - cap  # alinhado ao topo das letras, como um expoente
-        d.rounded_rectangle([x, ty, x + tag_w, ty + th], radius=5 * S, outline=SALMON + (255,), width=int(1.5 * S))
-        tb = f_tag.getbbox(tag)
-        draw_spaced(d, (x + 7 * S, ty + (th - (tb[3] - tb[1])) // 2 - tb[1]), tag, f_tag, SALMON + (255,), 1.5 * S)
+        x += cap * 0.2
+        th = int(ft.size * 1.6)
+        d.rounded_rectangle([x, y, x + tag_w, y + th], radius=5 * S, outline=ACCENT + (255,), width=int(1.5 * S))
+        tb = ft.getbbox(tag)
+        tx, ty = x + ft.size * 0.45, y + (th - (tb[3] - tb[1])) / 2 - tb[1]
+        for ch in tag:
+            d.text((tx, ty), ch, font=ft, fill=ACCENT + (255,))
+            tx += ft.getlength(ch) + sp
 
-    out = img.convert("RGB").resize((W, H), Image.LANCZOS)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    out.save(OUT, optimize=True)
+    img.convert("RGB").resize((W, H), Image.LANCZOS).save(OUT)
     print("banner gerado para:", name, "->", OUT)
 
 
