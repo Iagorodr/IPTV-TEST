@@ -1,0 +1,61 @@
+OK     menu do topo alcança o botão Infantil
+OK     Gravações saiu do menu do topo
+OK     engrenagem abre os Ajustes
+FALHOU do topo, o cursor desce para o conteúdo  [+ Adicionar outra lista]
+FALHOU Esquerda leva ao menu lateral  [Atualizar catálogo agora]
+OK     País: escolher um país
+OK     País: ficou gravado
+OK     País: Mostrar tudo
+OK     País: filtro desfeito
+OK     seção Jogos
+OK     Jogos: país Portugal
+OK     Jogos: país gravado
+OK     Jogos: país automático
+OK     Jogos: automático gravado
+OK     Jogos: abre a escolha de times
+OK     Jogos: tela de times aberta
+OK     Jogos: Voltar retorna aos Ajustes
+OK     seção Canais ao vivo
+OK     Ao vivo: priorizar qualidade
+OK     Ao vivo: qualidade gravada
+OK     Ao vivo: priorizar estabilidade
+OK     Ao vivo: estabilidade gravada
+OK     Ao vivo: chavinha da troca
+OK     Ao vivo: troca desligada
+OK     Ao vivo: troca ligada de novo
+OK     voltar ao menu lateral cai no mesmo assunto
+OK     seção Gravações
+OK     Gravações: mostra a página
+OK     Gravações: abre o agendamento
+OK     Gravações: pede o canal
+OK     Gravações: Voltar retorna à seção
+OK     seção Perfil
+OK     Perfil: trocar idioma
+OK     Perfil: idioma gravado
+OK     Perfil: menus em inglês na hora
+OK     Perfil: voltar ao português
+OK     Perfil: português gravado
+OK     Perfil: fuso Lisboa
+OK     Perfil: fuso gravado
+OK     Perfil: fuso automático
+OK     Perfil: fuso automático gravado
+OK     Perfil: gênero preferido
+OK     Perfil: gênero gravado
+OK     seção Fale com a gente
+OK     seção Sobre
+OK     Sobre: procurar atualização
+OK     Sobre: responde com a versão
+OK     Sobre: sem internet avisa a verdade
+OK     seção Listas
+OK     Listas: atualizar catálogo
+OK     Listas: juntar
+OK     Listas: juntar gravado
+OK     Listas: separar
+OK     Listas: separar gravado
+OK     Listas: remover pede confirmação
+OK     Listas: confirmação na tela
+OK     Listas: confirmação se desarma sozinha
+OK     Listas: adicionar outra
+OK     Listas: tela de entrada aberta
+OK     Listas: Voltar retorna aos Ajustes
+falhas: 2
