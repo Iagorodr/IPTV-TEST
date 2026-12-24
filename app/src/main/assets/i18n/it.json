@@ -799,5 +799,8 @@
 "A conexão caiu. Tentando de novo do mesmo ponto ({0} de 5)...": "La connessione è caduta. Riprovo dallo stesso punto ({0} di 5)...",
 "O som deste vídeo está num formato que este aparelho não toca. Tente outra versão, se houver.": "L'audio di questo video è in un formato che questo dispositivo non riproduce. Prova un'altra versione, se c'è.",
 "Dia sem jogos nas principais ligas.": "Nessuna partita nei campionati principali in questo giorno.",
-"Ver {0}: {1} jogos": "Vedi {0}: {1} partite"
+"Ver {0}: {1} jogos": "Vedi {0}: {1} partite",
+"Fora do ar há pouco": "Fuori onda poco fa",
+"Fonte fora do ar (imagem parada).": "Fonte fuori onda (immagine ferma).",
+"Imagem parada: este canal parece fora do ar no provedor.": "Immagine ferma: questo canale sembra fuori onda presso il fornitore."
 }

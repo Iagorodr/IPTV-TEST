@@ -799,3 +799,6 @@
 798	Der Ton dieses Videos hat ein Format, das dieses Gerät nicht abspielt. Versuche eine andere Version, falls vorhanden.
 799	An diesem Tag keine Spiele in den großen Ligen.
 800	{0} ansehen: {1} Spiele
+801	Vor Kurzem nicht auf Sendung
+802	Quelle nicht auf Sendung (Standbild).
+803	Standbild: Dieser Sender ist beim Anbieter offenbar nicht auf Sendung.

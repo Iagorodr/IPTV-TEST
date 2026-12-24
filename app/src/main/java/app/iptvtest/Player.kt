@@ -468,6 +468,23 @@ fun PlayerScreen(
         return true
     }
 
+    // o canal "abre", mas é só a tela de indisponível do provedor: olha a imagem e, se ficar parada, troca de fonte
+    var surface by remember { mutableStateOf<android.view.SurfaceView?>(null) }
+    var stillSeen by remember(req) { mutableIntStateOf(0) }
+    LaunchedEffect(current, tsStart, exoGen) {
+        val s = current ?: return@LaunchedEffect
+        if (!isLive || tsStart > 0L || stillSeen >= 3 || isRadio(channel)) return@LaunchedEffect
+        OffAir.watch(context, { surface }, { exoNow.isPlaying && !testing }, {
+            OffAir.clear(context, s.id)
+            stillSeen = 0
+        }) {
+            stillSeen++
+            OffAir.mark(context, s.id)
+            val moved = stillSeen < 3 && failover(tr("Fonte fora do ar (imagem parada)."), 2)
+            if (!moved) note = tr("Imagem parada: este canal parece fora do ar no provedor.")
+        }
+    }
+
     fun pickSource(s: Source) {
         val ch = channel ?: return
         if (tsStart > 0L) {
@@ -1397,6 +1414,7 @@ fun PlayerScreen(
                     descendantFocusability = ViewGroup.FOCUS_BLOCK_DESCENDANTS
                     resizeMode = AspectRatioFrameLayout.RESIZE_MODE_FIT
                     keepScreenOn = true
+                    surface = videoSurfaceView as? android.view.SurfaceView
                 }
             },
             update = { view ->

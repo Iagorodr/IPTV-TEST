@@ -2,5 +2,6 @@ Visual novo para a sala escura: fundo quase preto em todas as telas e menus. O i
 Letras novas, maiores e mais fáceis de ler do sofá.
 Lançamentos: sempre na ordem da sua lista, do mais novo para o mais antigo, em qualquer idioma. O resto continua sorteado.
 Legenda baixada: o app agora reconhece a voz (e não confunde com música), então encaixa a legenda sozinho com muito mais acerto.
+Canal fora do ar: o app olha a imagem e, se for só a tela parada de "indisponível", troca de fonte sozinho e avisa na lista.
 Canal recusado: o app testa outros jeitos de abrir, guarda o que funcionou e já abre certo da próxima vez.
 Filme que cai no meio volta sozinho do mesmo ponto.

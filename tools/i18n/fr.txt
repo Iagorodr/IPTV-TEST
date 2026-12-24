@@ -799,3 +799,6 @@
 798	Le son de cette vidéo est dans un format que cet appareil ne lit pas. Essayez une autre version, s'il y en a.
 799	Pas de match dans les grands championnats ce jour-là.
 800	Voir {0} : {1} matchs
+801	Hors antenne il y a peu
+802	Source hors antenne (image figée).
+803	Image figée : cette chaîne semble hors antenne chez le fournisseur.

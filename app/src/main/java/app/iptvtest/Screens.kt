@@ -607,7 +607,7 @@ fun AppLogo(name: String = "") {
 @Composable
 private fun KidsAvatar(on: Boolean, onClick: () -> Unit) {
     val kidA = Color(0xFFFFC145)
-    val kidB = Color(0xFFFF7A9C)
+    val kidB = Color(0xFF5CCBEA)
     FocusBox(shape = RoundedCornerShape(16.dp), focusScale = 1.06f, onClick = onClick) { focused ->
         Box(
             modifier = Modifier
@@ -626,59 +626,6 @@ private fun KidsAvatar(on: Boolean, onClick: () -> Unit) {
                 color = if (on) Color(0xFF3A1A00) else kidA,
                 fontSize = 14.5.sp,
                 fontWeight = FontWeight.ExtraBold,
-                maxLines = 1,
-            )
-        }
-    }
-}
-
-/** Troca rápida Normal/Infantil: cápsula colorida com carinha, diferente das abas de texto. */
-@Composable
-private fun KidsSwitch(on: Boolean, onClick: () -> Unit) {
-    val kidA = Color(0xFFFFB02E)
-    val kidB = Color(0xFFFF6B8B)
-    FocusBox(
-        shape = RoundedCornerShape(20.dp),
-        focusScale = 1f,
-        onClick = onClick,
-    ) { focused ->
-        Row(
-            modifier = Modifier
-                .background(
-                    if (on) androidx.compose.ui.graphics.Brush.horizontalGradient(listOf(kidA, kidB))
-                    else androidx.compose.ui.graphics.Brush.horizontalGradient(
-                        listOf(if (focused) kidA.copy(alpha = 0.28f) else kidA.copy(alpha = 0.14f), if (focused) kidB.copy(alpha = 0.28f) else kidB.copy(alpha = 0.14f)),
-                    ),
-                )
-                .border(1.5.dp, if (on) Color.Transparent else kidA.copy(alpha = if (focused) 0.95f else 0.65f), RoundedCornerShape(20.dp))
-                .widthIn(min = 150.dp)
-                .padding(horizontal = 14.dp, vertical = 6.dp),
-            horizontalArrangement = Arrangement.Center,
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            val face = if (on) Color(0xFF3A1A00) else kidA
-            androidx.compose.foundation.Canvas(modifier = Modifier.size(16.dp)) {
-                val w = size.minDimension
-                val st = w * 0.1f
-                drawCircle(color = face, radius = w * 0.45f, style = androidx.compose.ui.graphics.drawscope.Stroke(width = st))
-                drawCircle(color = face, radius = w * 0.06f, center = androidx.compose.ui.geometry.Offset(w * 0.36f, w * 0.40f))
-                drawCircle(color = face, radius = w * 0.06f, center = androidx.compose.ui.geometry.Offset(w * 0.64f, w * 0.40f))
-                drawArc(
-                    color = face,
-                    startAngle = 20f,
-                    sweepAngle = 140f,
-                    useCenter = false,
-                    topLeft = androidx.compose.ui.geometry.Offset(w * 0.30f, w * 0.38f),
-                    size = androidx.compose.ui.geometry.Size(w * 0.40f, w * 0.30f),
-                    style = androidx.compose.ui.graphics.drawscope.Stroke(width = st, cap = androidx.compose.ui.graphics.StrokeCap.Round),
-                )
-            }
-            Spacer(Modifier.width(7.dp))
-            Text(
-                text = if (on) tr("Sair do infantil") else tr("Infantil"),
-                color = if (on) Color(0xFF3A1A00) else kidA,
-                fontSize = 15.5.sp,
-                fontWeight = FontWeight.Bold,
                 maxLines = 1,
             )
         }

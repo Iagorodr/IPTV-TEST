@@ -28,19 +28,19 @@ object KidsTheme {
 }
 
 // "Noite carmim" em versão sala escura: quase preto, com um resto de vinho num canto; salmão e vermelho só nos detalhes.
-// No infantil o fundo é igualmente escuro (uva-noite) e a alegria vem dos detalhes coloridos ([KidColors]).
-val Bg: Color get() = if (KidsTheme.on) Color(0xFF0C0716) else Color(0xFF07090E)
-val Panel: Color get() = if (KidsTheme.on) Color(0xFF1B1130) else Color(0xFF12161F)
-val PanelAlt: Color get() = if (KidsTheme.on) Color(0xFF33205A) else Color(0xFF232A38)
+// No infantil o fundo é igualmente escuro (azul-petróleo que vira laranja: duas cores que servem para menina e menino) e a alegria vem dos detalhes coloridos ([KidColors]).
+val Bg: Color get() = if (KidsTheme.on) Color(0xFF05131A) else Color(0xFF07090E)
+val Panel: Color get() = if (KidsTheme.on) Color(0xFF0D2530) else Color(0xFF12161F)
+val PanelAlt: Color get() = if (KidsTheme.on) Color(0xFF17414F) else Color(0xFF232A38)
 val Accent: Color get() = if (KidsTheme.on) Color(0xFFFFCB47) else Color(0xFFF59A7B)
-val AccentDark: Color get() = if (KidsTheme.on) Color(0xFF5B2A7A) else Color(0xFF45172A)
+val AccentDark: Color get() = if (KidsTheme.on) Color(0xFF6E3D0E) else Color(0xFF45172A)
 val Red = Color(0xFFB51A2B)
-val Wine: Color get() = if (KidsTheme.on) Color(0xFF8A2A55) else Color(0xFF541A2E)
+val Wine = Color(0xFF541A2E)
 /** Hierarquia dos textos: título (quase branco, sem ofuscar), leitura (sinopse, explicações) e apoio ([Muted]). */
 val TextMain = Color(0xFFF4EEEA)
-val TextSoft: Color get() = if (KidsTheme.on) Color(0xFFDCD2EE) else Color(0xFFCBC8CC)
+val TextSoft: Color get() = if (KidsTheme.on) Color(0xFFD2E4E8) else Color(0xFFCBC8CC)
 val Gold = Color(0xFFF2C14E)
-val Muted: Color get() = if (KidsTheme.on) Color(0xFFB9A9D6) else Color(0xFF9AA1B1)
+val Muted: Color get() = if (KidsTheme.on) Color(0xFF9DBFC8) else Color(0xFF9AA1B1)
 val ErrorColor = Color(0xFFFF8A8A)
 val Good = Color(0xFF3DDC84)
 val Lime = Color(0xFF9BE15D)
@@ -51,15 +51,15 @@ val FocusRing: Color get() = if (KidsTheme.on) Color(0xFFFFCB47) else Color(0xFF
 /** Fundo dos painéis e etiquetas por cima do vídeo ou de uma capa ([a] = o quanto cobre). */
 fun glass(a: Float): Color = Bg.copy(alpha = a)
 
-/** As cores do modo infantil: amarelo, rosa, azul, verde e laranja, em rodízio pelos títulos e enfeites. */
-val KidColors = listOf(Color(0xFFFFCB47), Color(0xFFFF6FA5), Color(0xFF4CC9F0), Color(0xFF7BE07B), Color(0xFFFF9447))
+/** As cores do modo infantil: amarelo, azul, laranja, verde e coral, em rodízio pelos títulos e enfeites. */
+val KidColors = listOf(Color(0xFFFFCB47), Color(0xFF4CC9F0), Color(0xFFFF9447), Color(0xFF7BE07B), Color(0xFFFF7D7D))
 
 private val NormalBackground: Brush =
     Brush.linearGradient(colorStops = arrayOf(0f to Color(0xFF07090E), 0.6f to Color(0xFF0A0C13), 1f to Color(0xFF1A0911)))
 private val KidsBackground: Brush =
-    Brush.linearGradient(colorStops = arrayOf(0f to Color(0xFF0C0716), 0.6f to Color(0xFF120A22), 1f to Color(0xFF240B2C)))
+    Brush.linearGradient(colorStops = arrayOf(0f to Color(0xFF05131A), 0.55f to Color(0xFF08202A), 1f to Color(0xFF2E1706)))
 
-/** Fundo de todas as telas: quase preto → um toque de vinho; no modo infantil, uva-noite. */
+/** Fundo de todas as telas: quase preto → um toque de vinho; no modo infantil, azul-petróleo → laranja. */
 val AppBackground: Brush get() = if (KidsTheme.on) KidsBackground else NormalBackground
 
 /** Enfeites do modo infantil, bem discretos: faixa colorida no topo e bolinhas nos cantos. No modo normal não faz nada. */

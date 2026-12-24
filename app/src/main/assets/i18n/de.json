@@ -799,5 +799,8 @@
 "A conexão caiu. Tentando de novo do mesmo ponto ({0} de 5)...": "Verbindung unterbrochen. Neuer Versuch an derselben Stelle ({0} von 5)...",
 "O som deste vídeo está num formato que este aparelho não toca. Tente outra versão, se houver.": "Der Ton dieses Videos hat ein Format, das dieses Gerät nicht abspielt. Versuche eine andere Version, falls vorhanden.",
 "Dia sem jogos nas principais ligas.": "An diesem Tag keine Spiele in den großen Ligen.",
-"Ver {0}: {1} jogos": "{0} ansehen: {1} Spiele"
+"Ver {0}: {1} jogos": "{0} ansehen: {1} Spiele",
+"Fora do ar há pouco": "Vor Kurzem nicht auf Sendung",
+"Fonte fora do ar (imagem parada).": "Quelle nicht auf Sendung (Standbild).",
+"Imagem parada: este canal parece fora do ar no provedor.": "Standbild: Dieser Sender ist beim Anbieter offenbar nicht auf Sendung."
 }

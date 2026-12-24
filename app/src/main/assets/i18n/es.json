@@ -799,5 +799,8 @@
 "A conexão caiu. Tentando de novo do mesmo ponto ({0} de 5)...": "Se cayó la conexión. Reintentando desde el mismo punto ({0} de 5)...",
 "O som deste vídeo está num formato que este aparelho não toca. Tente outra versão, se houver.": "El sonido de este vídeo está en un formato que este aparato no reproduce. Prueba otra versión, si la hay.",
 "Dia sem jogos nas principais ligas.": "Día sin partidos en las ligas principales.",
-"Ver {0}: {1} jogos": "Ver {0}: {1} partidos"
+"Ver {0}: {1} jogos": "Ver {0}: {1} partidos",
+"Fora do ar há pouco": "Fuera del aire hace poco",
+"Fonte fora do ar (imagem parada).": "Fuente fuera del aire (imagen parada).",
+"Imagem parada: este canal parece fora do ar no provedor.": "Imagen parada: este canal parece estar fuera del aire en el proveedor."
 }

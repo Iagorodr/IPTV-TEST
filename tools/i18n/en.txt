@@ -799,3 +799,6 @@
 798	This video's sound is in a format this device can't play. Try another version, if there is one.
 799	No games in the main leagues on this day.
 800	See {0}: {1} games
+801	Off air a moment ago
+802	Source off air (frozen picture).
+803	Frozen picture: this channel seems to be off air at the provider.

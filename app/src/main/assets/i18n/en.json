@@ -799,5 +799,8 @@
 "A conexão caiu. Tentando de novo do mesmo ponto ({0} de 5)...": "The connection dropped. Retrying from the same point ({0} of 5)...",
 "O som deste vídeo está num formato que este aparelho não toca. Tente outra versão, se houver.": "This video's sound is in a format this device can't play. Try another version, if there is one.",
 "Dia sem jogos nas principais ligas.": "No games in the main leagues on this day.",
-"Ver {0}: {1} jogos": "See {0}: {1} games"
+"Ver {0}: {1} jogos": "See {0}: {1} games",
+"Fora do ar há pouco": "Off air a moment ago",
+"Fonte fora do ar (imagem parada).": "Source off air (frozen picture).",
+"Imagem parada: este canal parece fora do ar no provedor.": "Frozen picture: this channel seems to be off air at the provider."
 }

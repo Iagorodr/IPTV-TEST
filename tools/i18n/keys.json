@@ -799,5 +799,8 @@
 "A conexão caiu. Tentando de novo do mesmo ponto ({0} de 5)...",
 "O som deste vídeo está num formato que este aparelho não toca. Tente outra versão, se houver.",
 "Dia sem jogos nas principais ligas.",
-"Ver {0}: {1} jogos"
+"Ver {0}: {1} jogos",
+"Fora do ar há pouco",
+"Fonte fora do ar (imagem parada).",
+"Imagem parada: este canal parece fora do ar no provedor."
 ]

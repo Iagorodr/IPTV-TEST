@@ -364,7 +364,8 @@ private fun ChannelRow(
                 )
                 val count = if (ch.isBrand) tr("{0} praças", ch.variants.size) else if (ch.sources.size == 1) tr("1 fonte") else tr("{0} fontes", ch.sources.size)
                 val sub = if (stability != null && stability >= 0.7f) count + " · " + statusLabel(stability).lowercase() else count
-                Text(sub, color = Muted, fontSize = 13.5.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                val off = OffAir.rev >= 0 && !ch.isBrand && OffAir.allOf(ch)
+                Text(if (off) tr("Fora do ar há pouco") else sub, color = if (off) Warn else Muted, fontSize = 13.5.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
             }
             if (fav) {
                 Text("★", color = Accent, fontSize = 14.5.sp, modifier = Modifier.padding(start = 6.dp))

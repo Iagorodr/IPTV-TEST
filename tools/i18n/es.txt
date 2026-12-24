@@ -799,3 +799,6 @@
 798	El sonido de este vídeo está en un formato que este aparato no reproduce. Prueba otra versión, si la hay.
 799	Día sin partidos en las ligas principales.
 800	Ver {0}: {1} partidos
+801	Fuera del aire hace poco
+802	Fuente fuera del aire (imagen parada).
+803	Imagen parada: este canal parece estar fuera del aire en el proveedor.

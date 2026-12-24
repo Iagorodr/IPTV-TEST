@@ -351,6 +351,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         Tmdb.init(app)
         try { Subs.cleanup(app) } catch (e: Exception) { }
         StreamGate.load(app)
+        OffAir.load(app)
         // caiu duas vezes seguidas logo ao abrir: o catálogo guardado pode estar estragado; apaga e baixa de novo
         if (CrashLog.looping(app)) CatalogCache.clear(appCtx)
         // o que deu errado da última vez vai sozinho para o suporte (e espera no aparelho se o servidor estiver fora)

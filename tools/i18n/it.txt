@@ -799,3 +799,6 @@
 798	L'audio di questo video è in un formato che questo dispositivo non riproduce. Prova un'altra versione, se c'è.
 799	Nessuna partita nei campionati principali in questo giorno.
 800	Vedi {0}: {1} partite
+801	Fuori onda poco fa
+802	Fonte fuori onda (immagine ferma).
+803	Immagine ferma: questo canale sembra fuori onda presso il fornitore.
