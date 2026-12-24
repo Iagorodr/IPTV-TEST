@@ -354,11 +354,9 @@ private const val DONATE_URL = "https://paypal.me/1GROD"
 private val LOAD_TIPS = listOf(
     LoadTip(R.drawable.load_genres, "Sua lista, organizada", "Filmes, séries e canais se organizam sozinhos por gênero, com visual de Netflix — não importa de onde vem a sua lista."),
     LoadTip(R.drawable.load_unify, "Mais de uma lista? Junte tudo", "Tem mais de uma assinatura? Entre com as duas e o app mostra tudo junto, num catálogo só."),
-    LoadTip(R.drawable.load_feedback, "Novo: Fale com a gente", "Em Ajustes, aponte o celular para o QR code e mande um problema, uma ideia ou um elogio. A resposta aparece aqui na TV."),
-    LoadTip(R.drawable.load_vivid, "Novo: Modo jogo", "No player, toque em Modo jogo: cores mais vivas e mais contraste, ótimo para futebol."),
-    LoadTip(R.drawable.load_langs, "O app no seu idioma", "Português, inglês, espanhol, francês, italiano, alemão ou holandês. Troque quando quiser em Ajustes > Perfil."),
     LoadTip(R.drawable.load_games, "Nunca perca um jogo", "Escolha seus times e ligas: os jogos aparecem no Início, com o dia, a hora e o canal onde passam."),
     LoadTip(R.drawable.load_sources, "Canal travou? A gente troca", "Quando um canal tem várias fontes, o app escolhe a mais estável ou a de melhor imagem (você decide em Ajustes) e troca sozinho se travar."),
+    LoadTip(R.drawable.load_feedback, "Fale com a gente", "Em Ajustes, aponte o celular para o QR code e mande um problema, uma ideia ou um elogio. A resposta aparece aqui na TV."),
 )
 
 @Composable
@@ -390,7 +388,7 @@ fun LoadingScreen(vm: MainViewModel) {
                 return@Column
             }
 
-            // dicas e novidades: uma de cada vez, trocando a cada 10 segundos
+            // dicas e novidades: uma de cada vez, trocando a cada 5 segundos
             var tipIdx by remember { mutableIntStateOf(0) }
             LaunchedEffect(Unit) {
                 while (true) {
