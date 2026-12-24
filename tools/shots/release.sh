@@ -10,8 +10,10 @@ ffmpeg -v error -y -f lavfi -i "smptebars=s=1280x720:r=25" -f lavfi -i anullsrc=
 python3 - <<'P'
 p = "testlists/test-multipais-grande.m3u"
 s = open(p, encoding="utf-8").read()
-h, r = s.split("\n", 1)
-open(p, "w", encoding="utf-8").write(h + '\n#EXTINF:-1 group-title="UK | ENTERTAINMENT",Aaa Parado HD\nhttp://10.0.2.2:8099/parado/a.m3u8\n' + r)
+import re
+s, n = re.subn(r"(,Ananluma Dior[^\n]*\n)[^\n]+", r"\1http://10.0.2.2:8099/parado/a.m3u8", s)
+print("canal parado em", n)
+open(p, "w", encoding="utf-8").write(s)
 P
 (python3 -m http.server 8099 --directory testlists >/dev/null 2>&1 &)
 shot() { adb exec-out screencap -p > "shots/$1.png"; }
@@ -31,9 +33,10 @@ for f in iptv_account iptv_user iptv_control; do adb push seed/$f.xml /data/data
 adb shell "chown -R $U:$U /data/data/app.iptvtest/shared_prefs; chmod 771 /data/data/app.iptvtest/shared_prefs; chmod 660 /data/data/app.iptvtest/shared_prefs/*; restorecon -R /data/data/app.iptvtest"
 adb shell monkey -p app.iptvtest -c android.intent.category.LEANBACK_LAUNCHER 1
 sleep 40; key 4 3; shot 21_release_lista
-top; key 22 1; key 22 1; key 22 1; key 22 1; key 23 6; key 20 1; key 20 1; key 23 12; shot 22_release_mini
-sleep 28; shot 23_release_mini_depois
-key 20 1; shot 23b_lista
+top; key 22 1; key 22 1; key 22 1; key 22 1; key 23 6; key 20 1; key 20 1; key 20 1; key 20 1; shot 21b_foco; key 23 14; shot 22_release_mexendo
+key 19 1; key 23 12; shot 23_release_parado
+sleep 28; shot 23b_release_parado_depois
+key 20 1; shot 23c_lista
 # canal que toca de verdade, em tela cheia: não pode ser confundido com parado
 key 23 10; key 23 12; shot 24_release_player
 sleep 45; shot 25_release_player_depois
