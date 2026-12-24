@@ -974,7 +974,7 @@ fun PlayerScreen(
         }
     }
 
-    BackHandler {
+    fun goBack() {
         when {
             testing -> cancelTest()
             adjust && adjPin != null -> adjPin = null
@@ -983,6 +983,9 @@ fun PlayerScreen(
             else -> onExit()
         }
     }
+    BackHandler { goBack() }
+    // com o foco num botão, o Compose gasta o Voltar só para tirar o foco dele: aqui ele vale sempre no primeiro toque
+    val backDown = remember { booleanArrayOf(false) }
 
     // avanço acelerado: cada toque seguido no mesmo sentido pula mais (10 s, 30 s, 2 min, 10 min, 15 min)
     var seekStreak by remember { mutableIntStateOf(0) }
@@ -1312,6 +1315,15 @@ fun PlayerScreen(
             .fillMaxSize()
             .background(Color.Black)
             .onPreviewKeyEvent { ev ->
+                if (ev.key == Key.Back) {
+                    if (ev.type == KeyEventType.KeyDown) {
+                        backDown[0] = true
+                    } else if (ev.type == KeyEventType.KeyUp && backDown[0]) {
+                        backDown[0] = false
+                        goBack()
+                    }
+                    return@onPreviewKeyEvent true
+                }
                 if (ev.type != KeyEventType.KeyDown) return@onPreviewKeyEvent false
                 touch++
                 val adjOn = adjust && ovCues != null && panel == null
