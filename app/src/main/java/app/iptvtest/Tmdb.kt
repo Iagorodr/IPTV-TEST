@@ -91,6 +91,39 @@ object Tmdb {
         }
     }
 
+    /** Código do TMDB e nome original. */
+    class Ident(val id: Int, val original: String)
+
+    private val idents = ConcurrentHashMap<String, Ident>()
+
+    /**
+     * Descobre que filme/série é [name] em qualquer idioma ("Tad l'explorateur..." = "Tadeo Jones 3"). Null se não tem certeza.
+     * Chamar fora da tela (usa a rede).
+     */
+    fun identify(name: String, year: String, series: Boolean): Ident? {
+        if (!enabled) return null
+        val k = "$series|$name|$year"
+        idents[k]?.let { return it }
+        val y = year.toIntOrNull()
+        val arr = try {
+            call("search/" + (if (series) "tv" else "movie") + "?query=" + URLEncoder.encode(name, "UTF-8") + "&include_adult=false&language=" + I18n.bcp47())?.optJSONArray("results")
+        } catch (e: Exception) {
+            null
+        } ?: return null
+        for (i in 0 until minOf(arr.length(), 8)) {
+            val o = arr.optJSONObject(i) ?: continue
+            val d = o.optString(if (series) "first_air_date" else "release_date").take(4).toIntOrNull()
+            // com ano na lista, o ano manda; sem ano, só vale se for o primeiro resultado
+            if (y != null && (d == null || Math.abs(d - y) > 1)) continue
+            if (y == null && i > 0) break
+            val r = Ident(o.optInt("id"), o.optString(if (series) "original_name" else "original_title"))
+            if (r.id <= 0) continue
+            idents[k] = r
+            return r
+        }
+        return null
+    }
+
     /** Busca na internet (se ainda não tem guardado). Devolve null se não achou ou se o recurso está desligado. */
     suspend fun get(t: Title): TmdbMeta? {
         if (!enabled) return null
