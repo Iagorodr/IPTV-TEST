@@ -41,6 +41,7 @@ key 20 1; shot 23c_lista
 key 23 10; key 23 12; shot 24_release_player
 sleep 45; shot 25_release_player_depois
 key 82 3; shot 26_fontes
+key 4 2; key 4 2; key 4 2; top; key 21 1; key 21 1; key 21 1; key 23 12; shot 27_jogos; key 20 1; for i in 1 2 3; do key 22 1; done; key 23 3; shot 28_jogos_dia
 adb logcat -d *:E > shots/logcat_release.txt || true
 adb shell pidof app.iptvtest > shots/release_vivo.txt || echo CAIU > shots/release_vivo.txt
 exit 0

@@ -727,7 +727,7 @@ fun PlayerScreen(
                             note = tr("O servidor recusou (HTTP {0}), provavelmente limite de telas. Esperando liberar... tentativa {1} de 8", code, n)
                             if (n == 1) reportPlayback(e, "limite-de-telas-inicio")
                             scope.launch {
-                                delay(8_000)
+                                delay(if (n == 1) 1_500L else if (n == 2) 4_000L else 8_000L)
                                 if (session.limitTries == n && error == null && !exo.isPlaying) exo.prepare()
                             }
                             return
@@ -741,10 +741,15 @@ fun PlayerScreen(
                         }
                         return
                     }
-                    if (session.retries < 1) {
+                    // o provedor manda cada pedido para um servidor diferente, e às vezes para um que não existe: pedir de novo
+                    // costuma cair num bom. Com uma fonte só insiste mais; com outras, troca logo
+                    if (session.retries < (if (e.errorCode in 2000..2004 && (channel?.sources?.size ?: 0) < 2) 5 else 2)) {
                         session.retries++
+                        val wait = 700L * session.retries * session.retries
+                        buffering = true
+                        error = null
                         scope.launch {
-                            delay(1500)
+                            delay(wait)
                             exo.prepare()
                         }
                         return

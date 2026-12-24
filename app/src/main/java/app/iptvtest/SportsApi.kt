@@ -9,8 +9,6 @@ import kotlinx.coroutines.sync.withPermit
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
 import java.io.IOException
-import java.util.Calendar
-import java.util.TimeZone
 
 class TeamInfo(val id: String, val name: String, val short: String, val logo: String?)
 
@@ -39,24 +37,65 @@ object SportsApi {
 
     private val teamCache = HashMap<String, List<TeamInfo>>()
 
-    /** null = ainda não sabemos se a ESPN aceita um intervalo de datas numa só chamada. */
+    /** null = ainda não sabemos se a ESPN aceita um mês inteiro numa só chamada. */
     @Volatile
     private var rangeOk: Boolean? = null
 
-    private suspend fun getText(url: String): String = withContext(Dispatchers.IO) {
-        val conn = Net.open(url, readTimeoutMs = 20_000, accept = "application/json")
-        try {
-            conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
-        } finally {
-            conn.disconnect()
+    // só o que o app usa: a resposta traz também apostas, estatísticas, notícias... (a do tênis passa de 25 MB e estourava
+    // a memória da TV quando era lida inteira)
+    private val KEEP = setOf(
+        "abbreviation", "competitions", "competitors", "date", "description", "displayClock", "displayName", "endDate", "events",
+        "homeAway", "href", "id", "leagues", "location", "logo", "logos", "name", "score", "shortDetail", "shortDisplayName",
+        "shortName", "sports", "state", "status", "team", "teams", "type",
+    )
+
+    private fun slim(r: android.util.JsonReader): Any = when (r.peek()) {
+        android.util.JsonToken.BEGIN_OBJECT -> {
+            val o = JSONObject()
+            r.beginObject()
+            while (r.hasNext()) {
+                val k = r.nextName()
+                if (k in KEEP) o.put(k, slim(r)) else r.skipValue()
+            }
+            r.endObject()
+            o
         }
+        android.util.JsonToken.BEGIN_ARRAY -> {
+            val a = org.json.JSONArray()
+            r.beginArray()
+            while (r.hasNext()) a.put(slim(r))
+            r.endArray()
+            a
+        }
+        android.util.JsonToken.BOOLEAN -> r.nextBoolean()
+        android.util.JsonToken.NULL -> {
+            r.nextNull()
+            JSONObject.NULL
+        }
+        else -> r.nextString()
+    }
+
+    private suspend fun getJson(url: String): JSONObject = Net.call(url, 20_000, "application/json") { conn ->
+        android.util.JsonReader(conn.inputStream.bufferedReader(Charsets.UTF_8)).use { r -> slim(r) as? JSONObject ?: throw IOException("resposta inesperada") }
+    }
+
+    /** Os meses (AAAAMM) que cobrem o período. A ESPN aceita mês inteiro, mas não intervalo de datas. */
+    private fun months(fromMs: Long, toMs: Long): List<String> {
+        val out = LinkedHashSet<String>()
+        var t = fromMs
+        while (t < toMs) {
+            out.add(SportsTime.espnDay(t).take(6))
+            t += 20L * SportsTime.DAY
+        }
+        out.add(SportsTime.espnDay(toMs).take(6))
+        return out.toList()
     }
 
     // ------------------------------------------------------------------ times (para a pessoa escolher)
 
     suspend fun teams(slug: String): List<TeamInfo> {
         synchronized(teamCache) { teamCache[slug] }?.let { return it }
-        val root = JSONObject(getText("$BASE/soccer/$slug/teams?limit=200"))
+        val root = getJson("$BASE/soccer/$slug/teams?limit=200")
         val arr = root.optJSONArray("sports")?.optJSONObject(0)
             ?.optJSONArray("leagues")?.optJSONObject(0)
             ?.optJSONArray("teams")
@@ -107,8 +146,7 @@ object SportsApi {
         return Side(id, name, short, logo, c.s("score").ifEmpty { null }, names.toList())
     }
 
-    private fun parseGames(text: String, slug: String): List<Game> {
-        val root = JSONObject(text)
+    private fun parseGames(root: JSONObject, slug: String): List<Game> {
         val lgRaw = root.optJSONArray("leagues")?.optJSONObject(0)?.s("name") ?: ""
         val lgName = SportsData.leagueLabel(slug, lgRaw)
         val events = root.optJSONArray("events") ?: return emptyList()
@@ -152,7 +190,11 @@ object SportsApi {
     }
 
     private suspend fun scoreboard(slug: String, dates: String): List<Game> =
-        parseGames(getText("$BASE/soccer/$slug/scoreboard?dates=$dates&limit=300"), slug)
+        parseGames(getJson("$BASE/soccer/$slug/scoreboard?dates=$dates&limit=300"), slug)
+
+    /** Jogos da competição num período, com um pedido por mês (antes era um por dia: até 10 vezes mais pedidos). */
+    private suspend fun period(slug: String, fromMs: Long, toMs: Long): List<Game> =
+        months(fromMs, toMs).flatMap { scoreboard(slug, it) }.filter { it.startMs in (fromMs - SportsTime.DAY)..(toMs + SportsTime.DAY) }
 
     /**
      * Jogos dos times escolhidos (de ontem até duas semanas à frente, quando a ESPN aceita intervalo;
@@ -167,12 +209,12 @@ object SportsApi {
         var ok = 0
         val sem = Semaphore(5)
 
-        suspend fun load(slugs: List<String>, dates: String) {
+        suspend fun load(slugs: List<String>, get: suspend (String) -> List<Game>) {
             val res = slugs.map { slug ->
                 async(Dispatchers.IO) {
                     sem.withPermit {
                         try {
-                            scoreboard(slug, dates)
+                            get(slug)
                         } catch (e: Exception) {
                             null
                         }
@@ -187,8 +229,7 @@ object SportsApi {
         }
 
         if (rangeOk != false) {
-            val dates = SportsTime.espnDay(now - SportsTime.DAY) + "-" + SportsTime.espnDay(now + 14L * SportsTime.DAY)
-            load(leagues, dates)
+            load(leagues) { period(it, now - SportsTime.DAY, now + 14L * SportsTime.DAY) }
             if (ok > 0) {
                 rangeOk = true
                 return@coroutineScope found.values.toList()
@@ -196,15 +237,16 @@ object SportsApi {
         }
 
         // plano B: dia a dia
-        load(leagues, SportsTime.espnDay(now))
-        load(leagues, SportsTime.espnDay(now + SportsTime.DAY))
+        load(leagues) { scoreboard(it, SportsTime.espnDay(now)) }
+        load(leagues) { scoreboard(it, SportsTime.espnDay(now + SportsTime.DAY)) }
         var d = 2L
         while (d <= 10L) {
             val lacking = teams.filter { t ->
                 found.values.none { (it.home.id == t.id || it.away.id == t.id) && it.state != 2 && it.startMs >= now - 3L * 3_600_000L }
             }
             if (lacking.isEmpty()) break
-            load(lacking.flatMap { it.leagues }.distinct(), SportsTime.espnDay(now + d * SportsTime.DAY))
+            val day = SportsTime.espnDay(now + d * SportsTime.DAY)
+            load(lacking.flatMap { it.leagues }.distinct()) { scoreboard(it, day) }
             d++
         }
         if (ok == 0) throw IOException(tr("Sem resposta do serviço de jogos."))
@@ -224,12 +266,12 @@ object SportsApi {
         var ok = 0
         val sem = Semaphore(5)
 
-        suspend fun load(dates: String) {
+        suspend fun load(get: suspend (String) -> List<Game>) {
             val res = list.map { slug ->
                 async(Dispatchers.IO) {
                     sem.withPermit {
                         try {
-                            scoreboard(slug, dates)
+                            get(slug)
                         } catch (e: Exception) {
                             null
                         }
@@ -246,17 +288,18 @@ object SportsApi {
         val first = SportsTime.espnDay(fromMs)
         val last = SportsTime.espnDay(toMs)
         if (first == last) {
-            load(first)
+            load { scoreboard(it, first) }
         } else {
             if (rangeOk != false) {
-                load("$first-$last")
+                load { period(it, fromMs, toMs) }
                 if (ok > 0) rangeOk = true
             }
             if (ok == 0) {
                 var t = fromMs
                 var n = 0
                 while (SportsTime.espnDay(t) <= last && n < 10) {
-                    load(SportsTime.espnDay(t))
+                    val day = SportsTime.espnDay(t)
+                    load { scoreboard(it, day) }
                     t += SportsTime.DAY
                     n++
                 }
@@ -269,8 +312,7 @@ object SportsApi {
 
     // ------------------------------------------------------------------ outros esportes (só eventos)
 
-    private fun parseEvents(text: String, kind: SportKind, tag: String, now: Long): List<SportEvent> {
-        val root = JSONObject(text)
+    private fun parseEvents(root: JSONObject, kind: SportKind, tag: String, now: Long): List<SportEvent> {
         val events = root.optJSONArray("events") ?: return emptyList()
         val out = ArrayList<SportEvent>()
         for (i in 0 until events.length()) {
@@ -321,17 +363,25 @@ object SportsApi {
     private suspend fun nextEvent(kind: SportKind, path: String, tag: String): SportEvent? {
         val now = System.currentTimeMillis()
         try {
-            val pick = best(parseEvents(getText("$BASE/$path/scoreboard"), kind, tag, now), now)
+            val pick = best(parseEvents(getJson("$BASE/$path/scoreboard"), kind, tag, now), now)
             if (pick != null) return pick
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            throw e
         } catch (e: Exception) {
-            // cai para o calendário do ano
+            // cai para o calendário dos próximos meses
         }
-        return try {
-            val year = Calendar.getInstance(TimeZone.getTimeZone("UTC")).get(Calendar.YEAR)
-            best(parseEvents(getText("$BASE/$path/scoreboard?dates=$year"), kind, tag, now), now)
-        } catch (e: Exception) {
-            null
+        // mês a mês, até achar (vira o ano sem problema)
+        for (m in months(now, now + 100L * SportsTime.DAY)) {
+            try {
+                val pick = best(parseEvents(getJson("$BASE/$path/scoreboard?dates=$m"), kind, tag, now), now)
+                if (pick != null) return pick
+            } catch (e: kotlinx.coroutines.CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                // tenta o mês seguinte
+            }
         }
+        return null
     }
 
     /** O próximo (ou o que está rolando) de cada esporte: Fórmula 1, UFC e tênis. */

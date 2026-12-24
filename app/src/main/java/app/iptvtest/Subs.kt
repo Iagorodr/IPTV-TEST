@@ -105,13 +105,29 @@ object Subs {
         val series = q.season > 0
         // português do Brasil: junta também as de Portugal (outra versão do mesmo episódio), com as do Brasil primeiro
         val langs = if (lang.equals("pt-br", true)) "pt-br,pt-pt" else lang
-        var p = "/subtitles?languages=" + enc(langs) + "&query=" + enc(name.lowercase()) + "&type=" + (if (series) "episode" else "movie")
-        if (!hash.isNullOrEmpty()) p += "&moviehash=" + hash
-        if (series) p += "&season_number=" + q.season + "&episode_number=" + q.episode
-        else if (q.year.length == 4) p += "&year=" + q.year
-        val r = read(conn(p, "GET", null, false))
-        val arr = r.optJSONArray("data") ?: return@withContext emptyList()
-        val want = Organizer.fold(name)
+        // primeiro descobre qual é o filme/série no TMDB: o nome na lista pode estar em francês, por exemplo, e a busca só pelo
+        // nome trazia legenda de outro filme. Com o código, só vem a certa
+        val id = Tmdb.identify(name, q.year, series)
+        fun tail() = (if (series) "&season_number=" + q.season + "&episode_number=" + q.episode else "") + (if (!hash.isNullOrEmpty()) "&moviehash=$hash" else "")
+        if (id != null) {
+            val byId = read(conn("/subtitles?languages=" + enc(langs) + (if (series) "&parent_tmdb_id=" else "&tmdb_id=") + id.id + tail(), "GET", null, false))
+            val l = pickFrom(byId, q, lang, Organizer.fold(id.original), trusted = true)
+            if (l.isNotEmpty()) return@withContext l
+        }
+        val names = listOfNotNull(name, id?.original?.takeIf { it.isNotEmpty() && Organizer.fold(it) != Organizer.fold(name) })
+        for (n in names) {
+            var p = "/subtitles?languages=" + enc(langs) + "&query=" + enc(n.lowercase()) + "&type=" + (if (series) "episode" else "movie") + tail()
+            if (!series && q.year.length == 4) p += "&year=" + q.year
+            val l = pickFrom(read(conn(p, "GET", null, false)), q, lang, Organizer.fold(n), trusted = false)
+            if (l.isNotEmpty()) return@withContext l
+        }
+        emptyList()
+    }
+
+    /** Escolhe e ordena as legendas da resposta. [trusted]: a busca foi pelo código do título, então o nome não precisa bater. */
+    private fun pickFrom(r: JSONObject, q: SubQuery, lang: String, want: String, trusted: Boolean): List<SubResult> {
+        val series = q.season > 0
+        val arr = r.optJSONArray("data") ?: return emptyList()
         class Cand(val res: SubResult, val exact: Boolean, val loose: Boolean, val score: Int)
         val cands = ArrayList<Cand>()
         for (i in 0 until arr.length()) {
@@ -144,11 +160,11 @@ object Subs {
             val what = (if (other && got2.isNotEmpty()) "[" + got2 + "] " else "") + (if (title.isNotEmpty()) title else "") + (if (series && fs > 0) " · T$fs E$fe" else if (fy > 0) " · $fy" else "")
             cands.add(Cand(SubResult(f.optLong("file_id"), a.optString("language"), a.optString("release"), a.optInt("download_count"), a.optBoolean("hearing_impaired"), what, hm, fs), exact, loose, score))
         }
-        // primeiro o título idêntico, depois os parecidos; só se nenhum bater (título traduzido na lista) mostra o resto
+        // primeiro o título idêntico, depois os parecidos. Nome que não bate é outro filme: melhor nenhuma legenda que a errada
         val byHash = cands.filter { it.res.exact }
         val rest = cands.filter { !it.res.exact }
-        val pick = byHash + rest.filter { it.exact }.ifEmpty { rest.filter { it.loose } }.ifEmpty { rest }
-        pick.sortedByDescending { it.score }.map { it.res }.take(15)
+        val pick = byHash + (if (trusted) rest else rest.filter { it.exact }.ifEmpty { rest.filter { it.loose } })
+        return pick.sortedByDescending { it.score }.map { it.res }.take(15)
     }
 
     private fun dir(ctx: Context): File = File(ctx.cacheDir, "subs").also { it.mkdirs() }
