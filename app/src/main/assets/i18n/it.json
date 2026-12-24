@@ -802,5 +802,17 @@
 "Ver {0}: {1} jogos": "Vedi {0}: {1} partite",
 "Fora do ar há pouco": "Fuori onda poco fa",
 "Fonte fora do ar (imagem parada).": "Fonte fuori onda (immagine ferma).",
-"Imagem parada: este canal parece fora do ar no provedor.": "Immagine ferma: questo canale sembra fuori onda presso il fornitore."
+"Imagem parada: este canal parece fora do ar no provedor.": "Immagine ferma: questo canale sembra fuori onda presso il fornitore.",
+"Não consegui conferir. Veja a internet e tente de novo.": "Non sono riuscito a controllare. Verifica internet e riprova.",
+"Gravação parada. Ela fica em Ajustes, Gravações.": "Registrazione fermata. La trovi in Impostazioni, Registrazioni.",
+". Veja em Ajustes, Gravações.": ". La trovi in Impostazioni, Registrazioni.",
+"Abrir ajustes da TV": "Apri impostazioni TV",
+"Mostra o conteúdo de todas as listas num catálogo só.": "Mostra il contenuto di tutte le liste in un solo catalogo.",
+"Escolha o que quer ver: o resto da lista fica escondido.": "Scegli cosa vuoi vedere: il resto della lista resta nascosto.",
+"Onde passa": "Dove vederla",
+"De quais países mostrar as emissoras de cada jogo (até 3). No automático, valem os países dos seus canais.": "Di quali paesi mostrare le emittenti di ogni partita (fino a 3). In automatico valgono i paesi dei tuoi canali.",
+"Agora: {0} · tabela de {1}": "Ora: {0} · tabella del {1}",
+"Desligado, o app espera na mesma fonte até você trocar.": "Se è spento, l'app aspetta sulla stessa fonte finché non cambi tu.",
+"Agora são {0}. Mude só se os jogos aparecerem na hora errada.": "Ora sono le {0}. Cambialo solo se le partite hanno l'orario sbagliato.",
+"Se precisar de ajuda, passe este código a quem te deu o app.": "Se ti serve aiuto, dai questo codice a chi ti ha passato l'app."
 }

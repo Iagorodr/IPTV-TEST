@@ -802,3 +802,20 @@
 801	Vor Kurzem nicht auf Sendung
 802	Quelle nicht auf Sendung (Standbild).
 803	Standbild: Dieser Sender ist beim Anbieter offenbar nicht auf Sendung.
+804	Prüfung nicht möglich. Prüfe das Internet und versuche es erneut.
+805	Aufnahme gestoppt. Sie liegt unter Einstellungen, Aufnahmen.
+806	. Zu finden unter Einstellungen, Aufnahmen.
+807	TV-Einstellungen öffnen
+808	Zeigt die Inhalte aller Listen in einem Katalog.
+809	Wähle, was du sehen willst: Der Rest der Liste wird ausgeblendet.
+810	Wo es läuft
+811	Aus welchen Ländern die Sender pro Spiel gezeigt werden (bis zu 3). Automatisch gelten die Länder deiner Sender.
+812	Jetzt: {0} · Tabelle vom {1}
+813	Wenn aus, wartet die App auf derselben Quelle, bis du wechselst.
+814	Es ist jetzt {0}. Nur ändern, wenn Spiele eine falsche Uhrzeit zeigen.
+815	Wenn du Hilfe brauchst, gib diesen Code der Person, von der du die App hast.
+816	Automatisch (Gerät)
+817	Brüssel / Paris / Madrid
+818	Lissabon
+819	London
+820	Brasília

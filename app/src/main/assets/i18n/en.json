@@ -802,5 +802,17 @@
 "Ver {0}: {1} jogos": "See {0}: {1} games",
 "Fora do ar há pouco": "Off air a moment ago",
 "Fonte fora do ar (imagem parada).": "Source off air (frozen picture).",
-"Imagem parada: este canal parece fora do ar no provedor.": "Frozen picture: this channel seems to be off air at the provider."
+"Imagem parada: este canal parece fora do ar no provedor.": "Frozen picture: this channel seems to be off air at the provider.",
+"Não consegui conferir. Veja a internet e tente de novo.": "Couldn't check. See if the internet is working and try again.",
+"Gravação parada. Ela fica em Ajustes, Gravações.": "Recording stopped. It's in Settings, Recordings.",
+". Veja em Ajustes, Gravações.": ". See it in Settings, Recordings.",
+"Abrir ajustes da TV": "Open TV settings",
+"Mostra o conteúdo de todas as listas num catálogo só.": "Shows the content of all lists in a single catalog.",
+"Escolha o que quer ver: o resto da lista fica escondido.": "Choose what you want to see: the rest of the list stays hidden.",
+"Onde passa": "Where to watch",
+"De quais países mostrar as emissoras de cada jogo (até 3). No automático, valem os países dos seus canais.": "Which countries' broadcasters to show for each game (up to 3). On automatic, it uses the countries of your channels.",
+"Agora: {0} · tabela de {1}": "Now: {0} · table from {1}",
+"Desligado, o app espera na mesma fonte até você trocar.": "When off, the app waits on the same source until you switch.",
+"Agora são {0}. Mude só se os jogos aparecerem na hora errada.": "It's {0} now. Change this only if games show the wrong time.",
+"Se precisar de ajuda, passe este código a quem te deu o app.": "If you need help, give this code to whoever gave you the app."
 }

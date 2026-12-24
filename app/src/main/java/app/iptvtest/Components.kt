@@ -181,39 +181,6 @@ fun GearIcon(color: Color, modifier: Modifier = Modifier, size: Int = 18) {
     }
 }
 
-/** Duas setas que se cruzam (sortear de novo). */
-@Composable
-fun ShuffleIcon(color: Color, modifier: Modifier = Modifier, size: Int = 18) {
-    Canvas(modifier = modifier.size(size.dp)) {
-        val w = this.size.minDimension
-        val sw = w * 0.1f
-        fun line(x1: Float, y1: Float, x2: Float, y2: Float) =
-            drawLine(color = color, start = Offset(w * x1, w * y1), end = Offset(w * x2, w * y2), strokeWidth = sw, cap = StrokeCap.Round)
-        line(0.08f, 0.26f, 0.92f, 0.74f)
-        line(0.08f, 0.74f, 0.92f, 0.26f)
-        // pontas das setas, à direita
-        line(0.92f, 0.74f, 0.70f, 0.74f)
-        line(0.92f, 0.74f, 0.92f, 0.52f)
-        line(0.92f, 0.26f, 0.70f, 0.26f)
-        line(0.92f, 0.26f, 0.92f, 0.48f)
-    }
-}
-
-/** Botão redondo só com ícone (sortear de novo, etc.). */
-@Composable
-fun RoundIconButton(onClick: () -> Unit, modifier: Modifier = Modifier, icon: @Composable (Color) -> Unit) {
-    FocusBox(modifier = modifier, shape = CircleShape, focusScale = 1.06f, onClick = onClick) { focused ->
-        Box(
-            modifier = Modifier
-                .size(34.dp)
-                .background(if (focused) PanelAlt else Color(0x1FFFF3EC)),
-            contentAlignment = Alignment.Center,
-        ) {
-            icon(TextMain)
-        }
-    }
-}
-
 /**
  * Opção redonda (idioma, qualidade, tela, categoria, dia...). A escolhida fica com um laranja escuro e translúcido
  * (não chapado) e contorno fino; as outras ficam num cinza escuro.

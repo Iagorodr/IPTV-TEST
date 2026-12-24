@@ -23,15 +23,20 @@ key 22 1; key 23 3
 shot 01_inicio
 # sobe até o menu do topo e percorre as abas (Direita + Enter)
 top
-for t in 2 3 4 5 6 7; do
+for t in 2 3 4 5 6; do
   key 22 1; key 23 6
   shot "0${t}_aba"
   if [ $t = 5 ]; then key 20 1; key 20 1; shot 05_canais_foco; fi
   if [ $t = 3 ]; then key 20 1; key 20 1; key 20 2; shot 03_filmes_foco; key 23 6; shot 03_ficha; key 4 3; fi
   top
 done
-# ajustes (engrenagem)
-key 22 1; key 22 1; key 23 5; shot 08_ajustes
+# Ajustes: duas listas guardadas, e cada opção testada com o controle
+adb shell am force-stop app.iptvtest
+adb push seed/duas_listas.xml /data/local/tmp/d.xml
+adb shell "run-as app.iptvtest sh -c 'cp /data/local/tmp/d.xml shared_prefs/iptv_account.xml'"
+adb shell monkey -p app.iptvtest -c android.intent.category.LEANBACK_LAUNCHER 1
+sleep 35; key 22 1; key 23 3
+timeout 900 python3 tools/shots/ajustes.py
 adb logcat -d -t 400 *:E > shots/logcat_erros.txt || true
 
 # modo infantil: mesma lista, com a chave ligada

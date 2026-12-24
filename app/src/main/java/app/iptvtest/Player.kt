@@ -185,7 +185,7 @@ fun PlayerScreen(
             .setPreferredAudioLanguages("pt", "por")
             .build()
         // modo jogo já ligado: o efeito precisa entrar antes de o vídeo começar
-        if (user.vivid) {
+        if (user.vivid && req.isLive) {
             try {
                 player.setVideoEffects(vividEffects())
             } catch (e: Throwable) {
@@ -207,8 +207,8 @@ fun PlayerScreen(
     var duration by remember { mutableLongStateOf(0L) }
     var controls by remember { mutableStateOf(true) }
     var touch by remember { mutableIntStateOf(0) }
-    var zoom by remember { mutableStateOf(req.zoom) }
-    var vivid by remember { mutableStateOf(user.vivid) }
+    var zoom by remember { mutableStateOf(if (req.isLive) false else user.zoomVod) }
+    var vivid by remember { mutableStateOf(user.vivid && req.isLive) } // modo jogo é só do ao vivo
     // quando o modo jogo foi ligado/desligado pela última vez, e um contador que arma o vigia ("travou depois de trocar?")
     var vividAt by remember { mutableLongStateOf(0L) }
     var vividWatch by remember { mutableIntStateOf(0) }
@@ -228,8 +228,8 @@ fun PlayerScreen(
     var recActive by remember { mutableStateOf(channel != null && recordingId(channel.key) != null) }
     var testing by remember { mutableStateOf(false) }
     var testingId by remember { mutableStateOf<String?>(null) }
-    var autoSwitch by remember { mutableStateOf(user.autoSwitch) }
-    var stabilityFirst by remember { mutableStateOf(user.stabilityFirst) }
+    val autoSwitch = user.autoSwitch
+    val stabilityFirst = user.stabilityFirst
     var favorite by remember { mutableStateOf(favKey != null && user.favChannels.contains(favKey)) }
     var bestAfterTest by remember { mutableStateOf(false) }
     val testResults = remember { mutableStateMapOf<String, ProbeResult>() }
@@ -507,20 +507,6 @@ fun PlayerScreen(
         session.tried.clear()
         session.tried.add(s.id)
         playSource(s, tr("Fonte fixada: ") + s.label + ".")
-        panel = null
-    }
-
-    fun backToAuto() {
-        val ch = channel ?: return
-        recordSession(0)
-        user.setPinned(ch.key, null)
-        pinnedId = null
-        val order = user.rank(ch)
-        ranked = order
-        val first = order.firstOrNull() ?: return
-        session.tried.clear()
-        session.tried.add(first.id)
-        playSource(first, tr("Automático: ") + first.label + ".")
         panel = null
     }
 
@@ -1744,7 +1730,7 @@ fun PlayerScreen(
                                         recAskStop = false
                                         recordingId(channel.key)?.let(onStopRecord)
                                         recActive = false
-                                        note = tr("Gravação parada. Ela fica na aba Gravações.")
+                                        note = tr("Gravação parada. Ela fica em Ajustes, Gravações.")
                                     }
                                 }
                             } else {
@@ -1776,11 +1762,14 @@ fun PlayerScreen(
                     TvButton(text = if (zoom) tr("Tela: preencher") else tr("Tela: ajustar")) {
                         touch++
                         zoom = !zoom
+                        if (!isLive) user.setZoomVod(zoom)
                     }
-                    TvButton(text = if (vivid) tr("Modo jogo: ligado") else tr("Modo jogo")) {
-                        touch++
-                        setVivid(!vivid)
-                        note = if (vivid) tr("Modo jogo ligado: cores mais vivas e mais contraste.") else tr("Modo jogo desligado.")
+                    if (isLive) {
+                        TvButton(text = if (vivid) tr("Modo jogo: ligado") else tr("Modo jogo")) {
+                            touch++
+                            setVivid(!vivid)
+                            note = if (vivid) tr("Modo jogo ligado: cores mais vivas e mais contraste.") else tr("Modo jogo desligado.")
+                        }
                     }
                 }
             }
@@ -1801,22 +1790,11 @@ fun PlayerScreen(
                 testingId = testingId,
                 results = testResults,
                 user = user,
-                autoSwitch = autoSwitch,
                 stabilityFirst = stabilityFirst,
                 firstFocus = panelFocus,
-                onAuto = { backToAuto() },
                 onBest = { playBest() },
                 onPick = { pickSource(it) },
                 onTest = { startTest() },
-                onToggleAuto = {
-                    user.setAutoSwitch(it)
-                    autoSwitch = it
-                },
-                onToggleStability = {
-                    user.setStabilityFirst(it)
-                    stabilityFirst = it
-                    ranked = user.rank(channel)
-                },
             )
         } else if (which == "variants" && isLive && brand != null && channel != null) {
             VariantsPanel(
@@ -1859,7 +1837,7 @@ fun PlayerScreen(
                                 val msg = onRecord(channel.key, channel.name, u, o.first)
                                 if (msg == null) {
                                     recActive = true
-                                    note = tr("Gravando por ") + o.second + tr(". Veja na aba Gravações.")
+                                    note = tr("Gravando por ") + o.second + tr(". Veja em Ajustes, Gravações.")
                                 } else {
                                     note = msg
                                 }
@@ -2209,15 +2187,11 @@ private fun SourcesPanel(
     testingId: String?,
     results: Map<String, ProbeResult>,
     user: UserData,
-    autoSwitch: Boolean,
     stabilityFirst: Boolean,
     firstFocus: FocusRequester,
-    onAuto: () -> Unit,
     onBest: () -> Unit,
     onPick: (Source) -> Unit,
     onTest: () -> Unit,
-    onToggleAuto: (Boolean) -> Unit,
-    onToggleStability: (Boolean) -> Unit,
 ) {
     Column(
         modifier = modifier
@@ -2246,12 +2220,8 @@ private fun SourcesPanel(
                 primary = true,
                 focusRequester = firstFocus,
             ) { if (!testing) onTest() }
-            if (pinnedId != null) {
-                TvButton(text = tr("Voltar ao automático")) { if (!testing) onAuto() }
-            }
+            TvButton(text = tr("Melhor fonte (automático)")) { if (!testing) onBest() }
         }
-        Spacer(Modifier.height(8.dp))
-        TvButton(text = tr("Melhor fonte (automático)")) { if (!testing) onBest() }
         Text(
             tr("Escolhe a de maior estabilidade e qualidade. Se ainda não mediu alguma, mede antes."),
             color = Muted,
@@ -2321,18 +2291,6 @@ private fun SourcesPanel(
                     }
                 }
             }
-        }
-        Spacer(Modifier.height(8.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(tr("Priorizar"), color = Muted, fontSize = 13.5.sp)
-            ChipItem(text = tr("Estabilidade"), selected = stabilityFirst) { onToggleStability(true) }
-            ChipItem(text = tr("Qualidade"), selected = !stabilityFirst) { onToggleStability(false) }
-        }
-        Spacer(Modifier.height(6.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(tr("Trocar sozinho se travar"), color = Muted, fontSize = 13.5.sp)
-            ChipItem(text = tr("Sim"), selected = autoSwitch) { onToggleAuto(true) }
-            ChipItem(text = tr("Não"), selected = !autoSwitch) { onToggleAuto(false) }
         }
     }
 }

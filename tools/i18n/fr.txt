@@ -802,3 +802,20 @@
 801	Hors antenne il y a peu
 802	Source hors antenne (image figée).
 803	Image figée : cette chaîne semble hors antenne chez le fournisseur.
+804	Impossible de vérifier. Vérifiez internet et réessayez.
+805	Enregistrement arrêté. Il se trouve dans Réglages, Enregistrements.
+806	. À voir dans Réglages, Enregistrements.
+807	Ouvrir les réglages de la TV
+808	Affiche le contenu de toutes les listes dans un seul catalogue.
+809	Choisissez ce que vous voulez voir : le reste de la liste est masqué.
+810	Où regarder
+811	De quels pays afficher les diffuseurs de chaque match (3 maximum). En automatique, ce sont les pays de vos chaînes.
+812	Actuellement : {0} · tableau du {1}
+813	Désactivé, l'app attend sur la même source jusqu'à ce que vous changiez.
+814	Il est {0}. À changer seulement si les matchs affichent une mauvaise heure.
+815	Si vous avez besoin d'aide, donnez ce code à la personne qui vous a passé l'app.
+816	Automatique (appareil)
+817	Bruxelles / Paris / Madrid
+818	Lisbonne
+819	Londres
+820	Brasilia
