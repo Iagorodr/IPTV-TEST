@@ -34,7 +34,7 @@ fun SunBackdrop(
         val r = h * (sunR * 4.2f + 0.25f)
         drawCircle(
             brush = Brush.radialGradient(
-                colors = listOf(Accent.copy(alpha = 0.20f), Accent.copy(alpha = 0.07f), Color.Transparent),
+                colors = listOf(Accent.copy(alpha = 0.11f), Accent.copy(alpha = 0.04f), Color.Transparent),
                 center = c,
                 radius = r,
             ),
@@ -45,7 +45,7 @@ fun SunBackdrop(
         val r2 = h * 0.9f
         drawCircle(
             brush = Brush.radialGradient(
-                colors = listOf(Red.copy(alpha = 0.22f), Color.Transparent),
+                colors = listOf(Red.copy(alpha = 0.13f), Color.Transparent),
                 center = c2,
                 radius = r2,
             ),

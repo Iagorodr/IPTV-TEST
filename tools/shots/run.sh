@@ -6,7 +6,7 @@ python3 tools/shots/seed.py seed
 (python3 -m http.server 8099 --directory testlists >/dev/null 2>&1 &)
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 adb shell am force-stop app.iptvtest
-for f in iptv_account iptv_user; do
+for f in iptv_account iptv_user iptv_control; do
   adb push seed/$f.xml /data/local/tmp/$f.xml
   adb shell "run-as app.iptvtest sh -c 'mkdir -p shared_prefs && cp /data/local/tmp/$f.xml shared_prefs/$f.xml'"
 done
@@ -53,7 +53,7 @@ adb root; sleep 4; adb wait-for-device
 adb shell am force-stop app.iptvtest
 U=$(adb shell stat -c %u /data/data/app.iptvtest | tr -d '\r')
 adb shell mkdir -p /data/data/app.iptvtest/shared_prefs
-for f in iptv_account iptv_user; do adb push seed/$f.xml /data/data/app.iptvtest/shared_prefs/$f.xml; done
+for f in iptv_account iptv_user iptv_control; do adb push seed/$f.xml /data/data/app.iptvtest/shared_prefs/$f.xml; done
 adb shell "chown -R $U:$U /data/data/app.iptvtest/shared_prefs; chmod 771 /data/data/app.iptvtest/shared_prefs; chmod 660 /data/data/app.iptvtest/shared_prefs/*; restorecon -R /data/data/app.iptvtest"
 adb shell monkey -p app.iptvtest -c android.intent.category.LEANBACK_LAUNCHER 1
 sleep 40; key 22 1; key 23 3; shot 21_release_lista
