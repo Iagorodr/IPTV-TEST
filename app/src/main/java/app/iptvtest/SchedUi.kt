@@ -133,7 +133,7 @@ fun ScheduleDialog(vm: MainViewModel, init: SchedInit) {
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                     TvButton(text = tr("Ver agendadas"), primary = true, focusRequester = firstFocus) {
                         vm.schedInit = null
-                        vm.selectTab(Tab.REC)
+                        vm.openRecordings()
                     }
                     TvButton(text = tr("Fechar")) { vm.schedInit = null }
                 }

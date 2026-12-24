@@ -902,7 +902,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     fun setKids(on: Boolean) {
         if (user.kidsMode == on) return
         user.setKids(on)
-        if (on && (tab == Tab.GAMES || tab == Tab.REC)) tab = Tab.HOME
+        if (on && tab == Tab.GAMES) tab = Tab.HOME
         catalog?.let { c -> viewModelScope.launch { applyCatalog(c) } }
         dataRev++
         checkControl(false)
@@ -1047,7 +1047,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     fun back(): Boolean {
         if (pickCb != null) {
             cancelPick()
-            if (tab != Tab.REC) tab = Tab.REC
+            openRecordings()
             FocusMemory.arm()
             return true
         }
@@ -1105,6 +1105,19 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     /** A troca de aba veio do menu do topo: a tela nova devolve o foco para o item escolhido (não volta ao início). */
     var navRefocus by mutableStateOf(false)
+
+    /** Assunto aberto nos Ajustes (ver Settings.kt). */
+    var settingsSection by mutableStateOf("listas")
+
+    /** Alguém pediu as gravações (não foi só o cursor passando no menu): a seção recebe o foco. */
+    var recArrive = false
+
+    /** As gravações moram em Ajustes > Gravações. */
+    fun openRecordings() {
+        settingsSection = "gravacoes"
+        recArrive = true
+        selectTab(Tab.SETTINGS)
+    }
 
     fun selectTab(t: Tab, fromNav: Boolean = false) {
         navRefocus = fromNav
@@ -1378,25 +1391,6 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         )
     }
 
-    /** Resumo do "voltar no tempo" da lista em uso (para os Ajustes). */
-    fun catchupSummary(): String {
-        val c = catalog ?: return tr("Catálogo ainda não carregado.")
-        var n = 0
-        var days = 0
-        for (ch in c.channels) {
-            val d = ch.sources.maxOfOrNull { it.arch } ?: 0
-            if (d > 0) {
-                n++
-                if (d > days) days = d
-            }
-        }
-        return if (n == 0) {
-            tr("Esta lista não oferece catch-up (voltar no tempo).")
-        } else {
-            tr("{0} canais guardam a programação passada (até {1} dia(s)).", n, days)
-        }
-    }
-
     /** Toca uma praça de uma marca (Globo São Paulo...) e guarda a escolha para a próxima vez. */
     fun playVariant(brand: Channel, v: Variant) {
         val a = api ?: return
@@ -1537,7 +1531,12 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     fun checkUpdate(manual: Boolean = false) {
         if (updateState == "baixando") return
         viewModelScope.launch {
-            val u = Updater.check(appCtx)
+            val u = try {
+                Updater.check(appCtx)
+            } catch (e: Exception) {
+                if (manual) updateMsg = tr("Não consegui conferir. Veja a internet e tente de novo.")
+                return@launch
+            }
             update = u
             if (u != null) {
                 if (manual) updateDismissed = false
@@ -1607,7 +1606,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             val real = if (chosen.isBrand) Brands.variantFor(chosen, user.lastVariantOf(chosen.key)).channel else chosen
             pickCb = null
             channelList = null
-            tab = Tab.REC
+            openRecordings()
             schedInit = make(chosen, real)
         }
     }
@@ -1685,6 +1684,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     fun recordingIdOf(key: String): String? = RecStore.all(appCtx).firstOrNull { it.key == key && it.recording }?.id
 
     fun playRecording(r: Rec) {
+        recArrive = true
         playing = PlaybackRequest(
             title = r.title,
             url = android.net.Uri.fromFile(java.io.File(r.file)).toString(),
@@ -2209,11 +2209,6 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     fun setAutoSwitch(v: Boolean) {
         user.setAutoSwitch(v)
-        dataRev++
-    }
-
-    fun clearStats() {
-        user.clearStats()
         dataRev++
     }
 

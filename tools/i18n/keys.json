@@ -802,5 +802,22 @@
 "Ver {0}: {1} jogos",
 "Fora do ar há pouco",
 "Fonte fora do ar (imagem parada).",
-"Imagem parada: este canal parece fora do ar no provedor."
+"Imagem parada: este canal parece fora do ar no provedor.",
+"Não consegui conferir. Veja a internet e tente de novo.",
+"Gravação parada. Ela fica em Ajustes, Gravações.",
+". Veja em Ajustes, Gravações.",
+"Abrir ajustes da TV",
+"Mostra o conteúdo de todas as listas num catálogo só.",
+"Escolha o que quer ver: o resto da lista fica escondido.",
+"Onde passa",
+"De quais países mostrar as emissoras de cada jogo (até 3). No automático, valem os países dos seus canais.",
+"Agora: {0} · tabela de {1}",
+"Desligado, o app espera na mesma fonte até você trocar.",
+"Agora são {0}. Mude só se os jogos aparecerem na hora errada.",
+"Se precisar de ajuda, passe este código a quem te deu o app.",
+"Automático (do aparelho)",
+"Bruxelas / Paris / Madri",
+"Lisboa",
+"Londres",
+"Brasília"
 ]

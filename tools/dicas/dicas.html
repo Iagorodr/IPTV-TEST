@@ -1,0 +1,68 @@
+<!doctype html><meta charset="utf-8">
+<!-- As 5 ilustrações do carregamento, sem texto (valem para todos os idiomas). Gerar: node tools/dicas/gerar.js -->
+<style>
+*{box-sizing:border-box}body{margin:0;background:#000}
+.c{position:relative;width:960px;height:540px;overflow:hidden;background:radial-gradient(70% 90% at 88% 100%,#3a0f1d 0%,rgba(58,15,29,0) 70%),radial-gradient(60% 80% at 8% 0%,#141c2e 0%,rgba(20,28,46,0) 70%),#07090e}
+.a{position:absolute}.p{border-radius:12px;overflow:hidden;position:absolute;box-shadow:0 18px 40px rgba(0,0,0,.55)}.p svg{display:block;width:100%;height:100%}
+.f{outline:4px solid #F59A7B;outline-offset:5px;box-shadow:0 0 60px rgba(245,154,123,.35),0 24px 50px rgba(0,0,0,.6)}
+.b{position:absolute;border-radius:99px;background:#F4EEEA}
+.tv{position:absolute;background:#0c0f16;border-radius:22px;box-shadow:inset 0 0 0 2px #2a3040,0 40px 80px rgba(0,0,0,.6);overflow:hidden}
+.r{position:absolute;border-radius:14px;background:#151a25}
+</style><body><script>
+let u=0;
+// cenas originais dos cartazes (formas simples, nenhum filme real)
+const S={
+ noite:i=>`<rect width="100" height="150" fill="url(#g${i})"/><circle cx="68" cy="40" r="17" fill="#F7D9B0"/><path d="M0 110L28 70L48 96L70 62L100 104V150H0Z" fill="#2B1530"/><path d="M0 128L30 104L62 126L100 108V150H0Z" fill="#150A18"/>`,
+ mar:i=>`<rect width="100" height="150" fill="url(#g${i})"/><circle cx="50" cy="74" r="24" fill="#FFE1A8"/><path d="M0 82H100V150H0Z" fill="#0C3B4C"/><path d="M34 92H66M40 102H60M44 112H56" stroke="#FFE1A8" stroke-width="3" stroke-linecap="round"/><path d="M14 90L30 90L26 98H18Z M22 90V66L33 86Z" fill="#06202B"/>`,
+ cidade:i=>`<rect width="100" height="150" fill="url(#g${i})"/><path d="M0 90H14V66H30V96H40V44H58V88H68V58H84V98H100V150H0Z" fill="#101A36"/><g fill="#FFD37A"><path d="M44 54h4v5h-4zM51 54h4v5h-4zM44 68h4v5h-4zM51 82h4v5h-4zM18 76h4v5h-4zM72 68h4v5h-4zM77 82h4v5h-4zM18 92h4v5h-4z"/></g><path d="M50 112L74 150H26Z" fill="#26376E"/><path d="M50 122V128M50 135V143" stroke="#FFD37A" stroke-width="2.4"/>`,
+ deserto:i=>`<rect width="100" height="150" fill="url(#g${i})"/><circle cx="30" cy="42" r="12" fill="#FFF0D0"/><path d="M0 100Q30 70 60 96T100 88V150H0Z" fill="#8C3A20"/><path d="M0 122Q40 96 100 124V150H0Z" fill="#54200F"/><path d="M70 104V78M70 90Q62 90 62 82M70 94Q79 94 79 84" stroke="#2C1008" stroke-width="5" stroke-linecap="round" fill="none"/>`,
+ floresta:i=>`<rect width="100" height="150" fill="url(#g${i})"/><circle cx="50" cy="56" r="20" fill="#DDF3C9" opacity=".9"/><path d="M18 118L32 62L46 118ZM54 124L70 54L86 124Z" fill="#0F3A2C"/><path d="M0 132L14 84L28 132ZM36 138L50 88L64 138ZM78 134L92 86L104 134Z" fill="#08241C"/><path d="M0 128H100V150H0Z" fill="#051712"/>`,
+ espaco:i=>`<rect width="100" height="150" fill="url(#g${i})"/><g fill="#fff"><circle cx="16" cy="22" r="1.4"/><circle cx="82" cy="18" r="1.8"/><circle cx="64" cy="36" r="1.1"/><circle cx="24" cy="116" r="1.4"/><circle cx="86" cy="126" r="1.2"/><circle cx="12" cy="66" r="1"/></g><circle cx="52" cy="82" r="24" fill="#E8795A"/><path d="M32 92A24 24 0 0 0 74 92A30 30 0 0 1 32 92Z" fill="#8E2A35"/><ellipse cx="52" cy="82" rx="42" ry="9" fill="none" stroke="#FFD9B8" stroke-width="3.5" transform="rotate(-18 52 82)" stroke-dasharray="104 60" stroke-dashoffset="14"/>`,
+};
+const G={noite:['#4A2A66','#E8795A'],mar:['#E8795A','#F2B26B'],cidade:['#23356B','#7A4B8F'],deserto:['#E59A55','#F3C98B'],floresta:['#2C7A5B','#9CCB8A'],espaco:['#0E1236','#3B1F5C']};
+const poster=(k,x,y,w,h,c='')=>{const i=++u;return `<div class="p ${c}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"><svg viewBox="0 0 100 150" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${G[k][0]}"/><stop offset="1" stop-color="${G[k][1]}"/></linearGradient></defs>${S[k](i)}</svg></div>`};
+const bar=(x,y,w,h,c='#F4EEEA',o=1)=>`<div class="b" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:${c};opacity:${o}"></div>`;
+const card=h=>document.body.insertAdjacentHTML('beforeend',`<div class="c">${h}</div>`);
+
+// 1 · lista solta à esquerda vira fileiras de cartazes
+(()=>{let h='';for(let i=0;i<8;i++)h+=bar(56,64+i*54,[150,180,130,170,160,140,176,150][i],12,'#8791A8',.42-.0*i)+bar(30,64+i*54,12,12,'#8791A8',.42);
+ h+=`<svg class="a" style="left:268px;top:236px" width="70" height="70" viewBox="0 0 70 70"><circle cx="35" cy="35" r="33" fill="#F59A7B"/><path d="M22 35H46M37 25L47 35L37 45" stroke="#2A0B14" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+ const a=['noite','cidade','espaco','mar'],b=['floresta','deserto','mar','cidade'];
+ h+=bar(372,40,120,14,'#F59A7B');a.forEach((k,i)=>h+=poster(k,372+i*158,72,140,186,i==0?'f':''));
+ h+=bar(372,292,90,14,'#F4EEEA',.8);b.forEach((k,i)=>h+=poster(k,372+i*158,324,140,186));card(h)})();
+
+// 2 · duas listas entrando num catálogo só
+(()=>{let h='';
+ const L=(y,c,ks)=>`<div class="r" style="left:44px;top:${y}px;width:270px;height:176px;box-shadow:inset 0 0 0 2px ${c}55,0 20px 40px rgba(0,0,0,.5)"></div>`+bar(66,y+22,14,14,c)+bar(90,y+23,96,12,'#F4EEEA',.75)+ks.map((k,i)=>poster(k,66+i*78,y+56,66,96)).join('');
+ h+=`<svg class="a" width="960" height="540" fill="none" stroke-width="5" stroke-linecap="round"><defs><linearGradient id="l1"><stop offset="0" stop-color="#F59A7B"/><stop offset="1" stop-color="#F59A7B" stop-opacity=".2"/></linearGradient><linearGradient id="l2"><stop offset="0" stop-color="#6FB7D6"/><stop offset="1" stop-color="#6FB7D6" stop-opacity=".2"/></linearGradient></defs><path d="M314 148C400 148 380 250 466 250" stroke="url(#l1)"/><path d="M314 392C400 392 380 290 466 290" stroke="url(#l2)"/></svg>`;
+ h+=L(60,'#F59A7B',['noite','espaco','mar'])+L(304,'#6FB7D6',['floresta','cidade','deserto']);
+ h+=`<div class="tv" style="left:466px;top:58px;width:452px;height:424px"></div>`;
+ ['noite','floresta','espaco','cidade','mar','deserto'].forEach((k,i)=>h+=poster(k,490+(i%3)*138,84+(i/3|0)*190,126,176));card(h)})();
+
+// 3 · jogos com dia, hora e canal
+(()=>{const cr=(x,y,s,a,b,t)=>`<svg class="a" style="left:${x}px;top:${y}px" width="${s}" height="${s*1.12}" viewBox="0 0 50 56"><path d="M4 6Q25 -2 46 6V30Q44 46 25 54Q6 46 4 30Z" fill="${a}"/>${t==0?`<path d="M20 2H30V52L25 54L20 52Z" fill="${b}"/>`:t==1?`<path d="M4 20H46V32H4Z" fill="${b}"/>`:`<path d="M4 6L46 34Q44 40 40 44L4 18Z" fill="${b}"/>`}<path d="M4 6Q25 -2 46 6V30Q44 46 25 54Q6 46 4 30Z" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/></svg>`;
+ let h=`<svg class="a" width="960" height="540" fill="none" stroke="#2C8A57" stroke-opacity=".5" stroke-width="3"><defs><radialGradient id="cp" cx=".5" cy="1" r=".9"><stop offset="0" stop-color="#12492F"/><stop offset="1" stop-color="#12492F" stop-opacity="0"/></radialGradient></defs><rect width="960" height="540" fill="url(#cp)" stroke="none"/><path d="M120 600L300 330H660L840 600"/><ellipse cx="480" cy="446" rx="130" ry="44"/><path d="M212 462H748"/></svg>`;
+ h+=`<div class="r f" style="left:150px;top:44px;width:660px;height:232px;border-radius:24px;background:linear-gradient(120deg,#1a2130,#141821)"></div>`;
+ h+=cr(214,84,120,'#B51A2B','#F4EEEA',0)+cr(626,84,120,'#1E4FA3','#F2C14E',2);
+ h+=`<div class="a" style="left:400px;top:98px;width:160px;height:62px;border-radius:16px;background:#F59A7B"></div>`+[424,456,500,532].map(x=>`<div class="a" style="left:${x}px;top:114px;width:20px;height:30px;border:6px solid #2A0B14;border-radius:7px"></div>`).join('')+`<div class="a" style="left:481px;top:118px;width:8px;height:8px;background:#2A0B14;border-radius:4px;box-shadow:0 15px #2A0B14"></div>`+bar(428,180,104,12,'#F4EEEA',.7);
+ h+=`<svg class="a" style="left:414px;top:206px" width="132" height="42"><rect width="132" height="42" rx="21" fill="#07090E" stroke="#F59A7B" stroke-opacity=".6" stroke-width="2"/><path d="M22 16H46V31H22ZM28 9L34 15L40 9" fill="none" stroke="#F59A7B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="17" width="54" height="9" rx="4.5" fill="#F4EEEA"/></svg>`;
+ [[0,'#0F7A4A','#F4EEEA','#F2C14E','#101A36'],[1,'#F4EEEA','#101A36','#B51A2B','#101A36']].forEach(([i,a,b,c,d])=>{const y=318+i*98;h+=`<div class="r" style="left:190px;top:${y}px;width:580px;height:80px;background:#12161fe6;box-shadow:inset 0 0 0 2px #ffffff14"></div>`+bar(216,y+33,74,14,'#F59A7B')+cr(318,y+14,46,a,b,1)+bar(378,y+34,90,12,'#F4EEEA',.75)+cr(496,y+14,46,c,d,0)+bar(556,y+34,90,12,'#F4EEEA',.75)+bar(678,y+34,66,12,'#8791A8',.8)});card(h)})();
+
+// 4 · a fonte que travou dá lugar à estável
+(()=>{let h=`<div class="tv f" style="left:44px;top:86px;width:556px;height:338px;outline-width:0">`+`<svg width="556" height="338" viewBox="0 0 556 338"><defs><linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A2660"/><stop offset=".7" stop-color="#E8795A"/><stop offset="1" stop-color="#F6C48A"/></linearGradient></defs><rect width="556" height="338" fill="url(#ceu)"/><circle cx="372" cy="196" r="52" fill="#FFE6BC"/><path d="M0 250L110 130L190 214L290 96L420 246L480 190L556 250V338H0Z" fill="#40204A"/><path d="M0 292L130 226L270 296L420 236L556 296V338H0Z" fill="#1A0D22"/><rect x="24" y="24" width="86" height="32" rx="8" fill="#D61F37"/><circle cx="44" cy="40" r="6" fill="#fff"/><rect x="58" y="35" width="38" height="10" rx="5" fill="#fff"/></svg></div>`;
+ const rows=[['#FF6B6B',1,.35],['#4FD08A',4,1],['#F2C14E',3,.7],['#F2C14E',2,.7]];
+ rows.forEach(([c,n,o],i)=>{const y=60+i*108;h+=`<div class="r ${i==1?'f':''}" style="left:640px;top:${y}px;width:276px;height:88px;${i==1?'background:#232A38':''};"></div>`+bar(664,y+28,i==0?96:120,13,'#F4EEEA',o)+bar(664,y+52,70,10,'#8791A8',o*.8);for(let b=0;b<4;b++)h+=`<div class="a" style="left:${842+b*13}px;bottom:${540-y-64}px;width:8px;height:${14+b*10}px;border-radius:3px;background:${b<n?c:'#2f3748'}"></div>`;});
+ h+=`<svg class="a" style="left:578px;top:92px" width="60" height="90" fill="none" stroke="#F59A7B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M52 10C12 12 8 58 34 72"/><path d="M36 54L37 74L17 75"/></svg>`;card(h)})();
+
+// 5 · QR na TV, conversa no celular
+(()=>{let q='';const N=21,rnd=(x,y)=>((x*73856093^y*19349663^x*y*83492791)>>>3)%7<3;const eye=(x,y,a,b)=>{const i=x-a,j=y-b;if(i<-1||j<-1||i>7||j>7)return null;if(i<0||j<0||i>6||j>6)return 0;return(i==0||j==0||i==6||j==6||(i>1&&i<5&&j>1&&j<5))?1:0};
+ for(let y=0;y<N;y++)for(let x=0;x<N;x++){let v=null;for(const[a,b]of[[0,0],[14,0],[0,14]]){const e=eye(x,y,a,b);if(e!==null)v=e}if(v===null)v=rnd(x+3,y+5);if(v)q+=`<rect x="${x}" y="${y}" width="1.03" height="1.03"/>`}
+ let h=`<div class="tv" style="left:48px;top:64px;width:640px;height:388px"></div><div class="a" style="left:96px;top:124px;width:268px;height:268px;border-radius:20px;background:#F4EEEA;padding:24px;box-shadow:0 0 70px rgba(245,154,123,.22)"><svg viewBox="0 0 21 21" fill="#0B0D14" width="220" height="220" shape-rendering="crispEdges">${q}</svg></div>`;
+ h+=bar(404,176,150,16,'#F59A7B')+bar(404,214,180,11,'#F4EEEA',.55)+bar(404,240,160,11,'#F4EEEA',.55)+bar(404,266,120,11,'#F4EEEA',.55);
+ h+=`<div class="a" style="left:638px;top:34px;width:250px;height:474px;border-radius:40px;background:#0A0D14;box-shadow:inset 0 0 0 3px #3a4256,0 40px 80px rgba(0,0,0,.7)"></div><div class="b" style="left:728px;top:54px;width:70px;height:10px;background:#2a3040"></div>`;
+ const bub=(x,y,w,hh,c,r)=>`<div class="a" style="left:${x}px;top:${y}px;width:${w}px;height:${hh}px;background:${c};border-radius:${r}"></div>`;
+ h+=bub(716,92,150,74,'#B51A2B','20px 20px 6px 20px')+bar(734,112,112,10,'#fff',.9)+bar(734,134,74,10,'#fff',.6);
+ h+=bub(660,186,164,96,'#232A38','20px 20px 20px 6px')+bar(678,206,126,10,'#F4EEEA',.85)+bar(678,228,110,10,'#F4EEEA',.55)+bar(678,250,64,10,'#F4EEEA',.55);
+ h+=bub(766,302,100,62,'#B51A2B','20px 20px 6px 20px')+`<svg class="a" style="left:800px;top:317px" width="34" height="32" viewBox="0 0 34 32"><path d="M17 30C2 19 1 12 3 7C6 1 14 1 17 8C20 1 28 1 31 7C33 12 32 19 17 30Z" fill="#FFD9C9"/></svg>`;
+ h+=bub(660,432,206,48,'#151A25','24px')+bar(682,451,90,10,'#8791A8',.6)+`<svg class="a" style="left:822px;top:436px" width="40" height="40"><circle cx="20" cy="20" r="20" fill="#F59A7B"/><path d="M20 29V12M13 18L20 11L27 18" stroke="#2A0B14" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;card(h)})();
+</script>

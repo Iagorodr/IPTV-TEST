@@ -72,6 +72,15 @@ class UserData(ctx: Context) {
     var vivid: Boolean = false
         private set
 
+    /** Filmes e séries ocupando a tela toda (cortando as faixas pretas). Vale para os próximos também. */
+    var zoomVod: Boolean = false
+        private set
+
+    fun setZoomVod(v: Boolean) {
+        zoomVod = v
+        sp.edit().putBoolean("zoomvod", v).apply()
+    }
+
     /** Fuso horário escolhido nos Ajustes (vazio = o do aparelho). */
     var tzId: String = ""
         private set
@@ -112,6 +121,7 @@ class UserData(ctx: Context) {
             stabilityFirst = sp.getBoolean("stab", true)
             autoSwitch = sp.getBoolean("auto", true)
             vivid = sp.getBoolean("vivid", false)
+            zoomVod = sp.getBoolean("zoomvod", false)
             tzId = sp.getString("tz", "") ?: ""
             bcCountry = sp.getString("bc", "BR") ?: "BR"
             bcCountries.addAll((sp.getString("bcs", "") ?: "").split(",").filter { it.isNotBlank() })
@@ -487,11 +497,6 @@ class UserData(ctx: Context) {
         list.add(Obs(System.currentTimeMillis(), r.coerceIn(0f, 1f), startupMs, headroom, stalls, minutes))
         while (list.size > 12) list.removeAt(0)
         persistStats()
-    }
-
-    fun clearStats() {
-        stats.clear()
-        sp.edit().remove("stats").apply()
     }
 
     private val statsHandler = android.os.Handler(android.os.Looper.getMainLooper())

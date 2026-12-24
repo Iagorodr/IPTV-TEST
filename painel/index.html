@@ -2,139 +2,253 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#07090e">
 <title>Painel IPTVROD</title>
 <style>
-:root{--bg:#0e0f14;--panel:#171922;--line:#262a37;--fg:#ece8e4;--mut:#8f97ab;--acc:#e8465a;--ok:#3ddc84;--warn:#f2b84b;--bad:#ff8a8a;color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:20px max(16px,env(safe-area-inset-left,0px))}
-main{max-width:1100px;margin:0 auto}
-h1{font-size:20px;font-weight:300;letter-spacing:.3em;text-transform:uppercase;margin:0 0 18px}
-h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:26px 0 10px;font-weight:600}
-input,select,button,textarea{font:inherit;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:8px 10px}
-button{cursor:pointer}button:hover{border-color:var(--mut)}
-button.p{background:var(--acc);border-color:var(--acc);color:#fff}
-button.s{padding:4px 9px;font-size:12px}
-.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
-.t{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px}
-.t b{display:block;font-size:26px;font-weight:600;font-variant-numeric:tabular-nums}
-.t span{color:var(--mut);font-size:12px}
-.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
-table{border-collapse:collapse;width:100%;min-width:860px}
-th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
-th{color:var(--mut);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--panel)}
-tr:last-child td{border-bottom:0}
-.pill{padding:2px 8px;border-radius:99px;font-size:11px;border:1px solid}
+@font-face{font-family:Figtree;src:url(figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{--bg:#07090e;--panel:#10141d;--alt:#1a202d;--line:#232a38;--fg:#f4eeea;--soft:#cbc8cc;--mut:#9aa1b1;--acc:#f59a7b;--red:#b51a2b;--ok:#56d093;--warn:#f2c14e;--bad:#ff8a8a;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;min-height:100dvh;background:var(--bg);color:var(--fg);font:400 15px/1.5 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}h1{font-size:28px;font-weight:800;letter-spacing:-.015em;line-height:1.15}h2{font-size:18px;font-weight:700}
+a{color:var(--acc)}
+input,select,textarea,button{font:inherit;color:var(--fg)}
+input,select,textarea{background:var(--bg);border:1px solid #333c4e;border-radius:10px;padding:10px 13px;min-height:44px;width:100%}
+input::placeholder,textarea::placeholder{color:#8b93a5}textarea{min-height:88px;resize:vertical;display:block}
+button{cursor:pointer;background:var(--alt);border:1px solid transparent;border-radius:10px;padding:9px 16px;min-height:44px;font-weight:600;white-space:nowrap}
+button:hover{background:#262e3f}button:disabled{opacity:.5;cursor:default}
+button.p{background:var(--acc);color:#2a0b14}button.p:hover{background:#ffb196}
+button.d{background:transparent;border-color:#6a2a38;color:var(--bad)}button.d:hover{background:#2a1119}
+button.t{background:transparent;color:var(--soft)}button.t:hover{background:var(--alt)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.mut{color:var(--mut)}.sm{font-size:13px}.num{font-variant-numeric:tabular-nums}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.sp{flex:1}
+.brand{display:flex;align-items:center;font-weight:800;font-size:21px;letter-spacing:-.01em;line-height:1}.brand svg{height:15px;width:auto;margin-left:2px;display:block}
+
+#login{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px}
+#login form{width:100%;max-width:340px;display:grid;gap:14px}#login .brand{font-size:32px;margin-bottom:10px}#login .brand svg{height:23px}
+#err{color:var(--bad);min-height:22px}
+
+#app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh;max-width:1500px;margin:0 auto}
+aside{position:sticky;top:0;height:100vh;padding:28px 16px 20px;display:flex;flex-direction:column;gap:4px}
+aside .brand{padding:0 12px 24px}
+nav{display:grid;gap:4px}
+nav button{display:flex;align-items:center;gap:12px;width:100%;background:transparent;color:var(--mut);text-align:left;padding:9px 12px}
+nav button svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav button[aria-current=page]{background:var(--alt);color:var(--fg)}nav button[aria-current=page] svg{color:var(--acc)}
+.n{margin-left:auto;min-width:22px;padding:0 6px;border-radius:99px;background:var(--red);color:#fff;font-size:12px;font-weight:700;line-height:22px;text-align:center}
+main{padding:32px 36px 60px 20px;min-width:0}
+.top{display:flex;align-items:flex-start;gap:16px;margin-bottom:26px}.top p{margin-top:4px}
+.box{background:var(--panel);border-radius:16px;padding:20px}
+.stack{display:grid;gap:14px}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+
+.nums{display:flex;flex-wrap:wrap;background:var(--panel);border-radius:16px;padding:22px 8px;margin-bottom:14px}
+.nums div{flex:1 1 130px;padding:4px 18px;border-left:1px solid var(--line)}.nums div:first-child{border:0}
+.nums b{display:block;font-size:38px;font-weight:800;line-height:1.1;letter-spacing:-.02em}.nums span{color:var(--mut);font-size:14px}
+.todo{display:grid;gap:4px;margin:12px -10px -8px}.todo button{display:flex;align-items:center;gap:12px;background:transparent;text-align:left;padding:10px;font-weight:500;white-space:normal}.todo button:hover{background:var(--alt)}.todo b{min-width:28px;font-size:19px;color:var(--acc)}
+.bars{margin-top:14px;display:grid;gap:11px}.bars>div{display:grid;grid-template-columns:minmax(76px,auto) 1fr 28px;gap:12px;align-items:center;font-size:14px}.bars i{display:block;height:8px;border-radius:4px;background:var(--acc);min-width:4px}.bars span:last-child{text-align:right}
+
+.tag{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;white-space:nowrap}.tag:before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
 .active{color:var(--ok)}.blocked{color:var(--bad)}.pending{color:var(--warn)}
-.mut{color:var(--mut)}
-#err{color:var(--bad);min-height:20px}
-#login{max-width:340px;margin:12vh auto}
-#login input{width:100%;margin-bottom:10px}
-.fb{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:10px}
-.fb.nova{border-color:var(--acc)}
-.fb .h{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--mut);margin-bottom:6px}
-.fb .k{color:var(--fg);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
-.fb .tx{white-space:pre-wrap;word-break:break-word}
-.fb .rp{margin-top:8px;border-left:3px solid var(--ok);padding:6px 10px;color:var(--fg);white-space:pre-wrap}
-.fb textarea{width:100%;min-height:60px;margin-top:8px}
+.msg .h{display:flex;gap:4px 14px;flex-wrap:wrap;align-items:baseline;margin-bottom:8px}.msg .h b{font-size:16px}
+.msg .tx{white-space:pre-wrap;overflow-wrap:anywhere;max-width:70ch}
+.msg .rp{margin-top:14px;padding:12px 14px;background:var(--alt);border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere;max-width:70ch}
+.msg .ans{margin-top:14px;display:grid;gap:10px}
+.new{color:var(--acc);font-weight:700}
+label.ck{display:flex;gap:9px;align-items:center;min-height:44px;cursor:pointer}label.ck input{width:18px;height:18px;min-height:0;accent-color:var(--acc)}
+.err h3{font-size:16px;font-weight:700;overflow-wrap:anywhere}.err pre{margin:12px 0 0;padding:14px;background:var(--bg);border-radius:10px;font:12.5px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--soft);max-height:340px;overflow:auto}
+details summary{cursor:pointer;color:var(--soft);font-weight:600;min-height:44px;display:flex;align-items:center;width:max-content}
+.filt{display:grid;grid-template-columns:1fr 190px 190px;gap:10px;margin-bottom:14px}
+.dev{background:var(--panel);border-radius:14px;margin-bottom:8px}
+.dev>button{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.3fr) 110px 120px 20px;gap:16px;align-items:center;width:100%;background:transparent;text-align:left;padding:14px 18px;font-weight:400;border-radius:14px}
+.dev>button:hover{background:#161b27}.dev .nm{font-weight:700;overflow:hidden;text-overflow:ellipsis}.dev .cut{overflow:hidden;text-overflow:ellipsis}
+.dev .ar{width:10px;height:10px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(45deg) translateY(-3px);transition:transform .15s}.dev>button[aria-expanded=true] .ar{transform:rotate(225deg) translateY(-3px)}
+.more{padding:4px 18px 18px}.more dl{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin:0 0 18px}.more dt{font-size:13px;color:var(--mut)}.more dd{margin:0;overflow-wrap:anywhere}
+.fld{display:grid;gap:6px;margin-bottom:14px}.fld>span{font-size:14px;color:var(--soft);font-weight:600}
+.empty{padding:34px 20px;text-align:center;color:var(--mut);background:var(--panel);border-radius:16px}
+dialog{background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:18px;padding:24px;width:min(420px,calc(100vw - 32px))}dialog::backdrop{background:rgba(0,0,0,.65)}dialog p{margin:8px 0 18px;color:var(--soft);white-space:pre-wrap}dialog .row{justify-content:flex-end;margin-top:18px}
+#toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--fg);color:#14080c;font-weight:600;padding:12px 18px;border-radius:12px;opacity:0;pointer-events:none;transition:.2s;max-width:calc(100vw - 32px);z-index:9}#toast.on{opacity:1;transform:translate(-50%,0)}#toast.bad{background:var(--bad)}
+
+@media(max-width:860px){
+ #app{display:block}
+ aside{position:static;height:auto;flex-direction:row;align-items:center;padding:16px 16px 0}aside .brand{padding:0}aside .sp{flex:1}
+ nav{position:fixed;z-index:5;left:0;right:0;bottom:0;display:flex;gap:0;background:#0c0f16;border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))}
+ nav button{flex:1 1 0;min-width:0;flex-direction:column;gap:3px;font-size:11px;padding:6px 0;position:relative;text-align:center;justify-content:center}nav button[aria-current=page]{background:transparent}
+ .n{position:absolute;top:0;left:calc(50% + 6px);margin:0;min-width:18px;line-height:18px;font-size:11px;padding:0 5px}
+ main{padding:20px 16px 110px}#toast{bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+ .two{grid-template-columns:minmax(0,1fr)}.nums{display:grid;grid-template-columns:1fr 1fr;gap:18px 0;padding:20px 4px}.nums div{border:0;padding:0 16px}.nums b{font-size:32px}
+ .filt{grid-template-columns:1fr 1fr}.filt input{grid-column:1/-1}
+ .dev>button{grid-template-columns:minmax(0,1fr) auto 14px;gap:2px 12px;padding:13px 14px}.dev .c2{grid-row:2;grid-column:1;font-size:13px}.dev .c3{grid-row:1;grid-column:2;justify-self:end}.dev .c4{grid-row:2;grid-column:2;text-align:right;font-size:13px}.dev .ar{grid-row:1/3;grid-column:3}.more{padding:4px 14px 16px}.more dl{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<main>
-<h1>Painel IPTVROD</h1>
-<section id="login">
-  <input id="pw" type="password" placeholder="Senha do painel" autocomplete="current-password">
-  <button class="p" id="go" style="width:100%">Entrar</button>
-  <p id="err"></p>
-</section>
+<section id="login"><form>
+  <div class="brand" aria-label="IPTVROD">IPTVRO<svg class="lg" viewBox="18 10 73 80" aria-hidden="true"></svg></div>
+  <label class="fld" style="margin:0"><span>Senha do painel</span><input id="pw" type="password" autocomplete="current-password"></label>
+  <button class="p" id="go">Entrar</button>
+  <p id="err" role="alert"></p>
+</form></section>
+
 <section id="app" hidden>
-  <div class="row" style="justify-content:space-between"><span class="mut" id="stamp"></span><span class="row"><button id="refresh">Atualizar</button><button id="out">Sair</button></span></div>
-  <h2>Resumo</h2>
-  <div class="tiles" id="tiles"></div>
-  <h2>Mensagens (Fale com a gente)</h2>
-  <div id="fbs"></div>
-  <div class="row" style="margin-top:6px"><input id="don" placeholder="Link de doação (ex.: https://paypal.me/seunome)" style="flex:1;min-width:220px"><button id="donSave">Salvar link</button></div>
-  <p class="mut" id="donMsg" style="font-size:12px;min-height:18px">Sem link, o botão de doação não aparece na página.</p>
-  <h2>Pedidos de liberação</h2>
-  <div class="wrap"><table id="reqs"></table></div>
-  <h2>Aviso na tela</h2>
-  <div class="row">
-    <select id="to"></select>
-    <select id="secs"><option value="5">Some em 5 segundos</option><option value="10">Some em 10 segundos</option><option value="0">Fica até a pessoa fechar</option></select>
-  </div>
-  <div class="row" style="margin-top:8px"><input id="msg" placeholder="Texto do aviso" style="flex:1;min-width:220px"><button id="send" class="p">Enviar agora</button><button id="clearAll">Limpar avisos</button></div>
-  <p class="mut" id="sent" style="font-size:12px;min-height:18px"></p>
-  <h2>Aparelhos</h2>
-  <div class="wrap"><table id="devs"></table></div>
-  <p class="mut" style="font-size:12px">Ativos: usaram nos últimos 7 dias. Frequentes: usaram em 4 ou mais dias dos últimos 14. Os números não são em tempo real: o app avisa a cada 10 minutos.</p>
+  <aside>
+    <div class="brand" aria-label="IPTVROD">IPTVRO<svg class="lg" viewBox="18 10 73 80" aria-hidden="true"></svg></div>
+    <nav id="nav" aria-label="Seções"></nav>
+    <span class="sp"></span>
+    <button class="t" id="out" style="text-align:left">Sair</button>
+  </aside>
+  <main>
+    <div class="top"><div><h1 id="ttl"></h1><p class="mut sm" id="stamp"></p></div><span class="sp"></span><button id="refresh">Atualizar</button></div>
+    <div id="view"></div>
+  </main>
 </section>
-</main>
+<dialog id="dlg"><form method="dialog"><h2 id="dT"></h2><p id="dX"></p><input id="dI" aria-labelledby="dT"><div class="row"><button class="t" value="no" formnovalidate>Cancelar</button><button class="p" id="dOk" value="ok">OK</button></div></form></dialog>
+<div id="toast" role="status"></div>
+
 <script>
 const BASE='https://zjbajnhnexsxthigokhg.supabase.co/rest/v1/rpc/';
 const KEY='sb_publishable_REBiG8eo1E96bSyY1ih1aQ_QxbXS2Li';
-let pw='';
+const MARK=`<defs><linearGradient id="lg" gradientUnits="userSpaceOnUse" x1="18" y1="10" x2="85" y2="50"><stop offset="0" stop-color="#FFD3BE"/><stop offset=".55" stop-color="#FF9A7A"/><stop offset="1" stop-color="#F4604E"/></linearGradient><linearGradient id="lgb" gradientUnits="userSpaceOnUse" x1="18" y1="90" x2="85" y2="50"><stop offset="0" stop-color="#A5152E"/><stop offset="1" stop-color="#E23B43"/></linearGradient><clipPath id="lgt"><path d="M0 0H100V50.2H0Z"/></clipPath><clipPath id="lgl"><path d="M0 50H100V100H0Z"/></clipPath></defs><path clip-path="url(#lgl)" fill="url(#lgb)" fill-rule="evenodd" d="M25 10H50C72 10 86 30 91 50C86 70 72 90 50 90H25Q18 90 18 83V17Q18 10 25 10ZM38 31Q35 29.5 35 33V67Q35 70.5 38 69L64 52Q66.5 50 64 48Z"/><path clip-path="url(#lgt)" fill="url(#lg)" fill-rule="evenodd" d="M25 10H50C72 10 86 30 91 50C86 70 72 90 50 90H25Q18 90 18 83V17Q18 10 25 10ZM38 31Q35 29.5 35 33V67Q35 70.5 38 69L64 52Q66.5 50 64 48Z"/>`;
+document.querySelectorAll('.lg').forEach((e,i)=>e.innerHTML=MARK.replaceAll('lg','lg'+i));
+let pw='',data=null,tab='inicio',open=null,only='novas';
+const flt={q:'',st:'',or:'recente'},draft={};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 async function rpc(fn,body){
   const r=await fetch(BASE+fn,{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+KEY,'Content-Type':'application/json'},body:JSON.stringify(Object.assign({p_secret:pw},body||{}))});
-  if(!r.ok)throw new Error('HTTP '+r.status);return r.json();
+  if(!r.ok)throw new Error('o servidor respondeu '+r.status);return r.json();
 }
-const fmt=d=>d?new Date(d).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'}):'-';
-const label={active:'liberado',blocked:'bloqueado',pending:'pendente'};
-let data=null;
+async function act(fn,body){const r=await rpc(fn,body);if(r&&r.ok===false)throw Object.assign(new Error('não foi salvo'),{code:r.error});return r}
+const fmt=d=>d?new Date(d).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'}):'nunca';
+const ago=d=>{if(!d)return'nunca';const m=(Date.now()-new Date(d))/6e4;if(m<12)return'agora';if(m<60)return`há ${m|0} min`;if(m<1440)return`há ${m/60|0} h`;const k=m/1440|0;return k==1?'ontem':k<31?`há ${k} dias`:new Date(d).toLocaleDateString('pt-BR')};
+const dur=m=>!m?'0 min':m<60?m+' min':(m/60|0).toLocaleString('pt-BR')+' h';
+const pl=(n,a,b)=>n==1?a:b;
+const label={active:'Liberado',blocked:'Bloqueado',pending:'Pendente'},cls=s=>label[s]?s:'';
+const kinds={problema:'Problema',melhoria:'Ideia',elogio:'Elogio',outro:'Outro'};
+const TAG='[RELATÓRIO DE ERRO]',isErr=f=>String(f.message||'').startsWith(TAG);
+const who=x=>x.nome||'Sem nome ('+x.codigo+')';
+let tm;function toast(t,bad){const e=$('toast');e.textContent=t;e.className='on'+(bad?' bad':'');clearTimeout(tm);tm=setTimeout(()=>e.className='',3200)}
+function ask({t,x='',ok='OK',val=null}){return new Promise(res=>{const d=$('dlg');$('dT').textContent=t;$('dX').textContent=x;$('dX').hidden=!x;$('dI').hidden=val===null;$('dI').value=val||'';$('dI').style.marginTop=x?'0':'16px';$('dOk').textContent=ok;d.returnValue='';d.onclose=()=>res(d.returnValue==='ok'?(val===null?true:$('dI').value.trim()):null);d.showModal();if(val!==null)$('dI').select()})}
+// Enter no campo confirma (o primeiro botão do formulário seria "Cancelar")
+$('dI').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('dlg').close('ok')}});
+
 async function load(){
   const d=await rpc('admin_overview');
   if(!d.ok)throw new Error('Senha incorreta');
-  try{const f=await rpc('admin_feedback');d.fb=f.ok?f:{items:[],donate_url:null}}catch(_){d.fb={items:[],donate_url:null}}
+  d.fbFail=false;
+  try{const f=await rpc('admin_feedback');if(!f.ok)throw 0;d.fb=f}catch(_){d.fb={items:[],donate_url:null};d.fbFail=true}
+  d.msgs=d.fb.items.filter(f=>!isErr(f));d.errs=group(d.fb.items.filter(isErr));
   data=d;render();
 }
-function render(){
-  const d=data;
-  const cur=$('to').value;
-  $('to').innerHTML='<option value="">Para todos</option>'+d.aparelhos.map(a=>`<option value="${a.id}">${esc(a.nome||'sem nome')} (${esc(a.codigo)})</option>`).join('');
-  $('to').value=cur;
-  $('stamp').textContent='Atualizado '+new Date().toLocaleTimeString('pt-BR');
-  $('tiles').innerHTML=[['Baixados',d.baixados],['Ativos (7 dias)',d.ativos],['Frequentes',d.frequentes],['Bloqueados',d.bloqueados],['Pedidos em análise',d.pedidos],['Mensagens novas',d.fb.items.filter(i=>i.status==='nova').length]].map(([a,b])=>`<div class="t"><b>${b}</b><span>${a}</span></div>`).join('');
-  const kl={problema:'Problema',melhoria:'Melhoria',elogio:'Elogio',outro:'Outro'};
-  if(document.activeElement!==$('don'))$('don').value=d.fb.donate_url||'';
-  $('fbs').innerHTML=d.fb.items.length?d.fb.items.map(f=>`<div class="fb ${f.status}"><div class="h"><span class="k">${esc(kl[f.kind]||f.kind)}</span><span>${esc(f.nome||'sem nome')} (${esc(f.codigo)})</span><span>${esc(f.idioma||'')}</span><span>${fmt(f.created_at)}</span>${f.contact?`<span>Contato: ${esc(f.contact)}</span>`:''}<span>${f.status==='nova'?'<b style="color:var(--acc)">nova</b>':'respondida'}</span></div><div class="tx">${esc(f.message)}</div>${f.reply?`<div class="rp">${esc(f.reply)}<div class="mut" style="font-size:11px">respondida ${fmt(f.replied_at)}</div></div>`:''}<textarea id="r${f.id}" placeholder="${f.reply?'Responder de novo':'Sua resposta'}"></textarea><div class="row" style="margin-top:6px"><button class="s p" data-a="rp" data-r="${f.id}">Responder</button><label class="mut" style="font-size:12px"><input type="checkbox" id="tv${f.id}" checked> mostrar também na TV</label><span style="flex:1"></span><button class="s" data-a="ar" data-r="${f.id}">Arquivar</button></div></div>`).join(''):'<p class="mut">Nenhuma mensagem.</p>';
-  $('reqs').innerHTML='<tr><th>Código</th><th>Nome</th><th>E-mail</th><th>Telefone</th><th>Status</th><th>Data</th><th></th></tr>'+
-    (d.solicitacoes.length?d.solicitacoes.map(q=>`<tr><td>${esc(q.codigo)}</td><td>${esc(q.nome)}</td><td>${esc(q.email)}</td><td>${esc(q.telefone)}</td><td>${esc(q.status)}</td><td>${fmt(q.created_at)}</td><td>${q.status==='em análise'?`<button class="s" data-a="ok" data-d="${q.device_id}" data-r="${q.id}">Liberar</button> <button class="s" data-a="no" data-r="${q.id}">Recusar</button>`:''}</td></tr>`).join(''):'<tr><td colspan="7" class="mut">Nenhum pedido.</td></tr>');
-  $('devs').innerHTML='<tr><th>Código</th><th>Nome</th><th>Status</th><th>Aparelho</th><th>País</th><th>Idioma</th><th>Fuso</th><th>Versão</th><th>Desde</th><th>Último acesso</th><th>Aberturas</th><th>Min</th><th>Dias/14</th><th>Infantil</th><th>Ações</th></tr>'+
-    (d.aparelhos.length?d.aparelhos.map(a=>`<tr><td>${esc(a.codigo)}</td><td>${esc(a.nome)||'<span class="mut">sem nome</span>'}</td><td><span class="pill ${esc(a.status)}">${label[a.status]||esc(a.status)}</span></td><td>${esc(a.aparelho)}</td><td>${esc(a.pais)}</td><td>${esc(a.idioma)}</td><td>${esc(a.fuso)}</td><td>${esc(a.versao)}</td><td>${fmt(a.desde)}</td><td>${fmt(a.ultimo_acesso)}</td><td>${a.aberturas}</td><td>${a.minutos}</td><td>${a.dias_14}</td><td>${a.usa_infantil?'sim':'-'}</td><td>${a.status==='blocked'?`<button class="s" data-a="st" data-v="active" data-d="${a.id}">Liberar</button>`:`<button class="s" data-a="st" data-v="blocked" data-d="${a.id}">Bloquear</button>`} <button class="s" data-a="nm" data-d="${a.id}">Nome</button> <button class="s" data-a="nt" data-d="${a.id}">Aviso</button></td></tr>`).join(''):'<tr><td colspan="15" class="mut">Nenhum aparelho ainda.</td></tr>');
+// junta relatórios iguais: mesma falha no mesmo título conta como uma só
+function group(list){
+  const m=new Map();
+  for(const f of list){
+    const L=f.message.split('\n'),head=L[0].slice(TAG.length).trim().split(' · ');
+    const body=L.slice(1).filter(x=>x.trim()&&!/^quando=/.test(x)&&!/^\d\d\/\d\d \d\d:\d\d · build/.test(x));
+    let what=(body[0]||'Erro sem detalhe').trim();const title=(f.message.match(/titulo=(.*?)(?= canal-chave=| categoria=| \| |\n|$)/)||[])[1]?.replace(/ T0E0$/,'')||'';
+    const code=(f.message.match(/erro: (ERROR_CODE_)?([A-Z_]+)/)||[])[2]||'';
+    what=/^FALHA DE REPRODU/i.test(what)?'Não reproduziu':/^SINCRONIA/i.test(what)?'Legenda não sincronizou':/^OutOfMemory|FALTOU MEMORIA/.test(what)?'Faltou memória':/^APP ENCERRADO: /.test(what)?'App fechou: '+what.slice(15).toLowerCase():what.slice(0,110);
+    const k=[what,title,code].join('|');
+    if(!m.has(k))m.set(k,{k,what,title,code,items:[]});
+    m.get(k).items.push(Object.assign({ver:head[0]||'',tv:head[1]||''},f));
+  }
+  return[...m.values()].sort((a,b)=>new Date(b.items[0].created_at)-new Date(a.items[0].created_at));
 }
-document.addEventListener('click',async e=>{
-  const b=e.target.closest('button[data-a]');if(!b)return;
-  const a=b.dataset.a,id=b.dataset.d;
-  try{
-    if(a==='st')await rpc('admin_set_status',{p_id:id,p_status:b.dataset.v});
-    else if(a==='ok'){await rpc('admin_set_status',{p_id:id,p_status:'active'});}
-    else if(a==='no')await rpc('admin_decline',{p_request:Number(b.dataset.r)});
-    else if(a==='nm'){const n=window.prompt?prompt('Nome:'):null;if(n==null)return;await rpc('admin_set_name',{p_id:id,p_name:n});}
-    else if(a==='rp'){const t=$('r'+b.dataset.r).value.trim();if(!t)return;const r=await rpc('admin_reply',{p_feedback:Number(b.dataset.r),p_reply:t,p_to_tv:$('tv'+b.dataset.r).checked});if(!r.ok)throw new Error('não salvou')}
-    else if(a==='ar'){await rpc('admin_feedback_status',{p_feedback:Number(b.dataset.r),p_status:'arquivada'})}
-    else if(a==='nt'){$('to').value=id;$('msg').focus();window.scrollTo({top:$('msg').getBoundingClientRect().top+scrollY-120,behavior:'smooth'});return;}
-    await load();
-  }catch(x){alert('Erro: '+x.message)}
-});
-$('send').onclick=async()=>{
-  const t=$('msg').value.trim();if(!t)return;
-  const to=$('to').value||null;
-  try{await rpc('admin_notice2',{p_id:to,p_text:t,p_secs:Number($('secs').value)});$('msg').value='';
-    $('sent').textContent='Enviado '+new Date().toLocaleTimeString('pt-BR')+'. Chega em até 20 segundos, com o app aberto.'}catch(x){$('sent').textContent='Erro: '+x.message}
+const reqs=()=>data.solicitacoes.filter(q=>q.status==='em análise');
+const nova=()=>data.msgs.filter(f=>f.status==='nova').length;
+
+const I={inicio:'<path d="M3 11l9-7 9 7v9H3z"/>',mensagens:'<path d="M4 5h16v11H9l-5 4z"/>',erros:'<path d="M12 4l9 16H3zM12 10v4M12 17v.1"/>',aparelhos:'<rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8"/>',avisos:'<path d="M6 10a6 6 0 0112 0c0 6 2 7 2 7H4s2-1 2-7M10 20h4"/>',ajustes:'<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.5"/><circle cx="8" cy="17" r="2.5"/>'};
+const T={inicio:'Início',mensagens:'Mensagens',erros:'Erros',aparelhos:'Aparelhos',avisos:'Avisos',ajustes:'Ajustes'};
+
+const V={
+inicio(){const d=data,r=reqs().length,n=nova(),e=d.errs.length;
+  const todo=[[r,pl(r,'pedido de liberação','pedidos de liberação'),'aparelhos'],[n,pl(n,'mensagem sem resposta','mensagens sem resposta'),'mensagens'],[e,pl(e,'erro diferente recebido do app','erros diferentes recebidos do app'),'erros']].filter(x=>x[0]);
+  const count=f=>{const m={};d.aparelhos.forEach(a=>{const k=f(a)||'?';m[k]=(m[k]||0)+1});return Object.entries(m).sort((a,b)=>b[1]-a[1]).slice(0,6)};
+  const bars=l=>{const M=Math.max(1,...l.map(x=>x[1]));return`<div class="bars">${l.map(([k,v])=>`<div><span>${esc(k)}</span><i style="width:${v/M*100}%"></i><span class="num">${v}</span></div>`).join('')}</div>`};
+  return`<div class="nums num">${[[d.baixados,'aparelhos no total'],[d.ativos,'usaram nesta semana'],[d.frequentes,'usam com frequência'],[d.bloqueados,'bloqueados']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')}</div>
+  <div class="stack"><div class="box"><h2>Para resolver</h2>${todo.length?`<div class="todo">${todo.map(([a,b,c])=>`<button data-go="${c}"><b class="num">${a}</b><span>${b}</span></button>`).join('')}</div>`:'<p class="mut" style="margin-top:8px">Nada pendente.</p>'}</div>
+  ${d.aparelhos.length?`<div class="two"><div class="box"><h2>Versão instalada</h2>${bars(count(a=>a.versao))}</div><div class="box"><h2>País</h2>${bars(count(a=>a.pais))}</div></div>`:''}
+  <p class="mut sm">Frequência: 4 ou mais dias de uso nos últimos 14. O app envia os números a cada 10 minutos.</p></div>`},
+
+mensagens(){const all=data.msgs,l=only==='novas'?all.filter(f=>f.status==='nova'):all;
+  if(data.fbFail)return'<div class="empty">Não consegui carregar as mensagens. Toque em Atualizar.</div>';
+  return`<div class="row" style="margin-bottom:14px"><button data-only="novas" aria-pressed="${only==='novas'}" class="${only==='novas'?'':'t'}">Sem resposta (${nova()})</button><button data-only="todas" aria-pressed="${only!=='novas'}" class="${only==='novas'?'t':''}">Todas (${all.length})</button></div>
+  <div class="stack">${l.map(f=>`<article class="box msg"><div class="h"><b>${esc(kinds[f.kind]||f.kind)}</b><span>${esc(who(f))}</span><span class="mut sm">${fmt(f.created_at)}</span>${f.idioma?`<span class="mut sm">${esc(f.idioma)}</span>`:''}${f.status==='nova'?'<span class="new sm">Nova</span>':''}</div><div class="tx">${esc(f.message)}</div>${f.contact?`<p class="sm" style="margin-top:8px">Contato: ${esc(f.contact)}</p>`:''}${f.reply?`<div class="rp">${esc(f.reply)}<div class="mut sm">Respondida em ${fmt(f.replied_at)}</div></div>`:''}
+  <div class="ans"><textarea data-draft="${f.id}" aria-label="Resposta" placeholder="${f.reply?'Responder de novo':'Escreva a resposta'}">${esc(draft[f.id]||'')}</textarea><div class="row"><button class="p" data-a="rp" data-r="${f.id}">Responder</button><label class="ck"><input type="checkbox" id="tv${f.id}" checked>Mostrar na TV da pessoa</label><span class="sp"></span><button class="t" data-a="ar" data-r="${f.id}">Arquivar</button></div></div></article>`).join('')||`<div class="empty">${only==='novas'&&all.length?'Todas as mensagens foram respondidas.':'Nenhuma mensagem ainda.'}</div>`}</div>`},
+
+erros(){const g=data.errs;if(data.fbFail)return'<div class="empty">Não consegui carregar os erros. Toque em Atualizar.</div>';if(!g.length)return'<div class="empty">Nenhum erro recebido.</div>';
+  return`<div class="row" style="margin-bottom:14px"><p class="mut sp" style="min-width:220px">O app envia sozinho quando algo falha. Erros iguais ficam juntos.</p><button class="t" data-a="arAll">Arquivar todos</button></div>
+  <div class="stack">${g.map((e,i)=>{const f=e.items[0];return`<article class="box err"><div class="row" style="align-items:flex-start;flex-wrap:nowrap"><div class="sp" style="min-width:0"><h3>${esc(e.what)}${e.title?': '+esc(e.title):''}</h3><p class="mut sm">${e.items.length>1?e.items.length+' vezes, última ':''}${fmt(f.created_at)} · ${esc(who(f))} · ${esc(f.tv)} · ${esc(f.ver)}</p></div><button class="t" data-a="arG" data-i="${i}">Arquivar</button></div><details><summary>Ver detalhes</summary><pre>${esc(f.message)}</pre></details></article>`}).join('')}</div>`},
+
+aparelhos(){const r=data.solicitacoes;
+  const pend=reqs(),old=r.filter(q=>q.status!=='em análise');
+  const line=q=>`<div class="row" style="padding:12px 0;border-top:1px solid var(--line)"><div class="sp" style="min-width:200px"><b>${esc(q.nome||'Sem nome')}</b> <span class="mut sm">${esc(q.codigo)} · ${fmt(q.created_at)}${q.status!=='em análise'?' · '+esc(q.status):''}</span><div class="sm">${esc([q.email,q.telefone].filter(Boolean).join(' · '))}</div></div>${q.status==='em análise'?`<div class="row"><button class="p" data-a="ok" data-d="${esc(q.device_id)}">Liberar</button><button class="d" data-a="no" data-r="${q.id}">Recusar</button></div>`:''}</div>`;
+  return`${pend.length?`<div class="box" style="margin-bottom:14px"><h2 style="margin-bottom:10px">Pedidos de liberação</h2>${pend.map(line).join('')}</div>`:''}
+  <div class="filt"><input id="fq" type="search" placeholder="Buscar por nome, código, aparelho ou país" aria-label="Buscar aparelho" value="${esc(flt.q)}"><select id="fs" aria-label="Filtrar"><option value="">Todos</option><option value="active">Liberados</option><option value="blocked">Bloqueados</option><option value="semana">Usados na semana</option></select><select id="fo" aria-label="Ordenar"><option value="recente">Uso mais recente</option><option value="uso">Mais tempo de uso</option><option value="novo">Mais novos</option><option value="nome">Nome</option></select></div><div id="devs"></div>
+  ${old.length?`<details style="margin-top:10px"><summary>Pedidos anteriores (${old.length})</summary><div class="box">${old.map(line).join('')}</div></details>`:''}`},
+
+avisos(){const d=data,act=d.aparelhos.filter(a=>a.aviso);
+  return`<div class="two"><div class="box"><label class="fld"><span>Para quem</span><select id="to"><option value="">Todos os aparelhos (${d.aparelhos.length})</option>${d.aparelhos.map(a=>`<option value="${esc(a.id)}">${esc(who(a))}${a.nome?' ('+esc(a.codigo)+')':''}</option>`).join('')}</select></label>
+  <label class="fld"><span>Texto</span><textarea id="msg" placeholder="Aparece na TV, por cima do app">${esc(draft.msg||'')}</textarea></label>
+  <label class="fld"><span>Tempo na tela</span><select id="secs"><option value="5">5 segundos</option><option value="10">10 segundos</option><option value="0">Até a pessoa fechar</option></select></label>
+  <div class="row"><button class="p" data-a="send">Enviar aviso</button><span class="mut sm">Chega em até 20 segundos com o app aberto.</span></div></div>
+  <div class="box"><h2>No ar agora</h2>${act.length?`<div style="margin:10px 0 14px">${act.map(a=>`<div style="padding:10px 0;border-top:1px solid var(--line)"><b>${esc(who(a))}</b><div class="sm" style="overflow-wrap:anywhere">${esc(a.aviso)}</div></div>`).join('')}</div><button data-a="clr">Limpar todos os avisos</button>`:'<p class="mut" style="margin-top:8px">Nenhum aviso.</p>'}</div></div>`},
+
+ajustes(){return`<div class="box" style="max-width:640px"><h2>Doação</h2><p class="mut" style="margin:6px 0 16px">Link do botão de doação na página Fale com a gente. Sem link, o botão não aparece.</p><label class="fld"><span>Link</span><input id="don" type="url" placeholder="https://paypal.me/seunome" value="${esc(data.fb.donate_url||'')}"></label><button class="p" data-a="don" ${data.fbFail?'disabled':''}>Salvar</button></div>`}
 };
-$('clearAll').onclick=async()=>{try{await rpc('admin_notice2',{p_id:null,p_text:'',p_secs:0});$('sent').textContent='Avisos limpos.'}catch(x){$('sent').textContent='Erro: '+x.message}};
-$('donSave').onclick=async()=>{try{const r=await rpc('admin_set_config',{p_key:'donate_url',p_value:$('don').value.trim()});$('donMsg').textContent=r.ok?'Link salvo.':(r.error==='url'?'O link precisa começar com https://':'Não salvou.')}catch(x){$('donMsg').textContent='Erro: '+x.message}};
-$('refresh').onclick=()=>load().catch(x=>alert(x.message));
-$('out').onclick=()=>{pw='';try{sessionStorage.removeItem('pw')}catch(_){}$('app').hidden=true;$('login').hidden=false;$('pw').value=''};
-async function enter(){
-  $('err').textContent='';pw=$('pw').value;
-  try{await load();try{sessionStorage.setItem('pw',pw)}catch(_){}$('login').hidden=true;$('app').hidden=false}
-  catch(x){$('err').textContent=x.message==='Senha incorreta'?x.message:'Não consegui conectar. Tente de novo.';pw=''}
+
+function devs(){
+  const q=flt.q.toLowerCase().trim(),wk=Date.now()-6048e5;
+  let l=data.aparelhos.filter(a=>(!q||[a.nome,a.codigo,a.aparelho,a.pais].join(' ').toLowerCase().includes(q))&&(!flt.st||(flt.st==='semana'?new Date(a.ultimo_acesso)>wk:a.status===flt.st)));
+  const by={recente:(a,b)=>new Date(b.ultimo_acesso)-new Date(a.ultimo_acesso),uso:(a,b)=>b.minutos-a.minutos,novo:(a,b)=>new Date(b.desde)-new Date(a.desde),nome:(a,b)=>(a.nome||'\uffff').localeCompare(b.nome||'\uffff')};
+  l=l.slice().sort(by[flt.or]);
+  $('devs').innerHTML=l.map(a=>{const o=open===a.id;return`<div class="dev"><button data-open="${esc(a.id)}" aria-expanded="${o}"><span class="nm">${esc(who(a))}</span><span class="cut mut c2">${esc(a.aparelho)}</span><span class="c3"><span class="tag ${cls(a.status)}">${label[a.status]||esc(a.status)}</span></span><span class="mut c4">${ago(a.ultimo_acesso)}</span><span class="ar"></span></button>${o?`<div class="more"><dl>${[['Código',a.codigo],['Versão',a.versao],['País',a.pais],['Idioma',a.idioma],['Fuso',a.fuso],['Desde',fmt(a.desde)],['Último acesso',fmt(a.ultimo_acesso)],['Tempo de uso',dur(a.minutos)],['Aberturas',a.aberturas],['Dias de uso em 14',a.dias_14],['Modo infantil',a.usa_infantil?'Sim':'Não']].map(([k,v])=>`<div><dt>${k}</dt><dd class="num">${esc(v??'')||'?'}</dd></div>`).join('')}</dl><div class="row"><button data-a="nm" data-d="${esc(a.id)}">Mudar nome</button><button data-a="nt" data-d="${esc(a.id)}">Enviar aviso</button>${a.status==='active'?`<button class="d" data-a="st" data-v="blocked" data-d="${esc(a.id)}">Bloquear</button>`:`<button class="p" data-a="st" data-v="active" data-d="${esc(a.id)}">Liberar</button>`}</div></div>`:''}</div>`}).join('')||`<div class="empty">${data.aparelhos.length?'Nenhum aparelho com esse filtro.':'Nenhum aparelho ainda.'}</div>`;
 }
-$('go').onclick=enter;$('pw').addEventListener('keydown',e=>{if(e.key==='Enter')enter()});
+function render(){
+  const n={mensagens:nova(),erros:data.errs.length,aparelhos:reqs().length};
+  $('nav').innerHTML=Object.keys(T).map(k=>`<button data-go="${k}" ${k===tab?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg><span>${T[k]}</span>${n[k]?`<span class="n num">${n[k]}</span>`:''}</button>`).join('');
+  $('ttl').textContent=T[tab];$('stamp').textContent='Atualizado às '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+  $('view').innerHTML=V[tab]();
+  if(tab==='aparelhos'){$('fs').value=flt.st;$('fo').value=flt.or;devs()}
+}
+const dev=id=>data.aparelhos.find(a=>a.id===id);
+const archive=async ids=>{for(const i of ids)await act('admin_feedback_status',{p_feedback:i,p_status:'arquivada'})};
+
+document.addEventListener('input',e=>{const t=e.target;if(t.id==='fq'){flt.q=t.value;devs()}else if(t.id==='fs'){flt.st=t.value;devs()}else if(t.id==='fo'){flt.or=t.value;devs()}else if(t.id==='msg')draft.msg=t.value;else if(t.dataset.draft)draft[t.dataset.draft]=t.value});
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('button');if(!b)return;const s=b.dataset;
+  if(s.go){tab=s.go;render();scrollTo(0,0);return}
+  if(s.only){only=s.only;render();return}
+  if(s.open){open=open===s.open?null:s.open;devs();document.querySelector(`[data-open="${s.open}"]`)?.focus();return}
+  if(!s.a)return;
+  const id=s.d,r=Number(s.r);let done='Salvo.';
+  try{
+    if(s.a==='nt'){tab='avisos';render();$('to').value=id;$('msg').focus();return}
+    if(s.a==='st'){if(s.v==='blocked'&&!await ask({t:'Bloquear '+who(dev(id))+'?',x:'O app para de funcionar nesse aparelho até você liberar de novo.',ok:'Bloquear'}))return;b.disabled=true;await act('admin_set_status',{p_id:id,p_status:s.v});done=s.v==='blocked'?'Aparelho bloqueado.':'Aparelho liberado.'}
+    else if(s.a==='ok'){b.disabled=true;await act('admin_set_status',{p_id:id,p_status:'active'});done='Aparelho liberado.'}
+    else if(s.a==='no'){if(!await ask({t:'Recusar este pedido?',ok:'Recusar'}))return;await act('admin_decline',{p_request:r});done='Pedido recusado.'}
+    else if(s.a==='nm'){const n=await ask({t:'Nome do aparelho',ok:'Salvar',val:dev(id).nome||''});if(n===null)return;await act('admin_set_name',{p_id:id,p_name:n})}
+    else if(s.a==='rp'){const t=(draft[s.r]||'').trim();if(!t){toast('Escreva a resposta primeiro.',1);return}b.disabled=true;await act('admin_reply',{p_feedback:r,p_reply:t,p_to_tv:$('tv'+s.r).checked});delete draft[s.r];done='Resposta enviada.'}
+    else if(s.a==='ar'){b.disabled=true;await archive([r]);done='Mensagem arquivada.'}
+    else if(s.a==='arG'){b.disabled=true;await archive(data.errs[+s.i].items.map(x=>x.id));done='Erro arquivado.'}
+    else if(s.a==='arAll'){const l=data.errs.flatMap(g=>g.items.map(x=>x.id));if(!await ask({t:'Arquivar todos os erros?',x:`${l.length} ${pl(l.length,'relatório sai','relatórios saem')} da lista.`,ok:'Arquivar'}))return;b.disabled=true;await archive(l);done='Erros arquivados.'}
+    else if(s.a==='send'){const t=$('msg').value.trim(),to=$('to').value||null,sec=Number($('secs').value);if(!t){toast('Escreva o texto do aviso.',1);return}if(!to&&!await ask({t:'Enviar para todos?',x:'“'+t+'”\n\nVai aparecer em todos os aparelhos.',ok:'Enviar'}))return;b.disabled=true;await act('admin_notice2',{p_id:to,p_text:t,p_secs:sec});draft.msg='';done='Aviso enviado.'}
+    else if(s.a==='clr'){await act('admin_notice2',{p_id:null,p_text:'',p_secs:0});done='Avisos limpos.'}
+    else if(s.a==='don'){b.disabled=true;await act('admin_set_config',{p_key:'donate_url',p_value:$('don').value.trim()});done='Link salvo.'}
+    toast(done);await load();
+  }catch(x){b.disabled=false;toast(x.code==='url'?'O link precisa começar com https://':'Não deu certo: '+x.message,1)}
+});
+$('refresh').onclick=async()=>{const b=$('refresh');b.disabled=true;try{await load();toast('Atualizado.')}catch(x){toast('Não consegui atualizar. Tente de novo.',1)}b.disabled=false};
+$('out').onclick=()=>{pw='';data=null;tab='inicio';try{sessionStorage.removeItem('pw')}catch(_){}$('view').innerHTML='';$('app').hidden=true;$('login').hidden=false;$('pw').value='';$('pw').focus()};
+async function enter(){
+  $('err').textContent='';pw=$('pw').value;$('go').disabled=true;$('go').textContent='Entrando…';
+  try{await load();try{sessionStorage.setItem('pw',pw)}catch(_){}$('login').hidden=true;$('app').hidden=false}
+  catch(x){$('err').textContent=x.message==='Senha incorreta'?'Senha incorreta.':'Não consegui conectar. Tente de novo.';pw=''}
+  $('go').disabled=false;$('go').textContent='Entrar';
+}
+document.querySelector('#login form').onsubmit=e=>{e.preventDefault();enter()};
 try{const s=sessionStorage.getItem('pw');if(s){$('pw').value=s;enter()}}catch(_){}
 </script>
 </body>

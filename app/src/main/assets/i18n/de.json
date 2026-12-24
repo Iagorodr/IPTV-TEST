@@ -802,5 +802,22 @@
 "Ver {0}: {1} jogos": "{0} ansehen: {1} Spiele",
 "Fora do ar há pouco": "Vor Kurzem nicht auf Sendung",
 "Fonte fora do ar (imagem parada).": "Quelle nicht auf Sendung (Standbild).",
-"Imagem parada: este canal parece fora do ar no provedor.": "Standbild: Dieser Sender ist beim Anbieter offenbar nicht auf Sendung."
+"Imagem parada: este canal parece fora do ar no provedor.": "Standbild: Dieser Sender ist beim Anbieter offenbar nicht auf Sendung.",
+"Não consegui conferir. Veja a internet e tente de novo.": "Prüfung nicht möglich. Prüfe das Internet und versuche es erneut.",
+"Gravação parada. Ela fica em Ajustes, Gravações.": "Aufnahme gestoppt. Sie liegt unter Einstellungen, Aufnahmen.",
+". Veja em Ajustes, Gravações.": ". Zu finden unter Einstellungen, Aufnahmen.",
+"Abrir ajustes da TV": "TV-Einstellungen öffnen",
+"Mostra o conteúdo de todas as listas num catálogo só.": "Zeigt die Inhalte aller Listen in einem Katalog.",
+"Escolha o que quer ver: o resto da lista fica escondido.": "Wähle, was du sehen willst: Der Rest der Liste wird ausgeblendet.",
+"Onde passa": "Wo es läuft",
+"De quais países mostrar as emissoras de cada jogo (até 3). No automático, valem os países dos seus canais.": "Aus welchen Ländern die Sender pro Spiel gezeigt werden (bis zu 3). Automatisch gelten die Länder deiner Sender.",
+"Agora: {0} · tabela de {1}": "Jetzt: {0} · Tabelle vom {1}",
+"Desligado, o app espera na mesma fonte até você trocar.": "Wenn aus, wartet die App auf derselben Quelle, bis du wechselst.",
+"Agora são {0}. Mude só se os jogos aparecerem na hora errada.": "Es ist jetzt {0}. Nur ändern, wenn Spiele eine falsche Uhrzeit zeigen.",
+"Se precisar de ajuda, passe este código a quem te deu o app.": "Wenn du Hilfe brauchst, gib diesen Code der Person, von der du die App hast.",
+"Automático (do aparelho)": "Automatisch (Gerät)",
+"Bruxelas / Paris / Madri": "Brüssel / Paris / Madrid",
+"Lisboa": "Lissabon",
+"Londres": "London",
+"Brasília": "Brasília"
 }

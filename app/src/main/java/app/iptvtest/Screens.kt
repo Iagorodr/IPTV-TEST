@@ -50,6 +50,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.drawscope.clipRect
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.focus.FocusDirection
 import androidx.compose.ui.focus.FocusRequester
@@ -244,8 +245,8 @@ fun LoginScreen(vm: MainViewModel) {
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.Bottom,
             ) {
-                Text(stringResource(R.string.app_name), color = Accent, fontSize = 36.sp, fontWeight = FontWeight.ExtraBold)
-                Spacer(Modifier.height(6.dp))
+                AppWordmark(capDp = 28)
+                Spacer(Modifier.height(16.dp))
                 Text(
                     if (vm.addingList) tr("Adicionar outra lista.\nElas ficam guardadas só nesta TV.") else tr("Entre com a sua lista.\nOs dados ficam guardados só nesta TV."),
                     color = TextMain,
@@ -289,26 +290,34 @@ internal fun fieldColors() = OutlinedTextFieldDefaults.colors(
 // Carregando o catálogo (primeira vez)
 // =========================================================================
 
-/** Só o "D que aponta" (sem selo), em degradê salmão -> vermelho, com a altura das maiúsculas [capDp]. */
+/** O "D que aponta" da marca: metade de cima iluminada, metade de baixo na dobra. Mesmo desenho de tools/brandmark.py. */
+private fun androidx.compose.ui.graphics.drawscope.DrawScope.drawBrandD(left: Float, top: Float, height: Float) {
+    val k = height / 80f
+    fun X(u: Float) = left + (u - 18f) * k
+    fun Y(v: Float) = top + (v - 10f) * k
+    fun at(u: Float, v: Float) = androidx.compose.ui.geometry.Offset(X(u), Y(v))
+    val d = androidx.compose.ui.graphics.Path().apply {
+        fillType = androidx.compose.ui.graphics.PathFillType.EvenOdd
+        moveTo(X(25f), Y(10f)); lineTo(X(50f), Y(10f))
+        cubicTo(X(72f), Y(10f), X(86f), Y(30f), X(91f), Y(50f))
+        cubicTo(X(86f), Y(70f), X(72f), Y(90f), X(50f), Y(90f))
+        lineTo(X(25f), Y(90f)); quadraticBezierTo(X(18f), Y(90f), X(18f), Y(83f))
+        lineTo(X(18f), Y(17f)); quadraticBezierTo(X(18f), Y(10f), X(25f), Y(10f)); close()
+        // miolo em forma de play (vazado)
+        moveTo(X(38f), Y(31f)); quadraticBezierTo(X(35f), Y(29.5f), X(35f), Y(33f))
+        lineTo(X(35f), Y(67f)); quadraticBezierTo(X(35f), Y(70.5f), X(38f), Y(69f))
+        lineTo(X(64f), Y(52f)); quadraticBezierTo(X(66.5f), Y(50f), X(64f), Y(48f)); close()
+    }
+    val light = androidx.compose.ui.graphics.Brush.linearGradient(0f to Color(0xFFFFD3BE), 0.55f to Color(0xFFFF9A7A), 1f to Color(0xFFF4604E), start = at(18f, 10f), end = at(85f, 50f))
+    val fold = androidx.compose.ui.graphics.Brush.linearGradient(listOf(Color(0xFFA5152E), Color(0xFFE23B43)), start = at(18f, 90f), end = at(85f, 50f))
+    clipRect(left = X(10f), top = Y(0f), right = X(100f), bottom = Y(50f)) { drawPath(d, brush = light) }
+    clipRect(left = X(10f), top = Y(50f), right = X(100f), bottom = Y(100f)) { drawPath(d, brush = fold) }
+}
+
+/** Só o D da marca (sem selo), com a altura das maiúsculas [capDp]. */
 @Composable
 fun DMark(capDp: Int, modifier: Modifier = Modifier) {
-    androidx.compose.foundation.Canvas(modifier = modifier.width((capDp * 73f / 80f).dp).height(capDp.dp)) {
-        val k = size.height / 80f
-        fun X(u: Float) = (u - 18f) * k
-        fun Y(v: Float) = (v - 10f) * k
-        val d = androidx.compose.ui.graphics.Path().apply {
-            fillType = androidx.compose.ui.graphics.PathFillType.EvenOdd
-            moveTo(X(25f), Y(10f)); lineTo(X(50f), Y(10f))
-            cubicTo(X(72f), Y(10f), X(86f), Y(30f), X(91f), Y(50f))
-            cubicTo(X(86f), Y(70f), X(72f), Y(90f), X(50f), Y(90f))
-            lineTo(X(25f), Y(90f)); quadraticBezierTo(X(18f), Y(90f), X(18f), Y(83f))
-            lineTo(X(18f), Y(17f)); quadraticBezierTo(X(18f), Y(10f), X(25f), Y(10f)); close()
-            moveTo(X(38f), Y(31f)); quadraticBezierTo(X(35f), Y(29.5f), X(35f), Y(33f))
-            lineTo(X(35f), Y(67f)); quadraticBezierTo(X(35f), Y(70.5f), X(38f), Y(69f))
-            lineTo(X(64f), Y(52f)); quadraticBezierTo(X(66.5f), Y(50f), X(64f), Y(48f)); close()
-        }
-        drawPath(d, brush = androidx.compose.ui.graphics.Brush.linearGradient(listOf(Accent, Red), start = androidx.compose.ui.geometry.Offset(0f, 0f), end = androidx.compose.ui.geometry.Offset(size.width, size.height)))
-    }
+    androidx.compose.foundation.Canvas(modifier = modifier.width((capDp * 73f / 80f).dp).height(capDp.dp)) { drawBrandD(0f, 0f, size.height) }
 }
 
 /**
@@ -320,14 +329,14 @@ fun AppWordmark(capDp: Int, pulse: Float = 1f) {
     val name = stringResource(R.string.app_name)
     val useMark = name.length > 1 && name.endsWith("D", ignoreCase = true)
     val letters = if (useMark) name.dropLast(1) else name
-    // Poppins/padrão: maiúscula ~0,72 do tamanho da fonte
+    // Figtree: maiúscula ~0,72 do tamanho da fonte
     val fs = (capDp / 0.72f)
     val capPx = with(androidx.compose.ui.platform.LocalDensity.current) { capDp.dp.roundToPx() }
     // tudo alinhado pela linha de base das letras: o D fica em pé nela e o PRO encosta no topo das maiúsculas
     Row {
         Text(letters, color = TextMain, fontSize = fs.sp, fontWeight = FontWeight.ExtraBold, letterSpacing = (-1).sp, modifier = Modifier.alignByBaseline())
         if (useMark) {
-            Spacer(Modifier.width((capDp * 0.06f).dp))
+            Spacer(Modifier.width((capDp * 0.13f).dp))
             DMark(capDp, modifier = Modifier.alignBy { it.measuredHeight }.graphicsLayer(scaleX = pulse, scaleY = pulse))
         }
         Spacer(Modifier.width((capDp * 0.3f).dp))
@@ -349,16 +358,14 @@ fun AppWordmark(capDp: Int, pulse: Float = 1f) {
 private class LoadTip(val image: Int, val title: String, val text: String)
 
 /** Link fixo de doação (PayPal). Usado no QR discreto do carregamento e no de Ajustes > Fale com a gente. */
-private const val DONATE_URL = "https://paypal.me/1GROD"
+const val DONATE_URL = "https://paypal.me/1GROD"
 
 private val LOAD_TIPS = listOf(
     LoadTip(R.drawable.load_genres, "Sua lista, organizada", "Filmes, séries e canais se organizam sozinhos por gênero, com visual de Netflix — não importa de onde vem a sua lista."),
     LoadTip(R.drawable.load_unify, "Mais de uma lista? Junte tudo", "Tem mais de uma assinatura? Entre com as duas e o app mostra tudo junto, num catálogo só."),
-    LoadTip(R.drawable.load_feedback, "Novo: Fale com a gente", "Em Ajustes, aponte o celular para o QR code e mande um problema, uma ideia ou um elogio. A resposta aparece aqui na TV."),
-    LoadTip(R.drawable.load_vivid, "Novo: Modo jogo", "No player, toque em Modo jogo: cores mais vivas e mais contraste, ótimo para futebol."),
-    LoadTip(R.drawable.load_langs, "O app no seu idioma", "Português, inglês, espanhol, francês, italiano, alemão ou holandês. Troque quando quiser em Ajustes > Perfil."),
     LoadTip(R.drawable.load_games, "Nunca perca um jogo", "Escolha seus times e ligas: os jogos aparecem no Início, com o dia, a hora e o canal onde passam."),
     LoadTip(R.drawable.load_sources, "Canal travou? A gente troca", "Quando um canal tem várias fontes, o app escolhe a mais estável ou a de melhor imagem (você decide em Ajustes) e troca sozinho se travar."),
+    LoadTip(R.drawable.load_feedback, "Fale com a gente", "Em Ajustes, aponte o celular para o QR code e mande um problema, uma ideia ou um elogio. A resposta aparece aqui na TV."),
 )
 
 @Composable
@@ -390,7 +397,7 @@ fun LoadingScreen(vm: MainViewModel) {
                 return@Column
             }
 
-            // dicas e novidades: uma de cada vez, trocando a cada 10 segundos
+            // dicas e novidades: uma de cada vez, trocando a cada 5 segundos
             var tipIdx by remember { mutableIntStateOf(0) }
             LaunchedEffect(Unit) {
                 while (true) {
@@ -541,44 +548,26 @@ fun LocalCountryChip(vm: MainViewModel, tab: Tab) {
     ChipItem(text = vm.localLabel(tab) + " ▾", selected = cc.isNotEmpty()) { vm.localPickFor = tab }
 }
 
-/**
- * Logo da IPTVROD: o "D que aponta" (a curva do D fecha numa ponta, como um play, e o miolo vazado tem forma de play),
- * num selo com o degradê vinho -> vermelho da marca. Mesmo desenho de tools/brandmark.py (ícone e capa da TV).
- */
+/** Logo do topo do app: o D da marca num selo escuro, igual ao ícone. */
 @Composable
 fun AppLogoMark(sizeDp: Int = 32) {
     androidx.compose.foundation.Canvas(modifier = Modifier.size(sizeDp.dp)) {
         val w = size.minDimension
-        val r = w * 0.24f
+        val r = androidx.compose.ui.geometry.CornerRadius(w * 0.24f, w * 0.24f)
         drawRoundRect(
-            brush = androidx.compose.ui.graphics.Brush.linearGradient(listOf(Wine, Red), start = androidx.compose.ui.geometry.Offset(0f, 0f), end = androidx.compose.ui.geometry.Offset(w, w)),
-            cornerRadius = androidx.compose.ui.geometry.CornerRadius(r, r),
+            brush = androidx.compose.ui.graphics.Brush.radialGradient(listOf(Color(0xFF4A1828), Color(0xFF1A0D14), Color(0xFF09090E)), center = androidx.compose.ui.geometry.Offset(w * 0.26f, w * 0.10f), radius = w * 1.1f),
+            cornerRadius = r,
         )
-        // o D é desenhado numa grade de 100x100 (caixa do D: x 18..91, y 10..90) e centralizado no selo
-        val k = w * 0.0075f
-        fun X(u: Float) = (u - 54.5f) * k + w / 2f
-        fun Y(v: Float) = (v - 50f) * k + w / 2f
-        val d = androidx.compose.ui.graphics.Path().apply {
-            fillType = androidx.compose.ui.graphics.PathFillType.EvenOdd
-            moveTo(X(25f), Y(10f))
-            lineTo(X(50f), Y(10f))
-            cubicTo(X(72f), Y(10f), X(86f), Y(30f), X(91f), Y(50f))
-            cubicTo(X(86f), Y(70f), X(72f), Y(90f), X(50f), Y(90f))
-            lineTo(X(25f), Y(90f))
-            quadraticBezierTo(X(18f), Y(90f), X(18f), Y(83f))
-            lineTo(X(18f), Y(17f))
-            quadraticBezierTo(X(18f), Y(10f), X(25f), Y(10f))
-            close()
-            // miolo em forma de play (vazado)
-            moveTo(X(38f), Y(31f))
-            quadraticBezierTo(X(35f), Y(29.5f), X(35f), Y(33f))
-            lineTo(X(35f), Y(67f))
-            quadraticBezierTo(X(35f), Y(70.5f), X(38f), Y(69f))
-            lineTo(X(64f), Y(52f))
-            quadraticBezierTo(X(66.5f), Y(50f), X(64f), Y(48f))
-            close()
-        }
-        drawPath(d, color = TextMain)
+        val line = 1.dp.toPx()
+        drawRoundRect(
+            color = Color(0x2EFFE2D6),
+            topLeft = androidx.compose.ui.geometry.Offset(line / 2f, line / 2f),
+            size = androidx.compose.ui.geometry.Size(w - line, w - line),
+            cornerRadius = r,
+            style = androidx.compose.ui.graphics.drawscope.Stroke(line),
+        )
+        val h = w * 0.60f
+        drawBrandD((w - h * 73f / 80f) / 2f + w * 0.012f, (w - h) / 2f, h)
     }
 }
 
@@ -652,27 +641,6 @@ private fun NavIcon(selected: Boolean, onClick: () -> Unit, vm: MainViewModel? =
     }
 }
 
-/** O nome do app, que também abre os Ajustes (por isso a engrenagem ao lado). */
-@Composable
-private fun BrandButton(selected: Boolean, onClick: () -> Unit) {
-    FocusBox(
-        shape = RoundedCornerShape(10.dp),
-        focusScale = 1f,
-        onClick = onClick,
-    ) { focused ->
-        Row(
-            modifier = Modifier
-                .background(if (focused) PanelAlt else if (selected) Accent.copy(alpha = 0.20f) else Color.Transparent)
-                .padding(horizontal = 12.dp, vertical = 7.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Text(stringResource(R.string.app_name), color = Accent, fontSize = 19.sp, fontWeight = FontWeight.ExtraBold, maxLines = 1)
-            Spacer(Modifier.width(8.dp))
-            GearIcon(color = if (selected || focused) TextMain else Muted)
-        }
-    }
-}
-
 /** Menu do topo: sem faixa nem linha, solto sobre o fundo em degradê. */
 @Composable
 fun TopNav(vm: MainViewModel) {
@@ -693,7 +661,6 @@ fun TopNav(vm: MainViewModel) {
         NavItem(tr("Séries"), vm.tab == Tab.SERIES, vm) { vm.selectTab(Tab.SERIES, fromNav = true) }
         NavItem(tr("Canais"), vm.tab == Tab.CHANNELS, vm) { vm.selectTab(Tab.CHANNELS, fromNav = true) }
         NavItem(tr("Favoritos"), vm.tab == Tab.LIST, vm) { vm.selectTab(Tab.LIST, fromNav = true) }
-        if (!vm.user.kidsMode) NavItem(tr("Gravações"), vm.tab == Tab.REC, vm) { vm.selectTab(Tab.REC, fromNav = true) }
         Spacer(Modifier.weight(1f))
         // atualizando a lista em segundo plano: só o símbolo girando (o texto apertava o botão do infantil)
         if (vm.refreshing) {
@@ -717,7 +684,6 @@ fun TabScreen(vm: MainViewModel) {
         Tab.SERIES -> LocalShelfTab(vm, Tab.SERIES)
         Tab.CHANNELS -> ChannelsTab(vm)
         Tab.LIST -> FavoritesTab(vm)
-        Tab.REC -> RecordingsTab(vm)
         Tab.SEARCH -> SearchTab(vm)
         Tab.SETTINGS -> SettingsTab(vm)
     }
@@ -1323,558 +1289,6 @@ fun FavoritesTab(vm: MainViewModel) {
                             }
                         }
                     }
-                }
-            }
-        }
-    }
-}
-
-// =========================================================================
-// Ajustes
-// =========================================================================
-
-@Composable
-private fun TimeZoneSettings(vm: MainViewModel) {
-    val rev = AppTz.rev
-    val now = remember(rev) { System.currentTimeMillis() }
-    val clock = remember(rev) { SportsTime.clock(now, java.util.TimeZone.getDefault()) }
-    val chosen = vm.user.tzId
-    Column {
-        Text(tr("Fuso horário"), color = TextMain, fontSize = 19.sp, fontWeight = FontWeight.ExtraBold)
-        Spacer(Modifier.height(4.dp))
-        Text(
-            tr("Os horários dos jogos usam este fuso. Agora, no app: ") + clock + " (" + AppTz.describe() + "). " +
-                tr("Se a hora estiver errada, escolha o seu fuso (ou acerte o fuso nas configurações da TV)."),
-            color = Muted,
-            fontSize = 15.5.sp,
-        )
-        Spacer(Modifier.height(8.dp))
-        LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            items(AppTz.OPTIONS.distinctBy { it.first }, key = { it.first }) { o ->
-                ChipItem(text = o.second, selected = chosen == o.first) { vm.setTimeZone(o.first) }
-            }
-        }
-    }
-}
-
-/** Países da tabela "onde passa": até 3, ou automático (os países que a sua lista realmente tem). */
-@Composable
-private fun BroadcastSettings(vm: MainViewModel) {
-    // a tabela entra como chave: quando ela muda, esta parte da tela se refaz
-    val t = remember(BroadcastStore.rev) { BroadcastStore.table }
-    val manual = vm.user.bcCountries.toList()
-    var msg by remember { mutableStateOf<String?>(null) }
-    var checking by remember { mutableStateOf(false) }
-    Column {
-        Text(tr("Países da busca (onde passa)"), color = TextMain, fontSize = 19.sp, fontWeight = FontWeight.ExtraBold)
-        Spacer(Modifier.height(4.dp))
-        val jogos = if (t.games.isEmpty()) tr("sem jogos confirmados ainda") else t.games.size.toString() + tr(" jogos dos próximos dias")
-        Text(
-            tr("Escolha até 3 países de onde vêm as emissoras de cada jogo. Em \"Automático\" o app usa os países dos canais que você tem ") +
-                tr("(ou os marcados no botão País). Agora: ") + BroadcastStore.countriesLine() +
-                tr(", tabela de ") + t.updatedPretty() + " (" + jogos + tr("). Pesquisada na internet e atualizada toda semana."),
-            color = Muted,
-            fontSize = 15.5.sp,
-        )
-        Spacer(Modifier.height(8.dp))
-        LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp), contentPadding = PaddingValues(vertical = 4.dp)) {
-            item(key = "auto") {
-                ChipItem(text = tr("Automático"), selected = manual.isEmpty()) { vm.setBroadcastCountries(emptyList()) }
-            }
-            items(BroadcastStore.COUNTRIES.distinctBy { it.first }, key = { it.first }) { c ->
-                val on = manual.contains(c.first)
-                ChipItem(text = (if (on) "✓ " else "") + c.second, selected = on) {
-                    val next = if (on) manual - c.first else if (manual.size >= 3) manual else manual + c.first
-                    vm.setBroadcastCountries(next)
-                }
-            }
-        }
-        Spacer(Modifier.height(6.dp))
-        TvButton(text = if (checking) tr("Conferindo...") else tr("Conferir tabelas agora")) {
-            if (!checking) {
-                checking = true
-                vm.recheckBroadcasts { m ->
-                    checking = false
-                    msg = m
-                }
-            }
-        }
-        val m = msg
-        if (m != null) {
-            Spacer(Modifier.height(4.dp))
-            Text(m, color = Muted, fontSize = 14.5.sp)
-        }
-    }
-}
-
-private fun listLabel(a: Account, i: Int): String {
-    val link = if (a.m3u.isNotEmpty()) a.m3u else a.server
-    val host = try {
-        java.net.URI(link).host ?: ""
-    } catch (e: Exception) {
-        ""
-    }
-    val kind = if (a.m3u.isNotEmpty()) "M3U" else tr("Xtream")
-    return tr("Lista {0}  ·  {1}", i + 1, kind) + (if (host.isNotEmpty()) tr("  ·  {0}", host) else "") +
-        (if (a.m3u.isEmpty() && a.user.isNotEmpty()) tr("  ·  {0}", a.user) else "")
-}
-
-@Composable
-private fun SectionTitle(text: String, sub: String? = null) {
-    Text(text, color = TextMain, fontSize = 19.sp, fontWeight = FontWeight.Bold)
-    if (sub != null) {
-        Spacer(Modifier.height(3.dp))
-        Text(sub, color = Muted, fontSize = 14.5.sp)
-    }
-}
-
-/** Ajustes > Listas: as listas guardadas, qual usar (ou juntar todas num só conteúdo), adicionar e remover. */
-@Composable
-private fun ListsSection(vm: MainViewModel) {
-    var confirmRemove by remember { mutableStateOf(-1) }
-    var confirmLogout by remember { mutableStateOf(false) }
-    val lists = vm.lists
-    LazyColumn(
-        modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(end = 40.dp, top = 6.dp, bottom = 30.dp),
-        verticalArrangement = Arrangement.spacedBy(14.dp),
-    ) {
-        item {
-            Column {
-                SectionTitle(
-                    tr("Suas listas"),
-                    tr("Guarde quantas listas quiser. Use uma por vez ou junte todas num só conteúdo."),
-                )
-            }
-        }
-        itemsIndexed(lists, key = { i, a -> "list|$i|" + CatalogCache.accKey(a) }) { i, a ->
-            val inUse = if (vm.mergeLists) true else i == vm.activeList
-            Column {
-                Text(
-                    listLabel(a, i),
-                    color = TextMain,
-                    fontSize = 16.sp,
-                    fontWeight = FontWeight.SemiBold,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
-                )
-                Text(
-                    if (!inUse) tr("Guardada") else if (vm.mergeLists) tr("Incluída no conteúdo junto") else tr("Em uso"),
-                    color = if (inUse) Accent else Muted,
-                    fontSize = 13.5.sp,
-                )
-                if (inUse && !vm.mergeLists && vm.accountInfo.isNotEmpty()) {
-                    Text(vm.accountInfo, color = Muted, fontSize = 13.5.sp, maxLines = 3, overflow = TextOverflow.Ellipsis)
-                }
-                Spacer(Modifier.height(6.dp))
-                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    if (!vm.mergeLists && i != vm.activeList) {
-                        TvButton(text = tr("Usar esta")) { vm.selectList(i) }
-                    }
-                    TvButton(text = if (confirmRemove == i) tr("Confirmar remover?") else tr("Remover")) {
-                        if (confirmRemove == i) {
-                            confirmRemove = -1
-                            vm.removeList(i)
-                        } else {
-                            confirmRemove = i
-                        }
-                    }
-                }
-            }
-        }
-        item {
-            TvButton(text = if (lists.isEmpty()) tr("Adicionar lista") else tr("+ Adicionar outra lista")) { vm.startAddList() }
-        }
-        if (lists.size > 1) {
-            item {
-                Column {
-                    SectionTitle(
-                        tr("Juntar listas"),
-                        tr("Junta os filmes, séries e canais de todas as listas num só conteúdo. Os mesmos títulos viram um cartão ") +
-                            tr("só, e os canais ganham as fontes de todas as listas."),
-                    )
-                    Spacer(Modifier.height(6.dp))
-                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
-                        ChipItem(text = tr("Juntar todas"), selected = vm.mergeLists) { vm.setMerge(true) }
-                        ChipItem(text = tr("Uma por vez"), selected = !vm.mergeLists) { vm.setMerge(false) }
-                    }
-                    if (vm.mergeLists && vm.accountInfo.isNotEmpty()) {
-                        Spacer(Modifier.height(6.dp))
-                        Text(vm.accountInfo, color = Muted, fontSize = 13.5.sp)
-                    }
-                    val counts = if (vm.mergeLists) vm.listChannelCounts() else null
-                    if (counts != null) {
-                        Spacer(Modifier.height(6.dp))
-                        Text(
-                            counts.mapIndexed { i, n -> tr("Lista {0}: {1} canais", i + 1, n) + if (n == 0) " ⚠" else "" }.joinToString("  ·  "),
-                            color = Muted,
-                            fontSize = 13.5.sp,
-                        )
-                    }
-                }
-            }
-        }
-        item {
-            Column {
-                val ctx = androidx.compose.ui.platform.LocalContext.current
-                SectionTitle(tr("Fechar o app ou sair da conta"))
-                Spacer(Modifier.height(6.dp))
-                TvButton(text = tr("Fechar o app")) { quitApp(ctx, vm) }
-                Spacer(Modifier.height(8.dp))
-                TvButton(text = if (confirmLogout) tr("Confirmar? Remove todas as listas") else tr("Remover listas e sair da conta")) {
-                    if (confirmLogout) vm.logout() else confirmLogout = true
-                }
-            }
-        }
-    }
-}
-
-/** Ajustes > País e idioma: para listas com conteúdo de vários países, escolhe o que aparece. */
-@OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
-@Composable
-private fun CountrySection(vm: MainViewModel) {
-    val stats = remember(vm.catalog) { vm.countryStats() }
-    val picked = vm.user.countryFilter.toSet()
-    // lê a versão dos dados para a tela se refazer quando a escolha muda
-    @Suppress("UNUSED_VARIABLE") val rev = vm.dataRev
-    LazyColumn(
-        modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(end = 40.dp, top = 6.dp, bottom = 30.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
-    ) {
-        item {
-            Column {
-                SectionTitle(
-                    tr("País"),
-                    tr("Para listas com conteúdo de vários países. Escolha o que quer ver: o resto fica escondido. ") +
-                        tr("Dentro de Canais, Filmes e Séries ainda dá para escolher um só destes países pelo botão \"País\"."),
-                )
-            }
-        }
-        if (stats.isEmpty()) {
-            item {
-                Text(
-                    if (vm.catalog == null) tr("Catálogo ainda não carregado.") else tr("Esta lista não indica país nas categorias: nada para filtrar."),
-                    color = Muted,
-                    fontSize = 14.5.sp,
-                )
-            }
-        } else {
-            item {
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-                    ChipItem(text = tr("Mostrar tudo"), selected = picked.isEmpty()) { vm.setCountryFilter(emptySet()) }
-                    Text(
-                        if (picked.isEmpty()) tr("Nenhum filtro") else tr("Mostrando: ") + picked.joinToString(", ") { Countries.label(it) },
-                        color = Muted,
-                        fontSize = 13.5.sp,
-                    )
-                }
-            }
-            item {
-                androidx.compose.foundation.layout.FlowRow(
-                    horizontalArrangement = Arrangement.spacedBy(8.dp),
-                    verticalArrangement = Arrangement.spacedBy(8.dp),
-                ) {
-                    for ((code, n) in stats) {
-                        val on = picked.contains(code)
-                        ChipItem(
-                            text = Countries.label(code) + "  ·  " + n.first + tr(" títulos, ") + n.second + tr(" canais"),
-                            selected = on,
-                        ) {
-                            val next = picked.toMutableSet()
-                            if (on) next.remove(code) else next.add(code)
-                            vm.setCountryFilter(next)
-                        }
-                    }
-                }
-            }
-        }
-    }
-}
-
-@Composable
-private fun CatalogSection(vm: MainViewModel) {
-    val cat = vm.catalog
-    Column(modifier = Modifier.padding(top = 6.dp, end = 40.dp)) {
-        SectionTitle(tr("Catálogo"))
-        Spacer(Modifier.height(4.dp))
-        val resumo = if (cat == null) {
-            tr("Ainda não carregado.")
-        } else {
-            tr("{0} filmes · {1} séries · {2} canais · atualizado {3}", cat.movies.size, cat.series.size, cat.channels.size, vm.catalogAgeText())
-        }
-        Text(resumo, color = Muted, fontSize = 14.5.sp)
-        Spacer(Modifier.height(10.dp))
-        TvButton(text = if (vm.refreshing) tr("Atualizando...") else tr("Atualizar catálogo agora")) {
-            if (!vm.refreshing) vm.loadCatalog(force = true)
-        }
-    }
-}
-
-@Composable
-private fun SportsSection(vm: MainViewModel) {
-    LazyColumn(
-        modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(end = 40.dp, top = 6.dp, bottom = 30.dp),
-        verticalArrangement = Arrangement.spacedBy(18.dp),
-    ) {
-        item { FavTeamsSettings(vm) }
-        item { TimeZoneSettings(vm) }
-        item { BroadcastSettings(vm) }
-    }
-}
-
-@Composable
-private fun LiveSection(vm: MainViewModel) {
-    Column(modifier = Modifier.padding(top = 6.dp, end = 40.dp)) {
-        SectionTitle(tr("Canais ao vivo"), tr("Quando um canal tem várias fontes, o app escolhe a melhor para você."))
-        Spacer(Modifier.height(10.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(tr("Priorizar"), color = Muted, fontSize = 15.5.sp)
-            ChipItem(text = tr("Estabilidade"), selected = vm.user.stabilityFirst) { vm.setStabilityFirst(true) }
-            ChipItem(text = tr("Qualidade máxima"), selected = !vm.user.stabilityFirst) { vm.setStabilityFirst(false) }
-        }
-        Spacer(Modifier.height(8.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(tr("Trocar de fonte sozinho se travar"), color = Muted, fontSize = 15.5.sp)
-            ChipItem(text = tr("Sim"), selected = vm.user.autoSwitch) { vm.setAutoSwitch(true) }
-            ChipItem(text = tr("Não"), selected = !vm.user.autoSwitch) { vm.setAutoSwitch(false) }
-        }
-        Spacer(Modifier.height(10.dp))
-        TvButton(text = tr("Apagar notas de estabilidade")) { vm.clearStats() }
-        Spacer(Modifier.height(18.dp))
-        SectionTitle(tr("Voltar no tempo (catch-up)"), tr("Com isso você volta lances no ao vivo e revê jogos de até 24 h."))
-        Spacer(Modifier.height(4.dp))
-        Text(vm.catchupSummary(), color = Muted, fontSize = 14.5.sp)
-    }
-}
-
-/** Um item do menu lateral dos Ajustes: o conteúdo ao lado muda assim que o cursor chega nele. */
-@Composable
-private fun SideItem(text: String, selected: Boolean, onFocus: () -> Unit) {
-    Box(modifier = Modifier.onFocusChanged { if (it.hasFocus) onFocus() }) {
-        FocusBox(
-            shape = RoundedCornerShape(10.dp),
-            focusScale = 1f,
-            onClick = onFocus,
-        ) { focused ->
-            Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .background(if (focused) PanelAlt else if (selected) Accent.copy(alpha = 0.20f) else Color.Transparent)
-                    .padding(horizontal = 14.dp, vertical = 9.dp),
-            ) {
-                Text(
-                    text,
-                    color = if (selected || focused) TextMain else Muted,
-                    fontSize = 16.sp,
-                    fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
-                    maxLines = 1,
-                )
-            }
-        }
-    }
-}
-
-@OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
-@Composable
-private fun ProfileSection(vm: MainViewModel) {
-    var name by rememberSaveable { mutableStateOf(vm.user.profileName) }
-    var lang by rememberSaveable { mutableStateOf(vm.user.profileLang.ifEmpty { detectLang(vm.deviceLang()) }) }
-    var saved by remember { mutableStateOf(false) }
-    LazyColumn(modifier = Modifier.fillMaxSize(), contentPadding = PaddingValues(end = 40.dp, top = 6.dp, bottom = 30.dp)) {
-        item {
-            SectionTitle(tr("Perfil"), tr("Seu nome, idioma e gêneros preferidos."))
-            Spacer(Modifier.height(12.dp))
-            OutlinedTextField(
-                value = name,
-                onValueChange = {
-                    name = it
-                    saved = false
-                },
-                label = { Text(tr("Seu nome")) },
-                singleLine = true,
-                colors = fieldColors(),
-                modifier = Modifier.width(360.dp),
-            )
-            Spacer(Modifier.height(12.dp))
-            Text(tr("Idioma"), color = TextMain, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold)
-            Spacer(Modifier.height(6.dp))
-            androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                for ((tag, label) in APP_LANGS) ChipItem(text = label, selected = lang == tag) {
-                    lang = tag
-                    saved = false
-                }
-            }
-            Spacer(Modifier.height(12.dp))
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                TvButton(text = tr("Salvar"), primary = true) {
-                    if (name.isNotBlank()) {
-                        vm.updateProfile(name, lang)
-                        saved = true
-                    }
-                }
-                if (saved) Text(tr("Salvo."), color = Good, fontSize = 14.5.sp)
-            }
-            Spacer(Modifier.height(20.dp))
-            Text(tr("Gêneros preferidos (até 3)"), color = TextMain, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold)
-            Spacer(Modifier.height(6.dp))
-            GenreChips(vm)
-            Spacer(Modifier.height(20.dp))
-            Text(tr("Times e ligas favoritos"), color = TextMain, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold)
-            Spacer(Modifier.height(6.dp))
-            TvButton(text = tr("Escolher times")) { vm.openPicker() }
-        }
-    }
-}
-
-@Composable
-private fun AboutSection(vm: MainViewModel) {
-    Column(modifier = Modifier.fillMaxSize().padding(end = 40.dp, top = 6.dp)) {
-        SectionTitle(tr("Sobre"), tr("Informações deste aparelho."))
-        Spacer(Modifier.height(16.dp))
-        Text(tr("Código deste aparelho"), color = Muted, fontSize = 14.5.sp)
-        Spacer(Modifier.height(4.dp))
-        Text(vm.deviceCode(), color = TextMain, fontSize = 24.sp, fontWeight = FontWeight.Light, letterSpacing = 4.sp)
-        Spacer(Modifier.height(10.dp))
-        Text(
-            tr("Se precisar de ajuda, passe este código a quem te deu o app. Ele serve só para contar quantos aparelhos usam o app: ") +
-                tr("não envia o link da sua lista, senha nem o que você assiste."),
-            color = Muted,
-            fontSize = 13.5.sp,
-        )
-        Spacer(Modifier.height(14.dp))
-        Text(
-            tr("Capas e sinopses extras: este produto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB."),
-            color = Muted,
-            fontSize = 12.5.sp,
-        )
-        Spacer(Modifier.height(14.dp))
-        Text(tr("Versão instalada: build ") + vm.installedBuild(), color = TextMain, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold)
-        Spacer(Modifier.height(6.dp))
-        TvButton(text = tr("Procurar atualização")) { vm.checkUpdate(manual = true) }
-        val um = vm.updateMsg
-        if (um != null) {
-            Spacer(Modifier.height(6.dp))
-            Text(um, color = Muted, fontSize = 13.5.sp)
-        }
-        Spacer(Modifier.height(28.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(28.dp), verticalAlignment = Alignment.CenterVertically) {
-            QrCode(text = DONATE_URL, modifier = Modifier.size(130.dp))
-            Column(verticalArrangement = Arrangement.spacedBy(6.dp), modifier = Modifier.widthIn(max = 420.dp)) {
-                Text(tr("Apoiar o projeto"), color = Accent, fontSize = 16.5.sp, fontWeight = FontWeight.Bold)
-                Text(tr("Curtiu o app? Aponte o celular aqui e doe pelo PayPal. Qualquer valor ajuda a manter tudo no ar."), color = Muted, fontSize = 14.5.sp)
-            }
-        }
-    }
-}
-
-/** Rótulo mostrado para cada tipo de mensagem do Fale com a gente. */
-private fun feedbackKindLabel(kind: String): String = when (kind) {
-    "problema" -> tr("Problema")
-    "melhoria" -> tr("Melhoria")
-    "elogio" -> tr("Elogio")
-    else -> tr("Outro")
-}
-
-/** "03/11 20:49" na hora do aparelho, a partir de milissegundos UTC. */
-private fun feedbackWhen(ms: Long): String {
-    if (ms <= 0L) return ""
-    val fmt = java.text.SimpleDateFormat("dd/MM HH:mm", java.util.Locale.getDefault())
-    return fmt.format(java.util.Date(ms))
-}
-
-/** Ajustes > Fale com a gente: QR code que abre, no celular, a página para mandar problema, ideia ou elogio, e o
- * histórico do que este aparelho já mandou (com a resposta, se já tiver), para não perder o contexto. */
-@Composable
-private fun FeedbackSection(vm: MainViewModel) {
-    LaunchedEffect(Unit) { vm.loadFeedbackHistory() }
-    LazyColumn(modifier = Modifier.fillMaxSize(), contentPadding = PaddingValues(end = 40.dp, top = 6.dp, bottom = 30.dp)) {
-        item {
-            SectionTitle(tr("Fale com a gente"), tr("Problema, ideia, elogio ou apoio a quem fez o app."))
-            Spacer(Modifier.height(18.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(28.dp), verticalAlignment = Alignment.CenterVertically) {
-                QrCode(text = vm.feedbackUrl(), modifier = Modifier.size(200.dp))
-                Column(verticalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.widthIn(max = 420.dp)) {
-                    Text(tr("1. Aponte a câmera do celular para o QR code."), color = TextMain, fontSize = 16.sp)
-                    Text(tr("2. Escreva sua mensagem e toque em Enviar."), color = TextMain, fontSize = 16.sp)
-                    Text(tr("3. A resposta aparece aqui na TV e na mesma página do celular."), color = TextMain, fontSize = 16.sp)
-                    Spacer(Modifier.height(4.dp))
-                    Text(tr("Código deste aparelho: ") + vm.deviceCode(), color = Muted, fontSize = 14.5.sp, letterSpacing = 1.sp)
-                }
-            }
-            Spacer(Modifier.height(30.dp))
-            Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.width(600.dp)) {
-                Text(tr("Suas mensagens"), color = TextMain, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold)
-                Spacer(Modifier.weight(1f))
-                TvButton(text = tr("Atualizar")) { vm.loadFeedbackHistory() }
-            }
-            Spacer(Modifier.height(10.dp))
-            if (vm.feedbackHistory.isEmpty() && !vm.feedbackHistoryLoading) {
-                Text(tr("Nenhuma mensagem ainda."), color = Muted, fontSize = 14.5.sp)
-            }
-        }
-        items(vm.feedbackHistory) { f ->
-            Column(
-                modifier = Modifier
-                    .padding(bottom = 12.dp)
-                    .width(600.dp)
-                    .clip(RoundedCornerShape(14.dp))
-                    .background(Panel)
-                    .padding(16.dp),
-            ) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(feedbackKindLabel(f.kind), color = Accent, fontSize = 13.5.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
-                    Spacer(Modifier.weight(1f))
-                    Text(feedbackWhen(f.createdAt), color = Muted, fontSize = 13.5.sp)
-                }
-                Spacer(Modifier.height(6.dp))
-                Text(f.message, color = TextMain, fontSize = 15.5.sp)
-                val reply = f.reply
-                if (reply != null) {
-                    Spacer(Modifier.height(10.dp))
-                    Column(
-                        modifier = Modifier
-                            .clip(RoundedCornerShape(10.dp))
-                            .background(Accent.copy(alpha = 0.12f))
-                            .padding(10.dp),
-                    ) {
-                        Text(tr("Resposta") + " · " + feedbackWhen(f.repliedAt), color = Accent, fontSize = 12.5.sp, fontWeight = FontWeight.SemiBold)
-                        Spacer(Modifier.height(4.dp))
-                        Text(reply, color = TextMain, fontSize = 14.5.sp)
-                    }
-                } else {
-                    Spacer(Modifier.height(6.dp))
-                    Text(tr("Aguardando resposta"), color = Muted, fontSize = 13.5.sp)
-                }
-            }
-        }
-    }
-}
-
-@Composable
-fun SettingsTab(vm: MainViewModel) {
-    var section by rememberSaveable { mutableIntStateOf(0) }
-    val names = listOf(tr("Listas"), tr("País"), tr("Catálogo"), tr("Esportes"), tr("Canais ao vivo"), tr("Perfil"), tr("Fale com a gente"), tr("Sobre"))
-    Column(modifier = Modifier.fillMaxSize()) {
-        TopNav(vm)
-        Row(modifier = Modifier.fillMaxSize().padding(start = 40.dp, top = 8.dp)) {
-            Column(
-                modifier = Modifier.width(190.dp).padding(end = 12.dp),
-                verticalArrangement = Arrangement.spacedBy(4.dp),
-            ) {
-                names.forEachIndexed { i, n -> SideItem(n, section == i) { section = i } }
-            }
-            Box(modifier = Modifier.weight(1f).fillMaxHeight()) {
-                when (section) {
-                    0 -> ListsSection(vm)
-                    1 -> CountrySection(vm)
-                    2 -> CatalogSection(vm)
-                    3 -> SportsSection(vm)
-                    4 -> LiveSection(vm)
-                    5 -> ProfileSection(vm)
-                    6 -> FeedbackSection(vm)
-                    else -> AboutSection(vm)
                 }
             }
         }

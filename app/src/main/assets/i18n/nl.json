@@ -802,5 +802,22 @@
 "Ver {0}: {1} jogos": "Bekijk {0}: {1} wedstrijden",
 "Fora do ar há pouco": "Zojuist uit de lucht",
 "Fonte fora do ar (imagem parada).": "Bron uit de lucht (stilstaand beeld).",
-"Imagem parada: este canal parece fora do ar no provedor.": "Stilstaand beeld: dit kanaal lijkt uit de lucht bij de aanbieder."
+"Imagem parada: este canal parece fora do ar no provedor.": "Stilstaand beeld: dit kanaal lijkt uit de lucht bij de aanbieder.",
+"Não consegui conferir. Veja a internet e tente de novo.": "Controleren lukte niet. Kijk of internet werkt en probeer opnieuw.",
+"Gravação parada. Ela fica em Ajustes, Gravações.": "Opname gestopt. Die staat in Instellingen, Opnames.",
+". Veja em Ajustes, Gravações.": ". Te vinden in Instellingen, Opnames.",
+"Abrir ajustes da TV": "Tv-instellingen openen",
+"Mostra o conteúdo de todas as listas num catálogo só.": "Toont de inhoud van alle lijsten in één catalogus.",
+"Escolha o que quer ver: o resto da lista fica escondido.": "Kies wat je wilt zien: de rest van de lijst blijft verborgen.",
+"Onde passa": "Waar te zien",
+"De quais países mostrar as emissoras de cada jogo (até 3). No automático, valem os países dos seus canais.": "Van welke landen de zenders per wedstrijd tonen (maximaal 3). Automatisch gelden de landen van je kanalen.",
+"Agora: {0} · tabela de {1}": "Nu: {0} · tabel van {1}",
+"Desligado, o app espera na mesma fonte até você trocar.": "Staat dit uit, dan wacht de app op dezelfde bron tot je zelf wisselt.",
+"Agora são {0}. Mude só se os jogos aparecerem na hora errada.": "Het is nu {0}. Wijzig dit alleen als wedstrijden een verkeerde tijd tonen.",
+"Se precisar de ajuda, passe este código a quem te deu o app.": "Heb je hulp nodig, geef deze code aan wie je de app gaf.",
+"Automático (do aparelho)": "Automatisch (apparaat)",
+"Bruxelas / Paris / Madri": "Brussel / Parijs / Madrid",
+"Lisboa": "Lissabon",
+"Londres": "Londen",
+"Brasília": "Brasilia"
 }

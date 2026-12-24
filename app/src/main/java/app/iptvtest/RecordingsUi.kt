@@ -65,9 +65,9 @@ private fun lengthText(ms: Long): String {
     return if (m >= 60) "${m / 60} h ${m % 60} min" else tr("{0} min", m)
 }
 
-/** Aba "Gravações": o que está sendo gravado e o que já foi gravado neste aparelho. */
+/** Ajustes > Gravações: o que está sendo gravado e o que já foi gravado neste aparelho. */
 @Composable
-fun RecordingsTab(vm: MainViewModel) {
+fun RecordingsSection(vm: MainViewModel) {
     // atualiza o tamanho enquanto grava
     LaunchedEffect(Unit) {
         while (true) {
@@ -80,22 +80,22 @@ fun RecordingsTab(vm: MainViewModel) {
     var confirmSched by remember { mutableStateOf<String?>(null) }
     var confirmDelete by remember { mutableStateOf<String?>(null) }
     val rowFocus = remember { FocusRequester() }
-    // ao entrar na aba, o foco vai para a gravação em que você estava (ou a primeira)
+    val newFocus = remember { FocusRequester() }
+    // veio de um "Ver gravações" (ou voltou de assistir uma): o foco vai para ela. Só passando pelo menu, não rouba o cursor.
     LaunchedEffect(Unit) {
-        delay(120)
-        if (vm.recs.isNotEmpty()) {
-            if (vm.recs.none { it.id == vm.recFocusId }) vm.recFocusId = vm.recs.first().id
-            delay(60)
-            try {
-                rowFocus.requestFocus()
-            } catch (e: Exception) {
-                // a lista ainda não estava na tela
-            }
+        if (!vm.recArrive) return@LaunchedEffect
+        vm.recArrive = false
+        if (vm.recs.isNotEmpty() && vm.recs.none { it.id == vm.recFocusId }) vm.recFocusId = vm.recs.first().id
+        delay(180)
+        try {
+            (if (vm.recs.isNotEmpty()) rowFocus else newFocus).requestFocus()
+        } catch (e: Exception) {
+            // a lista ainda não estava na tela
         }
     }
     // se a gravação em foco sumiu (apagada), passa o foco para a primeira
     LaunchedEffect(vm.recs.size) {
-        if (vm.recs.isNotEmpty() && vm.recs.none { it.id == vm.recFocusId }) {
+        if (vm.recFocusId != null && vm.recs.isNotEmpty() && vm.recs.none { it.id == vm.recFocusId }) {
             vm.recFocusId = vm.recs.first().id
             delay(120)
             try {
@@ -105,15 +105,14 @@ fun RecordingsTab(vm: MainViewModel) {
         }
     }
     Column(modifier = Modifier.fillMaxSize()) {
-        TopNav(vm)
         LazyColumn(
             modifier = Modifier.fillMaxSize(),
-            contentPadding = PaddingValues(start = 40.dp, end = 44.dp, top = 8.dp, bottom = 40.dp),
+            contentPadding = PaddingValues(end = 44.dp, top = 4.dp, bottom = 40.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             item(key = "__new") {
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                    TvButton(text = tr("+ Agendar gravação"), primary = vm.recs.isEmpty() && vm.scheds.isEmpty()) { vm.recordManual() }
+                    TvButton(text = tr("+ Agendar gravação"), primary = vm.recs.isEmpty() && vm.scheds.isEmpty(), focusRequester = newFocus) { vm.recordManual() }
                     Text(
                         tr("Dica: para um jogo, abra o jogo e aperte OK em \"● Gravar\"."),
                         color = Muted,
@@ -385,7 +384,7 @@ fun RecordingModeScreen(vm: MainViewModel) {
                                 askStop = true
                             }
                         }
-                        TvButton(text = tr("Desligar a TV depois")) {
+                        TvButton(text = tr("Abrir ajustes da TV")) {
                             touch++
                             val i = Intent(Settings.ACTION_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
                             try {
@@ -397,7 +396,7 @@ fun RecordingModeScreen(vm: MainViewModel) {
                     } else {
                         TvButton(text = tr("Ver gravações"), primary = true, focusRequester = first) {
                             vm.exitRecMode()
-                            vm.selectTab(Tab.REC)
+                            vm.openRecordings()
                         }
                         TvButton(text = tr("Voltar ao início")) { vm.exitRecMode() }
                     }

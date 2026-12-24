@@ -70,12 +70,16 @@ object Control {
         "?"
     }
 
+    // emulador dos testes automáticos: não fala com o servidor, para não aparecer no painel como se fosse uma pessoa
+    private val EMULATOR = Build.MODEL.contains("sdk_gphone") || Build.MODEL.contains("AOSP TV on x86") || Build.HARDWARE == "ranchu"
+
     // servidor fora do ar (ou em pausa): espera cada vez mais antes de tentar de novo, para não gastar rede à toa
     @Volatile private var downUntil = 0L
     @Volatile private var fails = 0
 
     /** Chama uma função do servidor. Devolve o JSON da resposta ou null se não deu. [force] ignora a espera. */
     private fun call(fn: String, body: JSONObject, force: Boolean = false): String? {
+        if (EMULATOR) return null
         val now = android.os.SystemClock.elapsedRealtime()
         if (!force && now < downUntil) return null
         return try {

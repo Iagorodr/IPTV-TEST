@@ -802,3 +802,20 @@
 801	Fuera del aire hace poco
 802	Fuente fuera del aire (imagen parada).
 803	Imagen parada: este canal parece estar fuera del aire en el proveedor.
+804	No pude comprobarlo. Revisa internet e inténtalo de nuevo.
+805	Grabación detenida. Está en Ajustes, Grabaciones.
+806	. Míralo en Ajustes, Grabaciones.
+807	Abrir ajustes de la TV
+808	Muestra el contenido de todas las listas en un solo catálogo.
+809	Elige lo que quieres ver: el resto de la lista queda oculto.
+810	Dónde verlo
+811	De qué países mostrar las emisoras de cada partido (hasta 3). En automático, valen los países de tus canales.
+812	Ahora: {0} · tabla del {1}
+813	Si está apagado, la app espera en la misma fuente hasta que cambies.
+814	Ahora son las {0}. Cámbialo solo si los partidos salen con la hora equivocada.
+815	Si necesitas ayuda, da este código a quien te pasó la app.
+816	Automático (del dispositivo)
+817	Bruselas / París / Madrid
+818	Lisboa
+819	Londres
+820	Brasilia

@@ -2,9 +2,12 @@
 O símbolo da marca IPTVROD: o "D que aponta" (a curva do D fecha numa ponta, como um play, e o miolo vazado tem
 forma de play). Usado por make_icon.py e make_banner.py; o mesmo desenho está no app (AppLogoMark, em Screens.kt).
 
+As cores: a metade de cima é iluminada (pêssego -> coral) e a de baixo é a dobra (vinho -> vermelho).
+Quem mudar aqui muda também DMark (Screens.kt), painel/index.html e fale/index.html.
+
 O D é descrito numa grade de 100x100; a caixa dele vai de x 18 a 91 e de y 10 a 90.
 """
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 
 BOX = (18.0, 10.0, 91.0, 90.0)  # x0, y0, x1, y1 do D na grade de 100
 
@@ -66,3 +69,47 @@ def d_mask(height):
     dr.polygon(tr(outline()), fill=255)
     dr.polygon(tr(counter()), fill=0)
     return m
+
+
+TOP = ((255, 211, 190), (255, 154, 122), (244, 96, 78))  # de cima à esquerda até a ponta (posições 0, .55 e 1)
+BOTTOM = ((165, 21, 46), (226, 59, 67))  # de baixo à esquerda até a ponta
+
+
+def lerp(a, b, t):
+    return tuple(int(round(a[i] + (b[i] - a[i]) * t)) for i in range(3))
+
+
+def d_image(height):
+    """O D colorido (RGBA) com `height` px de altura."""
+    ss = 4
+    m = d_mask(height * ss)
+    w, h = max(1, m.width // ss), int(height)
+    x0, y0, x1, y1 = BOX
+    dx, dy = 67.0, 40.0  # do canto (18, 10) até perto da ponta (85, 50)
+    px = []
+    for j in range(h):
+        gy = y0 + (j + 0.5) * (y1 - y0) / h
+        v = gy - y0 if gy < 50 else y1 - gy
+        for i in range(w):
+            u = (i + 0.5) * (x1 - x0) / w
+            t = min(1.0, max(0.0, (u * dx + v * dy) / (dx * dx + dy * dy)))
+            if gy < 50:
+                px.append(lerp(TOP[0], TOP[1], t / 0.55) if t < 0.55 else lerp(TOP[1], TOP[2], (t - 0.55) / 0.45))
+            else:
+                px.append(lerp(BOTTOM[0], BOTTOM[1], t))
+    img = Image.new("RGB", (w, h))
+    img.putdata(px)
+    img.putalpha(m.resize((w, h), Image.LANCZOS))
+    return img
+
+
+def glow(size, center, radius, color, alpha):
+    """Camada RGBA com uma luz redonda e suave."""
+    q = 4  # luz não tem detalhe: desenha pequeno e amplia
+    a = Image.new("L", (size[0] // q, size[1] // q), 0)
+    cx, cy, r = center[0] / q, center[1] / q, radius / q * 0.62
+    ImageDraw.Draw(a).ellipse([cx - r, cy - r, cx + r, cy + r], fill=alpha)
+    a = a.filter(ImageFilter.GaussianBlur(radius / q * 0.30)).resize(size, Image.BICUBIC)
+    out = Image.new("RGBA", size, color + (0,))
+    out.putalpha(a)
+    return out

@@ -802,3 +802,20 @@
 801	Off air a moment ago
 802	Source off air (frozen picture).
 803	Frozen picture: this channel seems to be off air at the provider.
+804	Couldn't check. See if the internet is working and try again.
+805	Recording stopped. It's in Settings, Recordings.
+806	. See it in Settings, Recordings.
+807	Open TV settings
+808	Shows the content of all lists in a single catalog.
+809	Choose what you want to see: the rest of the list stays hidden.
+810	Where to watch
+811	Which countries' broadcasters to show for each game (up to 3). On automatic, it uses the countries of your channels.
+812	Now: {0} · table from {1}
+813	When off, the app waits on the same source until you switch.
+814	It's {0} now. Change this only if games show the wrong time.
+815	If you need help, give this code to whoever gave you the app.
+816	Automatic (device)
+817	Brussels / Paris / Madrid
+818	Lisbon
+819	London
+820	Brasília

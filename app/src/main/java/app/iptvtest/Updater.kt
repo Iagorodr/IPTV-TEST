@@ -40,21 +40,17 @@ object Updater {
         return c
     }
 
-    /** Devolve a versão nova, ou null se já está na última (ou se não deu para conferir). */
+    /** Devolve a versão nova, ou null se já está na última. Sem internet (ou servidor fora), lança exceção: "não sei" não é "está em dia". */
     suspend fun check(ctx: Context): UpdateInfo? = withContext(Dispatchers.IO) {
-        try {
             val c = open(BASE + "version.json?t=" + System.currentTimeMillis())
             try {
-                if (c.responseCode !in 200..299) return@withContext null
+                if (c.responseCode !in 200..299) throw java.io.IOException("http " + c.responseCode)
                 val j = JSONObject(c.inputStream.use { it.readBytes() }.toString(Charsets.UTF_8))
                 val code = j.optInt("code", 0)
                 if (code > installedCode(ctx)) UpdateInfo(code, j.optString("notes")) else null
             } finally {
                 c.disconnect()
             }
-        } catch (e: Exception) {
-            null
-        }
     }
 
     private fun apkFile(ctx: Context): File {

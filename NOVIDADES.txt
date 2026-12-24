@@ -1,3 +1,6 @@
+Ajustes mais simples: cada assunto no seu bloco, e as Gravações agora ficam lá (Ajustes, Gravações).
+Filmes e séries lembram se você prefere a tela preenchida.
+Logo, ícone e cartão da TV novos, no clima escuro do app. As dicas do carregamento agora são 5, com desenhos novos.
 Visual novo para a sala escura: fundo quase preto em todas as telas e menus. O infantil também ficou escuro, com detalhes coloridos.
 Letras novas, maiores e mais fáceis de ler do sofá.
 Lançamentos: sempre na ordem da sua lista, do mais novo para o mais antigo, em qualquer idioma. O resto continua sorteado.

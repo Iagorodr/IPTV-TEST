@@ -802,3 +802,20 @@
 801	Fuori onda poco fa
 802	Fonte fuori onda (immagine ferma).
 803	Immagine ferma: questo canale sembra fuori onda presso il fornitore.
+804	Non sono riuscito a controllare. Verifica internet e riprova.
+805	Registrazione fermata. La trovi in Impostazioni, Registrazioni.
+806	. La trovi in Impostazioni, Registrazioni.
+807	Apri impostazioni TV
+808	Mostra il contenuto di tutte le liste in un solo catalogo.
+809	Scegli cosa vuoi vedere: il resto della lista resta nascosto.
+810	Dove vederla
+811	Di quali paesi mostrare le emittenti di ogni partita (fino a 3). In automatico valgono i paesi dei tuoi canali.
+812	Ora: {0} · tabella del {1}
+813	Se è spento, l'app aspetta sulla stessa fonte finché non cambi tu.
+814	Ora sono le {0}. Cambialo solo se le partite hanno l'orario sbagliato.
+815	Se ti serve aiuto, dai questo codice a chi ti ha passato l'app.
+816	Automatico (dispositivo)
+817	Bruxelles / Parigi / Madrid
+818	Lisbona
+819	Londra
+820	Brasilia

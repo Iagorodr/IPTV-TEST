@@ -123,7 +123,7 @@ fun WelcomeScreen(vm: MainViewModel) {
                 .padding(horizontal = 40.dp, vertical = 22.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Text(stringResource(R.string.app_name), color = TextMain, fontSize = 24.sp, fontWeight = FontWeight.Light, letterSpacing = 8.sp)
+            AppWordmark(capDp = 20)
             Spacer(Modifier.height(14.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
                 for (i in 0..5) {

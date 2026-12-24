@@ -96,7 +96,7 @@ fun TitleScreen(vm: MainViewModel, title: Title) {
         mutableStateOf(resume?.let { r -> title.versions.firstOrNull { it.id == r.versionId }?.cc } ?: "")
     }
     var copyIdx by rememberSaveable(title.key) { mutableIntStateOf(0) }
-    var zoom by rememberSaveable(title.key) { mutableStateOf(resume?.zoom ?: false) }
+    val zoom = false // a tela cheia se escolhe no player, e vale para os próximos
     var season by rememberSaveable(title.key) { mutableIntStateOf(-1) }
 
     val ccs = title.versions.map { it.cc }.distinct()
@@ -360,8 +360,6 @@ fun TitleScreen(vm: MainViewModel, title: Title) {
                                 ) { copyIdx = i }
                             }
                         }
-                        item(key = "t-fit") { ChipItem(text = tr("Tela: ajustar"), selected = !zoom) { zoom = false } }
-                        item(key = "t-fill") { ChipItem(text = tr("Tela: preencher"), selected = zoom) { zoom = true } }
                     }
                     if (chosen != null && chosen.cam) {
                         Spacer(Modifier.height(4.dp))

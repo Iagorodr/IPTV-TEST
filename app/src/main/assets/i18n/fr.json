@@ -802,5 +802,22 @@
 "Ver {0}: {1} jogos": "Voir {0} : {1} matchs",
 "Fora do ar há pouco": "Hors antenne il y a peu",
 "Fonte fora do ar (imagem parada).": "Source hors antenne (image figée).",
-"Imagem parada: este canal parece fora do ar no provedor.": "Image figée : cette chaîne semble hors antenne chez le fournisseur."
+"Imagem parada: este canal parece fora do ar no provedor.": "Image figée : cette chaîne semble hors antenne chez le fournisseur.",
+"Não consegui conferir. Veja a internet e tente de novo.": "Impossible de vérifier. Vérifiez internet et réessayez.",
+"Gravação parada. Ela fica em Ajustes, Gravações.": "Enregistrement arrêté. Il se trouve dans Réglages, Enregistrements.",
+". Veja em Ajustes, Gravações.": ". À voir dans Réglages, Enregistrements.",
+"Abrir ajustes da TV": "Ouvrir les réglages de la TV",
+"Mostra o conteúdo de todas as listas num catálogo só.": "Affiche le contenu de toutes les listes dans un seul catalogue.",
+"Escolha o que quer ver: o resto da lista fica escondido.": "Choisissez ce que vous voulez voir : le reste de la liste est masqué.",
+"Onde passa": "Où regarder",
+"De quais países mostrar as emissoras de cada jogo (até 3). No automático, valem os países dos seus canais.": "De quels pays afficher les diffuseurs de chaque match (3 maximum). En automatique, ce sont les pays de vos chaînes.",
+"Agora: {0} · tabela de {1}": "Actuellement : {0} · tableau du {1}",
+"Desligado, o app espera na mesma fonte até você trocar.": "Désactivé, l'app attend sur la même source jusqu'à ce que vous changiez.",
+"Agora são {0}. Mude só se os jogos aparecerem na hora errada.": "Il est {0}. À changer seulement si les matchs affichent une mauvaise heure.",
+"Se precisar de ajuda, passe este código a quem te deu o app.": "Si vous avez besoin d'aide, donnez ce code à la personne qui vous a passé l'app.",
+"Automático (do aparelho)": "Automatique (appareil)",
+"Bruxelas / Paris / Madri": "Bruxelles / Paris / Madrid",
+"Lisboa": "Lisbonne",
+"Londres": "Londres",
+"Brasília": "Brasilia"
 }

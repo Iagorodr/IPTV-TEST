@@ -802,3 +802,20 @@
 801	Zojuist uit de lucht
 802	Bron uit de lucht (stilstaand beeld).
 803	Stilstaand beeld: dit kanaal lijkt uit de lucht bij de aanbieder.
+804	Controleren lukte niet. Kijk of internet werkt en probeer opnieuw.
+805	Opname gestopt. Die staat in Instellingen, Opnames.
+806	. Te vinden in Instellingen, Opnames.
+807	Tv-instellingen openen
+808	Toont de inhoud van alle lijsten in één catalogus.
+809	Kies wat je wilt zien: de rest van de lijst blijft verborgen.
+810	Waar te zien
+811	Van welke landen de zenders per wedstrijd tonen (maximaal 3). Automatisch gelden de landen van je kanalen.
+812	Nu: {0} · tabel van {1}
+813	Staat dit uit, dan wacht de app op dezelfde bron tot je zelf wisselt.
+814	Het is nu {0}. Wijzig dit alleen als wedstrijden een verkeerde tijd tonen.
+815	Heb je hulp nodig, geef deze code aan wie je de app gaf.
+816	Automatisch (apparaat)
+817	Brussel / Parijs / Madrid
+818	Lissabon
+819	Londen
+820	Brasilia
