@@ -2,7 +2,7 @@
 <resources>
     <style name="Theme.IptvTest" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@drawable/splash_bg</item>
-        <item name="android:statusBarColor">#161E2F</item>
-        <item name="android:navigationBarColor">#161E2F</item>
+        <item name="android:statusBarColor">#07090E</item>
+        <item name="android:navigationBarColor">#07090E</item>
     </style>
 </resources>

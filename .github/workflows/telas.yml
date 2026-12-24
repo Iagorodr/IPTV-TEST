@@ -24,8 +24,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.10.2"
-      - name: Compilar (debug)
-        run: gradle :app:assembleDebug --no-daemon
+      - name: Compilar (debug e release)
+        run: gradle :app:assembleDebug :app:assembleRelease --no-daemon
       - name: Liberar acesso ao KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules

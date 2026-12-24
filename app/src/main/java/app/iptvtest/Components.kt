@@ -119,7 +119,7 @@ fun TvButton(
             modifier = Modifier
                 .then(if (minWidth != null) Modifier.widthIn(min = minWidth) else Modifier)
                 .background(
-                    if (primary) Brush.horizontalGradient(listOf(Color(0xFFD02338), Color(0xFF9E1626)))
+                    if (primary) Brush.horizontalGradient(listOf(Color(0xFFB81D30), Color(0xFF851220)))
                     else Brush.horizontalGradient(
                         listOf(if (focused || selected) PanelAlt else Panel, if (focused || selected) PanelAlt else Panel.copy(alpha = 0.8f)),
                     ),
@@ -206,7 +206,7 @@ fun RoundIconButton(onClick: () -> Unit, modifier: Modifier = Modifier, icon: @C
         Box(
             modifier = Modifier
                 .size(34.dp)
-                .background(if (focused) PanelAlt else Color(0x33FFF3EC)),
+                .background(if (focused) PanelAlt else Color(0x1FFFF3EC)),
             contentAlignment = Alignment.Center,
         ) {
             icon(TextMain)
@@ -289,7 +289,7 @@ fun TitlePoster(
                 modifier = Modifier
                     .fillMaxWidth()
                     .aspectRatio(2f / 3f)
-                    .background(PanelAlt),
+                    .background(Brush.verticalGradient(listOf(PanelAlt, Panel))),
                 contentAlignment = Alignment.Center,
             ) {
                 val tm by rememberTmdb(title, needed = title.image == null)
@@ -315,7 +315,7 @@ fun TitlePoster(
                             .align(Alignment.TopEnd)
                             .padding(6.dp)
                             .clip(RoundedCornerShape(6.dp))
-                            .background(Color(0xCC161E2F))
+                            .background(glass(0.82f))
                             .padding(horizontal = 6.dp, vertical = 2.dp),
                     ) {
                         Text("4K", color = Accent, fontSize = 11.sp, fontWeight = FontWeight.ExtraBold)
@@ -380,6 +380,20 @@ fun SeeAllTile(total: Int, modifier: Modifier = Modifier, onClick: () -> Unit) {
     }
 }
 
+/** Nome da prateleira. No infantil cada uma ganha a sua cor (bolinha + texto), para a criança reconhecer pela cor. */
+@Composable
+private fun ShelfTitle(name: String) {
+    val kid = KidsTheme.on
+    val c = KidColors[Math.floorMod(name.hashCode(), KidColors.size)]
+    Row(modifier = Modifier.padding(horizontal = 40.dp), verticalAlignment = Alignment.CenterVertically) {
+        if (kid) {
+            Box(Modifier.size(10.dp).background(c, CircleShape))
+            Spacer(Modifier.width(8.dp))
+        }
+        Text(tr(name), color = if (kid) c else TextMain, fontSize = 17.sp, fontWeight = FontWeight.Bold)
+    }
+}
+
 @Composable
 fun ShelfRow(
     shelf: Shelf,
@@ -388,13 +402,7 @@ fun ShelfRow(
     modifier: Modifier = Modifier,
 ) {
     Column(modifier = modifier) {
-        Text(
-            text = tr(shelf.name),
-            color = TextMain,
-            fontSize = 17.sp,
-            fontWeight = FontWeight.Bold,
-            modifier = Modifier.padding(horizontal = 40.dp),
-        )
+        ShelfTitle(shelf.name)
         Spacer(Modifier.height(2.dp))
         LazyRow(
             contentPadding = PaddingValues(horizontal = 40.dp, vertical = 6.dp),
@@ -430,13 +438,7 @@ fun ContinueRow(
     modifier: Modifier = Modifier,
 ) {
     Column(modifier = modifier) {
-        Text(
-            text = tr("Continuar assistindo"),
-            color = TextMain,
-            fontSize = 17.sp,
-            fontWeight = FontWeight.Bold,
-            modifier = Modifier.padding(horizontal = 40.dp),
-        )
+        ShelfTitle(tr("Continuar assistindo"))
         Spacer(Modifier.height(2.dp))
         LazyRow(
             contentPadding = PaddingValues(horizontal = 40.dp, vertical = 6.dp),
@@ -519,7 +521,7 @@ fun ChannelTile(
                         .align(Alignment.TopEnd)
                         .padding(6.dp)
                         .clip(RoundedCornerShape(10.dp))
-                        .background(Color(0xCC161E2F))
+                        .background(glass(0.82f))
                         .padding(horizontal = 8.dp, vertical = 3.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {

@@ -89,7 +89,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         if (on) checkControl(false)
     }
 
-    private fun checkControl(newSession: Boolean) {
+    private fun checkControl(newSession: Boolean, force: Boolean = false) {
         viewModelScope.launch {
             val r = Control.ping(
                 appCtx,
@@ -98,8 +98,10 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 lang = user.profileLang,
                 tz = user.tzId.ifEmpty { java.util.TimeZone.getDefault().id },
                 kids = user.kidsMode,
+                force = force,
             ) ?: return@launch
             applyReply(r)
+            Reports.flush(appCtx)
         }
     }
 
@@ -180,7 +182,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         notice = null
     }
 
-    fun retryControl() = checkControl(false)
+    fun retryControl() = checkControl(false, force = true)
 
     fun deviceCode(): String = Control.shortCode(appCtx)
 
@@ -207,9 +209,6 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         private set
     var loadMsg by mutableStateOf<String?>(null)
 
-    /** Motivo do último fechamento inesperado (mostrado uma vez). */
-    var lastCrash by mutableStateOf<String?>(null)
-
     /** Etapa atual (1..LOAD_STEPS) do carregamento do catálogo; 0 = parado. */
     var loadStep by mutableIntStateOf(0)
         private set
@@ -224,6 +223,32 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         private set
     var loadError by mutableStateOf<String?>(null)
         private set
+
+    private fun say(text: String) {
+        listNotice = text
+        viewModelScope.launch {
+            delay(9_000L)
+            if (listNotice == text) listNotice = null
+        }
+    }
+
+    /** Falha de lista: vai sozinha para o suporte, com o que o provedor respondeu. */
+    private fun reportList(what: String, e: Throwable?) {
+        val rt = Runtime.getRuntime()
+        val tx = StringBuilder("LISTA COM PROBLEMA: ").append(what).append('\n')
+        var c = e
+        var depth = 0
+        while (c != null && depth < 3) {
+            tx.append("  causa: ").append(c.javaClass.simpleName).append(": ").append((c.message ?: "").take(200)).append('\n')
+            c = c.cause
+            depth++
+        }
+        val cat = catalog
+        tx.append("listas=").append(effectiveLists().size).append(" etapa=").append(loadStep).append(" itens=").append(LoadCounter.items)
+        tx.append(" na-tela=").append(if (cat == null) "nada" else "" + cat.movies.size + "/" + cat.series.size + "/" + cat.channels.size)
+        tx.append(" memoria=").append((rt.totalMemory() - rt.freeMemory()) / 1048576).append('/').append(rt.maxMemory() / 1048576).append("MB")
+        viewModelScope.launch { Reports.add(appCtx, "lista|" + what + "|" + (e?.javaClass?.simpleName ?: ""), tx.toString()) }
+    }
     var refreshing by mutableStateOf(false)
         private set
     var homeShelves by mutableStateOf<List<Shelf>>(emptyList())
@@ -325,7 +350,21 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     init {
         Tmdb.init(app)
         try { Subs.cleanup(app) } catch (e: Exception) { }
-        lastCrash = CrashLog.take(app)
+        StreamGate.load(app)
+        // caiu duas vezes seguidas logo ao abrir: o catálogo guardado pode estar estragado; apaga e baixa de novo
+        if (CrashLog.looping(app)) CatalogCache.clear(appCtx)
+        // o que deu errado da última vez vai sozinho para o suporte (e espera no aparelho se o servidor estiver fora)
+        val crash = CrashLog.take(app)
+        viewModelScope.launch {
+            if (crash != null) {
+                Reports.add(app, "crash|" + crash.substringAfter('\n').take(400), "O APP FECHOU SOZINHO\n" + crash)
+                delay(5_000L)
+                say(tr("O app fechou sozinho da última vez. O motivo já foi guardado para o suporte."))
+            }
+            Reports.collectExits(app)
+            delay(20_000L)
+            Reports.flush(app)
+        }
         AppTz.apply(user.tzId)
         I18n.apply(app, user.profileLang.ifEmpty { detectLang(deviceLang()) })
         favTeams = user.favTeams.toList()
@@ -687,6 +726,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 if (!incomplete && looksBroken(fresh, catalog)) incomplete = true
                 val prev = catalog
                 val usedCopy = merged?.stale?.entries?.minByOrNull { it.key }
+                merged?.failures?.entries?.forEach { reportList("lista " + (it.key + 1) + " nao respondeu", it.value) }
                 if (incomplete || looksBroken(fresh, prev)) {
                     if (prev != null) {
                         // não troca uma lista boa por uma incompleta (e não grava no cache)
@@ -743,9 +783,14 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {
-                if (catalog == null) loadError = friendly(e)
+                reportList("nao carregou", e)
+                if (catalog == null) {
+                    loadError = friendly(e)
+                    scheduleHeal()
+                }
             } catch (e: OutOfMemoryError) {
                 if (catalog == null) loadError = friendly(e)
+                reportList("faltou memoria", e)
             } finally {
                 loadMsg = null
                 refreshing = false
@@ -1291,7 +1336,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             title = ch.name,
             url = "",
             isLive = true,
-            live = LiveInfo(ch, { s -> a.streamUrl(Kind.LIVE, s.id, "m3u8") }, { s, st, m -> a.timeshiftUrls(s.id, st, m) }, null, { a.liveStatus() }),
+            live = LiveInfo(ch, { s -> StreamGate.url(a.streamUrl(Kind.LIVE, s.id, "m3u8")) }, { s, st, m -> a.timeshiftUrls(s.id, st, m) }, null, { a.liveStatus() }),
         )
     }
 
@@ -1327,7 +1372,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             title = g.home.short + " x " + g.away.short + " · " + real.name,
             url = "",
             isLive = true,
-            live = LiveInfo(real, { s -> a.streamUrl(Kind.LIVE, s.id, "m3u8") }, { s, st, m -> a.timeshiftUrls(s.id, st, m) }, brand, { a.liveStatus() }),
+            live = LiveInfo(real, { s -> StreamGate.url(a.streamUrl(Kind.LIVE, s.id, "m3u8")) }, { s, st, m -> a.timeshiftUrls(s.id, st, m) }, brand, { a.liveStatus() }),
             catchupStartMs = g.startMs - 5L * 60_000L,
         )
     }
@@ -1359,7 +1404,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             title = brand.name + " · " + v.label,
             url = "",
             isLive = true,
-            live = LiveInfo(v.channel, { s -> a.streamUrl(Kind.LIVE, s.id, "m3u8") }, { s, st, m -> a.timeshiftUrls(s.id, st, m) }, brand, { a.liveStatus() }),
+            live = LiveInfo(v.channel, { s -> StreamGate.url(a.streamUrl(Kind.LIVE, s.id, "m3u8")) }, { s, st, m -> a.timeshiftUrls(s.id, st, m) }, brand, { a.liveStatus() }),
         )
     }
 
@@ -1370,7 +1415,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     fun previewLive(ch: Channel): LiveInfo? {
         if (dataRev < 0) return null
         val a = api ?: return null
-        val urlOf: (Source) -> String = { s -> a.streamUrl(Kind.LIVE, s.id, "m3u8") }
+        val urlOf: (Source) -> String = { s -> StreamGate.url(a.streamUrl(Kind.LIVE, s.id, "m3u8")) }
         if (ch.isBrand) {
             val v = Brands.variantFor(ch, user.lastVariantOf(ch.key))
             return LiveInfo(v.channel, urlOf, null, ch)
@@ -1552,7 +1597,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     /** Endereços das melhores fontes do canal, prontos para o serviço gravar. */
     private fun urlsFor(ch: Channel): List<String> {
         val a = api ?: return emptyList()
-        return user.rank(ch).take(3).map { a.streamUrl(Kind.LIVE, it.id, "m3u8") }
+        return user.rank(ch).take(3).map { StreamGate.url(a.streamUrl(Kind.LIVE, it.id, "m3u8")) }
     }
 
     private fun beginPick(label: String, make: (Channel, Channel) -> SchedInit) {

@@ -26,11 +26,23 @@ object CrashLog {
                     depth++
                 }
                 file(app).writeText(sb.toString())
+                val p = app.getSharedPreferences("iptv_crash", Context.MODE_PRIVATE)
+                p.edit().putLong("before", p.getLong("last", 0L)).putLong("last", System.currentTimeMillis()).commit()
             } catch (x: Throwable) {
                 // não atrapalha o fechamento
             }
             prev?.uncaughtException(t, e)
         }
+    }
+
+    /** As duas últimas quedas foram há pouco e quase juntas (o app não consegue nem abrir)? Só responde "sim" uma vez. */
+    fun looping(ctx: Context): Boolean {
+        val p = ctx.getSharedPreferences("iptv_crash", Context.MODE_PRIVATE)
+        val last = p.getLong("last", 0L)
+        val before = p.getLong("before", 0L)
+        val yes = before > 0L && last - before in 0..180_000L && System.currentTimeMillis() - last in 0..180_000L
+        if (yes) p.edit().clear().apply()
+        return yes
     }
 
     /** O último motivo guardado (e apaga), ou null. */

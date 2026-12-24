@@ -794,5 +794,8 @@
 "Conta {0} • vence {1} • telas em uso: {2} de {3}": "Konto {0} • läuft ab am {1} • Bildschirme in Nutzung: {2} von {3}",
 "O servidor recusou este canal. Testando outras identificações do app...": "Der Server hat diesen Sender abgelehnt. Teste andere Kennungen der App...",
 "Troquei a identificação do app e reabri o canal.": "Ich habe die Kennung der App geändert und den Sender neu geöffnet.",
-"O servidor do provedor recusou este canal: ele manda para um endereço de bloqueio ({0}). Isso vem do provedor da lista, não do app; peça a ele para liberar a conta ou o canal.": "Der Server des Anbieters hat diesen Sender abgelehnt: Er leitet auf eine Sperradresse um ({0}). Das kommt vom Anbieter der Liste, nicht von der App; bitte ihn, das Konto oder den Sender freizuschalten."
+"O servidor do provedor recusou este canal: ele manda para um endereço de bloqueio ({0}). Isso vem do provedor da lista, não do app; peça a ele para liberar a conta ou o canal.": "Der Server des Anbieters hat diesen Sender abgelehnt: Er leitet auf eine Sperradresse um ({0}). Das kommt vom Anbieter der Liste, nicht von der App; bitte ihn, das Konto oder den Sender freizuschalten.",
+"O app fechou sozinho da última vez. O motivo já foi guardado para o suporte.": "Die App wurde beim letzten Mal von selbst beendet. Der Grund ist für den Support gespeichert.",
+"A conexão caiu. Tentando de novo do mesmo ponto ({0} de 5)...": "Verbindung unterbrochen. Neuer Versuch an derselben Stelle ({0} von 5)...",
+"O som deste vídeo está num formato que este aparelho não toca. Tente outra versão, se houver.": "Der Ton dieses Videos hat ein Format, das dieses Gerät nicht abspielt. Versuche eine andere Version, falls vorhanden."
 }

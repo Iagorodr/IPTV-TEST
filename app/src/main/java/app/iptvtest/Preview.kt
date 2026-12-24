@@ -41,13 +41,13 @@ import androidx.lifecycle.LifecycleOwner
 import androidx.media3.common.MediaItem
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
-import androidx.media3.datasource.DefaultHttpDataSource
 import androidx.media3.exoplayer.DefaultLoadControl
 import androidx.media3.exoplayer.DefaultRenderersFactory
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
 import androidx.media3.ui.AspectRatioFrameLayout
 import androidx.media3.ui.PlayerView
+import kotlinx.coroutines.launch
 
 private fun Context.findOwner(): LifecycleOwner? {
     var c: Context? = this
@@ -78,6 +78,7 @@ fun ChannelPreview(
     onCurrent: (Source?) -> Unit,
 ) {
     val context = LocalContext.current
+    val scope = androidx.compose.runtime.rememberCoroutineScope()
     val liveNow by rememberUpdatedState(live)
     val wantedNow by rememberUpdatedState(wantedSource)
     var current by remember { mutableStateOf<Source?>(null) }
@@ -86,11 +87,7 @@ fun ChannelPreview(
     var error by remember { mutableStateOf<String?>(null) }
 
     val exo = remember {
-        val http = DefaultHttpDataSource.Factory()
-            .setUserAgent(STREAM_UA ?: USER_AGENT)
-            .setAllowCrossProtocolRedirects(true)
-            .setConnectTimeoutMs(10_000)
-            .setReadTimeoutMs(12_000)
+        val http = StreamGate.http(10_000, 12_000)
         // reserva menor que a do player: é só uma espiada, e abre mais rápido
         val load = DefaultLoadControl.Builder()
             .setBufferDurationsMs(6_000, 24_000, 1_500, 3_000)
@@ -143,6 +140,24 @@ fun ChannelPreview(
                 if (e.errorCode == PlaybackException.ERROR_CODE_BEHIND_LIVE_WINDOW) {
                     exo.seekToDefaultPosition()
                     exo.prepare()
+                    return
+                }
+                // servidor recusou: testa uma vez o jeito certo de pedir e reabre a mesma fonte
+                val src = current
+                val u = exo.currentMediaItem?.localConfiguration?.uri?.toString()
+                if (src != null && u != null && StreamGate.refused(httpCodeOf(e), e) && StreamGate.mayProbe(u)) {
+                    buffering = true
+                    exo.stop()
+                    scope.launch {
+                        val (ok, txt) = StreamGate.probe(context, u)
+                        Reports.add(context, "gate|" + scrubUrls(u), "CANAL RECUSADO (mini tela): " + src.label + (if (ok) " ABRIU\n" else " nenhuma abriu\n") + txt)
+                        if (current == src) {
+                            if (ok) play(src) else {
+                                buffering = false
+                                error = tr("Esta fonte não abriu.\nEscolha outra em FONTES ou aperte OK para abrir em tela cheia.")
+                            }
+                        }
+                    }
                     return
                 }
                 // sem varrer as outras fontes: avisa, e a pessoa escolhe outra ou abre em tela cheia
@@ -206,7 +221,7 @@ fun ChannelPreview(
     }
     LaunchedEffect(current) { onCurrent(current) }
 
-    Box(modifier = modifier.clip(RoundedCornerShape(16.dp)).background(Color(0xFF0E1422))) {
+    Box(modifier = modifier.clip(RoundedCornerShape(16.dp)).background(Color(0xFF05070B))) {
         if (live == null) {
             SunBackdrop(modifier = Modifier.fillMaxSize(), sunX = 0.5f, sunY = 0.42f, sunR = 0.16f)
             Text(
@@ -277,7 +292,7 @@ fun ChannelPreview(
                         .align(Alignment.BottomEnd)
                         .padding(10.dp)
                         .clip(RoundedCornerShape(6.dp))
-                        .background(Color(0xCC161E2F))
+                        .background(glass(0.82f))
                         .padding(horizontal = 6.dp, vertical = 2.dp),
                 )
             }

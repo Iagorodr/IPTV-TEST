@@ -173,7 +173,7 @@ fun GameCard(
     ) { focused ->
         Column(
             modifier = Modifier
-                .background(if (focused) PanelAlt else if (fav) Color(0xFF30263F) else Panel)
+                .background(if (focused) PanelAlt else if (fav) AccentDark.copy(alpha = 0.55f) else Panel)
                 .then(if (fav) Modifier.border(2.dp, Accent, RoundedCornerShape(14.dp)) else Modifier)
                 .padding(horizontal = 12.dp, vertical = 9.dp),
         ) {
@@ -335,7 +335,7 @@ fun GamesStrip(vm: MainViewModel, now: Long) {
     val noPicks = vm.favTeams.isEmpty() && vm.favLeagues.isEmpty()
     val shown = if (noPicks) emptyList() else vm.stripGames(now)
     val events = vm.sportEvents
-    val lineColor = Color(0x22FFF3EC)
+    val lineColor = Color(0x1AFFF3EC)
     Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 40.dp)) {
         Box(modifier = Modifier.fillMaxWidth().height(1.dp).background(lineColor))
         Row(modifier = Modifier.fillMaxWidth().padding(vertical = 3.dp), verticalAlignment = Alignment.CenterVertically) {

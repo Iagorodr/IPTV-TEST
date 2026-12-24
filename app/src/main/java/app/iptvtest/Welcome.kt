@@ -236,7 +236,7 @@ fun WelcomeScreen(vm: MainViewModel) {
                                 modifier = Modifier
                                     .width(560.dp)
                                     .clip(RoundedCornerShape(22.dp))
-                                    .background(Color(0xE6161E2F))
+                                    .background(glass(0.92f))
                                     .padding(24.dp),
                                 horizontalAlignment = Alignment.CenterHorizontally,
                             ) {

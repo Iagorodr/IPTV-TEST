@@ -43,8 +43,11 @@ android {
 
     buildTypes {
         release {
-            isMinifyEnabled = false
-            isShrinkResources = false
+            // R8: tira o que não é usado e otimiza o resto (telas mais lisas em caixinhas fracas, APK menor).
+            // Sem embaralhar nomes: os relatórios de erro continuam legíveis.
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             signingConfig = signingConfigs.getByName("shared")
         }
         debug {

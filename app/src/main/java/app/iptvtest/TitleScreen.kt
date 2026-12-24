@@ -292,7 +292,7 @@ fun TitleScreen(vm: MainViewModel, title: Title) {
                             Box(
                                 modifier = Modifier
                                     .size(42.dp)
-                                    .background(if (focused) PanelAlt else Color(0x33FFF3EC)),
+                                    .background(if (focused) PanelAlt else Color(0x1FFFF3EC)),
                                 contentAlignment = Alignment.Center,
                             ) {
                                 Text(
@@ -427,9 +427,9 @@ fun TitleScreen(vm: MainViewModel, title: Title) {
 }
 
 private val EP_GRADIENTS = listOf(
-    listOf(Color(0xFF34415F), Color(0xFF1F2A44)),
-    listOf(Color(0xFF541A2E), Color(0xFF2A1626)),
-    listOf(Color(0xFF3A3558), Color(0xFF5A2038)),
+    listOf(Color(0xFF1C2536), Color(0xFF0F141F)),
+    listOf(Color(0xFF35121F), Color(0xFF170B12)),
+    listOf(Color(0xFF211D38), Color(0xFF331424)),
 )
 
 /** Cartão de episódio: faixa colorida com o número, e o título embaixo. O episódio onde parou fica em salmão com a barra de progresso. */
@@ -453,7 +453,7 @@ private fun EpisodeCard(ep: Episode, resumeHere: Boolean, progress: Float?, onCl
                         .align(Alignment.TopStart)
                         .padding(8.dp)
                         .clip(RoundedCornerShape(8.dp))
-                        .background(Color(0x99161E2F))
+                        .background(glass(0.62f))
                         .padding(horizontal = 8.dp, vertical = 2.dp),
                 )
                 if (progress != null) {

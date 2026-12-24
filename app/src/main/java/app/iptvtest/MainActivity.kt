@@ -287,7 +287,7 @@ fun App(vm: MainViewModel = viewModel()) {
         }
     }
 
-    Surface(modifier = Modifier.fillMaxSize().background(AppBackground), color = Color.Transparent, contentColor = TextMain) {
+    Surface(modifier = Modifier.fillMaxSize().background(AppBackground).kidsDecor(), color = Color.Transparent, contentColor = TextMain) {
         when {
             vm.blocked -> BlockedScreen(vm)
             vm.recMode != null -> RecordingModeScreen(vm)
@@ -341,45 +341,6 @@ fun App(vm: MainViewModel = viewModel()) {
         // relógio do aparelho errado
         if (vm.clockReal != 0L && !vm.clockDismissed && playing == null && vm.recMode == null && !vm.blocked && account != null) {
             ClockDialog(vm)
-        }
-
-        // o app fechou sozinho da última vez: mostra o motivo (foto disso ajuda a corrigir)
-        val crash = vm.lastCrash
-        if (crash != null) {
-            androidx.compose.ui.window.Dialog(onDismissRequest = { vm.lastCrash = null }) {
-                Column(
-                    modifier = Modifier
-                        .width(720.dp)
-                        .background(Panel, androidx.compose.foundation.shape.RoundedCornerShape(14.dp))
-                        .padding(20.dp),
-                ) {
-                    Text(tr("O app fechou sozinho da última vez"), color = TextMain, fontSize = 18.sp, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)
-                    Text(tr("Tire uma foto desta tela e mande em Ajustes > Fale com a gente: é o que precisamos para corrigir."), color = Muted, fontSize = 13.sp)
-                    Spacer(Modifier.height(8.dp))
-                    Text(crash.take(1400), color = TextMain, fontSize = 11.sp, lineHeight = 14.sp)
-                    Spacer(Modifier.height(10.dp))
-                    var sent by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(0) } // 0 = não enviou, 1 = enviando, 2 = enviado, 3 = falhou
-                    val scope = androidx.compose.runtime.rememberCoroutineScope()
-                    val ctxC = androidx.compose.ui.platform.LocalContext.current
-                    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                        TvButton(
-                            text = when (sent) {
-                                1 -> tr("Enviando...")
-                                2 -> tr("Enviado. Obrigado!")
-                                3 -> tr("Não deu. Tentar de novo")
-                                else -> tr("Enviar para o suporte")
-                            },
-                            primary = true,
-                        ) {
-                            if (sent == 0 || sent == 3) {
-                                sent = 1
-                                scope.launch { sent = if (Control.sendReport(ctxC, crash)) 2 else 3 }
-                            }
-                        }
-                        TvButton(text = tr("Fechar")) { vm.lastCrash = null }
-                    }
-                }
-            }
         }
 
         // filtro rápido de país da tela
@@ -484,7 +445,7 @@ private fun DueReminderStrip(vm: MainViewModel, r: Reminder) {
             modifier = Modifier
                 .padding(top = 18.dp)
                 .clip(RoundedCornerShape(20.dp))
-                .background(Color(0xDD0B1020))
+                .background(glass(0.88f))
                 .border(1.5.dp, Accent, RoundedCornerShape(20.dp))
                 .padding(horizontal = 20.dp, vertical = 10.dp),
         )

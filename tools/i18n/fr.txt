@@ -794,3 +794,6 @@
 793	Le serveur a refusé cette chaîne. Essai d'autres identifiants de l'appli...
 794	J'ai changé l'identification de l'appli et rouvert la chaîne.
 795	Le serveur du fournisseur a refusé cette chaîne : il redirige vers une adresse de blocage ({0}). Cela vient du fournisseur de la liste, pas de l'appli ; demandez-lui de débloquer le compte ou la chaîne.
+796	L'appli s'est fermée toute seule la dernière fois. La raison a été gardée pour l'assistance.
+797	La connexion a coupé. Nouvel essai au même endroit ({0} sur 5)...
+798	Le son de cette vidéo est dans un format que cet appareil ne lit pas. Essayez une autre version, s'il y en a.

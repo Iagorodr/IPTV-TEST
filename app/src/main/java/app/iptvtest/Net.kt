@@ -16,7 +16,7 @@ object Net {
      * Abre a conexão seguindo redirecionamentos à mão (alguns provedores redirecionam de http para outro host).
      * Quem chamar precisa fechar com disconnect().
      */
-    fun open(startUrl: String, readTimeoutMs: Int = 60_000, accept: String = "*/*"): HttpURLConnection {
+    fun open(startUrl: String, readTimeoutMs: Int = 60_000, accept: String = "*/*", agent: String = USER_AGENT): HttpURLConnection {
         var url = startUrl
         for (attempt in 0 until 6) {
             val conn = URL(url).openConnection() as HttpURLConnection
@@ -24,7 +24,7 @@ object Net {
                 conn.connectTimeout = 15_000
                 conn.readTimeout = readTimeoutMs
                 conn.instanceFollowRedirects = false
-                conn.setRequestProperty("User-Agent", USER_AGENT)
+                conn.setRequestProperty("User-Agent", agent)
                 conn.setRequestProperty("Accept", accept)
                 val code = conn.responseCode
                 if (code in 300..399) {

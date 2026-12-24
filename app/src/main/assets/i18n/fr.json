@@ -794,5 +794,8 @@
 "Conta {0} • vence {1} • telas em uso: {2} de {3}": "Compte {0} • expire le {1} • écrans en cours : {2} sur {3}",
 "O servidor recusou este canal. Testando outras identificações do app...": "Le serveur a refusé cette chaîne. Essai d'autres identifiants de l'appli...",
 "Troquei a identificação do app e reabri o canal.": "J'ai changé l'identification de l'appli et rouvert la chaîne.",
-"O servidor do provedor recusou este canal: ele manda para um endereço de bloqueio ({0}). Isso vem do provedor da lista, não do app; peça a ele para liberar a conta ou o canal.": "Le serveur du fournisseur a refusé cette chaîne : il redirige vers une adresse de blocage ({0}). Cela vient du fournisseur de la liste, pas de l'appli ; demandez-lui de débloquer le compte ou la chaîne."
+"O servidor do provedor recusou este canal: ele manda para um endereço de bloqueio ({0}). Isso vem do provedor da lista, não do app; peça a ele para liberar a conta ou o canal.": "Le serveur du fournisseur a refusé cette chaîne : il redirige vers une adresse de blocage ({0}). Cela vient du fournisseur de la liste, pas de l'appli ; demandez-lui de débloquer le compte ou la chaîne.",
+"O app fechou sozinho da última vez. O motivo já foi guardado para o suporte.": "L'appli s'est fermée toute seule la dernière fois. La raison a été gardée pour l'assistance.",
+"A conexão caiu. Tentando de novo do mesmo ponto ({0} de 5)...": "La connexion a coupé. Nouvel essai au même endroit ({0} sur 5)...",
+"O som deste vídeo está num formato que este aparelho não toca. Tente outra versão, se houver.": "Le son de cette vidéo est dans un format que cet appareil ne lit pas. Essayez une autre version, s'il y en a."
 }

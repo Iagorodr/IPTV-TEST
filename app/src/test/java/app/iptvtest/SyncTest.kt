@@ -31,85 +31,42 @@ class SyncTest {
         if (i > 0 && Regex("\\d+:\\d+:\\d+").containsMatchIn(l)) Pair(ts(l.substring(0, i)), ts(l.substring(i + 2))) else null
     }
 
-    /** Volume da voz a cada 0,1 s do arquivo .f32 (float32 intercalado), em blocos de 1024 quadros como na TV. */
+    /** Chance de voz a cada 0,1 s do arquivo .f32 (float32 intercalado, [rate] Hz), pelo mesmo caminho do app. */
     private fun levels(f: File, rate: Int, ch: Int): FloatArray {
-        val perStep = rate / 10
+        val vad = Vad(File("src/main/assets/vad.bin").inputStream())
+        val rs = To16k(rate)
         val sums = ArrayList<Float>()
         val cnts = ArrayList<Int>()
-        val block = 1024
-        val bytes = ByteArray(block * ch * 4)
-        val x = FloatArray(block * ch)
-        var frame = 0L
+        val pcm = ShortArray(512)
+        var n = 0
+        var chunk = 0
+        val bytes = ByteArray(1024 * ch * 4)
         DataInputStream(BufferedInputStream(FileInputStream(f), 1 shl 20)).use { inp ->
             while (true) {
-                val n = try {
-                    inp.readFully(bytes)
-                    block
-                } catch (e: EOFException) {
-                    break
-                }
+                try { inp.readFully(bytes) } catch (e: EOFException) { break }
                 val bb = ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN)
-                for (k in 0 until n * ch) x[k] = bb.float
-                val lv = SyncMath.blockLevel(x, n, ch)
-                val i = (frame / perStep).toInt()
-                while (sums.size <= i) {
-                    sums.add(0f)
-                    cnts.add(0)
+                for (k in 0 until 1024) {
+                    var v = 0f
+                    for (c in 0 until ch) {
+                        val x = bb.float
+                        v += if (ch >= 3) (if (c == 2) 0.5f * x else if (c < 2) 0.25f * x else 0f) else x / ch
+                    }
+                    rs.push(v) { s ->
+                        pcm[n++] = (s * 32767f).coerceIn(-32768f, 32767f).toInt().toShort()
+                        if (n == 512) {
+                            val p = vad.chunk(pcm, 0)
+                            val i = (chunk * 32 + 16) / 100
+                            while (sums.size <= i) { sums.add(0f); cnts.add(0) }
+                            sums[i] = sums[i] + p
+                            cnts[i] = cnts[i] + 1
+                            chunk++
+                            n = 0
+                        }
+                    }
                 }
-                sums[i] = sums[i] + lv
-                cnts[i] = cnts[i] + 1
-                frame += n
             }
         }
         return FloatArray(sums.size) { if (cnts[it] > 0) sums[it] / cnts[it] else Float.NaN }
-    }
-
-    /** Por 0,1 s: energia do meio e do lado (pré-ênfase) e do meio filtrado 300-3400 Hz. */
-    private fun midSide(f: File): List<FloatArray> {
-        val rate = 16000
-        val perStep = rate / 10
-        val out = ArrayList<FloatArray>()
-        val bytes = ByteArray(perStep * 2 * 4)
-        var pm = 0f
-        var ps = 0f
-        // passa-faixa simples: dois filtros de 1ª ordem
-        var hpPrevIn = 0f
-        var hpPrevOut = 0f
-        var lp = 0f
-        val aHp = 0.89f // ~300 Hz
-        val aLp = 0.75f // ~3400 Hz
-        DataInputStream(BufferedInputStream(FileInputStream(f), 1 shl 20)).use { inp ->
-            while (true) {
-                try {
-                    inp.readFully(bytes)
-                } catch (e: EOFException) {
-                    break
-                }
-                val bb = ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN)
-                var em = 0.0
-                var es = 0.0
-                var eb = 0.0
-                for (k in 0 until perStep) {
-                    val l = bb.float
-                    val r = bb.float
-                    val m = (l + r) / 2
-                    val sd = (l - r) / 2
-                    val dm = m - 0.95f * pm
-                    val ds = sd - 0.95f * ps
-                    pm = m
-                    ps = sd
-                    em += dm * dm
-                    es += ds * ds
-                    val hp = aHp * (hpPrevOut + m - hpPrevIn)
-                    hpPrevIn = m
-                    hpPrevOut = hp
-                    lp += (1 - aLp) * (hp - lp)
-                    eb += lp * lp
-                }
-                out.add(floatArrayOf(Math.sqrt(em / perStep).toFloat(), Math.sqrt(es / perStep).toFloat(), Math.sqrt(eb / perStep).toFloat()))
-            }
-        }
-        return out
     }
 
     /**
@@ -129,10 +86,10 @@ class SyncTest {
 
     /** Simula o app: ouve a partir de [w0] e, a cada 10 s, tenta decidir (até 6 min). Devolve (atraso, segundos) ou null. */
     private fun listen(film: FloatArray, sp: List<Pair<Long, Long>>, extra: Double, cut: Boolean, w0: Int): Pair<Long, Int>? {
-        val cache = HashMap<Int, SyncMath.Piece>()
-        var t = 60
+        val cache = HashMap<Long, SyncMath.Match>()
+        var t = 50
         while (t <= 360) {
-            val off = SyncMath.decide(scenario(film, extra, cut, w0, t), sp, cache = cache)
+            val off = SyncMath.decideVoice(scenario(film, extra, cut, w0, t), sp, cache = cache)
             if (off != null) return Pair(off, t)
             t += 10
         }
@@ -143,11 +100,11 @@ class SyncTest {
     fun filmeDeVerdade() {
         val d = dir ?: return
         val films = linkedMapOf(
-            "5.1" to levels(File(d, "tos51.f32"), 16000, 6),
-            "5.1-em-estereo" to levels(File(d, "tos51down.f32"), 16000, 2),
-            "mix-estereo" to levels(File(d, "tosst.f32"), 16000, 2),
+            "5.1" to levels(File(d, "tos51.f32"), 48000, 6),
+            "5.1-em-estereo" to levels(File(d, "tos51down.f32"), 44100, 2),
+            "mix-estereo" to levels(File(d, "tosst.f32"), 48000, 2),
         )
-        val noVoice = levels(File(d, "tosmfx.f32"), 16000, 2)
+        val noVoice = levels(File(d, "tosmfx.f32"), 48000, 2)
         val subs = mapOf("en" to srt(File(d, "en.srt")), "pt-br" to srt(File(d, "ptbr.srt")))
         val dur = films.values.first().size * 100L
         val reversed = subs["en"]!!.map { Pair(dur - it.second, dur - it.first) }.sortedBy { it.first }

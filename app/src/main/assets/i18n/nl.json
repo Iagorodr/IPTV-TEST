@@ -794,5 +794,8 @@
 "Conta {0} • vence {1} • telas em uso: {2} de {3}": "Account {0} • verloopt op {1} • schermen in gebruik: {2} van {3}",
 "O servidor recusou este canal. Testando outras identificações do app...": "De server weigerde dit kanaal. Andere identificaties van de app proberen...",
 "Troquei a identificação do app e reabri o canal.": "Ik heb de identificatie van de app gewijzigd en het kanaal heropend.",
-"O servidor do provedor recusou este canal: ele manda para um endereço de bloqueio ({0}). Isso vem do provedor da lista, não do app; peça a ele para liberar a conta ou o canal.": "De server van de aanbieder weigerde dit kanaal: hij verwijst door naar een blokkeeradres ({0}). Dit komt van de aanbieder van de lijst, niet van de app; vraag hem het account of het kanaal vrij te geven."
+"O servidor do provedor recusou este canal: ele manda para um endereço de bloqueio ({0}). Isso vem do provedor da lista, não do app; peça a ele para liberar a conta ou o canal.": "De server van de aanbieder weigerde dit kanaal: hij verwijst door naar een blokkeeradres ({0}). Dit komt van de aanbieder van de lijst, niet van de app; vraag hem het account of het kanaal vrij te geven.",
+"O app fechou sozinho da última vez. O motivo já foi guardado para o suporte.": "De app sloot de vorige keer vanzelf af. De reden is bewaard voor ondersteuning.",
+"A conexão caiu. Tentando de novo do mesmo ponto ({0} de 5)...": "De verbinding viel weg. Opnieuw proberen vanaf hetzelfde punt ({0} van 5)...",
+"O som deste vídeo está num formato que este aparelho não toca. Tente outra versão, se houver.": "Het geluid van deze video heeft een formaat dat dit apparaat niet afspeelt. Probeer een andere versie, als die er is."
 }

@@ -264,7 +264,7 @@ fun LoginScreen(vm: MainViewModel) {
             modifier = Modifier
                 .weight(0.58f)
                 .clip(RoundedCornerShape(22.dp))
-                .background(Color(0xE6161E2F))
+                .background(glass(0.92f))
                 .padding(24.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
@@ -371,7 +371,7 @@ fun LoadingScreen(vm: MainViewModel) {
         animationSpec = androidx.compose.animation.core.infiniteRepeatable(tween<Float>(900), androidx.compose.animation.core.RepeatMode.Reverse),
         label = "scale",
     )
-    Box(modifier = Modifier.fillMaxSize().background(AppBackground)) {
+    Box(modifier = Modifier.fillMaxSize().background(AppBackground).kidsDecor()) {
         Column(modifier = Modifier.fillMaxSize().padding(horizontal = 64.dp, vertical = 36.dp)) {
             // a logo escrita (IPTVRO + o D que aponta + PRO), com o D pulsando enquanto carrega
             Box(modifier = Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) { AppWordmark(capDp = 30, pulse = scale) }
@@ -419,7 +419,7 @@ fun LoadingScreen(vm: MainViewModel) {
                                             .width(if (k == i) 22.dp else 8.dp)
                                             .height(8.dp)
                                             .clip(RoundedCornerShape(4.dp))
-                                            .background(if (k == i) Accent else Color(0x33FFF3EC)),
+                                            .background(if (k == i) Accent else Color(0x1FFFF3EC)),
                                     )
                                 }
                             }
@@ -443,9 +443,9 @@ fun LoadingScreen(vm: MainViewModel) {
             val shown by androidx.compose.animation.core.animateFloatAsState(frac, tween(600), label = "progress")
             Column(modifier = Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
                 if (step == 0) {
-                    androidx.compose.material3.LinearProgressIndicator(modifier = Modifier.width(420.dp).height(4.dp), color = Accent, trackColor = Color(0x22FFF3EC))
+                    androidx.compose.material3.LinearProgressIndicator(modifier = Modifier.width(420.dp).height(4.dp), color = Accent, trackColor = Color(0x1AFFF3EC))
                 } else {
-                    androidx.compose.material3.LinearProgressIndicator(progress = { shown }, modifier = Modifier.width(420.dp).height(4.dp), color = Accent, trackColor = Color(0x22FFF3EC))
+                    androidx.compose.material3.LinearProgressIndicator(progress = { shown }, modifier = Modifier.width(420.dp).height(4.dp), color = Accent, trackColor = Color(0x1AFFF3EC))
                 }
                 Spacer(Modifier.height(10.dp))
                 val count = if (step in 3..6) vm.loadCount() else 0
@@ -905,7 +905,7 @@ private fun CircleAction(symbol: String, onClick: () -> Unit) {
         Box(
             modifier = Modifier
                 .size(34.dp)
-                .background(if (focused) PanelAlt else Color(0x22FFF3EC)),
+                .background(if (focused) PanelAlt else Color(0x1AFFF3EC)),
             contentAlignment = Alignment.Center,
         ) {
             Text(symbol, color = TextMain, fontSize = 18.sp, fontWeight = FontWeight.Bold)

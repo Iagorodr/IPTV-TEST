@@ -794,3 +794,6 @@
 793	Il server ha rifiutato questo canale. Provo altre identificazioni dell'app...
 794	Ho cambiato l'identificazione dell'app e riaperto il canale.
 795	Il server del fornitore ha rifiutato questo canale: rimanda a un indirizzo di blocco ({0}). Dipende dal fornitore della lista, non dall'app; chiedigli di sbloccare l'account o il canale.
+796	L'ultima volta l'app si è chiusa da sola. Il motivo è stato salvato per l'assistenza.
+797	La connessione è caduta. Riprovo dallo stesso punto ({0} di 5)...
+798	L'audio di questo video è in un formato che questo dispositivo non riproduce. Prova un'altra versione, se c'è.

@@ -88,6 +88,7 @@ object CatalogCache {
         w.endArray()
         if (t.plot.isNotEmpty()) w.name("pl").value(t.plot)
         if (t.launch) w.name("lc").value(true)
+        if (t.launchPos > 0) w.name("lp").value(t.launchPos.toLong())
         w.name("v").beginArray()
         for (v in t.versions) {
             w.beginArray()
@@ -190,6 +191,7 @@ object CatalogCache {
         var platforms: List<String> = emptyList()
         var plot = ""
         var launch = false
+        var launchPos = 0
         val versions = ArrayList<Version>()
         r.beginObject()
         while (r.hasNext()) {
@@ -205,6 +207,7 @@ object CatalogCache {
                 "p" -> platforms = readStrings(r)
                 "pl" -> plot = r.nextString()
                 "lc" -> launch = r.nextBoolean()
+                "lp" -> launchPos = r.nextInt()
                 "v" -> {
                     r.beginArray()
                     while (r.hasNext()) {
@@ -226,7 +229,7 @@ object CatalogCache {
             }
         }
         r.endObject()
-        return Title(key, series, name, year, image, rating, added, genres, platforms, plot, launch, versions)
+        return Title(key, series, name, year, image, rating, added, genres, platforms, plot, launch, versions, launchPos)
     }
 
     private fun readChannels(r: JsonReader): List<Channel> {

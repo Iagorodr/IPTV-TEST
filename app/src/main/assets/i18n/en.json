@@ -794,5 +794,8 @@
 "Conta {0} • vence {1} • telas em uso: {2} de {3}": "Account {0} • expires {1} • screens in use: {2} of {3}",
 "O servidor recusou este canal. Testando outras identificações do app...": "The server refused this channel. Trying other app identifications...",
 "Troquei a identificação do app e reabri o canal.": "I changed the app's identification and reopened the channel.",
-"O servidor do provedor recusou este canal: ele manda para um endereço de bloqueio ({0}). Isso vem do provedor da lista, não do app; peça a ele para liberar a conta ou o canal.": "The provider's server refused this channel: it redirects to a blocking address ({0}). This comes from the list provider, not the app; ask them to unblock the account or the channel."
+"O servidor do provedor recusou este canal: ele manda para um endereço de bloqueio ({0}). Isso vem do provedor da lista, não do app; peça a ele para liberar a conta ou o canal.": "The provider's server refused this channel: it redirects to a blocking address ({0}). This comes from the list provider, not the app; ask them to unblock the account or the channel.",
+"O app fechou sozinho da última vez. O motivo já foi guardado para o suporte.": "The app closed by itself last time. The reason has been saved for support.",
+"A conexão caiu. Tentando de novo do mesmo ponto ({0} de 5)...": "The connection dropped. Retrying from the same point ({0} of 5)...",
+"O som deste vídeo está num formato que este aparelho não toca. Tente outra versão, se houver.": "This video's sound is in a format this device can't play. Try another version, if there is one."
 }

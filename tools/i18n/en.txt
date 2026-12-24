@@ -794,3 +794,6 @@
 793	The server refused this channel. Trying other app identifications...
 794	I changed the app's identification and reopened the channel.
 795	The provider's server refused this channel: it redirects to a blocking address ({0}). This comes from the list provider, not the app; ask them to unblock the account or the channel.
+796	The app closed by itself last time. The reason has been saved for support.
+797	The connection dropped. Retrying from the same point ({0} of 5)...
+798	This video's sound is in a format this device can't play. Try another version, if there is one.
