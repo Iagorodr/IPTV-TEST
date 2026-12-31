@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "country": "BE",
   "tz": "Europe/Brussels",
   "note": "Verificado em 17/12/2026. Jupiler Pro League: DAZN. Premier League e Bundesliga: Play Sports (Telenet/VOO). Gent e Sint-Truiden em 17/12 em aberto na VRT/RTBF. Croky Cup volta em 2-4/02/2027.",
@@ -195,301 +195,6 @@
   },
   "games": [
     {
-      "d": "2026-12-26",
-      "comp": "bel.1",
-      "h": "Club Brugge",
-      "a": "Charleroi",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 0,
-      "obs": "13h30; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
-      "src": "voetbalkrant.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "bel.1",
-      "h": "Kortrijk",
-      "a": "Cercle Brugge",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 0,
-      "obs": "16h; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
-      "src": "voetbalkrant.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "bel.1",
-      "h": "OH Leuven",
-      "a": "Westerlo",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 0,
-      "obs": "18h15; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
-      "src": "voetbalkrant.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "bel.1",
-      "h": "La Louvière",
-      "a": "Beveren",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 0,
-      "obs": "20h45; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
-      "src": "voetbalkrant.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "bel.1",
-      "h": "Standard de Liège",
-      "a": "Union Saint-Gilloise",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 0,
-      "obs": "20h45; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
-      "src": "voetbalkrant.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Aston Villa",
-      "a": "Leeds United",
-      "tv": [
-        "Telenet",
-        "VOO Sport"
-      ],
-      "ok": 0,
-      "obs": "13h30; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Ipswich Town",
-      "a": "Brentford",
-      "tv": [
-        "Telenet",
-        "VOO Sport"
-      ],
-      "ok": 0,
-      "obs": "16h; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Brighton",
-      "tv": [
-        "Telenet",
-        "VOO Sport"
-      ],
-      "ok": 0,
-      "obs": "16h; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Tottenham",
-      "a": "Bournemouth",
-      "tv": [
-        "Telenet",
-        "VOO Sport"
-      ],
-      "ok": 0,
-      "obs": "16h; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Everton",
-      "a": "Sunderland",
-      "tv": [
-        "Telenet",
-        "VOO Sport"
-      ],
-      "ok": 0,
-      "obs": "16h; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Hull City",
-      "a": "Liverpool",
-      "tv": [
-        "Telenet",
-        "VOO Sport"
-      ],
-      "ok": 0,
-      "obs": "18h30; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Newcastle United",
-      "a": "Manchester City",
-      "tv": [
-        "Telenet",
-        "VOO Sport"
-      ],
-      "ok": 0,
-      "obs": "21h; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "bel.1",
-      "h": "Anderlecht",
-      "a": "Sint-Truiden",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 0,
-      "obs": "13h30; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
-      "src": "truineer.be"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "bel.1",
-      "h": "Genk",
-      "a": "Lommel",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 0,
-      "obs": "16h; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
-      "src": "voetbalkrant.com"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "bel.1",
-      "h": "Gent",
-      "a": "Antwerp",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 0,
-      "obs": "18h30; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
-      "src": "voetbalkrant.com"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "bel.1",
-      "h": "Mechelen",
-      "a": "Zulte Waregem",
-      "tv": [
-        "DAZN",
-        "Pickx",
-        "Telenet"
-      ],
-      "ok": 0,
-      "obs": "19h15; DAZN tem a Pro League; canal DAZN Pro League deste jogo ainda não publicado.",
-      "src": "fcupdate.nl"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Chelsea",
-      "tv": [
-        "Telenet",
-        "VOO Sport"
-      ],
-      "ok": 0,
-      "obs": "15h; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "eng.1",
-      "h": "Manchester United",
-      "a": "Nottingham Forest",
-      "tv": [
-        "Telenet",
-        "VOO Sport"
-      ],
-      "ok": 0,
-      "obs": "17h30; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "Arsenal",
-      "tv": [
-        "Telenet",
-        "VOO Sport"
-      ],
-      "ok": 0,
-      "obs": "20h; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-29",
-      "comp": "eng.1",
-      "h": "Tottenham",
-      "a": "Brighton",
-      "tv": [
-        "Telenet",
-        "VOO Sport"
-      ],
-      "ok": 0,
-      "obs": "20h30; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-29",
-      "comp": "eng.1",
-      "h": "Hull City",
-      "a": "Leeds United",
-      "tv": [
-        "Telenet",
-        "VOO Sport"
-      ],
-      "ok": 0,
-      "obs": "20h30; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-29",
-      "comp": "eng.1",
-      "h": "Everton",
-      "a": "Manchester City",
-      "tv": [
-        "Telenet",
-        "VOO Sport"
-      ],
-      "ok": 0,
-      "obs": "21h15; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
-      "src": "programmefoot.com"
-    },
-    {
       "d": "2026-12-30",
       "comp": "eng.1",
       "h": "Manchester United",
@@ -579,6 +284,188 @@
       "ok": 0,
       "obs": "21h15; provável Play Sports, detentor exclusivo na Bélgica; canal ainda não publicado.",
       "src": "programmefoot.com"
+    },
+    {
+      "d": "2027-01-01",
+      "comp": "eng.1",
+      "h": "Leeds United",
+      "a": "Everton",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Bournemouth",
+      "a": "Aston Villa",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "17:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "eng.1",
+      "h": "Chelsea",
+      "a": "Newcastle United",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "14:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "eng.1",
+      "h": "Manchester City",
+      "a": "Tottenham",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "16:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Arsenal",
+      "a": "Brentford",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Brighton",
+      "a": "Bournemouth",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Everton",
+      "a": "Aston Villa",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Nottingham Forest",
+      "a": "Hull City",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Sunderland",
+      "a": "Liverpool",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "20:15 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Crystal Palace",
+      "a": "Chelsea",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Fulham",
+      "a": "Tottenham",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Ipswich Town",
+      "a": "Coventry City",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Leeds United",
+      "a": "Manchester City",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "20:15 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Newcastle United",
+      "tv": [
+        "Telenet",
+        "VOO Sport"
+      ],
+      "ok": 0,
+      "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
     }
   ]
 }

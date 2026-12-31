@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "country": "US",
   "tz": "America/New_York",
   "note": "MLS Cup em 18/12 (Fox/Apple TV); Premier League na NBC/Peacock/USA Network; UEFA, Serie A e copas inglesa e italiana na Paramount+. Há nomes fora da lista padrão (ex.: USA Network, TUDN, ViX, Fandango, beIN Sports).",
@@ -264,177 +264,6 @@
   },
   "games": [
     {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Aston Villa",
-      "a": "Leeds United",
-      "tv": [
-        "USA Network",
-        "Universo"
-      ],
-      "ok": 1,
-      "obs": "7h30 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Everton",
-      "a": "Sunderland",
-      "tv": [
-        "USA Network",
-        "Universo"
-      ],
-      "ok": 1,
-      "obs": "10h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Brighton & Hove Albion",
-      "tv": [
-        "Peacock",
-        "NBCSN"
-      ],
-      "ok": 1,
-      "obs": "10h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Ipswich Town",
-      "a": "Brentford",
-      "tv": [
-        "Peacock",
-        "NBCSN"
-      ],
-      "ok": 1,
-      "obs": "10h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Tottenham Hotspur",
-      "a": "AFC Bournemouth",
-      "tv": [
-        "Peacock",
-        "NBCSN"
-      ],
-      "ok": 1,
-      "obs": "10h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Hull City",
-      "a": "Liverpool",
-      "tv": [
-        "NBC",
-        "Peacock",
-        "Telemundo"
-      ],
-      "ok": 1,
-      "obs": "12h30 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Newcastle United",
-      "a": "Manchester City",
-      "tv": [
-        "NBC",
-        "Peacock",
-        "Telemundo"
-      ],
-      "ok": 1,
-      "obs": "15h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Chelsea",
-      "tv": [
-        "USA Network",
-        "Telemundo"
-      ],
-      "ok": 1,
-      "obs": "9h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "eng.1",
-      "h": "Manchester United",
-      "a": "Nottingham Forest",
-      "tv": [
-        "USA Network",
-        "Telemundo"
-      ],
-      "ok": 1,
-      "obs": "11h30 ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "Arsenal",
-      "tv": [
-        "NBC",
-        "Peacock",
-        "Telemundo"
-      ],
-      "ok": 1,
-      "obs": "14h ET",
-      "src": "worldsoccertalk.com"
-    },
-    {
-      "d": "2026-12-29",
-      "comp": "eng.1",
-      "h": "Hull City",
-      "a": "Leeds United",
-      "tv": [
-        "Peacock",
-        "NBCSN"
-      ],
-      "ok": 1,
-      "obs": "14h30 ET",
-      "src": "sportsmediawatch.com"
-    },
-    {
-      "d": "2026-12-29",
-      "comp": "eng.1",
-      "h": "Tottenham Hotspur",
-      "a": "Brighton & Hove Albion",
-      "tv": [
-        "Peacock",
-        "NBCSN"
-      ],
-      "ok": 1,
-      "obs": "14h30 ET",
-      "src": "sportsmediawatch.com"
-    },
-    {
-      "d": "2026-12-29",
-      "comp": "eng.1",
-      "h": "Everton",
-      "a": "Manchester City",
-      "tv": [
-        "USA Network"
-      ],
-      "ok": 1,
-      "obs": "15h15 ET",
-      "src": "sportsmediawatch.com"
-    },
-    {
       "d": "2026-12-30",
       "comp": "eng.1",
       "h": "Coventry City",
@@ -535,6 +364,188 @@
       "ok": 0,
       "obs": "Perth, sessão a partir de 20h30-21h ET; canal inferido (Tennis Channel transmitiu a United Cup 2026)",
       "src": "tsn.ca"
+    },
+    {
+      "d": "2027-01-01",
+      "comp": "eng.1",
+      "h": "Leeds United",
+      "a": "Everton",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 0,
+      "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Bournemouth",
+      "a": "Aston Villa",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 0,
+      "obs": "17:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "eng.1",
+      "h": "Chelsea",
+      "a": "Newcastle United",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 0,
+      "obs": "14:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "eng.1",
+      "h": "Manchester City",
+      "a": "Tottenham Hotspur",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 0,
+      "obs": "16:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Arsenal",
+      "a": "Brentford",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Brighton & Hove Albion",
+      "a": "Bournemouth",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Everton",
+      "a": "Aston Villa",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Nottingham Forest",
+      "a": "Hull City",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Sunderland",
+      "a": "Liverpool",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 0,
+      "obs": "20:15 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Crystal Palace",
+      "a": "Chelsea",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Fulham",
+      "a": "Tottenham Hotspur",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Ipswich Town",
+      "a": "Coventry City",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Leeds United",
+      "a": "Manchester City",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 0,
+      "obs": "20:15 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Newcastle United",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 0,
+      "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
     }
   ]
 }

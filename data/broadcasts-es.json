@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "country": "ES",
   "tz": "Europe/Madrid",
   "note": "Agenda de 16/12 a 31/12 (22-25, 28 e 31/12 sem jogos identificados). ok=0 indica inferência. Horários de Madri.",
@@ -184,163 +184,6 @@
   },
   "games": [
     {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Aston Villa",
-      "a": "Leeds United",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "13h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Tottenham Hotspur",
-      "a": "Bournemouth",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "16h",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Everton",
-      "a": "Sunderland",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "16h",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Brighton & Hove Albion",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "16h",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Ipswich Town",
-      "a": "Brentford",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "16h",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Hull City",
-      "a": "Liverpool",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "18h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Newcastle United",
-      "a": "Manchester City",
-      "tv": [
-        "DAZN",
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "21h; também Movistar Plus+ (dial 8) e M+ Liga de Campeones",
-      "src": "movistarplus.es"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Chelsea",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "15h",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "eng.1",
-      "h": "Manchester United",
-      "a": "Nottingham Forest",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "17h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "Arsenal",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-29",
-      "comp": "eng.1",
-      "h": "Tottenham Hotspur",
-      "a": "Brighton & Hove Albion",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-29",
-      "comp": "eng.1",
-      "h": "Hull City",
-      "a": "Leeds United",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-29",
-      "comp": "eng.1",
-      "h": "Everton",
-      "a": "Manchester City",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "21h15",
-      "src": "futbolenlatv.es"
-    },
-    {
       "d": "2026-12-30",
       "comp": "eng.1",
       "h": "Newcastle United",
@@ -424,6 +267,174 @@
       "ok": 1,
       "obs": "21h15",
       "src": "futbolenlatv.es"
+    },
+    {
+      "d": "2027-01-01",
+      "comp": "eng.1",
+      "h": "Leeds United",
+      "a": "Everton",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Bournemouth",
+      "a": "Aston Villa",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "17:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "eng.1",
+      "h": "Chelsea",
+      "a": "Newcastle United",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "14:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "eng.1",
+      "h": "Manchester City",
+      "a": "Tottenham Hotspur",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "16:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Arsenal",
+      "a": "Brentford",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Brighton & Hove Albion",
+      "a": "Bournemouth",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Everton",
+      "a": "Aston Villa",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Nottingham Forest",
+      "a": "Hull City",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Sunderland",
+      "a": "Liverpool",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:15 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Crystal Palace",
+      "a": "Chelsea",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Fulham",
+      "a": "Tottenham Hotspur",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Ipswich Town",
+      "a": "Coventry City",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Leeds United",
+      "a": "Manchester City",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:15 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Newcastle United",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
     }
   ]
 }

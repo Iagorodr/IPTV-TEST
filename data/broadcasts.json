@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "country": "BR",
   "tz": "America/Sao_Paulo",
   "note": "Onde costuma passar no Brasil. Pesquisado em fontes públicas em 17/12 e pode estar desatualizado: contratos e grades mudam. Atualizado toda semana; a seção games traz jogo a jogo dos próximos 14 dias.",
@@ -294,166 +294,20 @@
         "Sportynet"
       ],
       "note": "Inter de Milão x Lazio em 22/12, 17h. Sportynet tem os direitos até 2026/27."
+    },
+    "bra.camp.paulista": {
+      "label": "Campeonato Paulista",
+      "options": [
+        "HBO Max",
+        "TNT Sports",
+        "Record",
+        "CazéTV"
+      ],
+      "note": "HBO Max passa todos os 64 jogos da 1ª fase; TNT Sports escolhe parte; Record e CazéTV passam 14 jogos grátis. Globo e SporTV não têm os direitos em 2027."
     }
   },
   "games": [
     {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Aston Villa",
-      "a": "Leeds",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "9h30; Disney+ tem todos os jogos",
-      "src": "espn.com.br"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Everton",
-      "a": "Sunderland",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "12h; Disney+ tem todos os jogos",
-      "src": "espn.com.br"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Brighton",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "12h; Disney+ tem todos os jogos",
-      "src": "espn.com.br"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Ipswich",
-      "a": "Brentford",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "12h; Disney+ tem todos os jogos",
-      "src": "espn.com.br"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Tottenham",
-      "a": "Bournemouth",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "12h; Disney+ tem todos os jogos",
-      "src": "espn.com.br"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Hull City",
-      "a": "Liverpool",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "14h30; Disney+ tem todos os jogos",
-      "src": "espn.com.br"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Newcastle",
-      "a": "Manchester City",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "17h; Disney+ tem todos os jogos",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Chelsea",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "11h; Disney+ tem todos os jogos",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "eng.1",
-      "h": "Manchester United",
-      "a": "Nottingham Forest",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "13h30; Disney+ tem todos os jogos",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "Arsenal",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "16h; Disney+ tem todos os jogos",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-29",
-      "comp": "eng.1",
-      "h": "Hull City",
-      "a": "Leeds",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "16h30; Disney+ tem todos os jogos",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-29",
-      "comp": "eng.1",
-      "h": "Tottenham",
-      "a": "Brighton",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "16h30; Disney+ tem todos os jogos",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-29",
-      "comp": "eng.1",
-      "h": "Everton",
-      "a": "Manchester City",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "17h15; Disney+ tem todos os jogos",
-      "src": "premierleague.com"
-    },
-    {
       "d": "2026-12-30",
       "comp": "eng.1",
       "h": "Coventry City",
@@ -536,6 +390,380 @@
       "ok": 1,
       "obs": "17h15; Disney+ tem todos os jogos",
       "src": "premierleague.com"
+    },
+    {
+      "d": "2027-01-01",
+      "comp": "eng.1",
+      "h": "Leeds",
+      "a": "Everton",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 0,
+      "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Bournemouth",
+      "a": "Aston Villa",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 0,
+      "obs": "17:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "eng.1",
+      "h": "Chelsea",
+      "a": "Newcastle",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 0,
+      "obs": "14:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "eng.1",
+      "h": "Manchester City",
+      "a": "Tottenham",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 0,
+      "obs": "16:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Arsenal",
+      "a": "Brentford",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Brighton",
+      "a": "Bournemouth",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Everton",
+      "a": "Aston Villa",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Nottingham Forest",
+      "a": "Hull City",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Sunderland",
+      "a": "Liverpool",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 0,
+      "obs": "20:15 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Crystal Palace",
+      "a": "Chelsea",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Fulham",
+      "a": "Tottenham",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Ipswich",
+      "a": "Coventry City",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Leeds",
+      "a": "Manchester City",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 0,
+      "obs": "20:15 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Newcastle",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 0,
+      "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "bra.camp.paulista",
+      "h": "Corinthians",
+      "a": "Novorizontino",
+      "tv": [
+        "TNT Sports",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "16h (Brasília); Paulistão 2027",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "bra.camp.paulista",
+      "h": "Ferroviária",
+      "a": "Portuguesa",
+      "tv": [
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "17h (Brasília); Paulistão 2027",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "bra.camp.paulista",
+      "h": "Red Bull Bragantino",
+      "a": "Noroeste",
+      "tv": [
+        "TNT Sports",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "18h45 (Brasília); Paulistão 2027",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "bra.camp.paulista",
+      "h": "Capivariano",
+      "a": "Palmeiras",
+      "tv": [
+        "Record",
+        "CazéTV",
+        "TNT Sports",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "20h30 (Brasília); Paulistão 2027",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "bra.camp.paulista",
+      "h": "Juventus",
+      "a": "São Bernardo",
+      "tv": [
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "15h (Brasília); Paulistão 2027",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "bra.camp.paulista",
+      "h": "Santos",
+      "a": "Guarani",
+      "tv": [
+        "TNT Sports",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "16h (Brasília); Paulistão 2027",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "bra.camp.paulista",
+      "h": "Primavera",
+      "a": "Botafogo-SP",
+      "tv": [
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "17h (Brasília); Paulistão 2027",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "bra.camp.paulista",
+      "h": "São Paulo",
+      "a": "Mirassol",
+      "tv": [
+        "Record",
+        "CazéTV",
+        "TNT Sports",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "20h30 (Brasília); Paulistão 2027",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "bra.camp.paulista",
+      "h": "Novorizontino",
+      "a": "Capivariano",
+      "tv": [
+        "HBO Max"
+      ],
+      "ok": 0,
+      "obs": "19h (Brasília); só a HBO Max é garantida; Paulistão 2027",
+      "src": "cnnbrasil.com.br"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "bra.camp.paulista",
+      "h": "Guarani",
+      "a": "Red Bull Bragantino",
+      "tv": [
+        "HBO Max"
+      ],
+      "ok": 0,
+      "obs": "19h (Brasília); só a HBO Max é garantida; Paulistão 2027",
+      "src": "cnnbrasil.com.br"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "bra.camp.paulista",
+      "h": "Palmeiras",
+      "a": "Santos",
+      "tv": [
+        "Record",
+        "CazéTV",
+        "TNT Sports",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "19h30 (Brasília); Paulistão 2027",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "bra.camp.paulista",
+      "h": "Botafogo-SP",
+      "a": "Juventus",
+      "tv": [
+        "HBO Max"
+      ],
+      "ok": 0,
+      "obs": "20h (Brasília); só a HBO Max é garantida; Paulistão 2027",
+      "src": "cnnbrasil.com.br"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "bra.camp.paulista",
+      "h": "São Bernardo",
+      "a": "Primavera",
+      "tv": [
+        "HBO Max"
+      ],
+      "ok": 0,
+      "obs": "21h (Brasília); só a HBO Max é garantida; Paulistão 2027",
+      "src": "cnnbrasil.com.br"
+    },
+    {
+      "d": "2027-01-14",
+      "comp": "bra.camp.paulista",
+      "h": "Mirassol",
+      "a": "Ferroviária",
+      "tv": [
+        "HBO Max"
+      ],
+      "ok": 0,
+      "obs": "19h (Brasília); só a HBO Max é garantida; Paulistão 2027",
+      "src": "cnnbrasil.com.br"
+    },
+    {
+      "d": "2027-01-14",
+      "comp": "bra.camp.paulista",
+      "h": "Noroeste",
+      "a": "Corinthians",
+      "tv": [
+        "Record",
+        "CazéTV",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "19h30 (Brasília); Paulistão 2027",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-14",
+      "comp": "bra.camp.paulista",
+      "h": "Portuguesa",
+      "a": "São Paulo",
+      "tv": [
+        "HBO Max"
+      ],
+      "ok": 0,
+      "obs": "21h30 (Brasília); só a HBO Max é garantida; Paulistão 2027",
+      "src": "cnnbrasil.com.br"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "country": "PT",
   "tz": "Europe/Lisbon",
   "note": "Onde costuma passar em Portugal (horas de Lisboa). Agendas consultadas a 17/12 e podem mudar; jogos 'prováveis' ainda sem canal confirmado para o próprio jogo.",
@@ -217,190 +217,46 @@
   },
   "games": [
     {
-      "d": "2026-12-26",
+      "d": "2026-12-30",
       "comp": "eng.1",
-      "h": "Aston Villa",
-      "a": "Leeds United",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "12:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Everton",
-      "a": "Sunderland",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "15:00; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Brighton",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "15:00; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Ipswich Town",
+      "h": "Coventry City",
       "a": "Brentford",
       "tv": [
         "DAZN"
       ],
       "ok": 0,
-      "obs": "15:00; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
       "src": "premierleague.com"
     },
     {
-      "d": "2026-12-26",
+      "d": "2026-12-30",
       "comp": "eng.1",
-      "h": "Tottenham",
+      "h": "Crystal Palace",
       "a": "Bournemouth",
       "tv": [
         "DAZN"
       ],
       "ok": 0,
-      "obs": "15:00; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
       "src": "premierleague.com"
     },
     {
-      "d": "2026-12-26",
+      "d": "2026-12-30",
       "comp": "eng.1",
-      "h": "Hull City",
-      "a": "Liverpool",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "17:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-26",
-      "comp": "eng.1",
-      "h": "Newcastle United",
-      "a": "Manchester City",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "20:00; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Chelsea",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "14:00; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "por.1",
-      "h": "Santa Clara",
-      "a": "Estrela da Amadora",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 0,
-      "obs": "15:30; canal não listado nas agendas; a Sport TV detém os direitos deste mandante",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "eng.1",
-      "h": "Manchester United",
-      "a": "Nottingham Forest",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "16:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-27",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
+      "h": "Fulham",
       "a": "Arsenal",
       "tv": [
         "DAZN"
       ],
       "ok": 0,
-      "obs": "19:00; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
       "src": "premierleague.com"
     },
     {
-      "d": "2026-12-28",
-      "comp": "por.1",
-      "h": "Marítimo",
-      "a": "SC Braga",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 0,
-      "obs": "18:00; canal não listado nas agendas; a Sport TV detém os direitos deste mandante",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-28",
-      "comp": "por.1",
-      "h": "Gil Vicente",
-      "a": "Arouca",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 0,
-      "obs": "18:45; canal não listado nas agendas; a Sport TV detém os direitos deste mandante",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-28",
-      "comp": "por.1",
-      "h": "FC Porto",
-      "a": "Nacional",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 1,
-      "obs": "20:45",
-      "src": "ondebola.com"
-    },
-    {
-      "d": "2026-12-29",
-      "comp": "por.1",
-      "h": "Casa Pia",
-      "a": "Famalicão",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 0,
-      "obs": "18:45; canal não listado nas agendas; a Sport TV detém os direitos deste mandante",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-29",
+      "d": "2026-12-30",
       "comp": "eng.1",
-      "h": "Hull City",
-      "a": "Leeds United",
+      "h": "Manchester United",
+      "a": "Sunderland",
       "tv": [
         "DAZN"
       ],
@@ -409,10 +265,10 @@
       "src": "premierleague.com"
     },
     {
-      "d": "2026-12-29",
+      "d": "2026-12-30",
       "comp": "eng.1",
-      "h": "Tottenham",
-      "a": "Brighton",
+      "h": "Newcastle United",
+      "a": "Nottingham Forest",
       "tv": [
         "DAZN"
       ],
@@ -421,10 +277,10 @@
       "src": "premierleague.com"
     },
     {
-      "d": "2026-12-29",
+      "d": "2026-12-30",
       "comp": "eng.1",
-      "h": "Everton",
-      "a": "Manchester City",
+      "h": "Aston Villa",
+      "a": "Liverpool",
       "tv": [
         "DAZN"
       ],
@@ -433,75 +289,15 @@
       "src": "premierleague.com"
     },
     {
-      "d": "2026-12-29",
-      "comp": "por.1",
-      "h": "Benfica",
-      "a": "Sporting",
-      "tv": [
-        "Benfica TV"
-      ],
-      "ok": 1,
-      "obs": "20:45; dérbi, na BTV",
-      "src": "ondebola.com"
-    },
-    {
       "d": "2026-12-30",
       "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Brentford",
+      "h": "Ipswich Town",
+      "a": "Chelsea",
       "tv": [
         "DAZN"
       ],
       "ok": 0,
-      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "Bournemouth",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Arsenal",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Manchester United",
-      "a": "Sunderland",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Newcastle United",
-      "a": "Nottingham Forest",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
+      "obs": "20:15; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
       "src": "premierleague.com"
     },
     {
@@ -517,30 +313,6 @@
       "src": "abola.pt"
     },
     {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Aston Villa",
-      "a": "Liverpool",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "20:15; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Ipswich Town",
-      "a": "Chelsea",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "20:15; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
       "d": "2026-12-31",
       "comp": "por.taca",
       "h": "Felgueiras",
@@ -551,6 +323,187 @@
       "ok": 1,
       "obs": "11:00; oitavos de final",
       "src": "fpf.pt"
+    },
+    {
+      "d": "2027-01-01",
+      "comp": "eng.1",
+      "h": "Leeds United",
+      "a": "Everton",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Bournemouth",
+      "a": "Aston Villa",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "17:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "eng.1",
+      "h": "Chelsea",
+      "a": "Newcastle United",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "14:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "eng.1",
+      "h": "Manchester City",
+      "a": "Tottenham",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "16:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "por.1",
+      "h": "Moreirense",
+      "a": "Académico de Viseu",
+      "tv": [
+        "TVI",
+        "Sport TV"
+      ],
+      "ok": 0,
+      "obs": "15h30; jogos em casa do Moreirense passam na TVI/V+ (direitos até 2027/28)",
+      "src": "footballwebpages.co.uk"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Arsenal",
+      "a": "Brentford",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Brighton",
+      "a": "Bournemouth",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Everton",
+      "a": "Aston Villa",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Nottingham Forest",
+      "a": "Hull City",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Sunderland",
+      "a": "Liverpool",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:15 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Crystal Palace",
+      "a": "Chelsea",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Fulham",
+      "a": "Tottenham",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Ipswich Town",
+      "a": "Coventry City",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "19:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Leeds United",
+      "a": "Manchester City",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:15 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Newcastle United",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
     }
   ]
 }
