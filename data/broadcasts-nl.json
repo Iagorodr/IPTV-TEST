@@ -160,6 +160,13 @@
         "HBO Max"
       ],
       "note": "Ziggo Sport: ATP 500/1000, Wimbledon, Copa Davis. Australian Open, Roland Garros e US Open: Eurosport e HBO Max. Fora de temporada no fim de dezembro."
+    },
+    "afc.champions": {
+      "label": "Champions da Ásia",
+      "options": [
+        "ESPN"
+      ],
+      "note": "Jogos escolhidos; listado para Al Ain x Al Nassr em setembro de 2026."
     }
   },
   "games": [

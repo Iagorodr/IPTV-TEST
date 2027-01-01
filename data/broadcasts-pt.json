@@ -213,6 +213,28 @@
         "DAZN"
       ],
       "note": "Sport TV nas agendas dos quartos de final (Manchester City x Bradford City, 15/12); DAZN é alternativa pouco provável."
+    },
+    "ksa.1": {
+      "label": "Liga Saudita",
+      "options": [
+        "Sport TV"
+      ],
+      "note": "Sport TV (o Al Nassr x Al Hilal de 1/1 foi na Sport TV 1)."
+    },
+    "ksa.kings.cup": {
+      "label": "Copa do Rei Saudita",
+      "options": [
+        "Sport TV"
+      ],
+      "note": "Provável: a Sport TV acompanha o futebol saudita; confirme o jogo."
+    },
+    "afc.champions": {
+      "label": "Champions da Ásia",
+      "options": [
+        "Canal 11",
+        "CMTV"
+      ],
+      "note": "Canal 11 e CMTV, segundo a confederação asiática."
     }
   },
   "games": [
@@ -335,6 +357,18 @@
       "ok": 0,
       "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-01",
+      "comp": "ksa.1",
+      "h": "Al Nassr",
+      "a": "Al Hilal",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "16h30 (Lisboa); Sport TV 1",
+      "src": "bolanarede.pt"
     },
     {
       "d": "2027-01-02",

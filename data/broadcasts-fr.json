@@ -179,6 +179,13 @@
         "DAZN"
       ],
       "note": "DAZN, no pacote Serie A/Coppa/Supercoppa até 2028/29 (The Media Leader FR)."
+    },
+    "ksa.1": {
+      "label": "Liga Saudita",
+      "options": [
+        "DAZN"
+      ],
+      "note": "DAZN em 2025/26 e 2026/27."
     }
   },
   "games": [

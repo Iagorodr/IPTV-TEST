@@ -74,7 +74,7 @@ class Country(
     /** Nome da seleção como a ESPN escreve (em inglês). */
     val national: String,
     val nationalLabel: String,
-    /** 0 = Europa, 1 = América do Sul, 2 = América do Norte/Central */
+    /** 0 = Europa, 1 = América do Sul, 2 = América do Norte/Central, 3 = Ásia */
     val confed: Int,
 )
 
@@ -139,6 +139,10 @@ object SportsData {
             emptyList(), emptyList(), "Mexico", "Seleção Mexicana", 2,
         ),
         Country(
+            "sa", "Arábia Saudita", listOf(LeagueDef("ksa.1", "Liga Saudita")),
+            listOf("ksa.kings.cup", "afc.champions"), emptyList(), "Saudi Arabia", "Seleção Saudita", 3,
+        ),
+        Country(
             "us", "Estados Unidos", listOf(LeagueDef("usa.1", "MLS")),
             emptyList(), emptyList(), "United States", "Seleção dos EUA", 2,
         ),
@@ -155,6 +159,7 @@ object SportsData {
     fun nationalLeagues(c: Country): List<String> = when (c.confed) {
         0 -> listOf("fifa.friendly", "uefa.nations", "uefa.euro", "fifa.world")
         1 -> listOf("fifa.friendly", "conmebol.america", "fifa.world")
+        3 -> listOf("fifa.friendly", "afc.asian.cup", "fifa.world")
         else -> listOf("fifa.friendly", "concacaf.gold", "fifa.world")
     }
 
@@ -183,6 +188,10 @@ object SportsData {
         "arg.1" to "Liga Argentina",
         "mex.1" to "Liga MX",
         "usa.1" to "MLS",
+        "ksa.1" to "Liga Saudita",
+        "ksa.kings.cup" to "Copa do Rei Saudita",
+        "afc.champions" to "Champions da Ásia",
+        "afc.asian.cup" to "Copa da Ásia",
         "uefa.champions" to "Champions League",
         "uefa.europa" to "Europa League",
         "uefa.europa.conf" to "Conference League",
@@ -208,13 +217,16 @@ object SportsData {
         ),
         "Copas nacionais" to listOf("eng.fa", "eng.league_cup", "esp.copa_del_rey", "ita.coppa_italia", "ger.dfb_pokal", "fra.coupe_de_france"),
         "Américas" to listOf("usa.1", "mex.1"),
-        "Seleções" to listOf("fifa.world", "uefa.nations", "uefa.euro", "uefa.euroq", "conmebol.america", "concacaf.gold", "caf.nations", "fifa.friendly"),
+        "Arábia Saudita e Ásia" to listOf("ksa.1", "ksa.kings.cup", "afc.champions"),
+        "Seleções" to listOf("fifa.world", "uefa.nations", "uefa.euro", "uefa.euroq", "conmebol.america", "concacaf.gold", "caf.nations", "afc.asian.cup", "fifa.friendly"),
     )
 
     /** Ligas olhadas para montar "jogos de hoje" quando a pessoa não escolheu nada (as mais populares). */
     val popularLeagues: List<String> = listOf(
         "bra.1", "conmebol.libertadores", "uefa.champions", "eng.1", "esp.1", "ita.1", "ger.1", "fra.1",
         "uefa.europa", "conmebol.sudamericana", "bra.copa_do_brazil", "bra.2", "por.1",
+        // Al-Nassr e Al-Hilal
+        "ksa.1", "ksa.kings.cup", "afc.champions",
         // seleções: nas datas FIFA são os jogos que mais interessam
         "fifa.world", "uefa.nations", "uefa.euro", "uefa.euroq", "conmebol.america", "concacaf.gold", "caf.nations", "fifa.friendly",
     )
@@ -579,6 +591,10 @@ object Popularity {
         "ita.coppa_italia" to 40,
         "ger.dfb_pokal" to 40,
         "usa.1" to 35,
+        "ksa.1" to 44,
+        "ksa.kings.cup" to 38,
+        "afc.champions" to 36,
+        "afc.asian.cup" to 40,
         "ned.1" to 35,
         "tur.1" to 32,
         "bel.1" to 30,
@@ -599,6 +615,7 @@ object Popularity {
         "arsenal", "chelsea", "tottenham", "bayern munich", "bayern", "borussia dortmund", "paris saint germain",
         "psg", "juventus", "inter milan", "ac milan", "napoli", "roma", "benfica", "porto", "sporting cp",
         "boca juniors", "river plate", "ajax", "galatasaray", "fenerbahce", "inter miami",
+        "al nassr", "al hilal", "al ittihad",
         "brazil", "argentina", "france", "england", "portugal", "spain", "germany", "italy", "uruguay", "netherlands", "belgium",
     )
 

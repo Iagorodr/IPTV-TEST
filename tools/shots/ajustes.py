@@ -112,6 +112,8 @@ say(section("Jogos"), "seção Jogos"); shot("42_jogos")
 say(press("Portugal"), "Jogos: país Portugal"); saved("Jogos: país gravado", r'"bcs">[^<]*PT')
 say(press("Automático"), "Jogos: país automático"); say(not re.search(r'"bcs">[^<]', pref()), "Jogos: automático gravado", pref())
 say(press("Escolher times e ligas", 3), "Jogos: abre a escolha de times"); say("Concluir" in texts(), "Jogos: tela de times aberta", texts()); shot("42b_times")
+say(goto("Arábia Saudita", steps=60), "Jogos: Arábia Saudita na escolha de times"); key(OK, 7); t = texts(); shot("42c_saudita")
+say("Liga Saudita" in t and ("Nassr" in t or "Hilal" in t or "Ahli" in t), "Jogos: times sauditas carregam", t); key(BACK, 2)
 key(BACK, 2); say("Onde passa" in texts(), "Jogos: Voltar retorna aos Ajustes", texts())
 
 # ------- Ao vivo

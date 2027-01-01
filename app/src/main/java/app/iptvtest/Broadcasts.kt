@@ -65,6 +65,8 @@ object Broadcasts {
         "Xsports" to listOf("xsports", "x sports"),
         "Jovem Pan" to listOf("jovem pan"),
         "Canal GOAT" to listOf("goat"),
+        "BandSports" to listOf("bandsports", "band sports"),
+        "Band" to listOf("band"),
         "Fox Sports" to listOf("fox sports"),
         "Apple TV" to listOf("apple tv"),
         "F1 TV" to listOf("f1 tv"),
@@ -115,10 +117,14 @@ object Broadcasts {
         "Fox" to listOf("fox"),
         "ESPN+" to listOf("espn"),
         "Univision" to listOf("univision"),
+        "FS2" to listOf("fs2", "fox sports 2"),
+        "FOX Deportes" to listOf("fox deportes"),
         // Alemanha
+        "Sportdigital" to listOf("sportdigital", "sport digital"),
         "Sky Deutschland" to listOf("sky sport", "sky bundesliga", "sky deutschland"),
         "RTL+" to listOf("rtl+", "rtl plus"),
         // Itália
+        "Sportitalia" to listOf("sportitalia", "sport italia"),
         "Sky Italia" to listOf("sky sport", "sky calcio", "sky italia"),
         "Mediaset" to listOf("mediaset", "canale 5", "italia 1", "infinity+"),
         // Holanda

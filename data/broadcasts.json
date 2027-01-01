@@ -304,6 +304,34 @@
         "CazéTV"
       ],
       "note": "HBO Max passa todos os 64 jogos da 1ª fase; TNT Sports escolhe parte; Record e CazéTV passam 14 jogos grátis. Globo e SporTV não têm os direitos em 2027."
+    },
+    "ksa.1": {
+      "label": "Liga Saudita",
+      "options": [
+        "Canal GOAT",
+        "Xsports",
+        "BandSports",
+        "SporTV",
+        "Band"
+      ],
+      "note": "Canal GOAT (YouTube) e Xsports passam a maioria; BandSports, SporTV e Band, jogos escolhidos."
+    },
+    "ksa.kings.cup": {
+      "label": "Copa do Rei Saudita",
+      "options": [
+        "Canal GOAT",
+        "SporTV",
+        "BandSports"
+      ],
+      "note": "Referência: edição 2025/26. Oitavas em 11 e 12/1/2027, emissoras ainda a confirmar."
+    },
+    "afc.champions": {
+      "label": "Champions da Ásia",
+      "options": [
+        "Disney+",
+        "ESPN"
+      ],
+      "note": "Disney+ e ESPN, conforme a agenda de novembro de 2026. Volta em fevereiro."
     }
   },
   "games": [
@@ -402,6 +430,21 @@
       "ok": 0,
       "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-01",
+      "comp": "ksa.1",
+      "h": "Al Nassr",
+      "a": "Al Hilal",
+      "tv": [
+        "Canal GOAT",
+        "Band",
+        "BandSports",
+        "Xsports"
+      ],
+      "ok": 1,
+      "obs": "13h30 (Brasília)",
+      "src": "band.com.br"
     },
     {
       "d": "2027-01-02",

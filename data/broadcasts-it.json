@@ -156,6 +156,13 @@
         "Eurosport"
       ],
       "note": "ATP/WTA e Wimbledon na Sky; SuperTennis tem US Open, WTA e United Cup (a partir de 01/01); Australian Open e Roland Garros no Eurosport; ATP Finals também na Mediaset."
+    },
+    "ksa.1": {
+      "label": "Liga Saudita",
+      "options": [
+        "Sportitalia"
+      ],
+      "note": "Sportitalia passa jogos escolhidos."
     }
   },
   "games": []
