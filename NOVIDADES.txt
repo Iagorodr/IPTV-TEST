@@ -1,13 +1,2 @@
-Futebol saudita: Liga Saudita, Copa do Rei e Champions da Ásia, com os times (Al-Nassr, Al-Hilal...) para favoritar e onde passa.
-Ajustes mais simples: cada assunto no seu bloco, e as Gravações agora ficam lá (Ajustes, Gravações).
-Filmes e séries lembram se você prefere a tela preenchida.
-Logo, ícone e cartão da TV novos, no clima escuro do app. As dicas do carregamento agora são 5, com desenhos novos.
-Visual novo para a sala escura: fundo quase preto em todas as telas e menus. O infantil também ficou escuro, com detalhes coloridos.
-Letras novas, maiores e mais fáceis de ler do sofá.
-Lançamentos: sempre na ordem da sua lista, do mais novo para o mais antigo, em qualquer idioma. O resto continua sorteado.
-Legenda baixada: o app agora reconhece a voz (e não confunde com música), então encaixa a legenda sozinho com muito mais acerto.
-Canal fora do ar: o app olha a imagem e, se for só a tela parada de "indisponível", troca de fonte sozinho e avisa na lista.
-Canal recusado: o app testa outros jeitos de abrir, guarda o que funcionou e já abre certo da próxima vez.
-Filme que cai no meio volta sozinho do mesmo ponto.
-Legenda do filme certo mesmo quando a lista traz o nome em outra língua.
-Jogos carregam mais rápido e não estouram mais a memória da TV.
+Futebol saudita: Liga Saudita, Copa do Rei e Champions da Ásia, com times como Al-Nassr e Al-Hilal para favoritar e onde passa.
+O aviso de versão nova cabe sempre na tela, com os botões à vista.

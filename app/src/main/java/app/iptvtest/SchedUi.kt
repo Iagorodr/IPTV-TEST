@@ -311,7 +311,14 @@ fun UpdateDialog(vm: MainViewModel, u: UpdateInfo) {
             if (u.notes.isNotBlank() && I18n.lang == "pt") { // as novidades vêm só em português: nos outros idiomas ficam de fora
                 Spacer(Modifier.height(10.dp))
                 Text(tr("O que mudou"), color = Accent, fontSize = 14.5.sp, fontWeight = FontWeight.Bold)
-                Text(u.notes, color = TextMain, fontSize = 15.5.sp)
+                // texto comprido empurrava os botões para fora da tela: no máximo 8 linhas
+                Text(
+                    u.notes.trim(),
+                    color = TextMain,
+                    fontSize = 15.5.sp,
+                    maxLines = 8,
+                    overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+                )
             }
             if (vm.anyRecording()) {
                 Spacer(Modifier.height(10.dp))
