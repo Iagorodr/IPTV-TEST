@@ -2,7 +2,7 @@
   "updated": "2027-01-02",
   "country": "DE",
   "tz": "Europe/Berlin",
-  "note": "Jogos de 17 a 30/12; Bundesliga e 2. Bundesliga param para o inverno depois de 20/12.",
+  "note": "Pesquisado em 02/01/2027, jogo a jogo onde havia página de 2027 com o canal; o resto usa o canal da competição.",
   "comps": {
     "ger.1": {
       "label": "Bundesliga",
@@ -397,6 +397,237 @@
       "ok": 0,
       "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "ger.1",
+      "h": "Borussia Dortmund",
+      "a": "Mainz",
+      "tv": [
+        "Sat.1",
+        "Sky Deutschland"
+      ],
+      "ok": 1,
+      "obs": "20:30; ran.joyn.de (upd 31.12.2026): Sat.1 free (ab 19:45)+Sky, stream Joyn/Sky Go/WOW; anstosszeiten.de confirma Sky+Sat.1",
+      "src": "ran.joyn.de"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "Borussia Mönchengladbach",
+      "a": "Bayern Munich",
+      "tv": [
+        "Sky Deutschland"
+      ],
+      "ok": 1,
+      "obs": "18:30; ran.joyn.de (upd 01.01.2027): nur Sky (kein Free-TV), Sky Go/WOW; anstosszeiten.de igual",
+      "src": "ran.joyn.de"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "Eintracht Frankfurt",
+      "a": "Schalke 04",
+      "tv": [
+        "Sky Deutschland",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:30; anstosszeiten.de 2026/27 Spieltag 15: Sky, DAZN Konferenz",
+      "src": "anstosszeiten.de"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "FC Cologne",
+      "a": "SC Freiburg",
+      "tv": [
+        "Sky Deutschland",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:30; anstosszeiten.de: Sky, DAZN Konferenz",
+      "src": "anstosszeiten.de"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "SC Paderborn 07",
+      "a": "RB Leipzig",
+      "tv": [
+        "Sky Deutschland",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:30; anstosszeiten.de: Sky, DAZN Konferenz",
+      "src": "anstosszeiten.de"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "TSG Hoffenheim",
+      "a": "SV Elversberg",
+      "tv": [
+        "Sky Deutschland",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:30; anstosszeiten.de: Sky, DAZN Konferenz",
+      "src": "anstosszeiten.de"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "VfB Stuttgart",
+      "a": "FC Augsburg",
+      "tv": [
+        "Sky Deutschland",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:30; anstosszeiten.de: Sky, DAZN Konferenz",
+      "src": "anstosszeiten.de"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ger.1",
+      "h": "Hamburg SV",
+      "a": "Bayer Leverkusen",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "17:30; anstosszeiten.de: DAZN",
+      "src": "anstosszeiten.de"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ger.1",
+      "h": "Werder Bremen",
+      "a": "1. FC Union Berlin",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:30; anstosszeiten.de: DAZN",
+      "src": "anstosszeiten.de"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ger.1",
+      "h": "FC Augsburg",
+      "a": "Borussia Mönchengladbach",
+      "tv": [
+        "Sky Deutschland",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:30; anstosszeiten.de: Sky, Konferenz DAZN",
+      "src": "anstosszeiten.de"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ger.1",
+      "h": "FC Cologne",
+      "a": "Borussia Dortmund",
+      "tv": [
+        "Sky Deutschland",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:30; anstosszeiten.de: Sky, Konferenz DAZN",
+      "src": "anstosszeiten.de"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ger.1",
+      "h": "Mainz",
+      "a": "TSG Hoffenheim",
+      "tv": [
+        "Sky Deutschland",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:30; anstosszeiten.de: Sky, Konferenz DAZN",
+      "src": "anstosszeiten.de"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ger.1",
+      "h": "RB Leipzig",
+      "a": "VfB Stuttgart",
+      "tv": [
+        "Sky Deutschland",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "18:30; anstosszeiten.de Spieltag 16: Sky, Konferenz DAZN",
+      "src": "anstosszeiten.de"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "1. FC Union Berlin",
+      "a": "SC Paderborn 07",
+      "tv": [
+        "Sky Deutschland",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:30; anstosszeiten.de: Sky, Konferenz DAZN",
+      "src": "anstosszeiten.de"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "Bayern Munich",
+      "a": "Bayer Leverkusen",
+      "tv": [
+        "Sky Deutschland",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:30; anstosszeiten.de: Sky, Konferenz DAZN",
+      "src": "anstosszeiten.de"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "SC Freiburg",
+      "a": "Hamburg SV",
+      "tv": [
+        "Sky Deutschland",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:30; anstosszeiten.de: Sky, Konferenz DAZN",
+      "src": "anstosszeiten.de"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "SV Elversberg",
+      "a": "Eintracht Frankfurt",
+      "tv": [
+        "Sky Deutschland",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "18:30; anstosszeiten.de: Sky, Konferenz DAZN",
+      "src": "anstosszeiten.de"
+    },
+    {
+      "d": "2027-01-14",
+      "comp": "ger.1",
+      "h": "Schalke 04",
+      "a": "Werder Bremen",
+      "tv": [
+        "Sky Deutschland",
+        "RTL"
+      ],
+      "ok": 1,
+      "obs": "20:30; anstosszeiten.de: Sky, frei bei RTL",
+      "src": "anstosszeiten.de"
     }
   ]
 }

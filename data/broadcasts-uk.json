@@ -2,7 +2,7 @@
   "updated": "2027-01-02",
   "country": "UK",
   "tz": "Europe/London",
-  "note": "Pesquisado em 02/01/2027: Premier League confirmada até 3/1 e 16/1; 5-7/1 só Sky (provável).",
+  "note": "Pesquisado em 02/01/2027, jogo a jogo onde havia página de 2027 com o canal; o resto usa o canal da competição.",
   "comps": {
     "eng.1": {
       "label": "Premier League",
@@ -235,6 +235,18 @@
     {
       "d": "2027-01-02",
       "comp": "eng.1",
+      "h": "AFC Bournemouth",
+      "a": "Aston Villa",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "17:30",
+      "src": "squawka.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
       "h": "Bournemouth",
       "a": "Aston Villa",
       "tv": [
@@ -258,15 +270,153 @@
     },
     {
       "d": "2027-01-02",
-      "comp": "eng.1",
-      "h": "AFC Bournemouth",
-      "a": "Aston Villa",
+      "comp": "esp.1",
+      "h": "Espanyol",
+      "a": "Barcelona",
+      "tv": [
+        "Premier Sports",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "list 20:00 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Levante",
+      "a": "Valencia",
+      "tv": [
+        "LaLigaTV"
+      ],
+      "ok": 1,
+      "obs": "list 15:15 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Rayo Vallecano",
+      "a": "Atlético Madrid",
+      "tv": [
+        "LaLigaTV",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "list 13:00 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Real Sociedad",
+      "a": "Osasuna",
+      "tv": [
+        "LaLigaTV",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "list 17:30 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "AS Monaco",
+      "a": "Nice",
+      "tv": [
+        "Prime Video",
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "list 20:00 local; Ligue 1 UK listing per wheresthematch (Prime Video = PPV)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Lorient",
+      "a": "AJ Auxerre",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "list 20:00 local; Ligue 1 UK listing per wheresthematch (Prime Video = PPV)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Toulouse",
+      "a": "Angers",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "list 20:00 local; Ligue 1 UK listing per wheresthematch (Prime Video = PPV)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Troyes",
+      "a": "Stade Rennais",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "list 20:00 local; Ligue 1 UK listing per wheresthematch (Prime Video = PPV)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "AS Roma",
+      "a": "Frosinone",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 17:00 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Cagliari",
+      "a": "Genoa",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 11:30 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Monza",
+      "a": "AC Milan",
+      "tv": [
+        "DAZN",
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 19:45 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "sco.1",
+      "h": "Dundee",
+      "a": "Dundee United",
       "tv": [
         "Sky Sports"
       ],
       "ok": 1,
-      "obs": "17:30",
-      "src": "squawka.com"
+      "obs": "list 12:30 local; 12:30 Sky Sports Football",
+      "src": "wheresthematch.com"
     },
     {
       "d": "2027-01-03",
@@ -291,6 +441,221 @@
       "ok": 1,
       "obs": "16:30",
       "src": "squawka.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Celta Vigo",
+      "a": "Deportivo",
+      "tv": [
+        "Premier Sports",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "list 20:00 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Málaga",
+      "a": "Elche",
+      "tv": [
+        "LaLigaTV",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "list 17:30 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Racing Santander",
+      "a": "Athletic Club",
+      "tv": [
+        "Premier Sports",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "list 17:30 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Real Madrid",
+      "a": "Getafe",
+      "tv": [
+        "Premier Sports",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "list 15:15 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Villarreal",
+      "a": "Sevilla",
+      "tv": [
+        "Premier Sports",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "list 13:00 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Le Mans",
+      "a": "Lyon",
+      "tv": [
+        "Prime Video",
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "list 14:00 local; Ligue 1 UK listing per wheresthematch (Prime Video = PPV)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Lens",
+      "a": "Paris Saint-Germain",
+      "tv": [
+        "Prime Video",
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "list 19:45 local; Ligue 1 UK listing per wheresthematch (Prime Video = PPV)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Lille",
+      "a": "Strasbourg",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "list 16:15 local; Ligue 1 UK listing per wheresthematch (Prime Video = PPV)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Paris FC",
+      "a": "Le Havre AC",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "list 16:15 local; Ligue 1 UK listing per wheresthematch (Prime Video = PPV)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Bologna",
+      "a": "Juventus",
+      "tv": [
+        "DAZN",
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 19:45 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Como",
+      "a": "Lecce",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 14:00 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Internazionale",
+      "a": "Sassuolo",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 11:30 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Parma",
+      "a": "Napoli",
+      "tv": [
+        "DAZN",
+        "BBC"
+      ],
+      "ok": 1,
+      "obs": "list 17:00 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Udinese",
+      "a": "Atalanta",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 14:00 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "sco.1",
+      "h": "Rangers",
+      "a": "Celtic",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "list 12:00 local; 12:00, Sky Sports Main Event/Football, coverage from 11:00 (page dated 31 Dec 2026)",
+      "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "sco.1",
+      "h": "St Mirren",
+      "a": "Aberdeen",
+      "tv": [
+        "Premier Sports"
+      ],
+      "ok": 1,
+      "obs": "list 14:30 local; 14:30 Premier Sports 1",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-04",
+      "comp": "esp.1",
+      "h": "Real Betis",
+      "a": "Alavés",
+      "tv": [
+        "Premier Sports",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "list 20:00 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
     },
     {
       "d": "2027-01-05",
@@ -353,6 +718,42 @@
       "src": "skysports.com"
     },
     {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "AC Milan",
+      "a": "Fiorentina",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 19:45 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "Genoa",
+      "a": "Monza",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 17:30 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "Venezia",
+      "a": "AS Roma",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 17:30 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
       "d": "2027-01-06",
       "comp": "eng.1",
       "h": "Crystal Palace",
@@ -401,6 +802,70 @@
       "src": "skysports.com"
     },
     {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Atalanta",
+      "a": "Como",
+      "tv": [
+        "DAZN",
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 17:00 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Frosinone",
+      "a": "Bologna",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 14:00 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Juventus",
+      "a": "Torino",
+      "tv": [
+        "DAZN",
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 11:30 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Lazio",
+      "a": "Internazionale",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 19:45 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Lecce",
+      "a": "Parma",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 14:00 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
       "d": "2027-01-07",
       "comp": "eng.1",
       "h": "Manchester United",
@@ -413,16 +878,719 @@
       "src": "skysports.com"
     },
     {
-      "d": "2027-01-16",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Everton",
+      "d": "2027-01-07",
+      "comp": "ita.1",
+      "h": "Napoli",
+      "a": "Cagliari",
       "tv": [
-        "TNT Sports UK"
+        "DAZN"
       ],
       "ok": 1,
-      "obs": "12:30",
-      "src": "premierleague.com"
+      "obs": "list 19:45 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "ita.1",
+      "h": "Sassuolo",
+      "a": "Udinese",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 17:30 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "eng.fa",
+      "h": "Bradford City",
+      "a": "Arsenal",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 19:45 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "eng.fa",
+      "h": "Leicester City",
+      "a": "Wigan Athletic",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 19:30 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "eng.fa",
+      "h": "Southampton",
+      "a": "Millwall",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 19:30 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "eng.fa",
+      "h": "Wolverhampton Wanderers",
+      "a": "Everton",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 19:30 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "esp.1",
+      "h": "Elche",
+      "a": "Getafe",
+      "tv": [
+        "Disney+",
+        "LaLigaTV"
+      ],
+      "ok": 1,
+      "obs": "list 20:00 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "ger.1",
+      "h": "Borussia Dortmund",
+      "a": "Mainz",
+      "tv": [
+        "BBC"
+      ],
+      "ok": 1,
+      "obs": "list 19:30 local; 19:30 free on BBC iPlayer (+ Bundesliga YouTube)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "eng.fa",
+      "h": "Aston Villa",
+      "a": "Bristol City",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 17:45 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "eng.fa",
+      "h": "Bolton Wanderers",
+      "a": "Burnley",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 12:15 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "eng.fa",
+      "h": "Exeter City",
+      "a": "Manchester City",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 20:00 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "eng.fa",
+      "h": "Leeds United",
+      "a": "Crystal Palace",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 17:45 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "eng.fa",
+      "h": "Newport County",
+      "a": "Swansea City",
+      "tv": [
+        "BBC",
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 12:15 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "eng.fa",
+      "h": "Nottingham Forest",
+      "a": "Liverpool",
+      "tv": [
+        "BBC",
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 17:15 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "eng.fa",
+      "h": "Shrewsbury Town",
+      "a": "Birmingham City",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 12:15 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "eng.fa",
+      "h": "Sunderland",
+      "a": "Middlesbrough",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 12:15 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "eng.fa",
+      "h": "Wrexham",
+      "a": "Watford",
+      "tv": [
+        "BBC",
+        "TNT Sports UK",
+        "S4C",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 17:15 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "esp.1",
+      "h": "Atlético Madrid",
+      "a": "Racing Santander",
+      "tv": [
+        "Disney+",
+        "LaLigaTV"
+      ],
+      "ok": 1,
+      "obs": "list 13:00 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "esp.1",
+      "h": "Deportivo",
+      "a": "Rayo Vallecano",
+      "tv": [
+        "LaLigaTV"
+      ],
+      "ok": 1,
+      "obs": "list 15:15 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "esp.1",
+      "h": "Real Madrid",
+      "a": "Levante",
+      "tv": [
+        "Disney+",
+        "LaLigaTV"
+      ],
+      "ok": 1,
+      "obs": "list 20:00 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "Borussia Mönchengladbach",
+      "a": "Bayern Munich",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "list 17:30 local; 17:30 Sky Sports+",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ita.1",
+      "h": "AS Roma",
+      "a": "AC Milan",
+      "tv": [
+        "DAZN",
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 17:00 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ita.1",
+      "h": "Bologna",
+      "a": "Genoa",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 19:45 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "sco.1",
+      "h": "Dundee United",
+      "a": "Rangers",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "list 17:30 local; 17:30 Sky Sports Football",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "eng.fa",
+      "h": "Brentford",
+      "a": "Hull City",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 14:30 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "eng.fa",
+      "h": "Chelsea",
+      "a": "Manchester United",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 16:30 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "eng.fa",
+      "h": "Coventry City",
+      "a": "Barrow",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 12:00 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "eng.fa",
+      "h": "Grimsby Town",
+      "a": "Reading",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 14:30 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "eng.fa",
+      "h": "Mansfield Town",
+      "a": "Tottenham Hotspur",
+      "tv": [
+        "BBC",
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 13:30 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "eng.fa",
+      "h": "Norwich City",
+      "a": "Derby County",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 14:30 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "eng.fa",
+      "h": "Preston North End",
+      "a": "West Ham United",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 14:30 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "eng.fa",
+      "h": "West Bromwich Albion",
+      "a": "Stoke City",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 14:30 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Alavés",
+      "a": "Real Sociedad",
+      "tv": [
+        "Disney+",
+        "LaLigaTV"
+      ],
+      "ok": 1,
+      "obs": "list 13:00 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Athletic Club",
+      "a": "Villarreal",
+      "tv": [
+        "Premier Sports",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "list 17:30 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Espanyol",
+      "a": "Real Betis",
+      "tv": [
+        "Disney+",
+        "LaLigaTV"
+      ],
+      "ok": 1,
+      "obs": "list 15:15 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Osasuna",
+      "a": "Barcelona",
+      "tv": [
+        "Premier Sports",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "list 20:00 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Valencia",
+      "a": "Málaga",
+      "tv": [
+        "Disney+",
+        "LaLigaTV"
+      ],
+      "ok": 1,
+      "obs": "list 15:15 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ger.1",
+      "h": "Hamburg SV",
+      "a": "Bayer Leverkusen",
+      "tv": [
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "list 16:30 local; 16:30 Prime Video PPV",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ger.1",
+      "h": "Werder Bremen",
+      "a": "1. FC Union Berlin",
+      "tv": [
+        "Prime Video"
+      ],
+      "ok": 1,
+      "obs": "list 14:30 local; 14:30 Prime Video PPV",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Como",
+      "a": "Lazio",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 11:30 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Fiorentina",
+      "a": "Lecce",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 14:00 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Internazionale",
+      "a": "Juventus",
+      "tv": [
+        "DAZN",
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 19:45 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Parma",
+      "a": "Venezia",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 14:00 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Torino",
+      "a": "Atalanta",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 17:00 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "eng.fa",
+      "h": "Blackburn Rovers",
+      "a": "Newcastle United",
+      "tv": [
+        "TNT Sports UK",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "list 19:30 local; FA Cup R3 TV selection per wheresthematch (BBC = BBC One/iPlayer/Wales)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "esp.1",
+      "h": "Sevilla",
+      "a": "Celta Vigo",
+      "tv": [
+        "Premier Sports",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "list 20:00 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "ita.1",
+      "h": "Cagliari",
+      "a": "Sassuolo",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 17:30 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "ita.1",
+      "h": "Udinese",
+      "a": "Napoli",
+      "tv": [
+        "DAZN",
+        "BBC"
+      ],
+      "ok": 1,
+      "obs": "list 19:45 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "eng.league_cup",
+      "h": "Everton",
+      "a": "Manchester City",
+      "tv": [
+        "Sky Sports",
+        "ITV"
+      ],
+      "ok": 1,
+      "obs": "list 20:00 local; Carabao Cup SF 1st leg, 20:00, live on Sky Sports and ITV (article 22 Dec 2026; footballwebpages shows ITV1)",
+      "src": "toffeeweb.com"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "Bayern Munich",
+      "a": "Bayer Leverkusen",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "list 19:30 local; 19:30 Sky Sports Mix",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "sco.1",
+      "h": "St Johnstone",
+      "a": "Rangers",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "list 20:00 local; 20:00 Sky Sports Football",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "esp.1",
+      "h": "Levante",
+      "a": "Espanyol",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "list 20:00 local; LaLiga UK listing per wheresthematch (Disney+/Premier Sports share all matches from 2 Jan 2027 per advanced-television.com 30 Dec 2026; LaLigaTV = Premier Sports channel)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "fra.1",
+      "h": "Marseille",
+      "a": "Lille",
+      "tv": [
+        "Prime Video",
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "list 19:45 local; Ligue 1 UK listing per wheresthematch (Prime Video = PPV)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ger.1",
+      "h": "VfB Stuttgart",
+      "a": "Mainz",
+      "tv": [
+        "BBC"
+      ],
+      "ok": 1,
+      "obs": "list 19:30 local; 19:30 BBC iPlayer (+ Bundesliga YouTube)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ita.1",
+      "h": "Atalanta",
+      "a": "AS Roma",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 19:45 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ita.1",
+      "h": "Parma",
+      "a": "Internazionale",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 17:30 local; Serie A UK listing per wheresthematch (DAZN holds UK rights; TNT/BBC = selected games)",
+      "src": "wheresthematch.com"
     },
     {
       "d": "2027-01-16",
@@ -434,6 +1602,18 @@
       ],
       "ok": 1,
       "obs": "17:30",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2027-01-16",
+      "comp": "eng.1",
+      "h": "Coventry City",
+      "a": "Everton",
+      "tv": [
+        "TNT Sports UK"
+      ],
+      "ok": 1,
+      "obs": "12:30",
       "src": "premierleague.com"
     }
   ]

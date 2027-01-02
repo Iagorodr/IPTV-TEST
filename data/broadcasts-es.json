@@ -2,7 +2,7 @@
   "updated": "2027-01-02",
   "country": "ES",
   "tz": "Europe/Madrid",
-  "note": "Agenda de 16/12 a 31/12 (22-25, 28 e 31/12 sem jogos identificados). ok=0 indica inferência. Horários de Madri.",
+  "note": "Pesquisado em 02/01/2027, jogo a jogo onde havia página de 2027 com o canal; o resto usa o canal da competição.",
   "comps": {
     "esp.1": {
       "label": "LaLiga",
@@ -198,6 +198,18 @@
     {
       "d": "2027-01-02",
       "comp": "eng.1",
+      "h": "Arsenal",
+      "a": "Ipswich Town",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "16:00 Madrid; emprendedores.es 10 Aug 2026: Movistar Plus only best match per round; this match not confirmed",
+      "src": "emprendedores.es"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
       "h": "Bournemouth",
       "a": "Aston Villa",
       "tv": [
@@ -206,6 +218,234 @@
       "ok": 0,
       "obs": "17:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Brentford",
+      "a": "Crystal Palace",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "16:00 Madrid; emprendedores.es 10 Aug 2026: Movistar Plus only best match per round; this match not confirmed",
+      "src": "emprendedores.es"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Brighton & Hove Albion",
+      "a": "Manchester United",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "13:30 Madrid; emprendedores.es 10 Aug 2026: Movistar Plus only best match per round; this match not confirmed",
+      "src": "emprendedores.es"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Liverpool",
+      "a": "Coventry City",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "16:00 Madrid; emprendedores.es 10 Aug 2026: Movistar Plus only best match per round; this match not confirmed",
+      "src": "emprendedores.es"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Nottingham Forest",
+      "a": "Fulham",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "16:00 Madrid; emprendedores.es 10 Aug 2026: Movistar Plus only best match per round; this match not confirmed",
+      "src": "emprendedores.es"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Sunderland",
+      "a": "Hull City",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "16:00 Madrid; emprendedores.es 10 Aug 2026: Movistar Plus only best match per round; this match not confirmed",
+      "src": "emprendedores.es"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Espanyol",
+      "a": "Barcelona",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "21:00 Madrid; realmadrid.com 2 Jan 2027 jornada 18 table names Dazn",
+      "src": "realmadrid.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Levante",
+      "a": "Valencia",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "16:15 Madrid; realmadrid.com 2 Jan 2027 jornada 18 table names Dazn",
+      "src": "realmadrid.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Rayo Vallecano",
+      "a": "Atlético Madrid",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "14:00 Madrid; realmadrid.com 2 Jan 2027 jornada 18 table names Dazn",
+      "src": "realmadrid.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Real Sociedad",
+      "a": "Osasuna",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 1,
+      "obs": "18:30 Madrid; realmadrid.com 2 Jan 2027 jornada 18 table names Movistar LaLiga",
+      "src": "realmadrid.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "AS Monaco",
+      "a": "Nice",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "21:00 Madrid; advanced-television.com 7 May 2026: DAZN shows every Ligue 1 match exclusively in Spain",
+      "src": "advanced-television.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Brest",
+      "a": "Marseille",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "17:00 Madrid; advanced-television.com 7 May 2026: DAZN shows every Ligue 1 match exclusively in Spain",
+      "src": "advanced-television.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Lorient",
+      "a": "AJ Auxerre",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "21:00 Madrid; advanced-television.com 7 May 2026: DAZN shows every Ligue 1 match exclusively in Spain",
+      "src": "advanced-television.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Toulouse",
+      "a": "Angers",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "21:00 Madrid; advanced-television.com 7 May 2026: DAZN shows every Ligue 1 match exclusively in Spain",
+      "src": "advanced-television.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Troyes",
+      "a": "Stade Rennais",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "21:00 Madrid; advanced-television.com 7 May 2026: DAZN shows every Ligue 1 match exclusively in Spain",
+      "src": "advanced-television.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "AS Roma",
+      "a": "Frosinone",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "18:00 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Cagliari",
+      "a": "Genoa",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "12:30 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Fiorentina",
+      "a": "Lazio",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "15:00 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Monza",
+      "a": "AC Milan",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:45 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Torino",
+      "a": "Venezia",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "15:00 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
     },
     {
       "d": "2027-01-03",
@@ -230,6 +470,187 @@
       "ok": 0,
       "obs": "16:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Celta Vigo",
+      "a": "Deportivo",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 1,
+      "obs": "21:00 Madrid; realmadrid.com 2 Jan 2027 jornada 18 table names Movistar LaLiga",
+      "src": "realmadrid.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Málaga",
+      "a": "Elche",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "18:30 Madrid; realmadrid.com 2 Jan 2027 jornada 18 table names Dazn",
+      "src": "realmadrid.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Racing Santander",
+      "a": "Athletic Club",
+      "tv": [
+        "Movistar+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "18:30 Madrid; realmadrid.com 2 Jan 2027 jornada 18 table names Movistar LaLiga and Dazn",
+      "src": "realmadrid.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Real Madrid",
+      "a": "Getafe",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 1,
+      "obs": "16:15 Madrid; realmadrid.com 2 Jan 2027 jornada 18 table names Movistar LaLiga",
+      "src": "realmadrid.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Villarreal",
+      "a": "Sevilla",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 1,
+      "obs": "14:00 Madrid; realmadrid.com 2 Jan 2027 jornada 18 table names Movistar LaLiga",
+      "src": "realmadrid.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Le Mans",
+      "a": "Lyon",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:00 Madrid; advanced-television.com 7 May 2026: DAZN shows every Ligue 1 match exclusively in Spain",
+      "src": "advanced-television.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Lens",
+      "a": "Paris Saint-Germain",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:45 Madrid; advanced-television.com 7 May 2026: DAZN shows every Ligue 1 match exclusively in Spain",
+      "src": "advanced-television.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Lille",
+      "a": "Strasbourg",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "17:15 Madrid; advanced-television.com 7 May 2026: DAZN shows every Ligue 1 match exclusively in Spain",
+      "src": "advanced-television.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Paris FC",
+      "a": "Le Havre AC",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "17:15 Madrid; advanced-television.com 7 May 2026: DAZN shows every Ligue 1 match exclusively in Spain",
+      "src": "advanced-television.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Bologna",
+      "a": "Juventus",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:45 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Como",
+      "a": "Lecce",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "15:00 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Internazionale",
+      "a": "Sassuolo",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "12:30 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Parma",
+      "a": "Napoli",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "18:00 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Udinese",
+      "a": "Atalanta",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "15:00 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-04",
+      "comp": "esp.1",
+      "h": "Real Betis",
+      "a": "Alavés",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "21:00 Madrid; realmadrid.com 2 Jan 2027 jornada 18 table names Dazn",
+      "src": "realmadrid.com"
     },
     {
       "d": "2027-01-05",
@@ -292,6 +713,54 @@
       "src": "skysports.com"
     },
     {
+      "d": "2027-01-05",
+      "comp": "esp.copa_del_rey",
+      "h": "Rayo Majadahonda",
+      "a": "Atlético Madrid",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 1,
+      "obs": "21:00 Madrid; rfef.es 21 Dec 2026 lists Movistar; betbrothers.es 22 Dec 2026 same",
+      "src": "rfef.es"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "AC Milan",
+      "a": "Fiorentina",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:45 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "Genoa",
+      "a": "Monza",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "18:30 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "Venezia",
+      "a": "AS Roma",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "18:30 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
       "d": "2027-01-06",
       "comp": "eng.1",
       "h": "Crystal Palace",
@@ -340,6 +809,102 @@
       "src": "skysports.com"
     },
     {
+      "d": "2027-01-06",
+      "comp": "esp.copa_del_rey",
+      "h": "Antequera CF",
+      "a": "Real Sociedad",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 1,
+      "obs": "16:30 Madrid; rfef.es 21 Dec 2026 lists Movistar; betbrothers.es 22 Dec 2026 same",
+      "src": "rfef.es"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "esp.copa_del_rey",
+      "h": "Athletic Club",
+      "a": "Deportivo",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 1,
+      "obs": "18:45 Madrid; rfef.es 21 Dec 2026 lists Movistar; betbrothers.es 22 Dec 2026 same",
+      "src": "rfef.es"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "esp.copa_del_rey",
+      "h": "CE Europa",
+      "a": "Real Madrid",
+      "tv": [
+        "TVE"
+      ],
+      "ok": 1,
+      "obs": "21:00 Madrid; rfef.es 21 Dec 2026 lists La 1 / TV3; betbrothers.es 22 Dec 2026 same",
+      "src": "rfef.es"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Atalanta",
+      "a": "Como",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "18:00 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Frosinone",
+      "a": "Bologna",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "15:00 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Juventus",
+      "a": "Torino",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "12:30 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Lazio",
+      "a": "Internazionale",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:45 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Lecce",
+      "a": "Parma",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "15:00 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
       "d": "2027-01-07",
       "comp": "eng.1",
       "h": "Manchester United",
@@ -350,6 +915,624 @@
       "ok": 0,
       "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "esp.copa_del_rey",
+      "h": "Castellón",
+      "a": "Real Betis",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 1,
+      "obs": "19:00 Madrid; rfef.es 21 Dec 2026 lists Movistar; betbrothers.es 22 Dec 2026 same",
+      "src": "rfef.es"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "esp.copa_del_rey",
+      "h": "Sporting Gijón",
+      "a": "Barcelona",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 1,
+      "obs": "21:00 Madrid; rfef.es 21 Dec 2026 lists Movistar; betbrothers.es 22 Dec 2026 same",
+      "src": "rfef.es"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "esp.copa_del_rey",
+      "h": "Tenerife",
+      "a": "Sevilla",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 1,
+      "obs": "20:00 Madrid; rfef.es 21 Dec 2026 lists Movistar; betbrothers.es 22 Dec 2026 same (Tenerife: horario insular 19:00)",
+      "src": "rfef.es"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "esp.copa_del_rey",
+      "h": "Valencia",
+      "a": "Alavés",
+      "tv": [
+        "Movistar+"
+      ],
+      "ok": 1,
+      "obs": "21:00 Madrid; rfef.es 21 Dec 2026 lists Movistar; betbrothers.es 22 Dec 2026 same",
+      "src": "rfef.es"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "ita.1",
+      "h": "Napoli",
+      "a": "Cagliari",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:45 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "ita.1",
+      "h": "Sassuolo",
+      "a": "Udinese",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "18:30 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "esp.1",
+      "h": "Elche",
+      "a": "Getafe",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "21:00 Madrid; jornada 19/20 channel not yet published (laliga.com match page names none). Inference: LaLiga 2026-27 split DAZN/Movistar+",
+      "src": "laliga.com"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "ger.1",
+      "h": "Borussia Dortmund",
+      "a": "Mainz",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "20:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "esp.1",
+      "h": "Atlético Madrid",
+      "a": "Racing Santander",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "14:00 Madrid; jornada 19/20 channel not yet published (laliga.com match page names none). Inference: LaLiga 2026-27 split DAZN/Movistar+",
+      "src": "laliga.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "esp.1",
+      "h": "Deportivo",
+      "a": "Rayo Vallecano",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "16:15 Madrid; jornada 19/20 channel not yet published (laliga.com match page names none). Inference: LaLiga 2026-27 split DAZN/Movistar+",
+      "src": "laliga.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "esp.1",
+      "h": "Real Madrid",
+      "a": "Levante",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "21:00 Madrid; jornada 19/20 channel not yet published (laliga.com match page names none). Inference: LaLiga 2026-27 split DAZN/Movistar+",
+      "src": "laliga.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "Borussia Mönchengladbach",
+      "a": "Bayern Munich",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "18:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "Eintracht Frankfurt",
+      "a": "Schalke 04",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "15:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "FC Cologne",
+      "a": "SC Freiburg",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "15:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "SC Paderborn 07",
+      "a": "RB Leipzig",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "15:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "TSG Hoffenheim",
+      "a": "SV Elversberg",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "15:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "VfB Stuttgart",
+      "a": "FC Augsburg",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "15:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ita.1",
+      "h": "AS Roma",
+      "a": "AC Milan",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "18:00 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ita.1",
+      "h": "Bologna",
+      "a": "Genoa",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:45 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ita.1",
+      "h": "Monza",
+      "a": "Frosinone",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "15:00 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Alavés",
+      "a": "Real Sociedad",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "14:00 Madrid; jornada 19/20 channel not yet published (laliga.com match page names none). Inference: LaLiga 2026-27 split DAZN/Movistar+",
+      "src": "laliga.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Athletic Club",
+      "a": "Villarreal",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "18:30 Madrid; jornada 19/20 channel not yet published (laliga.com match page names none). Inference: LaLiga 2026-27 split DAZN/Movistar+",
+      "src": "laliga.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Espanyol",
+      "a": "Real Betis",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "16:15 Madrid; jornada 19/20 channel not yet published (laliga.com match page names none). Inference: LaLiga 2026-27 split DAZN/Movistar+",
+      "src": "laliga.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Osasuna",
+      "a": "Barcelona",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "21:00 Madrid; jornada 19/20 channel not yet published (laliga.com match page names none). Inference: LaLiga 2026-27 split DAZN/Movistar+",
+      "src": "laliga.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Valencia",
+      "a": "Málaga",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "16:15 Madrid; jornada 19/20 channel not yet published (laliga.com match page names none). Inference: LaLiga 2026-27 split DAZN/Movistar+",
+      "src": "laliga.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ger.1",
+      "h": "Hamburg SV",
+      "a": "Bayer Leverkusen",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "17:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ger.1",
+      "h": "Werder Bremen",
+      "a": "1. FC Union Berlin",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "15:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Como",
+      "a": "Lazio",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "12:30 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Fiorentina",
+      "a": "Lecce",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "15:00 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Internazionale",
+      "a": "Juventus",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:45 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Parma",
+      "a": "Venezia",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "15:00 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Torino",
+      "a": "Atalanta",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "18:00 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "esp.1",
+      "h": "Sevilla",
+      "a": "Celta Vigo",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "21:00 Madrid; jornada 19/20 channel not yet published (laliga.com match page names none). Inference: LaLiga 2026-27 split DAZN/Movistar+",
+      "src": "laliga.com"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "ita.1",
+      "h": "Cagliari",
+      "a": "Sassuolo",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "18:30 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "ita.1",
+      "h": "Udinese",
+      "a": "Napoli",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:45 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ger.1",
+      "h": "FC Augsburg",
+      "a": "Borussia Mönchengladbach",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "20:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ger.1",
+      "h": "FC Cologne",
+      "a": "Borussia Dortmund",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "20:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ger.1",
+      "h": "Mainz",
+      "a": "TSG Hoffenheim",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "20:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ger.1",
+      "h": "RB Leipzig",
+      "a": "VfB Stuttgart",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "18:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "1. FC Union Berlin",
+      "a": "SC Paderborn 07",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "20:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "Bayern Munich",
+      "a": "Bayer Leverkusen",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "20:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "SC Freiburg",
+      "a": "Hamburg SV",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "20:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "SV Elversberg",
+      "a": "Eintracht Frankfurt",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "18:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-14",
+      "comp": "ger.1",
+      "h": "Schalke 04",
+      "a": "Werder Bremen",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "20:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "esp.1",
+      "h": "Levante",
+      "a": "Espanyol",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "21:00 Madrid; jornada 19/20 channel not yet published (laliga.com match page names none). Inference: LaLiga 2026-27 split DAZN/Movistar+",
+      "src": "laliga.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "fra.1",
+      "h": "Marseille",
+      "a": "Lille",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:45 Madrid; advanced-television.com 7 May 2026: DAZN shows every Ligue 1 match exclusively in Spain",
+      "src": "advanced-television.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ger.1",
+      "h": "VfB Stuttgart",
+      "a": "Mainz",
+      "tv": [
+        "DAZN",
+        "Movistar+"
+      ],
+      "ok": 0,
+      "obs": "20:30 Madrid; DAZN exclusive Bundesliga rights in Spain 2025-29 via sublicense with Movistar+ (dazn.com 14 Aug 2024, prominent matches only)",
+      "src": "dazn.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ita.1",
+      "h": "Atalanta",
+      "a": "AS Roma",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "20:45 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ita.1",
+      "h": "Parma",
+      "a": "Internazionale",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "18:30 Madrid; no Spanish page for this match. Inference: DAZN holds exclusive Serie A rights in Spain until 2027 (xatakamovil 30 Jul 2024; only \"most prominent\" matches stated)",
+      "src": "xatakamovil.com"
     }
   ]
 }

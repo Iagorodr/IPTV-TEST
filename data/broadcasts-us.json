@@ -2,7 +2,7 @@
   "updated": "2027-01-02",
   "country": "US",
   "tz": "America/New_York",
-  "note": "MLS Cup em 18/12 (Fox/Apple TV); Premier League na NBC/Peacock/USA Network; UEFA, Serie A e copas inglesa e italiana na Paramount+. Há nomes fora da lista padrão (ex.: USA Network, TUDN, ViX, Fandango, beIN Sports).",
+  "note": "Pesquisado em 02/01/2027, jogo a jogo onde havia página de 2027 com o canal; o resto usa o canal da competição.",
   "comps": {
     "usa.1": {
       "label": "MLS",
@@ -311,6 +311,19 @@
     {
       "d": "2027-01-02",
       "comp": "eng.1",
+      "h": "Arsenal",
+      "a": "Ipswich Town",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 1,
+      "obs": "list 10:00 local; SMW PL 2026-27 schedule: 10:00am ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
       "h": "Bournemouth",
       "a": "Aston Villa",
       "tv": [
@@ -320,6 +333,248 @@
       "ok": 0,
       "obs": "17:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Brentford",
+      "a": "Crystal Palace",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 1,
+      "obs": "list 10:00 local; SMW PL 2026-27 schedule: 10:00am ET (NBCSN Extra)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Brighton & Hove Albion",
+      "a": "Manchester United",
+      "tv": [
+        "USA Network",
+        "Telemundo"
+      ],
+      "ok": 1,
+      "obs": "list 07:30 local; SMW PL 2026-27 schedule: 7:30am ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Liverpool",
+      "a": "Coventry City",
+      "tv": [
+        "USA Network",
+        "Telemundo"
+      ],
+      "ok": 1,
+      "obs": "list 10:00 local; SMW PL 2026-27 schedule: 10:00am ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Nottingham Forest",
+      "a": "Fulham",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 1,
+      "obs": "list 10:00 local; SMW PL 2026-27 schedule: 10:00am ET (NBCSN Extra)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Sunderland",
+      "a": "Hull City",
+      "tv": [
+        "Peacock",
+        "NBCSN"
+      ],
+      "ok": 1,
+      "obs": "list 10:00 local; SMW PL 2026-27 schedule: 10:00am ET (NBCSN Extra)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Espanyol",
+      "a": "Barcelona",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 15:00 local; LaLiga 2026-27 US schedule: 3:00pm ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Levante",
+      "a": "Valencia",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 10:15 local; LaLiga 2026-27 US schedule: 10:15am ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Rayo Vallecano",
+      "a": "Atlético Madrid",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 08:00 local; LaLiga 2026-27 US schedule: 8:00am ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Real Sociedad",
+      "a": "Osasuna",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 12:30 local; LaLiga 2026-27 US schedule: 12:30pm ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "AS Monaco",
+      "a": "Nice",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "list 15:00 local; Ligue 1 2026-27 US schedule: 3:00pm ET, beIN SPORTS",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Brest",
+      "a": "Marseille",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "list 11:00 local; Ligue 1 2026-27 US schedule: 11:00am ET, beIN SPORTS",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Lorient",
+      "a": "AJ Auxerre",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "list 15:00 local; Ligue 1 2026-27 US schedule: 3:00pm ET, beIN SPORTS Connect (streaming only)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Toulouse",
+      "a": "Angers",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "list 15:00 local; Ligue 1 2026-27 US schedule: 3:00pm ET, beIN SPORTS Connect (streaming only)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Troyes",
+      "a": "Stade Rennais",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "list 15:00 local; Ligue 1 2026-27 US schedule: 3:00pm ET, beIN SPORTS Connect (streaming only)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "AS Roma",
+      "a": "Frosinone",
+      "tv": [
+        "Paramount+",
+        "Telemundo",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "list 12:00 local; SMW Serie A: 12:00pm ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Cagliari",
+      "a": "Genoa",
+      "tv": [
+        "Paramount+",
+        "Universo",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "list 06:30 local; SMW Serie A: 6:30am ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Fiorentina",
+      "a": "Lazio",
+      "tv": [
+        "Paramount+",
+        "Universo",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "list 09:00 local; SMW Serie A: 9:00am ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Monza",
+      "a": "AC Milan",
+      "tv": [
+        "Paramount+",
+        "Telemundo",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "list 14:45 local; SMW Serie A: 2:45pm ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Torino",
+      "a": "Venezia",
+      "tv": [
+        "Paramount+",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "list 09:00 local; SMW Serie A: 9:00am ET",
+      "src": "sportsmediawatch.com"
     },
     {
       "d": "2027-01-03",
@@ -346,6 +601,196 @@
       "ok": 0,
       "obs": "16:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Celta Vigo",
+      "a": "Deportivo",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 15:00 local; LaLiga 2026-27 US schedule: 3:00pm ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Málaga",
+      "a": "Elche",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 12:30 local; LaLiga 2026-27 US schedule: 12:30pm ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Racing Santander",
+      "a": "Athletic Club",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 12:30 local; LaLiga 2026-27 US schedule: 12:30pm ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Real Madrid",
+      "a": "Getafe",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 10:15 local; LaLiga 2026-27 US schedule: 10:15am ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Villarreal",
+      "a": "Sevilla",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 08:00 local; LaLiga 2026-27 US schedule: 8:00am ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Le Mans",
+      "a": "Lyon",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "list 09:00 local; Ligue 1 2026-27 US schedule: 9:00am ET, beIN SPORTS",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Lens",
+      "a": "Paris Saint-Germain",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "list 14:45 local; Ligue 1 2026-27 US schedule: 2:45pm ET, beIN SPORTS",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Lille",
+      "a": "Strasbourg",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "list 11:15 local; Ligue 1 2026-27 US schedule: 11:15am ET, beIN SPORTS",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Paris FC",
+      "a": "Le Havre AC",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "list 11:15 local; Ligue 1 2026-27 US schedule: 11:15am ET, beIN SPORTS Connect (streaming only)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Bologna",
+      "a": "Juventus",
+      "tv": [
+        "Paramount+",
+        "Telemundo",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "list 14:45 local; SMW Serie A: 2:45pm ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Como",
+      "a": "Lecce",
+      "tv": [
+        "Paramount+",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "list 09:00 local; SMW Serie A: 9:00am ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Internazionale",
+      "a": "Sassuolo",
+      "tv": [
+        "CBS Sports Network",
+        "Paramount+",
+        "Universo",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "list 06:30 local; SMW Serie A: 6:30am ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Parma",
+      "a": "Napoli",
+      "tv": [
+        "Paramount+",
+        "Universo",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "list 12:00 local; SMW Serie A: 12:00pm ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Udinese",
+      "a": "Atalanta",
+      "tv": [
+        "CBS Sports Network",
+        "Paramount+",
+        "Peacock"
+      ],
+      "ok": 1,
+      "obs": "list 09:00 local; SMW Serie A: 9:00am ET",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-04",
+      "comp": "esp.1",
+      "h": "Real Betis",
+      "a": "Alavés",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 15:00 local; LaLiga 2026-27 US schedule: 3:00pm ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
     },
     {
       "d": "2027-01-05",
@@ -413,6 +858,45 @@
       "src": "skysports.com"
     },
     {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "AC Milan",
+      "a": "Fiorentina",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 14:45 local; SMW Serie A: matchday 18 listed as Wed Jan 6, times TBD, Paramount+/DAZN (page groups whole matchday on one date; date in list differs)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "Genoa",
+      "a": "Monza",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 12:30 local; SMW Serie A: matchday 18 listed as Wed Jan 6, times TBD, Paramount+/DAZN (page groups whole matchday on one date; date in list differs)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "Venezia",
+      "a": "AS Roma",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 12:30 local; SMW Serie A: matchday 18 listed as Wed Jan 6, times TBD, Paramount+/DAZN (page groups whole matchday on one date; date in list differs)",
+      "src": "sportsmediawatch.com"
+    },
+    {
       "d": "2027-01-06",
       "comp": "eng.1",
       "h": "Crystal Palace",
@@ -465,6 +949,71 @@
       "src": "skysports.com"
     },
     {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Atalanta",
+      "a": "Como",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 12:00 local; SMW Serie A: matchday 18 listed as Wed Jan 6, times TBD, Paramount+/DAZN (page groups whole matchday on one date; date in list differs)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Frosinone",
+      "a": "Bologna",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 09:00 local; SMW Serie A: matchday 18 listed as Wed Jan 6, times TBD, Paramount+/DAZN (page groups whole matchday on one date; date in list differs)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Juventus",
+      "a": "Torino",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 06:30 local; SMW Serie A: matchday 18 listed as Wed Jan 6, times TBD, Paramount+/DAZN (page groups whole matchday on one date; date in list differs)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Lazio",
+      "a": "Internazionale",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 14:45 local; SMW Serie A: matchday 18 listed as Wed Jan 6, times TBD, Paramount+/DAZN (page groups whole matchday on one date; date in list differs)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Lecce",
+      "a": "Parma",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 09:00 local; SMW Serie A: matchday 18 listed as Wed Jan 6, times TBD, Paramount+/DAZN (page groups whole matchday on one date; date in list differs)",
+      "src": "sportsmediawatch.com"
+    },
+    {
       "d": "2027-01-07",
       "comp": "eng.1",
       "h": "Manchester United",
@@ -476,6 +1025,525 @@
       "ok": 0,
       "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "ita.1",
+      "h": "Napoli",
+      "a": "Cagliari",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 14:45 local; SMW Serie A: matchday 18 listed as Wed Jan 6, times TBD, Paramount+/DAZN (page groups whole matchday on one date; date in list differs)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "ita.1",
+      "h": "Sassuolo",
+      "a": "Udinese",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 12:30 local; SMW Serie A: matchday 18 listed as Wed Jan 6, times TBD, Paramount+/DAZN (page groups whole matchday on one date; date in list differs)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "esp.1",
+      "h": "Elche",
+      "a": "Getafe",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 15:00 local; LaLiga 2026-27 US schedule: 3:00pm ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "ger.1",
+      "h": "Borussia Dortmund",
+      "a": "Mainz",
+      "tv": [
+        "Peacock",
+        "Universo",
+        "Fandango"
+      ],
+      "ok": 1,
+      "obs": "list 14:30 local; 2:30pm ET; Fandango/Universo/Peacock Premium",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "esp.1",
+      "h": "Atlético Madrid",
+      "a": "Racing Santander",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 08:00 local; LaLiga 2026-27 US schedule: 8:00am ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "esp.1",
+      "h": "Deportivo",
+      "a": "Rayo Vallecano",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 10:15 local; LaLiga 2026-27 US schedule: 10:15am ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "esp.1",
+      "h": "Real Madrid",
+      "a": "Levante",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 15:00 local; LaLiga 2026-27 US schedule: 3:00pm ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "Borussia Mönchengladbach",
+      "a": "Bayern Munich",
+      "tv": [
+        "USA Network",
+        "Peacock",
+        "Universo"
+      ],
+      "ok": 1,
+      "obs": "list 12:30 local; 12:30pm ET; USA Network/Universo/Peacock Premium",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "Eintracht Frankfurt",
+      "a": "Schalke 04",
+      "tv": [
+        "Peacock",
+        "Fandango"
+      ],
+      "ok": 1,
+      "obs": "list 09:30 local; 9:30am ET; Bundesliga 2026-27 US schedule (Peacock Premium/Fandango)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "FC Cologne",
+      "a": "SC Freiburg",
+      "tv": [
+        "Peacock",
+        "Fandango"
+      ],
+      "ok": 1,
+      "obs": "list 09:30 local; 9:30am ET; Bundesliga 2026-27 US schedule (Peacock Premium/Fandango)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "SC Paderborn 07",
+      "a": "RB Leipzig",
+      "tv": [
+        "Peacock",
+        "Fandango"
+      ],
+      "ok": 1,
+      "obs": "list 09:30 local; 9:30am ET; Bundesliga 2026-27 US schedule (Peacock Premium/Fandango)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "TSG Hoffenheim",
+      "a": "SV Elversberg",
+      "tv": [
+        "Peacock",
+        "Fandango"
+      ],
+      "ok": 1,
+      "obs": "list 09:30 local; 9:30am ET; Bundesliga 2026-27 US schedule (Peacock Premium/Fandango)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "VfB Stuttgart",
+      "a": "FC Augsburg",
+      "tv": [
+        "Peacock",
+        "Fandango"
+      ],
+      "ok": 1,
+      "obs": "list 09:30 local; 9:30am ET; Bundesliga 2026-27 US schedule (Peacock Premium/Fandango)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ita.1",
+      "h": "AS Roma",
+      "a": "AC Milan",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 12:00 local; SMW Serie A: matchday 19 listed as Sun Jan 10, times TBD, Paramount+/DAZN (page groups whole matchday on one date)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ita.1",
+      "h": "Bologna",
+      "a": "Genoa",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 14:45 local; SMW Serie A: matchday 19 listed as Sun Jan 10, times TBD, Paramount+/DAZN (page groups whole matchday on one date)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ita.1",
+      "h": "Monza",
+      "a": "Frosinone",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 09:00 local; SMW Serie A: matchday 19 listed as Sun Jan 10, times TBD, Paramount+/DAZN (page groups whole matchday on one date)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Alavés",
+      "a": "Real Sociedad",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 08:00 local; LaLiga 2026-27 US schedule: 8:00am ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Athletic Club",
+      "a": "Villarreal",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 12:30 local; LaLiga 2026-27 US schedule: 12:30pm ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Espanyol",
+      "a": "Real Betis",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 10:15 local; LaLiga 2026-27 US schedule: 10:15am ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Osasuna",
+      "a": "Barcelona",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 15:00 local; LaLiga 2026-27 US schedule: 3:00pm ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Valencia",
+      "a": "Málaga",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 10:15 local; LaLiga 2026-27 US schedule: 10:15am ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ger.1",
+      "h": "Hamburg SV",
+      "a": "Bayer Leverkusen",
+      "tv": [
+        "Peacock",
+        "Telemundo",
+        "Fandango"
+      ],
+      "ok": 1,
+      "obs": "list 11:30 local; 11:30am ET; Fandango/Telemundo/Peacock Premium",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ger.1",
+      "h": "Werder Bremen",
+      "a": "1. FC Union Berlin",
+      "tv": [
+        "Peacock",
+        "Telemundo",
+        "Fandango"
+      ],
+      "ok": 1,
+      "obs": "list 09:30 local; 9:30am ET; Fandango/Telemundo/Peacock Premium",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Como",
+      "a": "Lazio",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 06:30 local; SMW Serie A: matchday 19 listed as Sun Jan 10, times TBD, Paramount+/DAZN (page groups whole matchday on one date)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Fiorentina",
+      "a": "Lecce",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 09:00 local; SMW Serie A: matchday 19 listed as Sun Jan 10, times TBD, Paramount+/DAZN (page groups whole matchday on one date)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Internazionale",
+      "a": "Juventus",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 14:45 local; SMW Serie A: matchday 19 listed as Sun Jan 10, times TBD, Paramount+/DAZN (page groups whole matchday on one date)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Parma",
+      "a": "Venezia",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 09:00 local; SMW Serie A: matchday 19 listed as Sun Jan 10, times TBD, Paramount+/DAZN (page groups whole matchday on one date)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Torino",
+      "a": "Atalanta",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 12:00 local; SMW Serie A: matchday 19 listed as Sun Jan 10, times TBD, Paramount+/DAZN (page groups whole matchday on one date)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "esp.1",
+      "h": "Sevilla",
+      "a": "Celta Vigo",
+      "tv": [
+        "ESPN+"
+      ],
+      "ok": 1,
+      "obs": "list 15:00 local; LaLiga 2026-27 US schedule: 3:00pm ET, all listed matches stream on ESPN+ (some also ESPN Deportes)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "ita.1",
+      "h": "Cagliari",
+      "a": "Sassuolo",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 12:30 local; SMW Serie A: matchday 19 listed as Sun Jan 10, times TBD, Paramount+/DAZN (page groups whole matchday on one date)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "ita.1",
+      "h": "Udinese",
+      "a": "Napoli",
+      "tv": [
+        "Paramount+",
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "list 14:45 local; SMW Serie A: matchday 19 listed as Sun Jan 10, times TBD, Paramount+/DAZN (page groups whole matchday on one date)",
+      "src": "sportsmediawatch.com"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ger.1",
+      "h": "FC Augsburg",
+      "a": "Borussia Mönchengladbach",
+      "tv": [
+        "Peacock",
+        "Fandango"
+      ],
+      "ok": 1,
+      "obs": "list 14:30 local; 2:30pm ET; Bundesliga 2026-27 US schedule (Peacock Premium/Fandango)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ger.1",
+      "h": "FC Cologne",
+      "a": "Borussia Dortmund",
+      "tv": [
+        "Peacock",
+        "Fandango",
+        "Universo"
+      ],
+      "ok": 1,
+      "obs": "list 14:30 local; 2:30pm ET; Bundesliga 2026-27 US schedule (Peacock Premium/Fandango)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ger.1",
+      "h": "Mainz",
+      "a": "TSG Hoffenheim",
+      "tv": [
+        "Peacock",
+        "Fandango"
+      ],
+      "ok": 1,
+      "obs": "list 14:30 local; 2:30pm ET; Bundesliga 2026-27 US schedule (Peacock Premium/Fandango)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ger.1",
+      "h": "RB Leipzig",
+      "a": "VfB Stuttgart",
+      "tv": [
+        "Peacock",
+        "Fandango",
+        "Universo"
+      ],
+      "ok": 1,
+      "obs": "list 12:30 local; 12:30pm ET; Bundesliga 2026-27 US schedule (Peacock Premium/Fandango)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "1. FC Union Berlin",
+      "a": "SC Paderborn 07",
+      "tv": [
+        "Peacock",
+        "Fandango"
+      ],
+      "ok": 1,
+      "obs": "list 14:30 local; 2:30pm ET; Bundesliga 2026-27 US schedule (Peacock Premium/Fandango)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "Bayern Munich",
+      "a": "Bayer Leverkusen",
+      "tv": [
+        "USA Network",
+        "Peacock",
+        "Universo"
+      ],
+      "ok": 1,
+      "obs": "list 14:30 local; 2:30pm ET; USA Network/Universo/Peacock Premium",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "SC Freiburg",
+      "a": "Hamburg SV",
+      "tv": [
+        "Peacock",
+        "Fandango"
+      ],
+      "ok": 1,
+      "obs": "list 14:30 local; 2:30pm ET; Bundesliga 2026-27 US schedule (Peacock Premium/Fandango)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "SV Elversberg",
+      "a": "Eintracht Frankfurt",
+      "tv": [
+        "Peacock",
+        "Fandango",
+        "Universo"
+      ],
+      "ok": 1,
+      "obs": "list 12:30 local; 12:30pm ET; Bundesliga 2026-27 US schedule (Peacock Premium/Fandango)",
+      "src": "worldsoccertalk.com"
+    },
+    {
+      "d": "2027-01-14",
+      "comp": "ger.1",
+      "h": "Schalke 04",
+      "a": "Werder Bremen",
+      "tv": [
+        "Peacock",
+        "Fandango",
+        "Universo"
+      ],
+      "ok": 1,
+      "obs": "list 14:30 local; 2:30pm ET; Bundesliga 2026-27 US schedule (Peacock Premium/Fandango)",
+      "src": "worldsoccertalk.com"
     }
   ]
 }

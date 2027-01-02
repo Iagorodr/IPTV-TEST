@@ -2,7 +2,7 @@
   "updated": "2027-01-02",
   "country": "NL",
   "tz": "Europe/Amsterdam",
-  "note": "Jogos de 17 a 31/12/2026, horários de Amsterdã. Eredivisie na ESPN; LaLiga, Serie A e Europa na Ziggo Sport; Premier League, Bundesliga e Ligue 1 na Viaplay.",
+  "note": "Pesquisado em 02/01/2027, jogo a jogo onde havia página de 2027 com o canal; o resto usa o canal da competição.",
   "comps": {
     "ned.1": {
       "label": "Eredivisie",
@@ -337,6 +337,114 @@
       "ok": 0,
       "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "ned.1",
+      "h": "FC Twente",
+      "a": "Fortuna Sittard",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 0,
+      "obs": "inferência: bet365.nl (15/12/2026) diz Eredivisie 2026-27 na ESPN, sem canal por jogo; nenhuma página 2027 por jogo",
+      "src": "news.bet365.nl"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ned.1",
+      "h": "AZ Alkmaar",
+      "a": "Heerenveen",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 0,
+      "obs": "inferência: bet365.nl (15/12/2026) diz Eredivisie 2026-27 na ESPN, sem canal por jogo; nenhuma página 2027 por jogo",
+      "src": "news.bet365.nl"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ned.1",
+      "h": "PEC Zwolle",
+      "a": "FC Utrecht",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 0,
+      "obs": "inferência: bet365.nl (15/12/2026) diz Eredivisie 2026-27 na ESPN, sem canal por jogo; nenhuma página 2027 por jogo",
+      "src": "news.bet365.nl"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ned.1",
+      "h": "Sparta Rotterdam",
+      "a": "Excelsior",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 0,
+      "obs": "inferência: bet365.nl (15/12/2026) diz Eredivisie 2026-27 na ESPN, sem canal por jogo; nenhuma página 2027 por jogo",
+      "src": "news.bet365.nl"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ned.1",
+      "h": "Willem II",
+      "a": "Ajax Amsterdam",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 0,
+      "obs": "inferência: bet365.nl (15/12/2026) diz Eredivisie 2026-27 na ESPN, sem canal por jogo; nenhuma página 2027 por jogo",
+      "src": "news.bet365.nl"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ned.1",
+      "h": "ADO Den Haag",
+      "a": "Telstar",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 0,
+      "obs": "inferência: bet365.nl (15/12/2026) diz Eredivisie 2026-27 na ESPN, sem canal por jogo; nenhuma página 2027 por jogo",
+      "src": "news.bet365.nl"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ned.1",
+      "h": "FC Groningen",
+      "a": "Go Ahead Eagles",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 0,
+      "obs": "inferência: bet365.nl (15/12/2026) diz Eredivisie 2026-27 na ESPN, sem canal por jogo; nenhuma página 2027 por jogo",
+      "src": "news.bet365.nl"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ned.1",
+      "h": "Feyenoord Rotterdam",
+      "a": "PSV Eindhoven",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 0,
+      "obs": "inferência: bet365.nl (15/12/2026) diz Eredivisie 2026-27 na ESPN, sem canal por jogo; nenhuma página 2027 por jogo",
+      "src": "news.bet365.nl"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ned.1",
+      "h": "NEC Nijmegen",
+      "a": "SC Cambuur",
+      "tv": [
+        "ESPN"
+      ],
+      "ok": 0,
+      "obs": "inferência: bet365.nl (15/12/2026) diz Eredivisie 2026-27 na ESPN, sem canal por jogo; nenhuma página 2027 por jogo",
+      "src": "news.bet365.nl"
     }
   ]
 }

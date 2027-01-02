@@ -2,7 +2,7 @@
   "updated": "2027-01-02",
   "country": "FR",
   "tz": "Europe/Paris",
-  "note": "Verificado em 17/12/2026. Ligue 1 na Ligue 1+ (volta 2-3/01); copas europeias e Premier League na Canal+; LaLiga na DAZN e Disney+; Serie A e copas italianas na DAZN; Bundesliga, Ligue 2 e Coupe de France na beIN Sports (cinco jogos de 20/12 também na France 3).",
+  "note": "Pesquisado em 02/01/2027, jogo a jogo onde havia página de 2027 com o canal; o resto usa o canal da competição.",
   "comps": {
     "fra.1": {
       "label": "Ligue 1",
@@ -214,6 +214,66 @@
       "src": "skysports.com"
     },
     {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "AS Monaco",
+      "a": "Nice",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "21:00; ligue1.com J15: Ligue 1+",
+      "src": "ligue1.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Brest",
+      "a": "Marseille",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "17:00; ligue1.com J15 programmation TV 2026/27: tous les matchs sur Ligue 1+",
+      "src": "ligue1.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Lorient",
+      "a": "AJ Auxerre",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "21:00; ligue1.com J15: Ligue 1+",
+      "src": "ligue1.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Toulouse",
+      "a": "Angers",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "21:00; ligue1.com J15: Ligue 1+",
+      "src": "ligue1.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Troyes",
+      "a": "Stade Rennais",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "21:00; ligue1.com J15: Ligue 1+",
+      "src": "ligue1.com"
+    },
+    {
       "d": "2027-01-03",
       "comp": "eng.1",
       "h": "Chelsea",
@@ -236,6 +296,54 @@
       "ok": 0,
       "obs": "16:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Le Mans",
+      "a": "Lyon",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "15:00; ligue1.com J15: Ligue 1+",
+      "src": "ligue1.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Lens",
+      "a": "Paris Saint-Germain",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "20:45; ligue1.com J15: Ligue 1+",
+      "src": "ligue1.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Lille",
+      "a": "Strasbourg",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "17:15; ligue1.com J15: Ligue 1+",
+      "src": "ligue1.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Paris FC",
+      "a": "Le Havre AC",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "17:15; ligue1.com J15: Ligue 1+",
+      "src": "ligue1.com"
     },
     {
       "d": "2027-01-05",
@@ -356,6 +464,211 @@
       "ok": 0,
       "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "fra.coupe_de_france",
+      "h": "Nimes",
+      "a": "Montpellier",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 0,
+      "obs": "echosdunet 29/12/2026 lists beIN SPORTS but gives sam 9 jan 15:00 (lista: 8 jan 20:45) - horario divergente",
+      "src": "echosdunet.net"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "fra.coupe_de_france",
+      "h": "US Marseille Endoume",
+      "a": "Lyon",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "ven 21:00; echosdunet 29/12/2026: beIN SPORTS",
+      "src": "echosdunet.net"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "fra.coupe_de_france",
+      "h": "Anglet Genets",
+      "a": "Annecy",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "15:00; echosdunet 29/12/2026",
+      "src": "echosdunet.net"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "fra.coupe_de_france",
+      "h": "Brest",
+      "a": "Stade Rennais",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "18:00; echosdunet 29/12/2026",
+      "src": "echosdunet.net"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "fra.coupe_de_france",
+      "h": "Clermont Foot",
+      "a": "Le Mans",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "15:00 (page: Clermont ou Red Star); echosdunet 29/12/2026",
+      "src": "echosdunet.net"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "fra.coupe_de_france",
+      "h": "Concarneau",
+      "a": "Paris Saint-Germain",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "21:00 beIN SPORTS 1; echosdunet 29/12/2026",
+      "src": "echosdunet.net"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "fra.coupe_de_france",
+      "h": "Lens",
+      "a": "AJ Auxerre",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "18:00; echosdunet 29/12/2026",
+      "src": "echosdunet.net"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "fra.coupe_de_france",
+      "h": "Lille",
+      "a": "Troyes",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "18:00; echosdunet 29/12/2026",
+      "src": "echosdunet.net"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "fra.coupe_de_france",
+      "h": "Racing Besancon",
+      "a": "Saint-Étienne",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "18:00; echosdunet 29/12/2026",
+      "src": "echosdunet.net"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "fra.coupe_de_france",
+      "h": "Stade de Reims",
+      "a": "Versailles 78",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "18:00; echosdunet 29/12/2026",
+      "src": "echosdunet.net"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "fra.coupe_de_france",
+      "h": "Strasbourg",
+      "a": "Le Havre AC",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "15:00; echosdunet 29/12/2026",
+      "src": "echosdunet.net"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "fra.coupe_de_france",
+      "h": "Bayonne",
+      "a": "Nice",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "15:00; echosdunet 29/12/2026",
+      "src": "echosdunet.net"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "fra.coupe_de_france",
+      "h": "ES Thaon",
+      "a": "Marseille",
+      "tv": [
+        "France TV",
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "21:10; echosdunet 29/12/2026: France Télévisions + beIN SPORTS (chaîne FTV não indicada)",
+      "src": "echosdunet.net"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "fra.coupe_de_france",
+      "h": "FC Chambly",
+      "a": "AS Monaco",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "15:00; echosdunet 29/12/2026",
+      "src": "echosdunet.net"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "fra.coupe_de_france",
+      "h": "Lorient",
+      "a": "Les Ulis",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "15:00; echosdunet 29/12/2026",
+      "src": "echosdunet.net"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "fra.coupe_de_france",
+      "h": "Saint-Pryvé Saint Hilaire",
+      "a": "Sochaux",
+      "tv": [
+        "beIN Sports"
+      ],
+      "ok": 1,
+      "obs": "15:00; echosdunet 29/12/2026",
+      "src": "echosdunet.net"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "fra.1",
+      "h": "Marseille",
+      "a": "Lille",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 1,
+      "obs": "20:45; ligue1.com J16 (OM-LOSC ven 15 janv): Ligue 1+",
+      "src": "ligue1.com"
     }
   ]
 }

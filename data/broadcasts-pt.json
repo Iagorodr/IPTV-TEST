@@ -2,7 +2,7 @@
   "updated": "2027-01-02",
   "country": "PT",
   "tz": "Europe/Lisbon",
-  "note": "Onde costuma passar em Portugal (horas de Lisboa). Agendas consultadas a 17/12 e podem mudar; jogos 'prováveis' ainda sem canal confirmado para o próprio jogo.",
+  "note": "Pesquisado em 02/01/2027, jogo a jogo onde havia página de 2027 com o canal; o resto usa o canal da competição.",
   "comps": {
     "uefa.champions": {
       "label": "Champions League",
@@ -265,6 +265,18 @@
     {
       "d": "2027-01-02",
       "comp": "eng.1",
+      "h": "Arsenal",
+      "a": "Ipswich Town",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:00 Lisboa; fotmob tv-guide PT 2027: DAZN 1",
+      "src": "fotmob.com, sport-flash.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
       "h": "Bournemouth",
       "a": "Aston Villa",
       "tv": [
@@ -273,6 +285,210 @@
       "ok": 0,
       "obs": "17:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Brentford",
+      "a": "Crystal Palace",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:00 Lisboa; fotmob tv-guide PT 2027: DAZN",
+      "src": "fotmob.com, sport-flash.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Brighton & Hove Albion",
+      "a": "Manchester United",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "12:30 Lisboa; fotmob tv-guide PT 2027: DAZN 1",
+      "src": "fotmob.com, sport-flash.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Liverpool",
+      "a": "Coventry City",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:00 Lisboa; fotmob tv-guide PT 2027: DAZN 2",
+      "src": "fotmob.com, sport-flash.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Nottingham Forest",
+      "a": "Fulham",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:00 Lisboa; fotmob tv-guide PT 2027: DAZN 4",
+      "src": "fotmob.com, sport-flash.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Sunderland",
+      "a": "Hull City",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:00 Lisboa; fotmob tv-guide PT 2027: DAZN",
+      "src": "fotmob.com, sport-flash.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Espanyol",
+      "a": "Barcelona",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00 Lisboa; fotmob tv-guide PT 2027: DAZN 1",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Levante",
+      "a": "Valencia",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:15 Lisboa; fotmob tv-guide PT 2027: DAZN 3",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Rayo Vallecano",
+      "a": "Atlético Madrid",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "13:00 Lisboa; fotmob tv-guide PT 2027: DAZN 3",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Real Sociedad",
+      "a": "Osasuna",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "17:30 Lisboa; fotmob tv-guide PT 2027: DAZN 2",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "AS Monaco",
+      "a": "Nice",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "20:00 Lisboa; fotmob tv-guide PT 2027: Sport TV 3, Fanatiz",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Brest",
+      "a": "Marseille",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "16:00 Lisboa; fotmob tv-guide PT 2027: Sport TV 2, Fanatiz",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Lorient",
+      "a": "AJ Auxerre",
+      "tv": [
+        "Fanatiz"
+      ],
+      "ok": 1,
+      "obs": "20:00 Lisboa; fotmob tv-guide PT 2027: Fanatiz",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Toulouse",
+      "a": "Angers",
+      "tv": [
+        "Fanatiz"
+      ],
+      "ok": 1,
+      "obs": "20:00 Lisboa; fotmob tv-guide PT 2027: Fanatiz",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Troyes",
+      "a": "Stade Rennais",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "20:00 Lisboa; fotmob tv-guide PT 2027: Sport TV 4",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "AS Roma",
+      "a": "Frosinone",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "17:00 Lisboa; fotmob tv-guide PT 2027: Sport TV 1",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Monza",
+      "a": "AC Milan",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "19:45 Lisboa; fotmob tv-guide PT 2027: Sport TV 2",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "por.1",
+      "h": "Sporting CP",
+      "a": "Santa Clara",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "20:30 Lisboa; fotmob tv-guide PT 2027: Sport TV 1, Fanatiz",
+      "src": "fotmob.com, sport-flash.com"
     },
     {
       "d": "2027-01-03",
@@ -300,6 +516,90 @@
     },
     {
       "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Celta Vigo",
+      "a": "Deportivo",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00 Lisboa; fotmob tv-guide PT 2027: DAZN 1",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Málaga",
+      "a": "Elche",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "17:30 Lisboa; fotmob tv-guide PT 2027: DAZN 3",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Racing Santander",
+      "a": "Athletic Club",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "17:30 Lisboa; fotmob tv-guide PT 2027: DAZN 2",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Real Madrid",
+      "a": "Getafe",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:15 Lisboa; fotmob tv-guide PT 2027: DAZN 2",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Villarreal",
+      "a": "Sevilla",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "13:00 Lisboa; fotmob tv-guide PT 2027: DAZN 2",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Le Mans",
+      "a": "Lyon",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "14:00 Lisboa; fotmob tv-guide PT 2027: Sport TV 3, Fanatiz",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Lens",
+      "a": "Paris Saint-Germain",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "19:45 Lisboa; fotmob tv-guide PT 2027: Sport TV 3, Fanatiz",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-03",
       "comp": "por.1",
       "h": "Moreirense",
       "a": "Académico de Viseu",
@@ -310,6 +610,42 @@
       "ok": 0,
       "obs": "15h30; jogos em casa do Moreirense passam na TVI/V+ (direitos até 2027/28)",
       "src": "footballwebpages.co.uk"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "por.1",
+      "h": "Vitória de Guimaraes",
+      "a": "Rio Ave",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "20:30 Lisboa; fotmob tv-guide PT 2027: Sport TV 1",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-04",
+      "comp": "esp.1",
+      "h": "Real Betis",
+      "a": "Alavés",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:00 Lisboa; fotmob: DAZN 1",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-04",
+      "comp": "por.1",
+      "h": "Estoril",
+      "a": "Maritimo",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "20:15 Lisboa; fotmob: Sport TV 1, Sport TV 2",
+      "src": "fotmob.com"
     },
     {
       "d": "2027-01-05",
@@ -372,6 +708,54 @@
       "src": "skysports.com"
     },
     {
+      "d": "2027-01-05",
+      "comp": "esp.copa_del_rey",
+      "h": "Rayo Majadahonda",
+      "a": "Atlético Madrid",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "20:00 Lisboa; fotmob: Sport TV 3",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "AC Milan",
+      "a": "Fiorentina",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "19:45 Lisboa; fotmob: Sport TV 2",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "Genoa",
+      "a": "Monza",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "17:30 Lisboa; fotmob: Sport TV 3",
+      "src": "fotmob.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "Venezia",
+      "a": "AS Roma",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "17:30 Lisboa; fotmob: Sport TV 2",
+      "src": "fotmob.com"
+    },
+    {
       "d": "2027-01-06",
       "comp": "eng.1",
       "h": "Crystal Palace",
@@ -430,6 +814,78 @@
       "ok": 0,
       "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "por.1",
+      "h": "Académico de Viseu",
+      "a": "Casa Pia",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "18:00 Lisboa; sport-flash PT Liga Portugal 2026-27: Sport TV (n.º do canal não indicado)",
+      "src": "sport-flash.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "por.1",
+      "h": "Alverca",
+      "a": "Maritimo",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "15:30 Lisboa; sport-flash PT Liga Portugal 2026-27: Sport TV (n.º do canal não indicado)",
+      "src": "sport-flash.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "por.1",
+      "h": "Arouca",
+      "a": "Benfica",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "18:00 Lisboa; sport-flash PT Liga Portugal 2026-27: Sport TV (n.º do canal não indicado)",
+      "src": "sport-flash.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "por.1",
+      "h": "Braga",
+      "a": "FC Porto",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "20:30 Lisboa; sport-flash PT Liga Portugal 2026-27: Sport TV (n.º do canal não indicado)",
+      "src": "sport-flash.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "por.1",
+      "h": "C.D. Nacional",
+      "a": "Gil Vicente",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "15:30 Lisboa; sport-flash PT Liga Portugal 2026-27: Sport TV (n.º do canal não indicado)",
+      "src": "sport-flash.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "por.1",
+      "h": "Rio Ave",
+      "a": "Moreirense",
+      "tv": [
+        "Sport TV"
+      ],
+      "ok": 1,
+      "obs": "18:00 Lisboa; sport-flash PT Liga Portugal 2026-27: Sport TV (n.º do canal não indicado)",
+      "src": "sport-flash.com"
     }
   ]
 }

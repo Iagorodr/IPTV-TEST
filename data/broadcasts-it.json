@@ -2,7 +2,7 @@
   "updated": "2027-01-02",
   "country": "IT",
   "tz": "Europe/Rome",
-  "note": "Jogos de 17 a 27/12. Sem jogos confirmados depois disso: Premier 26-31/12 ainda sem canal por jogo.",
+  "note": "Pesquisado em 02/01/2027, jogo a jogo onde havia página de 2027 com o canal; o resto usa o canal da competição.",
   "comps": {
     "ita.1": {
       "label": "Serie A",
@@ -165,5 +165,1467 @@
       "note": "Sportitalia passa jogos escolhidos."
     }
   },
-  "games": []
+  "games": [
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "AFC Bournemouth",
+      "a": "Aston Villa",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "18:30 Rome; sport.sky.it 29 Dec 2026 round 19 schedule: Sky Sport (+NOW)",
+      "src": "sport.sky.it"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Arsenal",
+      "a": "Ipswich Town",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "16:00 Rome; sport.sky.it 29 Dec 2026 round 19 schedule: Sky Sport (+NOW)",
+      "src": "sport.sky.it"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Brentford",
+      "a": "Crystal Palace",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "16:00 Rome; sport.sky.it 29 Dec 2026 round 19 schedule: Sky Sport (+NOW)",
+      "src": "sport.sky.it"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Brighton & Hove Albion",
+      "a": "Manchester United",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "13:30 Rome; sport.sky.it 29 Dec 2026 round 19 schedule: Sky Sport (+NOW)",
+      "src": "sport.sky.it"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Liverpool",
+      "a": "Coventry City",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "16:00 Rome; sport.sky.it 29 Dec 2026 round 19 schedule: Sky Sport (+NOW)",
+      "src": "sport.sky.it"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Nottingham Forest",
+      "a": "Fulham",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "16:00 Rome; sport.sky.it 29 Dec 2026 round 19 schedule: Sky Sport (+NOW)",
+      "src": "sport.sky.it"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Sunderland",
+      "a": "Hull City",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "16:00 Rome; sport.sky.it 29 Dec 2026 round 19 schedule: Sky Sport (+NOW)",
+      "src": "sport.sky.it"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Espanyol",
+      "a": "Barcelona",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "21:00 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Levante",
+      "a": "Valencia",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "16:15 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Rayo Vallecano",
+      "a": "Atlético Madrid",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "14:00 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Real Sociedad",
+      "a": "Osasuna",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "18:30 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "AS Monaco",
+      "a": "Nice",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 0,
+      "obs": "21:00 Rome; calcioefinanza.it 20 Jun 2026: full league on Ligue 1+, Sky had best match of round last season",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Brest",
+      "a": "Marseille",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 0,
+      "obs": "17:00 Rome; calcioefinanza.it 20 Jun 2026: full league on Ligue 1+, Sky had best match of round last season",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Lorient",
+      "a": "AJ Auxerre",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 0,
+      "obs": "21:00 Rome; calcioefinanza.it 20 Jun 2026: full league on Ligue 1+, Sky had best match of round last season",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Toulouse",
+      "a": "Angers",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 0,
+      "obs": "21:00 Rome; calcioefinanza.it 20 Jun 2026: full league on Ligue 1+, Sky had best match of round last season",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Troyes",
+      "a": "Stade Rennais",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 0,
+      "obs": "21:00 Rome; calcioefinanza.it 20 Jun 2026: full league on Ligue 1+, Sky had best match of round last season",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "AS Roma",
+      "a": "Frosinone",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "18:00 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Cagliari",
+      "a": "Genoa",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "12:30 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Fiorentina",
+      "a": "Lazio",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:00 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Monza",
+      "a": "AC Milan",
+      "tv": [
+        "DAZN",
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "20:45 Rome; TMW (6 Dec 2026) lists DAZN + SKY (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Torino",
+      "a": "Venezia",
+      "tv": [
+        "DAZN",
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "15:00 Rome; TMW (6 Dec 2026) lists DAZN + SKY (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ksa.1",
+      "h": "Al Diriyah",
+      "a": "Al Shabab",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "15:55 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ksa.1",
+      "h": "Al Faisaly",
+      "a": "Al Riyadh",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "14:30 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ksa.1",
+      "h": "Al Qadsiah",
+      "a": "Al Khaleej",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "17:30 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "eng.1",
+      "h": "Chelsea",
+      "a": "Newcastle United",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "15:00 Rome; sport.sky.it 29 Dec 2026 round 19 schedule: Sky Sport (+NOW)",
+      "src": "sport.sky.it"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "eng.1",
+      "h": "Manchester City",
+      "a": "Tottenham Hotspur",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "17:30 Rome; sport.sky.it 29 Dec 2026 round 19 schedule: Sky Sport (+NOW)",
+      "src": "sport.sky.it"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Celta Vigo",
+      "a": "Deportivo",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "21:00 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Málaga",
+      "a": "Elche",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "18:30 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Racing Santander",
+      "a": "Athletic Club",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "18:30 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Real Madrid",
+      "a": "Getafe",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "16:15 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Villarreal",
+      "a": "Sevilla",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "14:00 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Le Mans",
+      "a": "Lyon",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 0,
+      "obs": "15:00 Rome; calcioefinanza.it 20 Jun 2026: full league on Ligue 1+, Sky had best match of round last season",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Lens",
+      "a": "Paris Saint-Germain",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 0,
+      "obs": "20:45 Rome; calcioefinanza.it 20 Jun 2026: full league on Ligue 1+, Sky had best match of round last season",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Lille",
+      "a": "Strasbourg",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 0,
+      "obs": "17:15 Rome; calcioefinanza.it 20 Jun 2026: full league on Ligue 1+, Sky had best match of round last season",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Paris FC",
+      "a": "Le Havre AC",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 0,
+      "obs": "17:15 Rome; calcioefinanza.it 20 Jun 2026: full league on Ligue 1+, Sky had best match of round last season",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Bologna",
+      "a": "Juventus",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:45 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Como",
+      "a": "Lecce",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:00 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Internazionale",
+      "a": "Sassuolo",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "12:30 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Parma",
+      "a": "Napoli",
+      "tv": [
+        "DAZN",
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "18:00 Rome; TMW (6 Dec 2026) lists DAZN + SKY (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Udinese",
+      "a": "Atalanta",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:00 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-04",
+      "comp": "esp.1",
+      "h": "Real Betis",
+      "a": "Alavés",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "21:00 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Arsenal",
+      "a": "Brentford",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "20:30 Rome; calcioefinanza.it 20 Jun 2026: Premier League on Sky to 2027/28; match page not found",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Brighton & Hove Albion",
+      "a": "AFC Bournemouth",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "20:30 Rome; calcioefinanza.it 20 Jun 2026: Premier League on Sky to 2027/28; match page not found",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Everton",
+      "a": "Aston Villa",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "20:30 Rome; calcioefinanza.it 20 Jun 2026: Premier League on Sky to 2027/28; match page not found",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Nottingham Forest",
+      "a": "Hull City",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "20:30 Rome; calcioefinanza.it 20 Jun 2026: Premier League on Sky to 2027/28; match page not found",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "eng.1",
+      "h": "Sunderland",
+      "a": "Liverpool",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "21:15 Rome; calcioefinanza.it 20 Jun 2026: Premier League on Sky to 2027/28; match page not found",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "AC Milan",
+      "a": "Fiorentina",
+      "tv": [
+        "DAZN",
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "20:45 Rome; TMW (6 Dec 2026) lists DAZN + SKY (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "Genoa",
+      "a": "Monza",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "18:30 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "Venezia",
+      "a": "AS Roma",
+      "tv": [
+        "DAZN",
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "18:30 Rome; TMW (6 Dec 2026) lists DAZN + SKY (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Crystal Palace",
+      "a": "Chelsea",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "20:30 Rome; calcioefinanza.it 20 Jun 2026: Premier League on Sky to 2027/28; match page not found",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Fulham",
+      "a": "Tottenham Hotspur",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "20:30 Rome; calcioefinanza.it 20 Jun 2026: Premier League on Sky to 2027/28; match page not found",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Ipswich Town",
+      "a": "Coventry City",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "20:30 Rome; calcioefinanza.it 20 Jun 2026: Premier League on Sky to 2027/28; match page not found",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "eng.1",
+      "h": "Leeds United",
+      "a": "Manchester City",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "21:15 Rome; calcioefinanza.it 20 Jun 2026: Premier League on Sky to 2027/28; match page not found",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Atalanta",
+      "a": "Como",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "18:00 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Frosinone",
+      "a": "Bologna",
+      "tv": [
+        "DAZN",
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "15:00 Rome; TMW (6 Dec 2026) lists DAZN + SKY (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Juventus",
+      "a": "Torino",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "12:30 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Lazio",
+      "a": "Internazionale",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:45 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Lecce",
+      "a": "Parma",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:00 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Newcastle United",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "21:00 Rome; calcioefinanza.it 20 Jun 2026: Premier League on Sky to 2027/28; match page not found",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "ita.1",
+      "h": "Napoli",
+      "a": "Cagliari",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:45 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "ita.1",
+      "h": "Sassuolo",
+      "a": "Udinese",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "18:30 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "ksa.1",
+      "h": "Al Fateh",
+      "a": "Al Nassr",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "17:30 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "ksa.1",
+      "h": "Al Fayha",
+      "a": "Neom SC",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "14:35 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "ksa.1",
+      "h": "Al Kholood",
+      "a": "Al Ittihad",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "16:10 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "esp.1",
+      "h": "Elche",
+      "a": "Getafe",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "21:00 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "ger.1",
+      "h": "Borussia Dortmund",
+      "a": "Mainz",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "20:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "ksa.1",
+      "h": "Al Ahli",
+      "a": "Al Diriyah",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "18:00 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "ksa.1",
+      "h": "Al Faisaly",
+      "a": "Al Hilal",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "14:35 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "ksa.1",
+      "h": "Al Khaleej",
+      "a": "Al Taawoun",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "15:45 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "esp.1",
+      "h": "Atlético Madrid",
+      "a": "Racing Santander",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "14:00 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "esp.1",
+      "h": "Deportivo",
+      "a": "Rayo Vallecano",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "16:15 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "esp.1",
+      "h": "Real Madrid",
+      "a": "Levante",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "21:00 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "Borussia Mönchengladbach",
+      "a": "Bayern Munich",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "18:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "Eintracht Frankfurt",
+      "a": "Schalke 04",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "15:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "FC Cologne",
+      "a": "SC Freiburg",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "15:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "SC Paderborn 07",
+      "a": "RB Leipzig",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "15:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "TSG Hoffenheim",
+      "a": "SV Elversberg",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "15:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ger.1",
+      "h": "VfB Stuttgart",
+      "a": "FC Augsburg",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "15:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ita.1",
+      "h": "AS Roma",
+      "a": "AC Milan",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "18:00 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ita.1",
+      "h": "Bologna",
+      "a": "Genoa",
+      "tv": [
+        "DAZN",
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "20:45 Rome; TMW (6 Dec 2026) lists DAZN + SKY (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ita.1",
+      "h": "Monza",
+      "a": "Frosinone",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:00 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ksa.1",
+      "h": "Al Hazem",
+      "a": "Abha",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "13:30 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ksa.1",
+      "h": "Al Qadsiah",
+      "a": "Al Shabab",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "17:30 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ksa.1",
+      "h": "Al Riyadh",
+      "a": "Al Ettifaq",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "16:00 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Alavés",
+      "a": "Real Sociedad",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "14:00 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Athletic Club",
+      "a": "Villarreal",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "18:30 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Espanyol",
+      "a": "Real Betis",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "16:15 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Osasuna",
+      "a": "Barcelona",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "21:00 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Valencia",
+      "a": "Málaga",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "16:15 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ger.1",
+      "h": "Hamburg SV",
+      "a": "Bayer Leverkusen",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "17:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ger.1",
+      "h": "Werder Bremen",
+      "a": "1. FC Union Berlin",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "15:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Como",
+      "a": "Lazio",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "12:30 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Fiorentina",
+      "a": "Lecce",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:00 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Internazionale",
+      "a": "Juventus",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:45 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Parma",
+      "a": "Venezia",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "15:00 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Torino",
+      "a": "Atalanta",
+      "tv": [
+        "DAZN",
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "18:00 Rome; TMW (6 Dec 2026) lists DAZN + SKY (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "esp.1",
+      "h": "Sevilla",
+      "a": "Celta Vigo",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "21:00 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "ita.1",
+      "h": "Cagliari",
+      "a": "Sassuolo",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "18:30 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "ita.1",
+      "h": "Udinese",
+      "a": "Napoli",
+      "tv": [
+        "DAZN",
+        "Sky Italia"
+      ],
+      "ok": 1,
+      "obs": "20:45 Rome; TMW (6 Dec 2026) lists DAZN + SKY (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ger.1",
+      "h": "FC Augsburg",
+      "a": "Borussia Mönchengladbach",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "20:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ger.1",
+      "h": "FC Cologne",
+      "a": "Borussia Dortmund",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "20:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ger.1",
+      "h": "Mainz",
+      "a": "TSG Hoffenheim",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "20:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ger.1",
+      "h": "RB Leipzig",
+      "a": "VfB Stuttgart",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "18:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ita.coppa_italia",
+      "h": "AS Roma",
+      "a": "Hellas Verona",
+      "tv": [
+        "Mediaset"
+      ],
+      "ok": 0,
+      "obs": "21:00 Rome; calcioefinanza.it 20 Jun 2026: Coppa Italia rights = Mediaset; no page names channel for this match",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "1. FC Union Berlin",
+      "a": "SC Paderborn 07",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "20:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "Bayern Munich",
+      "a": "Bayer Leverkusen",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "20:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "SC Freiburg",
+      "a": "Hamburg SV",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "20:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ger.1",
+      "h": "SV Elversberg",
+      "a": "Eintracht Frankfurt",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "18:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "ita.coppa_italia",
+      "h": "AC Milan",
+      "a": "Monza",
+      "tv": [
+        "Mediaset"
+      ],
+      "ok": 0,
+      "obs": "21:00 Rome; calcioefinanza.it 20 Jun 2026: Coppa Italia rights = Mediaset; no page names channel for this match",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-14",
+      "comp": "ger.1",
+      "h": "Schalke 04",
+      "a": "Werder Bremen",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "20:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-14",
+      "comp": "ksa.1",
+      "h": "Abha",
+      "a": "Al Ahli",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "14:00 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-14",
+      "comp": "ksa.1",
+      "h": "Al Ettifaq",
+      "a": "Al Fateh",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "17:30 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-14",
+      "comp": "ksa.1",
+      "h": "Al Shabab",
+      "a": "Al Khaleej",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "16:05 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "esp.1",
+      "h": "Levante",
+      "a": "Espanyol",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 0,
+      "obs": "21:00 Rome; calcioefinanza.it 20 Jun 2026: LaLiga on DAZN to 2029 (not stated all matches; Mediaset sublicenses some)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "fra.1",
+      "h": "Marseille",
+      "a": "Lille",
+      "tv": [
+        "Ligue 1+"
+      ],
+      "ok": 0,
+      "obs": "20:45 Rome; calcioefinanza.it 20 Jun 2026: full league on Ligue 1+, Sky had best match of round last season",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ger.1",
+      "h": "VfB Stuttgart",
+      "a": "Mainz",
+      "tv": [
+        "Sky Italia"
+      ],
+      "ok": 0,
+      "obs": "20:30 Rome; diretta.it/calcioefinanza.it: Bundesliga on Sky to 2029 (all matches not stated)",
+      "src": "calcioefinanza.it"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ita.1",
+      "h": "Atalanta",
+      "a": "AS Roma",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "20:45 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ita.1",
+      "h": "Parma",
+      "a": "Internazionale",
+      "tv": [
+        "DAZN"
+      ],
+      "ok": 1,
+      "obs": "18:30 Rome; TMW (6 Dec 2026) lists DAZN (DAZN all 380 matches, Sky co-exclusive on 3/round)",
+      "src": "tuttomercatoweb.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ksa.1",
+      "h": "Al Ittihad",
+      "a": "Al Qadsiah",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "18:00 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ksa.1",
+      "h": "Al Nassr",
+      "a": "Al Riyadh",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "16:05 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ksa.1",
+      "h": "Al Taawoun",
+      "a": "Al Kholood",
+      "tv": [
+        "Sportitalia"
+      ],
+      "ok": 0,
+      "obs": "13:40 Rome; sportcal.com Aug 2025: Sportitalia airs only 3 SPL matches/week to 2026-27; this match unconfirmed",
+      "src": "sportcal.com"
+    }
+  ]
 }

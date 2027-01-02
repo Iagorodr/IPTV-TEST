@@ -2,7 +2,7 @@
   "updated": "2027-01-02",
   "country": "BR",
   "tz": "America/Sao_Paulo",
-  "note": "Pesquisado em 02/01/2027. Copa do Brasil 1ª fase confirmada (CBF TV, ESPN/Disney+, SporTV/Premiere). Resto = canal da competição.",
+  "note": "Pesquisado em 02/01/2027, jogo a jogo onde havia página de 2027 com o canal; o resto usa o canal da competição.",
   "comps": {
     "bra.1": {
       "label": "Brasileirão Série A",
@@ -365,6 +365,18 @@
     {
       "d": "2027-01-02",
       "comp": "eng.1",
+      "h": "Arsenal",
+      "a": "Ipswich Town",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "12:00 Brasília; matéria diz que a Disney+ tem os 380 jogos da Premier League 26/27 (ESPN e CazéTV exibem parte); apwin lista ESPN/Disney+/XSports (página de baixa confiança, não usada)",
+      "src": "diariodepernambuco.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
       "h": "Bournemouth",
       "a": "Aston Villa",
       "tv": [
@@ -373,6 +385,280 @@
       "ok": 0,
       "obs": "17:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Brentford",
+      "a": "Crystal Palace",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "12:00 Brasília; matéria diz que a Disney+ tem os 380 jogos da Premier League 26/27 (ESPN e CazéTV exibem parte)",
+      "src": "diariodepernambuco.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Brighton & Hove Albion",
+      "a": "Manchester United",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "09:30 Brasília; matéria diz que a Disney+ tem os 380 jogos da Premier League 26/27 (ESPN e CazéTV exibem parte); página do jogo cita ESPN e Disney+",
+      "src": "trivela.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Liverpool",
+      "a": "Coventry City",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "12:00 Brasília; matéria diz que a Disney+ tem os 380 jogos da Premier League 26/27 (ESPN e CazéTV exibem parte); página do jogo cita ESPN e Disney+",
+      "src": "trivela.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Nottingham Forest",
+      "a": "Fulham",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "12:00 Brasília; matéria diz que a Disney+ tem os 380 jogos da Premier League 26/27 (ESPN e CazéTV exibem parte)",
+      "src": "diariodepernambuco.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Sunderland",
+      "a": "Hull City",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "12:00 Brasília; matéria diz que a Disney+ tem os 380 jogos da Premier League 26/27 (ESPN e CazéTV exibem parte)",
+      "src": "diariodepernambuco.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Espanyol",
+      "a": "Barcelona",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 1,
+      "obs": "17:00 Brasília; página do jogo: CazéTV, exclusiva no YouTube",
+      "src": "trivela.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Levante",
+      "a": "Valencia",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "12:15 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Rayo Vallecano",
+      "a": "Atlético Madrid",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "10:00 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "esp.1",
+      "h": "Real Sociedad",
+      "a": "Osasuna",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "14:30 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "AS Monaco",
+      "a": "Nice",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "17:00 Brasília; inferência: CazéTV detém Ligue 1 (Xsports 3 jogos/rodada), sem página do jogo",
+      "src": "trivela.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Brest",
+      "a": "Marseille",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "13:00 Brasília; inferência: CazéTV detém Ligue 1 (Xsports 3 jogos/rodada), sem página do jogo",
+      "src": "trivela.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Lorient",
+      "a": "AJ Auxerre",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "17:00 Brasília; inferência: CazéTV detém Ligue 1 (Xsports 3 jogos/rodada), sem página do jogo",
+      "src": "trivela.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Toulouse",
+      "a": "Angers",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "17:00 Brasília; inferência: CazéTV detém Ligue 1 (Xsports 3 jogos/rodada), sem página do jogo",
+      "src": "trivela.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "fra.1",
+      "h": "Troyes",
+      "a": "Stade Rennais",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "17:00 Brasília; inferência: CazéTV detém Ligue 1 (Xsports 3 jogos/rodada), sem página do jogo",
+      "src": "trivela.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "AS Roma",
+      "a": "Frosinone",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "14:00 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Cagliari",
+      "a": "Genoa",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "08:30 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Fiorentina",
+      "a": "Lazio",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "11:00 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Monza",
+      "a": "AC Milan",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "16:45 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ita.1",
+      "h": "Torino",
+      "a": "Venezia",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "11:00 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ksa.1",
+      "h": "Al Diriyah",
+      "a": "Al Shabab",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "11:55 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ksa.1",
+      "h": "Al Faisaly",
+      "a": "Al Riyadh",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "10:30 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "ksa.1",
+      "h": "Al Qadsiah",
+      "a": "Al Khaleej",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "13:30 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
     },
     {
       "d": "2027-01-03",
@@ -397,6 +683,253 @@
       "ok": 0,
       "obs": "16:30 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Celta Vigo",
+      "a": "Deportivo",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "17:00 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Málaga",
+      "a": "Elche",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "14:30 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Racing Santander",
+      "a": "Athletic Club",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "14:30 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Real Madrid",
+      "a": "Getafe",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 1,
+      "obs": "12:15 Brasília; ESPN.com.br e Trivela: CazéTV no YouTube",
+      "src": "espn.com.br"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "esp.1",
+      "h": "Villarreal",
+      "a": "Sevilla",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "10:00 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Le Mans",
+      "a": "Lyon",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "11:00 Brasília; inferência: CazéTV detém Ligue 1 (Xsports 3 jogos/rodada), sem página do jogo",
+      "src": "trivela.com.br"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Lens",
+      "a": "Paris Saint-Germain",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "16:45 Brasília; inferência: CazéTV detém Ligue 1 (Xsports 3 jogos/rodada), sem página do jogo",
+      "src": "trivela.com.br"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Lille",
+      "a": "Strasbourg",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "13:15 Brasília; inferência: CazéTV detém Ligue 1 (Xsports 3 jogos/rodada), sem página do jogo",
+      "src": "trivela.com.br"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "fra.1",
+      "h": "Paris FC",
+      "a": "Le Havre AC",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "13:15 Brasília; inferência: CazéTV detém Ligue 1 (Xsports 3 jogos/rodada), sem página do jogo",
+      "src": "trivela.com.br"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Bologna",
+      "a": "Juventus",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "16:45 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Como",
+      "a": "Lecce",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "11:00 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Internazionale",
+      "a": "Sassuolo",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "08:30 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Parma",
+      "a": "Napoli",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "14:00 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-03",
+      "comp": "ita.1",
+      "h": "Udinese",
+      "a": "Atalanta",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "11:00 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-04",
+      "comp": "esp.1",
+      "h": "Real Betis",
+      "a": "Alavés",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "17:00 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "bra.copa_do_brazil",
+      "h": "CAPITÃO POÇO",
+      "a": "ATLÉTICO PIAUIENSE",
+      "tv": [
+        "CBF TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "bra.copa_do_brazil",
+      "h": "Capivariano",
+      "a": "BATAGUASSU",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "bra.copa_do_brazil",
+      "h": "Madureira",
+      "a": "Serra",
+      "tv": [
+        "SporTV",
+        "Premiere"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "bra.copa_do_brazil",
+      "h": "Marcílio Dias",
+      "a": "Primavera SP",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "bra.copa_do_brazil",
+      "h": "União TO",
+      "a": "Sinop",
+      "tv": [
+        "CBF TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
     },
     {
       "d": "2027-01-05",
@@ -460,61 +993,164 @@
     },
     {
       "d": "2027-01-05",
-      "comp": "bra.copa_do_brazil",
-      "h": "União TO",
-      "a": "Sinop",
-      "tv": [
-        "CBF TV"
-      ],
-      "ok": 1,
-      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
-      "src": "revistaoeste.com"
-    },
-    {
-      "d": "2027-01-05",
-      "comp": "bra.copa_do_brazil",
-      "h": "CAPITÃO POÇO",
-      "a": "ATLÉTICO PIAUIENSE",
-      "tv": [
-        "CBF TV"
-      ],
-      "ok": 1,
-      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
-      "src": "revistaoeste.com"
-    },
-    {
-      "d": "2027-01-05",
-      "comp": "bra.copa_do_brazil",
-      "h": "Madureira",
-      "a": "Serra",
-      "tv": [
-        "SporTV",
-        "Premiere"
-      ],
-      "ok": 1,
-      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
-      "src": "revistaoeste.com"
-    },
-    {
-      "d": "2027-01-05",
-      "comp": "bra.copa_do_brazil",
-      "h": "Marcílio Dias",
-      "a": "Primavera SP",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
-      "src": "revistaoeste.com"
-    },
-    {
-      "d": "2027-01-05",
-      "comp": "bra.copa_do_brazil",
-      "h": "Capivariano",
-      "a": "BATAGUASSU",
+      "comp": "ita.1",
+      "h": "AC Milan",
+      "a": "Fiorentina",
       "tv": [
         "ESPN",
         "Disney+"
+      ],
+      "ok": 1,
+      "obs": "16:45 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "Genoa",
+      "a": "Monza",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "14:30 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "ita.1",
+      "h": "Venezia",
+      "a": "AS Roma",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "14:30 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "AGRO ESPORTE CLUB",
+      "a": "Bare",
+      "tv": [
+        "CBF TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "Bangu",
+      "a": "UNIÃO SÃO JOÃO",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "CSE",
+      "a": "Potiguar de Mossoro",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "Castanhal U20",
+      "a": "SÃO JOSÉ AP",
+      "tv": [
+        "CBF TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "Icasa",
+      "a": "DECISÃO GOIANA FUTEBOL CLUBE",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "Jequié",
+      "a": "North EC",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "Naviraiense",
+      "a": "SÃO JOSEENSE",
+      "tv": [
+        "CBF TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "Paraná",
+      "a": "Novo Hamburgo",
+      "tv": [
+        "SporTV",
+        "Premiere",
+        "GE TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "Rondoniense",
+      "a": "Rio Branco FC",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "Vitória-ES",
+      "a": "Porta BA",
+      "tv": [
+        "CBF TV"
       ],
       "ok": 1,
       "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
@@ -570,141 +1206,68 @@
     },
     {
       "d": "2027-01-06",
-      "comp": "bra.copa_do_brazil",
-      "h": "Vitória-ES",
-      "a": "Porta BA",
-      "tv": [
-        "CBF TV"
-      ],
-      "ok": 1,
-      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
-      "src": "revistaoeste.com"
-    },
-    {
-      "d": "2027-01-06",
-      "comp": "bra.copa_do_brazil",
-      "h": "Rondoniense",
-      "a": "Rio Branco FC",
+      "comp": "ita.1",
+      "h": "Atalanta",
+      "a": "Como",
       "tv": [
         "ESPN",
         "Disney+"
       ],
       "ok": 1,
-      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
-      "src": "revistaoeste.com"
+      "obs": "14:00 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
     },
     {
       "d": "2027-01-06",
-      "comp": "bra.copa_do_brazil",
-      "h": "Castanhal U20",
-      "a": "SÃO JOSÉ AP",
-      "tv": [
-        "CBF TV"
-      ],
-      "ok": 1,
-      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
-      "src": "revistaoeste.com"
-    },
-    {
-      "d": "2027-01-06",
-      "comp": "bra.copa_do_brazil",
-      "h": "Icasa",
-      "a": "DECISÃO GOIANA FUTEBOL CLUBE",
+      "comp": "ita.1",
+      "h": "Frosinone",
+      "a": "Bologna",
       "tv": [
         "ESPN",
         "Disney+"
       ],
       "ok": 1,
-      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
-      "src": "revistaoeste.com"
+      "obs": "11:00 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
     },
     {
       "d": "2027-01-06",
-      "comp": "bra.copa_do_brazil",
-      "h": "CSE",
-      "a": "Potiguar de Mossoro",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
-      "src": "revistaoeste.com"
-    },
-    {
-      "d": "2027-01-06",
-      "comp": "bra.copa_do_brazil",
-      "h": "AGRO ESPORTE CLUB",
-      "a": "Bare",
-      "tv": [
-        "CBF TV"
-      ],
-      "ok": 1,
-      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
-      "src": "revistaoeste.com"
-    },
-    {
-      "d": "2027-01-06",
-      "comp": "bra.copa_do_brazil",
-      "h": "Paraná",
-      "a": "Novo Hamburgo",
-      "tv": [
-        "SporTV",
-        "Premiere",
-        "GE TV"
-      ],
-      "ok": 1,
-      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
-      "src": "revistaoeste.com"
-    },
-    {
-      "d": "2027-01-06",
-      "comp": "bra.copa_do_brazil",
-      "h": "Jequié",
-      "a": "North EC",
+      "comp": "ita.1",
+      "h": "Juventus",
+      "a": "Torino",
       "tv": [
         "ESPN",
         "Disney+"
       ],
       "ok": 1,
-      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
-      "src": "revistaoeste.com"
+      "obs": "08:30 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
     },
     {
       "d": "2027-01-06",
-      "comp": "bra.copa_do_brazil",
-      "h": "Naviraiense",
-      "a": "SÃO JOSEENSE",
-      "tv": [
-        "CBF TV"
-      ],
-      "ok": 1,
-      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
-      "src": "revistaoeste.com"
-    },
-    {
-      "d": "2027-01-06",
-      "comp": "bra.copa_do_brazil",
-      "h": "Bangu",
-      "a": "UNIÃO SÃO JOÃO",
+      "comp": "ita.1",
+      "h": "Lazio",
+      "a": "Internazionale",
       "tv": [
         "ESPN",
         "Disney+"
       ],
       "ok": 1,
-      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
-      "src": "revistaoeste.com"
+      "obs": "16:45 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
     },
     {
-      "d": "2027-01-07",
-      "comp": "eng.1",
-      "h": "Manchester United",
-      "a": "Newcastle",
+      "d": "2027-01-06",
+      "comp": "ita.1",
+      "h": "Lecce",
+      "a": "Parma",
       "tv": [
+        "ESPN",
         "Disney+"
       ],
-      "ok": 0,
-      "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
-      "src": "skysports.com"
+      "ok": 1,
+      "obs": "11:00 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
     },
     {
       "d": "2027-01-07",
@@ -713,6 +1276,31 @@
       "a": "Oratorio",
       "tv": [
         "CBF TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "bra.copa_do_brazil",
+      "h": "Ji-Paraná FC",
+      "a": "Galvez",
+      "tv": [
+        "CBF TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "bra.copa_do_brazil",
+      "h": "Luverdense",
+      "a": "Gurupi",
+      "tv": [
+        "ESPN",
+        "Disney+"
       ],
       "ok": 1,
       "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
@@ -746,27 +1334,145 @@
     },
     {
       "d": "2027-01-07",
-      "comp": "bra.copa_do_brazil",
-      "h": "Ji-Paraná FC",
-      "a": "Galvez",
+      "comp": "eng.1",
+      "h": "Manchester United",
+      "a": "Newcastle",
       "tv": [
-        "CBF TV"
+        "Disney+"
       ],
-      "ok": 1,
-      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
-      "src": "revistaoeste.com"
+      "ok": 0,
+      "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
+      "src": "skysports.com"
     },
     {
       "d": "2027-01-07",
-      "comp": "bra.copa_do_brazil",
-      "h": "Luverdense",
-      "a": "Gurupi",
+      "comp": "ita.1",
+      "h": "Napoli",
+      "a": "Cagliari",
       "tv": [
         "ESPN",
         "Disney+"
       ],
       "ok": 1,
-      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "obs": "16:45 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "ita.1",
+      "h": "Sassuolo",
+      "a": "Udinese",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "14:30 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "ksa.1",
+      "h": "Al Fateh",
+      "a": "Al Nassr",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "13:30 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "ksa.1",
+      "h": "Al Fayha",
+      "a": "Neom SC",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "10:35 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "ksa.1",
+      "h": "Al Kholood",
+      "a": "Al Ittihad",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "12:10 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "esp.1",
+      "h": "Elche",
+      "a": "Getafe",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "17:00 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "ksa.1",
+      "h": "Al Ahli",
+      "a": "Al Diriyah",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "14:00 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "ksa.1",
+      "h": "Al Faisaly",
+      "a": "Al Hilal",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "10:35 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-08",
+      "comp": "ksa.1",
+      "h": "Al Khaleej",
+      "a": "Al Taawoun",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "11:45 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "bra.camp.paulista",
+      "h": "Capivariano",
+      "a": "Palmeiras",
+      "tv": [
+        "Record",
+        "CazéTV",
+        "TNT Sports",
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "20h30 (Brasília); Paulistão 2027",
       "src": "revistaoeste.com"
     },
     {
@@ -809,18 +1515,117 @@
     },
     {
       "d": "2027-01-09",
-      "comp": "bra.camp.paulista",
-      "h": "Capivariano",
-      "a": "Palmeiras",
+      "comp": "esp.1",
+      "h": "Atlético Madrid",
+      "a": "Racing Santander",
       "tv": [
-        "Record",
-        "CazéTV",
-        "TNT Sports",
-        "HBO Max"
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "10:00 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "esp.1",
+      "h": "Deportivo",
+      "a": "Rayo Vallecano",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "12:15 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "esp.1",
+      "h": "Real Madrid",
+      "a": "Levante",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "17:00 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ita.1",
+      "h": "AS Roma",
+      "a": "AC Milan",
+      "tv": [
+        "ESPN",
+        "Disney+"
       ],
       "ok": 1,
-      "obs": "20h30 (Brasília); Paulistão 2027",
-      "src": "revistaoeste.com"
+      "obs": "14:00 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ita.1",
+      "h": "Bologna",
+      "a": "Genoa",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "16:45 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ita.1",
+      "h": "Monza",
+      "a": "Frosinone",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "11:00 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ksa.1",
+      "h": "Al Hazem",
+      "a": "Abha",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "09:30 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ksa.1",
+      "h": "Al Qadsiah",
+      "a": "Al Shabab",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "13:30 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-09",
+      "comp": "ksa.1",
+      "h": "Al Riyadh",
+      "a": "Al Ettifaq",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "12:00 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
     },
     {
       "d": "2027-01-10",
@@ -832,6 +1637,18 @@
       ],
       "ok": 1,
       "obs": "15h (Brasília); Paulistão 2027",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "bra.camp.paulista",
+      "h": "Primavera",
+      "a": "Botafogo-SP",
+      "tv": [
+        "HBO Max"
+      ],
+      "ok": 1,
+      "obs": "17h (Brasília); Paulistão 2027",
       "src": "revistaoeste.com"
     },
     {
@@ -850,18 +1667,6 @@
     {
       "d": "2027-01-10",
       "comp": "bra.camp.paulista",
-      "h": "Primavera",
-      "a": "Botafogo-SP",
-      "tv": [
-        "HBO Max"
-      ],
-      "ok": 1,
-      "obs": "17h (Brasília); Paulistão 2027",
-      "src": "revistaoeste.com"
-    },
-    {
-      "d": "2027-01-10",
-      "comp": "bra.camp.paulista",
       "h": "São Paulo",
       "a": "Mirassol",
       "tv": [
@@ -875,6 +1680,221 @@
       "src": "revistaoeste.com"
     },
     {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Alavés",
+      "a": "Real Sociedad",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "10:00 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Athletic Club",
+      "a": "Villarreal",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "14:30 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Espanyol",
+      "a": "Real Betis",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "12:15 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Osasuna",
+      "a": "Barcelona",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "17:00 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "esp.1",
+      "h": "Valencia",
+      "a": "Málaga",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "12:15 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Como",
+      "a": "Lazio",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "08:30 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Fiorentina",
+      "a": "Lecce",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "11:00 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Internazionale",
+      "a": "Juventus",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "16:45 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Parma",
+      "a": "Venezia",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "11:00 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-10",
+      "comp": "ita.1",
+      "h": "Torino",
+      "a": "Atalanta",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "14:00 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "esp.1",
+      "h": "Sevilla",
+      "a": "Celta Vigo",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "17:00 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "ita.1",
+      "h": "Cagliari",
+      "a": "Sassuolo",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "14:30 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "ita.1",
+      "h": "Udinese",
+      "a": "Napoli",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "16:45 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "ksa.kings.cup",
+      "h": "Al Nassr",
+      "a": "Al Kholood",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "14:00 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "ksa.kings.cup",
+      "h": "Al Orobah",
+      "a": "Al Okhdood",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "10:50 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "ksa.kings.cup",
+      "h": "Al Taawoun",
+      "a": "Al Wehda",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "14:00 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-11",
+      "comp": "ksa.kings.cup",
+      "h": "Al Ula",
+      "a": "Al Ahli",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "11:05 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
       "d": "2027-01-12",
       "comp": "bra.camp.paulista",
       "h": "Novorizontino",
@@ -884,6 +1904,70 @@
       ],
       "ok": 0,
       "obs": "19h (Brasília); só a HBO Max é garantida; Paulistão 2027",
+      "src": "cnnbrasil.com.br"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ksa.kings.cup",
+      "h": "Al Hilal",
+      "a": "Al Hazem",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "14:00 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ksa.kings.cup",
+      "h": "Al Jabalain",
+      "a": "Al Ittihad",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "10:50 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ksa.kings.cup",
+      "h": "Al Qadsiah",
+      "a": "Neom SC",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "14:00 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-12",
+      "comp": "ksa.kings.cup",
+      "h": "Al Riyadh",
+      "a": "Al Fayha",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "10:30 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-13",
+      "comp": "bra.camp.paulista",
+      "h": "Botafogo-SP",
+      "a": "Juventus",
+      "tv": [
+        "HBO Max"
+      ],
+      "ok": 0,
+      "obs": "20h (Brasília); só a HBO Max é garantida; Paulistão 2027",
       "src": "cnnbrasil.com.br"
     },
     {
@@ -912,18 +1996,6 @@
       "ok": 1,
       "obs": "19h30 (Brasília); Paulistão 2027",
       "src": "revistaoeste.com"
-    },
-    {
-      "d": "2027-01-13",
-      "comp": "bra.camp.paulista",
-      "h": "Botafogo-SP",
-      "a": "Juventus",
-      "tv": [
-        "HBO Max"
-      ],
-      "ok": 0,
-      "obs": "20h (Brasília); só a HBO Max é garantida; Paulistão 2027",
-      "src": "cnnbrasil.com.br"
     },
     {
       "d": "2027-01-13",
@@ -974,6 +2046,134 @@
       "ok": 0,
       "obs": "21h30 (Brasília); só a HBO Max é garantida; Paulistão 2027",
       "src": "cnnbrasil.com.br"
+    },
+    {
+      "d": "2027-01-14",
+      "comp": "ksa.1",
+      "h": "Abha",
+      "a": "Al Ahli",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "10:00 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-14",
+      "comp": "ksa.1",
+      "h": "Al Ettifaq",
+      "a": "Al Fateh",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "13:30 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-14",
+      "comp": "ksa.1",
+      "h": "Al Shabab",
+      "a": "Al Khaleej",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "12:05 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "esp.1",
+      "h": "Levante",
+      "a": "Espanyol",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "17:00 Brasília; inferência: CazéTV tem LaLiga (exclusivo 6 temporadas; 8 jogos/rodada CazéTV + 2 SportyNet segundo mktesportivo), sem página do jogo",
+      "src": "maquinadoesporte.com.br"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "fra.1",
+      "h": "Marseille",
+      "a": "Lille",
+      "tv": [
+        "CazéTV"
+      ],
+      "ok": 0,
+      "obs": "16:45 Brasília; inferência: CazéTV detém Ligue 1 (Xsports 3 jogos/rodada), sem página do jogo",
+      "src": "trivela.com.br"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ita.1",
+      "h": "Atalanta",
+      "a": "AS Roma",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "16:45 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ita.1",
+      "h": "Parma",
+      "a": "Internazionale",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "14:30 Brasília; fonte diz que ESPN e Disney+ transmitem todos os 380 jogos da Serie A 26/27 (SportyNet sublicencia 2 por rodada)",
+      "src": "insideworldfootball.com"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ksa.1",
+      "h": "Al Ittihad",
+      "a": "Al Qadsiah",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "14:00 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ksa.1",
+      "h": "Al Nassr",
+      "a": "Al Riyadh",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "12:05 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
+    },
+    {
+      "d": "2027-01-15",
+      "comp": "ksa.1",
+      "h": "Al Taawoun",
+      "a": "Al Kholood",
+      "tv": [
+        "Band",
+        "BandSports"
+      ],
+      "ok": 0,
+      "obs": "09:40 Brasília; inferência: Band/BandSports exibem jogos escolhidos da Liga Saudita 26/27; jogo não confirmado",
+      "src": "band.com.br"
     }
   ]
 }
