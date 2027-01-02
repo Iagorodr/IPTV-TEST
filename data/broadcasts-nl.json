@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "country": "NL",
   "tz": "Europe/Amsterdam",
   "note": "Jogos de 17 a 31/12/2026, horários de Amsterdã. Eredivisie na ESPN; LaLiga, Serie A e Europa na Ziggo Sport; Premier League, Bundesliga e Ligue 1 na Viaplay.",
@@ -170,90 +170,6 @@
     }
   },
   "games": [
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Manchester United",
-      "a": "Sunderland",
-      "tv": [
-        "Prime Video"
-      ],
-      "ok": 1,
-      "obs": "20h30; seleção do Prime Video",
-      "src": "voetbalplus.nl"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Brentford",
-      "tv": [
-        "Viaplay"
-      ],
-      "ok": 0,
-      "obs": "20h30; provável: a Viaplay tem os jogos que não vão para o Prime Video; canal ainda não publicado",
-      "src": "premierleaguenewsnow.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "AFC Bournemouth",
-      "tv": [
-        "Viaplay"
-      ],
-      "ok": 0,
-      "obs": "20h30; provável: a Viaplay tem os jogos que não vão para o Prime Video; canal ainda não publicado",
-      "src": "premierleaguenewsnow.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Arsenal",
-      "tv": [
-        "Viaplay"
-      ],
-      "ok": 0,
-      "obs": "20h30; provável: a Viaplay tem os jogos que não vão para o Prime Video; canal ainda não publicado",
-      "src": "premierleaguenewsnow.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Newcastle United",
-      "a": "Nottingham Forest",
-      "tv": [
-        "Viaplay"
-      ],
-      "ok": 0,
-      "obs": "20h30; provável: a Viaplay tem os jogos que não vão para o Prime Video; canal ainda não publicado",
-      "src": "premierleaguenewsnow.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Aston Villa",
-      "a": "Liverpool",
-      "tv": [
-        "Viaplay"
-      ],
-      "ok": 0,
-      "obs": "21h15; provável: a Viaplay tem os jogos que não vão para o Prime Video; canal ainda não publicado",
-      "src": "premierleaguenewsnow.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Ipswich Town",
-      "a": "Chelsea",
-      "tv": [
-        "Viaplay"
-      ],
-      "ok": 0,
-      "obs": "21h15; provável: a Viaplay tem os jogos que não vão para o Prime Video; canal ainda não publicado",
-      "src": "premierleaguenewsnow.com"
-    },
     {
       "d": "2027-01-01",
       "comp": "eng.1",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "country": "ES",
   "tz": "Europe/Madrid",
   "note": "Agenda de 16/12 a 31/12 (22-25, 28 e 31/12 sem jogos identificados). ok=0 indica inferência. Horários de Madri.",
@@ -183,91 +183,6 @@
     }
   },
   "games": [
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Newcastle United",
-      "a": "Nottingham Forest",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Arsenal",
-      "tv": [
-        "DAZN",
-        "Movistar+"
-      ],
-      "ok": 1,
-      "obs": "20h30; também Movistar Plus+ (dial 8) e M+ Liga de Campeones",
-      "src": "movistarplus.es"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Manchester United",
-      "a": "Sunderland",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "Bournemouth",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Brentford",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "20h30",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Aston Villa",
-      "a": "Liverpool",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "21h15",
-      "src": "futbolenlatv.es"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Ipswich Town",
-      "a": "Chelsea",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 1,
-      "obs": "21h15",
-      "src": "futbolenlatv.es"
-    },
     {
       "d": "2027-01-01",
       "comp": "eng.1",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "country": "FR",
   "tz": "Europe/Paris",
   "note": "Verificado em 17/12/2026. Ligue 1 na Ligue 1+ (volta 2-3/01); copas europeias e Premier League na Canal+; LaLiga na DAZN e Disney+; Serie A e copas italianas na DAZN; Bundesliga, Ligue 2 e Coupe de France na beIN Sports (cinco jogos de 20/12 também na France 3).",
@@ -189,90 +189,6 @@
     }
   },
   "games": [
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Manchester United",
-      "a": "Sunderland",
-      "tv": [
-        "Canal+"
-      ],
-      "ok": 1,
-      "obs": "20h30; Canal+ Live 6.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "Bournemouth",
-      "tv": [
-        "Canal+"
-      ],
-      "ok": 1,
-      "obs": "20h30; Canal+ Live 4.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Brentford",
-      "tv": [
-        "Canal+"
-      ],
-      "ok": 1,
-      "obs": "20h30; Canal+ Live 3.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Arsenal",
-      "tv": [
-        "Canal+"
-      ],
-      "ok": 1,
-      "obs": "20h30; Canal+ Live 5.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Newcastle United",
-      "a": "Nottingham Forest",
-      "tv": [
-        "Canal+"
-      ],
-      "ok": 1,
-      "obs": "20h30; Canal+ Live 7.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Aston Villa",
-      "a": "Liverpool",
-      "tv": [
-        "Canal+"
-      ],
-      "ok": 1,
-      "obs": "21h15; Canal+ Live 12.",
-      "src": "programmefoot.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Ipswich Town",
-      "a": "Chelsea",
-      "tv": [
-        "Canal+"
-      ],
-      "ok": 1,
-      "obs": "21h15; Canal+ Live 13.",
-      "src": "programmefoot.com"
-    },
     {
       "d": "2027-01-01",
       "comp": "eng.1",

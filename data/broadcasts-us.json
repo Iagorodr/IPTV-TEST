@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "country": "US",
   "tz": "America/New_York",
   "note": "MLS Cup em 18/12 (Fox/Apple TV); Premier League na NBC/Peacock/USA Network; UEFA, Serie A e copas inglesa e italiana na Paramount+. Há nomes fora da lista padrão (ex.: USA Network, TUDN, ViX, Fandango, beIN Sports).",
@@ -280,108 +280,6 @@
     }
   },
   "games": [
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Brentford",
-      "tv": [
-        "Peacock",
-        "NBCSN"
-      ],
-      "ok": 1,
-      "obs": "14h30 ET",
-      "src": "sportsmediawatch.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "AFC Bournemouth",
-      "tv": [
-        "Peacock",
-        "NBCSN"
-      ],
-      "ok": 1,
-      "obs": "14h30 ET",
-      "src": "sportsmediawatch.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Arsenal",
-      "tv": [
-        "Peacock",
-        "NBCSN"
-      ],
-      "ok": 1,
-      "obs": "14h30 ET",
-      "src": "sportsmediawatch.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Manchester United",
-      "a": "Sunderland",
-      "tv": [
-        "Peacock",
-        "NBCSN"
-      ],
-      "ok": 1,
-      "obs": "14h30 ET",
-      "src": "sportsmediawatch.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Newcastle United",
-      "a": "Nottingham Forest",
-      "tv": [
-        "Peacock",
-        "NBCSN"
-      ],
-      "ok": 1,
-      "obs": "14h30 ET",
-      "src": "sportsmediawatch.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Aston Villa",
-      "a": "Liverpool",
-      "tv": [
-        "USA Network"
-      ],
-      "ok": 1,
-      "obs": "15h15 ET",
-      "src": "sportsmediawatch.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Ipswich Town",
-      "a": "Chelsea",
-      "tv": [
-        "Peacock",
-        "NBCSN"
-      ],
-      "ok": 1,
-      "obs": "15h15 ET",
-      "src": "sportsmediawatch.com"
-    },
-    {
-      "d": "2026-12-31",
-      "comp": "tennis",
-      "h": "United Cup: Croácia",
-      "a": "Cazaquistão",
-      "tv": [
-        "Tennis Channel"
-      ],
-      "ok": 0,
-      "obs": "Perth, sessão a partir de 20h30-21h ET; canal inferido (Tennis Channel transmitiu a United Cup 2026)",
-      "src": "tsn.ca"
-    },
     {
       "d": "2027-01-01",
       "comp": "eng.1",

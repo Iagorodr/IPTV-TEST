@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "country": "BR",
   "tz": "America/Sao_Paulo",
-  "note": "Onde costuma passar no Brasil. Pesquisado em fontes públicas em 17/12 e pode estar desatualizado: contratos e grades mudam. Atualizado toda semana; a seção games traz jogo a jogo dos próximos 14 dias.",
+  "note": "Pesquisado em 02/01/2027. Copa do Brasil 1ª fase confirmada (CBF TV, ESPN/Disney+, SporTV/Premiere). Resto = canal da competição.",
   "comps": {
     "bra.1": {
       "label": "Brasileirão Série A",
@@ -336,90 +336,6 @@
   },
   "games": [
     {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Brentford",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "16h30; Disney+ tem todos os jogos",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "Bournemouth",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "16h30; Disney+ tem todos os jogos",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Arsenal",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "16h30; Disney+ tem todos os jogos",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Manchester United",
-      "a": "Sunderland",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "16h30; Disney+ tem todos os jogos",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Newcastle",
-      "a": "Nottingham Forest",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "16h30; Disney+ tem todos os jogos",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Aston Villa",
-      "a": "Liverpool",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "17h15; Disney+ tem todos os jogos",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Ipswich",
-      "a": "Chelsea",
-      "tv": [
-        "Disney+"
-      ],
-      "ok": 1,
-      "obs": "17h15; Disney+ tem todos os jogos",
-      "src": "premierleague.com"
-    },
-    {
       "d": "2027-01-01",
       "comp": "eng.1",
       "h": "Leeds",
@@ -543,6 +459,68 @@
       "src": "skysports.com"
     },
     {
+      "d": "2027-01-05",
+      "comp": "bra.copa_do_brazil",
+      "h": "União TO",
+      "a": "Sinop",
+      "tv": [
+        "CBF TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "bra.copa_do_brazil",
+      "h": "CAPITÃO POÇO",
+      "a": "ATLÉTICO PIAUIENSE",
+      "tv": [
+        "CBF TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "bra.copa_do_brazil",
+      "h": "Madureira",
+      "a": "Serra",
+      "tv": [
+        "SporTV",
+        "Premiere"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "bra.copa_do_brazil",
+      "h": "Marcílio Dias",
+      "a": "Primavera SP",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-05",
+      "comp": "bra.copa_do_brazil",
+      "h": "Capivariano",
+      "a": "BATAGUASSU",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
       "d": "2027-01-06",
       "comp": "eng.1",
       "h": "Crystal Palace",
@@ -591,6 +569,132 @@
       "src": "skysports.com"
     },
     {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "Vitória-ES",
+      "a": "Porta BA",
+      "tv": [
+        "CBF TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "Rondoniense",
+      "a": "Rio Branco FC",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "Castanhal U20",
+      "a": "SÃO JOSÉ AP",
+      "tv": [
+        "CBF TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "Icasa",
+      "a": "DECISÃO GOIANA FUTEBOL CLUBE",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "CSE",
+      "a": "Potiguar de Mossoro",
+      "tv": [
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "AGRO ESPORTE CLUB",
+      "a": "Bare",
+      "tv": [
+        "CBF TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "Paraná",
+      "a": "Novo Hamburgo",
+      "tv": [
+        "SporTV",
+        "Premiere",
+        "GE TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "Jequié",
+      "a": "North EC",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "Naviraiense",
+      "a": "SÃO JOSEENSE",
+      "tv": [
+        "CBF TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-06",
+      "comp": "bra.copa_do_brazil",
+      "h": "Bangu",
+      "a": "UNIÃO SÃO JOÃO",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
       "d": "2027-01-07",
       "comp": "eng.1",
       "h": "Manchester United",
@@ -601,6 +705,69 @@
       "ok": 0,
       "obs": "20:00 (hora do Reino Unido); jogo escolhido pela Sky Sports no Reino Unido, canal local segue a regra da liga; confirmar",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "bra.copa_do_brazil",
+      "h": "CAMETÁ",
+      "a": "Oratorio",
+      "tv": [
+        "CBF TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "bra.copa_do_brazil",
+      "h": "Sobradinho",
+      "a": "Anapolina",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "bra.copa_do_brazil",
+      "h": "URT",
+      "a": "Boavista",
+      "tv": [
+        "SporTV",
+        "Premiere"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "bra.copa_do_brazil",
+      "h": "Ji-Paraná FC",
+      "a": "Galvez",
+      "tv": [
+        "CBF TV"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
+    },
+    {
+      "d": "2027-01-07",
+      "comp": "bra.copa_do_brazil",
+      "h": "Luverdense",
+      "a": "Gurupi",
+      "tv": [
+        "ESPN",
+        "Disney+"
+      ],
+      "ok": 1,
+      "obs": "Copa do Brasil 1ª fase; canal da tabela oficial divulgada (confere em 2 sites)",
+      "src": "revistaoeste.com"
     },
     {
       "d": "2027-01-09",

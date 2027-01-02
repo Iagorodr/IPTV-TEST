@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "country": "PT",
   "tz": "Europe/Lisbon",
   "note": "Onde costuma passar em Portugal (horas de Lisboa). Agendas consultadas a 17/12 e podem mudar; jogos 'prováveis' ainda sem canal confirmado para o próprio jogo.",
@@ -238,114 +238,6 @@
     }
   },
   "games": [
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Brentford",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "Bournemouth",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Arsenal",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Manchester United",
-      "a": "Sunderland",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Newcastle United",
-      "a": "Nottingham Forest",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "19:30; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Aston Villa",
-      "a": "Liverpool",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "20:15; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Ipswich Town",
-      "a": "Chelsea",
-      "tv": [
-        "DAZN"
-      ],
-      "ok": 0,
-      "obs": "20:15; DAZN tem todos os jogos; grelha portuguesa ainda por publicar",
-      "src": "premierleague.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "por.1",
-      "h": "Estoril Praia",
-      "a": "Alverca",
-      "tv": [
-        "Sport TV"
-      ],
-      "ok": 0,
-      "obs": "20:15; canal não listado nas agendas; a Sport TV detém os direitos deste mandante",
-      "src": "abola.pt"
-    },
-    {
-      "d": "2026-12-31",
-      "comp": "por.taca",
-      "h": "Felgueiras",
-      "a": "Estrela da Amadora",
-      "tv": [
-        "Canal 11"
-      ],
-      "ok": 1,
-      "obs": "11:00; oitavos de final",
-      "src": "fpf.pt"
-    },
     {
       "d": "2027-01-01",
       "comp": "eng.1",

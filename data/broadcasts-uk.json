@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "country": "UK",
   "tz": "Europe/London",
-  "note": "Agenda de 17/12 a 31/12 (horário do Reino Unido). Sábado às 15h há blackout (exceção: EFL no Boxing Day).",
+  "note": "Pesquisado em 02/01/2027: Premier League confirmada até 3/1 e 16/1; 5-7/1 só Sky (provável).",
   "comps": {
     "eng.1": {
       "label": "Premier League",
@@ -221,102 +221,6 @@
   },
   "games": [
     {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Coventry City",
-      "a": "Brentford",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "19:30; Sky Sports Tennis",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Crystal Palace",
-      "a": "Bournemouth",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "19:30; Sky Sports Golf",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Fulham",
-      "a": "Arsenal",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "19:30; Sky Sports Main Event",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Manchester United",
-      "a": "Sunderland",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "19:30; Sky Sports Premier League",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Newcastle United",
-      "a": "Nottingham Forest",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "19:30; Sky Sports Cricket",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Aston Villa",
-      "a": "Liverpool",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "20:15; Sky Sports Football",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "eng.1",
-      "h": "Ipswich Town",
-      "a": "Chelsea",
-      "tv": [
-        "Sky Sports"
-      ],
-      "ok": 1,
-      "obs": "20:15; Sky Sports+",
-      "src": "live-footballontv.com"
-    },
-    {
-      "d": "2026-12-30",
-      "comp": "sco.1",
-      "h": "Dundee United",
-      "a": "Celtic",
-      "tv": [
-        "Premier Sports"
-      ],
-      "ok": 1,
-      "obs": "19:45; Premier Sports 1",
-      "src": "live-footballontv.com"
-    },
-    {
       "d": "2027-01-01",
       "comp": "eng.1",
       "h": "Leeds United",
@@ -341,6 +245,30 @@
       "src": "skysports.com"
     },
     {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "Brighton & Hove Albion",
+      "a": "Manchester United",
+      "tv": [
+        "TNT Sports UK"
+      ],
+      "ok": 1,
+      "obs": "12:30",
+      "src": "squawka.com"
+    },
+    {
+      "d": "2027-01-02",
+      "comp": "eng.1",
+      "h": "AFC Bournemouth",
+      "a": "Aston Villa",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "17:30",
+      "src": "squawka.com"
+    },
+    {
       "d": "2027-01-03",
       "comp": "eng.1",
       "h": "Chelsea",
@@ -348,9 +276,9 @@
       "tv": [
         "Sky Sports"
       ],
-      "ok": 0,
-      "obs": "Página de jogos ao vivo da Sky Sports (UK) lista o jogo às 14h00; confirmar emissora/horário",
-      "src": "skysports.com"
+      "ok": 1,
+      "obs": "14:00",
+      "src": "squawka.com"
     },
     {
       "d": "2027-01-03",
@@ -360,9 +288,9 @@
       "tv": [
         "Sky Sports"
       ],
-      "ok": 0,
-      "obs": "Página de jogos ao vivo da Sky Sports (UK) lista o jogo às 16h30; confirmar emissora/horário",
-      "src": "skysports.com"
+      "ok": 1,
+      "obs": "16:30",
+      "src": "squawka.com"
     },
     {
       "d": "2027-01-05",
@@ -373,19 +301,19 @@
         "Sky Sports"
       ],
       "ok": 0,
-      "obs": "Página de jogos ao vivo da Sky Sports (UK) lista o jogo às 19h30; confirmar emissora/horário",
+      "obs": "19:30; fonte única (Sky), provável",
       "src": "skysports.com"
     },
     {
       "d": "2027-01-05",
       "comp": "eng.1",
       "h": "Brighton & Hove Albion",
-      "a": "Bournemouth",
+      "a": "AFC Bournemouth",
       "tv": [
         "Sky Sports"
       ],
       "ok": 0,
-      "obs": "Página de jogos ao vivo da Sky Sports (UK) lista o jogo às 19h30; confirmar emissora/horário",
+      "obs": "19:30; fonte única (Sky), provável",
       "src": "skysports.com"
     },
     {
@@ -397,7 +325,7 @@
         "Sky Sports"
       ],
       "ok": 0,
-      "obs": "Página de jogos ao vivo da Sky Sports (UK) lista o jogo às 19h30; confirmar emissora/horário",
+      "obs": "19:30; fonte única (Sky), provável",
       "src": "skysports.com"
     },
     {
@@ -409,7 +337,7 @@
         "Sky Sports"
       ],
       "ok": 0,
-      "obs": "Página de jogos ao vivo da Sky Sports (UK) lista o jogo às 19h30; confirmar emissora/horário",
+      "obs": "19:30; fonte única (Sky), provável",
       "src": "skysports.com"
     },
     {
@@ -421,7 +349,7 @@
         "Sky Sports"
       ],
       "ok": 0,
-      "obs": "Página de jogos ao vivo da Sky Sports (UK) lista o jogo às 20h15; confirmar emissora/horário",
+      "obs": "20:15; fonte única (Sky), provável",
       "src": "skysports.com"
     },
     {
@@ -433,7 +361,7 @@
         "Sky Sports"
       ],
       "ok": 0,
-      "obs": "Página de jogos ao vivo da Sky Sports (UK) lista o jogo às 19h30; confirmar emissora/horário",
+      "obs": "19:30; fonte única (Sky), provável",
       "src": "skysports.com"
     },
     {
@@ -445,7 +373,7 @@
         "Sky Sports"
       ],
       "ok": 0,
-      "obs": "Página de jogos ao vivo da Sky Sports (UK) lista o jogo às 19h30; confirmar emissora/horário",
+      "obs": "19:30; fonte única (Sky), provável",
       "src": "skysports.com"
     },
     {
@@ -457,7 +385,7 @@
         "Sky Sports"
       ],
       "ok": 0,
-      "obs": "Página de jogos ao vivo da Sky Sports (UK) lista o jogo às 19h30; confirmar emissora/horário",
+      "obs": "19:30; fonte única (Sky), provável",
       "src": "skysports.com"
     },
     {
@@ -469,7 +397,7 @@
         "Sky Sports"
       ],
       "ok": 0,
-      "obs": "Página de jogos ao vivo da Sky Sports (UK) lista o jogo às 20h15; confirmar emissora/horário",
+      "obs": "20:15; fonte única (Sky), provável",
       "src": "skysports.com"
     },
     {
@@ -481,8 +409,32 @@
         "Sky Sports"
       ],
       "ok": 0,
-      "obs": "Página de jogos ao vivo da Sky Sports (UK) lista o jogo às 20h00; confirmar emissora/horário",
+      "obs": "20:00; fonte única (Sky), provável",
       "src": "skysports.com"
+    },
+    {
+      "d": "2027-01-16",
+      "comp": "eng.1",
+      "h": "Coventry City",
+      "a": "Everton",
+      "tv": [
+        "TNT Sports UK"
+      ],
+      "ok": 1,
+      "obs": "12:30",
+      "src": "premierleague.com"
+    },
+    {
+      "d": "2027-01-16",
+      "comp": "eng.1",
+      "h": "Aston Villa",
+      "a": "Manchester United",
+      "tv": [
+        "Sky Sports"
+      ],
+      "ok": 1,
+      "obs": "17:30",
+      "src": "premierleague.com"
     }
   ]
 }
